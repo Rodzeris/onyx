@@ -1,0 +1,9 @@
+/* Outlook has no list to ask for, so its open page is read. */
+const word = /^(unread|neskaityt|nieprzeczyt|непрочит|непрочет|ungelesen|non lu|no leíd|sin leer|non lett|da leggere|não lid|nelas|lugemata|ongelezen|oläst|ulæst|ulest|lukemat|nepřeč|nepreč|neprečí|olvasatlan|necitit|okunma|未読|未读|未讀|읽지 않|안 읽|μη αναγν|αδιάβαστ)/i; let was = '';
+function read() {
+  const rows = [...document.querySelectorAll('[role="option"][data-convid], [role="option"][data-item-index]')]; if (!rows.length) return;
+  const letters = rows.filter((r) => word.test(r.getAttribute('aria-label') || '')).slice(0, 20).map((r) => { const who = r.querySelector('span[title*="@"]'), t = r.innerText.split('\n').map((s) => s.trim()).filter((s) => s.length > 2), from = who?.innerText?.trim() || t[0] || 'Outlook', rest = t.filter((s) => s !== from && !/^\d{1,2}[:.]\d\d/.test(s)); return { id: r.dataset.convid || r.id || rest[0] || '', from, title: rest[0] || '', text: rest.slice(1).join(' ').slice(0, 220), when: 0, url: location.origin + '/mail/' }; });
+  const folder = document.querySelector('[role="treeitem"][data-folder-name="inbox"], [role="treeitem"][title^="Inbox"], [role="treeitem"][title^="Gauta"]'), n = +((folder?.getAttribute('title') || folder?.innerText || '').match(/(\d+)/) || [])[1] || letters.length, name = (document.title.match(/[^\s]+@[^\s]+/) || [])[0] || document.title.split(/ [-–] /).slice(1, -1).join(' ') || 'Outlook';
+  const box = { service: 'Outlook', mail: name, count: Math.max(n, letters.length), url: location.origin + '/mail/', write: location.origin + '/mail/deeplink/compose', letters }, now = JSON.stringify(box); if (now !== was) { was = now; try { chrome.runtime.sendMessage({ box }); } catch { clearInterval(beat); } }
+}
+const beat = setInterval(read, 8000); setTimeout(read, 3000);

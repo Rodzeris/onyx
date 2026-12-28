@@ -1,0 +1,1490 @@
+30 kadrų	30fps
+Agatas	마노
+Atspalvis	색조
+Audra	폭풍우
+Automatiškai	자동
+Be perėjimo	전환 효과 없음
+Bokeh	보케
+Debesys	구름
+Dulkės	먼지
+Efektai	효과
+Fonas	배경 화면
+Galaktika	은하
+Garsas	소리
+Gelmė	심해
+Greitis	속도
+Gylis	깊이
+Ieškoma panašiausių kadrų	비슷한 프레임을 찾는 중
+Išjungti	끄기
+Jonvabaliai	반딧불이
+Judesys	움직임
+Juodoji skylė	블랙홀
+Kiekis	양
+Kopos	사구
+Kraštų tamsa	비네팅
+Kristalas	크리스털
+Lapai	나뭇잎
+Lašai	물방울
+Lietus	비
+Lietus už lango	비 내리는 창
+Migla	옅은 안개
+Monolitas	모놀리스
+Muzikos ritmas	음악 비트
+Nakties kopos	밤의 사구
+Naudojant bateriją	배터리 사용 시
+Nepavyko nustatyti fono	배경 화면을 설정할 수 없습니다
+Nustatyta	적용됨
+Nustatyti	적용
+Nėra	사용할 수 없음
+Oniksas	오닉스
+Pabaiga	끝
+Paros šviesa	시간대 조명
+Pašvaistė	오로라
+Perėjimas	크로스페이드
+Pilnai	최대
+Pradžia	시작
+Rūkas	안개
+Slinkimas	흐름
+Sniegas	눈
+Sotis	채도
+Spalva	색
+Spinduliai	빛줄기
+Stabdyti	일시 중지
+Stiklas	유리
+Stiprumas	강도
+Suderinti pradžią ir pabaigą	시작과 끝 맞추기
+Suliejimas	흐림
+Trukmė	길이
+Tušas	먹
+Vaizdo įrašai ir nuotraukos	동영상 및 사진
+Vaizdo įrašas	동영상
+Vandenynas	바다
+Vanduo	물
+Visas	전체
+Visi ekranai	모든 디스플레이
+{0} %	{0}%
+{0} s	{0}초
+Šilkas	실크
+Šviesa	빛
+Šviesumas	밝기
+Žarijos	불씨
+Žiedlapiai	꽃잎
+Žvaigždės	별
+(be temos)	(제목 없음)
+Administratorius	관리자
+Adresatai	연락처
+Albumai	앨범
+Albumas	앨범
+Alt+Enter	Alt+Enter
+Ametistas	자수정
+Ankstesnė	이전
+Antra Kalėdų diena	크리스마스 다음 날
+Antra Velykų diena	부활절 월요일
+Anuliuoti	실행 취소
+Aplankai	폴더
+Aplankas	폴더
+Aplankas:	폴더:
+Aplankus atidaryti Onyx naršyklėje	폴더를 Onyx에서 열기
+Aplankų spalva	폴더 색
+Apversti	대칭 이동
+Archyvai	압축 파일
+Archyvas	압축 파일
+Archyvas sugadintas arba apsaugotas slaptažodžiu	압축 파일이 손상되었거나 암호로 보호되어 있습니다
+Atgal	뒤로
+Atidaro	연결 프로그램
+Atidaryti	열기
+Atidaryti Onyx	Onyx 열기
+Atidaryti Onyx Grotuve	Onyx 플레이어에서 열기
+Atidaryti failą…	파일 열기…
+Atidaryti naujame lange	새 창에서 열기
+Atidaryti su	연결 프로그램
+Atidaryti su…	연결 프로그램…
+Atidaryti terminale	터미널에서 열기
+Atidaryti šalinimo langą	제거 창 열기
+Atidaryti „Onyx“ lange	Onyx에서 열기
+Atkarpa nebekartojama	구간 반복 꺼짐
+Atkarpa nuo {0}	{0}부터 구간 반복
+Atkurti	복원
+Atlikėjai	아티스트
+Atlikėjas	아티스트
+Atmintis	메모리
+Atnaujinimo dažnis	새로 고침 빈도
+Atnaujinti	새로 고침
+Atsarginės kopijos	백업
+Atsegti	고정 해제
+Atsegti nuo juostos	작업 표시줄에서 제거
+Atsijungti	로그아웃
+Atsisiuntimai	다운로드
+Atstatyti	초기화
+Atverti aplanką	폴더 열기
+Atverti failą	파일 열기
+Atverti kita programa	다른 앱에서 열기
+Atverti paštą	메일 열기
+Atvirkščiai	내림차순
+Atšaukti	취소
+Aukštis	높이
+Autorius	만든 이
+Baigti užduotį	작업 끝내기
+Balta šviesa	하얀 빛
+Baterija	배터리
+Baterijos naudojimas	배터리 사용량
+Be judesio	움직임 없음
+Belaidis ekranas	무선 디스플레이
+Bendrinti internetą telefonui	모바일 핫스팟
+Bluetooth ir įrenginiai	Bluetooth 및 장치
+Bluetooth nerasta	Bluetooth를 찾을 수 없음
+Būgnai kairėje, balsas dešinėje	드럼은 왼쪽, 보컬은 오른쪽
+Būklė	배터리 상태
+Ctrl	Ctrl
+Ctrl+Shift+N	Ctrl+Shift+N
+Ctrl+V	Ctrl+V
+DNS ir adapteriai	DNS 및 어댑터
+Dabar	지금 재생 중
+Dabar neužmigti	지금 절전 방지
+Dainos	노래
+Dangtis ir maitinimo mygtukas	덮개 및 전원 단추
+Dar	기타
+Darbalaukio fonas	바탕 화면 배경
+Darbalaukio fonas pakeistas	바탕 화면 배경을 변경했습니다
+Darbalaukis	바탕 화면
+Darbo diena	근로자의 날
+Data	날짜
+Daugiau	더 보기
+Dažnis	샘플 속도
+Del	Del
+Demonstracija	슬라이드 쇼
+Dešinio klavišo meniu	마우스 오른쪽 단추 메뉴
+Dešinysis	오른쪽
+Dešinysis mygtukas dviem pirštais	두 손가락으로 오른쪽 클릭
+Didelės	크게
+Didelės nuotraukos	큰 사진
+Didelės piktogramos	큰 아이콘
+Didinti	확대
+Didinti dviem pirštais	손가락을 모으거나 벌려 확대/축소
+Didėjimas po žymekliu	가리키면 확대
+Dirbti taupiai	효율성 모드
+Diskai	드라이브
+Diskai ir skirsniai	디스크 및 볼륨
+Diskas	드라이브
+Diskas {0}	드라이브 {0}
+Diske per mažai vietos	디스크 공간이 부족합니다
+Dokumentai	문서
+Dokumentas	문서
+Duomenų naudojimas	데이터 사용량
+Dvi greta	나란히
+Dvigubas spustelėjimas	두 번 클릭
+Dydis	크기
+Ekranas	디스플레이
+Ekranas užgęsta po	화면 끄기까지의 시간
+Ekrano padėtis	디스플레이 방향
+Ekspozicija	노출
+Ekvalaizeris	이퀄라이저
+El. paštas ir paskyros	메일 및 계정
+Enter	Enter
+Failas	파일
+Failas tuščias	파일이 비어 있습니다
+Failas {0}	{0} 파일
+Failo atverti nepavyko	파일을 열 수 없습니다
+Failo nebėra	파일이 더 이상 없습니다
+Failo „{0}“ Windows atverti nemoka	Windows에서 “{0}” 파일을 열 수 없습니다
+Failą naudoja kita programa	다른 앱에서 사용 중인 파일입니다
+Filmai	영화
+Filmus atidaro	동영상 연결 프로그램
+Fono spalvingumas	배경 채도
+Fotoaparatas	카메라
+Fotografuota	찍은 날짜
+Galia	전원 모드
+Gamintojas	제조업체
+Garsas išjungtas	소리 꺼짐
+Garsas {0}	볼륨 {0}
+Garsas įjungtas	소리 켜짐
+Garso įrenginio nėra	오디오 장치 없음
+Garsui trūksta „{0}“ kodeko	“{0}” 오디오 코덱이 없습니다
+Garsumas	볼륨
+Gauta / išsiųsta	받음 / 보냄
+Gauti kodeką	코덱 받기
+Geltona	노랑
+Grafitas	그래파이트
+Greitas	빠르게
+Greiti jungikliai	빠른 설정
+Groja čia	여기서 재생 중
+Groti	재생
+Groti kitą	다음에 재생
+Grotuvas	플레이어
+Grotuvas juostoje	작업 표시줄에 플레이어 표시
+Grotuvo plotis	플레이어 너비
+Grotuvo šviesa	플레이어 조명
+Grąžinta	복원됨
+Grąžinti	되돌리기
+Grąžinti Windows juostą	Windows 작업 표시줄로 되돌리기
+Gulsčias	가로
+Gulsčias apverstas	가로(대칭 이동)
+IP adresas	IP 주소
+Ieškoma dainų	노래를 찾는 중
+Ieškoti	검색
+Ieškoti internete	웹 검색
+Ieškoti internete „{0}“	웹에서 “{0}” 검색
+Ieškoti naujinimų	업데이트 확인
+Ieškoti programų, failų, nustatymų	앱, 파일, 설정 검색
+Ieškoti tarp {0} programos|Ieškoti tarp {0} programų|Ieškoti tarp {0} programų	앱 {0}개에서 검색
+Ikonos	아이콘
+Ikonų dydis	아이콘 크기
+Ilgo pavadinimo greitis	긴 제목 속도
+Informacija	세부 정보
+Iš baterijos	배터리 사용 중
+Iš fono	배경 화면에서
+Iš viso	전체 용량
+Išeiti iš viso ekrano	전체 화면 끝내기
+Išjungta	끔
+Iškirpti	잘라내기
+Išklotinės	나란히 보기
+Išsamiai	자세히
+Išsaugoti kadrą	프레임 저장
+Išsaugoti kopiją	복사본 저장
+Išsaugoti tinklai	알려진 네트워크
+Išskleisti čia	여기에 압축 풀기
+Ištrinta	삭제됨
+Ištrinti	삭제
+Ištrinti visam laikui	영구 삭제
+Išvaizda	모양
+Išvaizda ir spalvos	모양 및 색
+Išvalyti	모두 지우기
+Išvalyti visas	모두 지우기
+Išvalyti šiukšlinę	휴지통 비우기
+Jautrumas garsui	소리 민감도
+Joninės	하지 축제일
+Judėjimas	움직임
+Juosta	작업 표시줄
+Juosta ir muzika	작업 표시줄 및 음악
+Juosta ir muzikos šviesa	작업 표시줄 및 음악 조명
+Jutiklinis kilimėlis	터치 패드
+Jūsų duomenys ir nuotrauka	사용자 정보 및 사진
+Kadrai	프레임
+Kadrai per s	초당 프레임 수
+Kadras išsaugotas	프레임을 저장했습니다
+Kadras nukopijuotas	프레임을 복사했습니다
+Kadras įrašytas	프레임을 저장했습니다
+Kadro įrašyti nepavyko	프레임을 저장할 수 없습니다
+Kadrų dažnis	프레임 속도
+Kaip Windows	Windows와 동일
+Kaip tema	테마와 동일
+Kairysis	왼쪽
+Kalba	언어
+Kalbos	언어
+Kalbos ir klaviatūros	언어 및 키보드
+Kalbėjimas	음성
+Kalendorius	일정
+Kalėdos	크리스마스
+Kamera	카메라
+Kampų apvalumas	모서리 둥글기
+Kartojama	반복 켜짐
+Kartoti	반복
+Kartoti dainą	한 곡 반복
+Kartoti iki čia	여기까지 반복
+Kartoti nuo čia	여기부터 반복
+Kartoti pradeda po	재입력 시간
+Kas prieinama programoms	앱 사용 권한
+Kas rodoma juostoje	작업 표시줄에 표시할 항목
+Kas užima vietą	저장 공간 사용 현황
+Keisti	변경
+Keli ekranai	여러 디스플레이
+Kelias nukopijuotas	경로를 복사했습니다
+Kilimėlio greitis	터치 패드 속도
+Kintanti	변하는 색
+Kita	다음
+Kiti	기타
+Kiti naudotojai	다른 사용자
+Kitų programų ženklai	시스템 트레이 아이콘
+Klaviatūra	키보드
+Klaviatūros kalba	키보드 언어
+Kodas	코드
+Kodekas	코덱
+Kokybė	품질
+Kompiuterio apkrova	시스템 부하
+Kompiuteris	컴퓨터
+Kompiuteris užmiega po	절전 모드로 전환까지의 시간
+Kopija išsaugota	복사본을 저장했습니다
+Kopijuojama…	복사하는 중…
+Kopijuoti	복사
+Kopijuoti adresą	주소 복사
+Kopijuoti kadrą	프레임 복사
+Kopijuoti kelią	경로 복사
+Kopijuoti nuotrauką	사진 복사
+Kraunama	충전 중
+Krašto linija	가장자리 선
+Kur groja	출력 장치
+Kūrinys	제목
+Kūrėjo režimas	개발자 모드
+Kūčios	크리스마스이브
+Labai didelės	아주 크게
+Laidinis	이더넷
+Laidinis tinklas	이더넷
+Laikas ir kalba	시간 및 언어
+Laikas ir laiko juosta	시간 및 표준 시간대
+Laikas nustatomas automatiškai	시간이 자동으로 설정됨
+Laikas nustatomas ranka	시간이 수동으로 설정됨
+Laikinieji failai	임시 파일
+Laikmena	이동식 드라이브
+Laikrodis	시계
+Laisva	사용 가능
+Laisva diske	드라이브 여유 공간
+Laisva iš {0}	{0} 중 사용 가능
+Laisva {0} iš {1}	{1} 중 {0} 사용 가능
+Langai	창
+Langai per visą ekraną, juosta iškirpta	작업 표시줄 자리를 비운 전체 화면 창
+Langai virš ikonos	아이콘 위에 미리 보기 표시
+Lango peržiūra užvedus	가리키면 창 미리 보기
+Langų pagrindas	창 배경
+Langų peržiūra	창 미리 보기
+Langų stilius	창 스타일
+Laukia	대기 중
+Laukia {0} naujinimas|Laukia {0} naujinimai|Laukia {0} naujinimų	업데이트 {0}개 대기 중
+Ledas	얼음
+Leidžiama	허용됨
+Leisti	재생
+Lentelė	스프레드시트
+Lentelės	스프레드시트
+Liko {0} min.	{0}분 남음
+Liko {0} val. {1} min.	{0}시간 {1}분 남음
+Linijos storis	선 두께
+Lėktuvo režimas	비행기 모드
+Lėtas	느리게
+Maitinimas	전원
+Maitinimas ir baterija	전원 및 배터리
+Maišyti	순서 섞기
+Mastelis	배율
+Matmenys	가로×세로
+Mažinti	축소
+Mažos	작게
+Mažos nuotraukos	작은 사진
+Mažos piktogramos	작은 아이콘
+Metai	연도
+Mikrofonas	마이크
+Mikrofono jautrumas	마이크 음량
+Mindaugo karūnavimas	민다우가스 왕 대관 기념일
+Miniatiūra	미리 보기 이미지
+Miškas	숲
+Muzika	음악
+Muzika ir vaizdo įrašai	음악 및 동영상
+Muzikos aplankas tuščias	음악 폴더가 비어 있습니다
+Muzikos šviesa	음악 조명
+Muziką atidaro	음악 연결 프로그램
+Mėlyna	파랑
+Naktinė šviesa	야간 모드
+Naktinės šviesos stiprumas	야간 모드 강도
+Naktis	밤
+Namai	홈
+Naršyklė	파일 탐색기
+Naršyklėje neprisijungta prie „Gmail“	브라우저에서 Gmail에 로그인되어 있지 않습니다
+Naudojama	사용 중
+Naujas	새로 만들기
+Naujas aplankas	새 폴더
+Naujas laiškas	새 메일
+Naujas langas	새 창
+Naujas skirtukas	새 탭
+Naujas tekstas	새 텍스트
+Nauji pranešimai	새 알림
+Naujieji metai	새해 첫날
+Naujinimai	업데이트
+Naujinimai pristabdyti	업데이트 일시 중지됨
+Naujų pranešimų nėra	새 알림 없음
+Nebekartojama	반복 꺼짐
+Nebekartoti atkarpos	구간 반복 해제
+Nekeičiama	고정
+Nepasirinkta	선택 안 함
+Nepavyko	실패
+Nepavyko atidaryti	열 수 없습니다
+Nepavyko atverti šio aplanko	이 폴더를 열 수 없습니다
+Nepavyko grąžinti	되돌릴 수 없습니다
+Nepavyko išsaugoti	저장할 수 없습니다
+Nepavyko išskleisti	압축을 풀 수 없습니다
+Nepavyko ištrinti	삭제할 수 없습니다
+Nepavyko nukopijuoti	복사할 수 없습니다
+Nepavyko pakeisti fono	배경을 변경할 수 없습니다
+Nepavyko paleisti	재생할 수 없습니다
+Nepavyko pervadinti	이름을 바꿀 수 없습니다
+Nepavyko suspausti	압축할 수 없습니다
+Nepriklausomybės atkūrimo diena	리투아니아 독립 회복 기념일
+Neprisijungta	연결 안 됨
+Nerasta	찾을 수 없음
+Nerodyti juostoje	작업 표시줄에서 숨기기
+Nerodyti sąraše	목록에서 숨기기
+Neseniai atidaryti	최근에 연 항목
+Neseniai atverta	최근에 연 항목
+Neseniai atverti	최근에 연 항목
+Neskaitytų laiškų nėra	읽지 않은 메일 없음
+Netrukdyti	방해 금지
+Netrukdyti pagal laiką	방해 금지 일정
+Neturite teisės atverti šio aplanko	이 폴더를 열 수 있는 권한이 없습니다
+Neužmigti	절전 방지
+Nežinomas atlikėjas	알 수 없는 아티스트
+Niekada	안 함
+Niekas neprijungta	연결된 장치 없음
+Nieko nerasta	검색 결과 없음
+Nukopijuota	복사됨
+Nuotrauka	사진
+Nuotrauka nukopijuota	사진을 복사했습니다
+Nuotraukas atidaro	사진 연결 프로그램
+Nuotraukos	사진
+Nuotraukos ir vaizdo įrašai	사진 및 동영상
+Nuotraukų juosta	필름 스트립
+Nuotraukų nėra	사진 없음
+Nustatymai	설정
+Nustatyti fonu	배경으로 설정
+Nutildyta	음소거됨
+Nutildyti	음소거
+Nėra teisės rašyti į šį aplanką	이 폴더에 쓸 수 있는 권한이 없습니다
+Nėra tinklo	네트워크 없음
+Objektyvas	렌즈
+Onyx Grotuvas	Onyx 플레이어
+Onyx Nuotraukos	Onyx 사진
+Onyx aplankų ikonos	Onyx 폴더 아이콘
+Onyx darbalaukis	Onyx 바탕 화면
+Onyx nustatymai	Onyx 설정
+Oranžinė	주황
+Pagal rūšį	종류별
+Pagrindinis mygtukas	기본 단추
+Pagrindinė spalva	강조 색
+Pagrindo spalva	배경색
+Paieška	검색
+Pakeista	수정한 날짜
+Paleidžiant	시작 프로그램
+Paleisti iš naujo	다시 시작
+Paleisti kartu su Windows	Windows 시작 시 실행
+Paleisti su Windows	Windows 시작 시 실행
+Palikti	유지
+Palikti šį vaizdą?	이 디스플레이 모드를 유지할까요?
+Palyginti	비교
+Pamiršti	저장 안 함
+Pamiršti šį tinklą	이 네트워크 저장 안 함
+Papildomos parinktys	추가 옵션
+Paprastas naudotojas	표준 사용자
+Pasirinkta {0}	{0}개 선택됨
+Pasirinkti aplanką	폴더 선택
+Pasiūlymai nustatymuose	설정의 추천 콘텐츠
+Paskutinis kartas	마지막 사용
+Paskyra	계정
+Paslėptas	숨김
+Paspauskite šiuos du mygtukus	이 두 단추를 누르세요
+Pasukti	회전
+Pasukti dešinėn	오른쪽으로 회전
+Pasukti kairėn	왼쪽으로 회전
+Pauzė	일시 중지
+Pavadinimas	이름
+Paveikslėliai	사진
+Pašalinti	제거
+Pašalinti iš eilės	재생 대기열에서 제거
+Paštas	메일
+Paštas juostoje	작업 표시줄에 메일 표시
+Pelė	마우스
+Pelė ir klaviatūra	마우스 및 키보드
+Pelės žymeklio dydis ir spalva	마우스 포인터 크기 및 색
+Pervadinti	이름 바꾸기
+Perėjimas į juodą	검은색으로 페이드
+Peržiūros delsa	미리 보기 지연 시간
+Peržiūrėti	미리 보기
+Photoshop nerasta	Photoshop을 찾을 수 없음
+Pikseliai	픽셀
+Piktogramų dydis	아이콘 크기
+Pilka	회색
+Plotis nuo vidurio	가운데에서부터의 너비
+Plėtiniai	확장 프로그램
+Pradžioje rodyti neseniai atvertus failus	시작에 최근에 연 파일 표시
+Pradžioje rodyti paskutines paieškas	시작에 최근 검색 표시
+Pranešimai	알림
+Pranešimų garsai	알림 소리
+Pranešimų skaitymas	알림 액세스
+Pridėti arba pašalinti įrenginį	장치 추가 또는 제거
+Pridėti į eilę	재생 대기열에 추가
+Prijungta	연결됨
+Prijungtas {0} įrenginys|Prijungti {0} įrenginiai|Prijungta {0} įrenginių	장치 {0}개 연결됨
+Prijungti	연결
+Prisegti	고정
+Prisegti prie juostos	작업 표시줄에 고정
+Prisegti čia	여기에 고정
+Prisegtos	고정됨
+Prisijungimo būdai	로그인 옵션
+Prisijungta	연결됨
+Prisijungti	로그인
+Pristabdyti naujinimus	업데이트 일시 중지
+Pritaikymas neįgaliesiems	접근성
+Privatumas	개인 정보
+Procesorius	프로세서
+Profilis	프로필
+Programa	앱
+Programos	앱
+Programos paleidžiant	시작 앱
+Puslapiai	페이지
+Puslapį	한 화면
+Raidės kartojimo greitis	반복 속도
+Raiška	해상도
+Ramus	차분하게
+Ratukas slenka po	휠 스크롤 양
+Raudona	빨강
+Rašymas	입력
+Redaguoti su Photoshop	Photoshop에서 편집
+Redaguoti su „Photoshop“	Photoshop에서 편집
+Regionas ir formatai	지역 및 형식
+Reikia paleisti iš naujo	다시 시작해야 합니다
+Reklama pagal pomėgius	맞춤형 광고
+Rikiuoti	정렬
+Ritmo bangos	비트 물결
+Rodinys	보기
+Rodo į	대상
+Rodoma	표시 항목
+Rodyklės greitis	포인터 속도
+Rodyti Wi-Fi tinklus	Wi-Fi 네트워크 표시
+Rodyti aplanke	폴더에 표시
+Rodyti darbalaukį	바탕 화면 보기
+Rodyti piktogramas	아이콘 표시
+Rodyti pranešimus	알림 표시
+Rodyti užrakto ekrane	잠금 화면에 표시
+Rožinė	분홍
+Ruda	갈색
+Ryšio greitis	연결 속도
+Ryškumas	밝기
+Ryškūs dainų viršeliai iš „YouTube“	YouTube의 선명한 노래 커버
+Sauga ir kita	보안 및 기타
+Sauga ir kiti	보안 및 기타
+Saugoma…	저장하는 중…
+Saugykla	저장소
+Sava	사용자 지정
+Sava aplankų spalva	사용자 지정 폴더 색
+Sava nuotrauka	사용자 지정 사진
+Sava spalva	사용자 지정 색
+Sava šviesos spalva	사용자 지정 조명 색
+Sekundės	초
+Seniau	오래전
+Shift	Shift
+Sistema	파일 시스템
+Sistemos garsai ir įrenginių ypatybės	시스템 소리 및 장치 속성
+Slinkti į priešingą pusę	반대 방향으로 스크롤
+Slėpti iš juostos	작업 표시줄에서 숨기기
+Spalva pagrinde	배경 색감
+Spalva stikle	유리 색감
+Spalvos	색
+Spalvų profilis	색 프로필
+Spausdintuvai	프린터
+Spauskite „{0}“	“{0}” 단추를 누르세요
+Spustelėti bakstelėjus	탭하여 클릭
+Srautas	비트 전송률
+Stačias	세로
+Stačias apverstas	세로(대칭 이동)
+Stiklo skaidrumas	유리 투명도
+Stilius	스타일
+Subalansuotai	균형 조정
+Subtitrai	자막
+Sukurta	만든 날짜
+Susieta	페어링됨
+Suspausti į ZIP	ZIP으로 압축
+Svetainėms rodyti mano kalbas	웹 사이트에 내 언어 목록 제공
+Sąrašas	목록
+Takelis {0}	트랙 {0}
+Talpa	용량
+Tamsumas	어둡기
+Tamsus režimas	다크 모드
+Tarpai tarp ikonų	아이콘 간격
+Tarpas nuo krašto	가장자리와의 간격
+Tas pats abiejuose	복제
+Taupiai	전원 효율성
+Taupyti fono programas	백그라운드 앱 제한
+Taškai	화소 수
+Teksto dokumentas	텍스트 문서
+Telefonas	휴대폰
+Tema	테마
+Temos spalva	테마 색
+Terminalas	터미널
+Tik kitas	두 번째 화면만
+Tik skaityti	읽기 전용
+Tik šis	PC 화면만
+Tik žadintuvai	알람만
+Tikrinama	확인하는 중
+Tikrinta: {0}	마지막 확인: {0}
+Tikslesnis judėjimas	포인터 정확도 향상
+Tinklas	네트워크
+Tinklas ir internetas	네트워크 및 인터넷
+Tinklas, garsas ir baterija	네트워크, 소리 및 배터리
+Tinklelis	격자
+Tipas	유형
+Toliau	다음
+Tonai	회색조
+Trūksta „{0}“ kodeko	“{0}” 코덱이 없습니다
+Tuščia	비어 있음
+Tuščias aplankas	빈 폴더
+Tęsiama nuo {0}	{0}부터 이어서 재생
+Uždaryta	차단됨
+Uždaryta visam kompiuteriui	PC 전체에서 차단됨
+Uždaryti	닫기
+Uždaryti visus langus	모든 창 닫기
+Užduočių tvarkytuvė	작업 관리자
+Užimta	사용 중
+Užimta iš {0} GB	{0} GB 중 사용
+Užmigdyti	절전
+Užrakinti	잠금
+Užrakto ekranas	잠금 화면
+Vaizdas	이미지
+Vaizdo plokštė	그래픽 카드
+Vaizdo įrašai	동영상
+Vakar	어제
+Vakar {0}	어제 {0}
+Valstybės atkūrimo diena	리투아니아 국가 재건 기념일
+Varis	구리
+Veikti ir prijungus pelę	마우스를 연결해도 켜 두기
+Velykos	부활절
+Versija	버전
+Viduje	내용
+Vidutinės	보통
+Vidutinės nuotraukos	보통 사진
+Vidutinės piktogramos	보통 아이콘
+Vienas platus	확장
+Vieta	위치
+Vietinė paskyra	로컬 계정
+Vietos	위치
+Violetinė	보라
+Virš langų	창 위에 표시될 때
+Viršelio dydis	커버 크기
+Viršelis	커버
+Visa galia	최고 성능
+Visa istorija	전체 기록
+Visa kita	기타 모든 항목
+Visa nuotrauka	사진 전체 보기
+Visada rodyti juostoje	작업 표시줄에 항상 표시
+Visada viršuje	항상 위에 표시
+Visas aplankas	전체 폴더
+Visas ekranas	전체 화면
+Visi	모두
+Visi failai	모든 파일
+Visi privatumo nustatymai	모든 개인 정보 설정
+Visiems naudotojams	모든 사용자
+Viskas įdiegta	최신 상태입니다
+Visos paleidimo programos	모든 시작 앱
+Visos programos	모든 앱
+Visų šventųjų diena	모든 성인 대축일
+Vykdyti administratoriaus teisėmis	관리자 권한으로 실행
+Vynas	와인
+Vėlinės	위령의 날
+Win + E atidaro Onyx	Win + E로 Onyx 열기
+Windows klavišas atidaro Onyx pradžią	Windows 키로 Onyx 시작 열기
+Windows langai	Windows 창
+Windows naujinimai	Windows 업데이트
+Windows nustatymai	Windows 설정
+Windows pradžios meniu	Windows 시작 메뉴
+Windows temos	Windows 테마
+Windows užduočių juosta	Windows 작업 표시줄
+Windows įrankiai	Windows 도구
+Ypatybės	속성
+ir dar {0} naujas laiškas|ir dar {0} nauji laiškai|ir dar {0} naujų laiškų	외 새 메일 {0}개
+ką tik	방금
+laisva {0}	{0} 사용 가능
+po {0} d.	{0}일 후
+prieš {0} d.	{0}일 전
+prieš {0} min.	{0}분 전
+prieš {0} val.	{0}시간 전
+rekomenduojama	권장
+rytoj	내일
+tada	그다음
+vakar	어제
+{0} B	{0}B
+{0} GB	{0}GB
+{0} Gb/s	{0}Gbps
+{0} Hz	{0}Hz
+{0} KB	{0}KB
+{0} MB	{0}MB
+{0} MP	{0}MP
+{0} Mb/s	{0}Mbps
+{0} TB	{0}TB
+{0} Wh	{0}Wh
+{0} aplankas|{0} aplankai|{0} aplankų	폴더 {0}개
+{0} bitas|{0} bitai|{0} bitų	{0}비트
+{0} daina|{0} dainos|{0} dainų	노래 {0}곡
+{0} eil.	{0}줄
+{0} elementas, {1}|{0} elementai, {1}|{0} elementų, {1}	항목 {0}개, {1}
+{0} elementas|{0} elementai|{0} elementų	항목 {0}개
+{0} failas|{0} failai|{0} failų	파일 {0}개
+{0} iš {1} GB	{0}/{1}GB
+{0} min	{0}분
+{0} min.	{0}분
+{0} mm	{0}mm
+{0} val.	{0}시간
+{0} – kopija	{0} – 복사본
+{0}, pagrindinis	{0}, 주 디스플레이
+Į dešinę	오른쪽으로 회전
+Į kairę	왼쪽으로 회전
+Įdiegta	설치됨
+Įdiegti	설치
+Įdiegtos programos	설치된 앱
+Įgaliotasis serveris	프록시
+Įjungta	켬
+Įjungti garsą	음소거 해제
+Įkelti neišpakuotą	압축해제된 확장 프로그램 로드
+Įklijuokite adresą į lauką „{0}“	“{0}”에 주소를 붙여넣으세요
+Įklijuokite adresą „{0}“ viršuje	{0} 창 위쪽에 주소를 붙여넣으세요
+Įklijuoti	붙여넣기
+Įkrauta	충전 완료
+Įkrovimo ciklai	충전 주기
+Įprasta	기본값
+Įprastas	보통
+Įrašyti kadrą	프레임 저장
+Įrenginiai	장치
+Įsiminti paleistas programas	실행한 앱 기억
+Šalinti	삭제
+Šalinti programą	제거
+Šiais metais	올해
+Šiandien	오늘
+Šiandien {0}	오늘 {0}
+Šio aplanko nebėra	이 폴더가 더 이상 없습니다
+Šio kompiuterio ekranas	이 PC의 화면
+Šis ekranas nepalaiko	이 디스플레이에서 지원되지 않음
+Šis kompiuteris	내 PC
+Šiukšlinė	휴지통
+Šią savaitę	이번 주
+Šriftai	글꼴
+Šriftas	글꼴
+Šviesa iš viršaus	위에서 비추는 빛
+Šviesa sustabdžius	일시 중지 시 조명
+Šviesos dydis	조명 크기
+Šviesos ryškumas	조명 밝기
+Šviesos spalva	조명 색
+Šviesos spalvingumas	조명 채도
+Švytintis aktyvaus lango kraštas	활성 창 가장자리 빛내기
+Švytėjimas juostoje	작업 표시줄의 은은한 빛
+Švytėjimas už juostos	작업 표시줄 뒤의 은은한 빛
+Šį mėnesį	이번 달
+šiandien	오늘
+Žalia	초록
+Žolinė	성모 승천 대축일
+Žydra	청록
+„Microsoft“ paskyra	Microsoft 계정
+„Windows“ sauga	Windows 보안
+Diegiama…	설치하는 중…
+Nepavyko įdiegti	설치할 수 없습니다
+Onyx Fonas	Onyx 배경 화면
+Onyx Naršyklė	Onyx 파일 탐색기
+Onyx pašalintas	Onyx가 제거되었습니다
+Paruošta	준비 완료
+Reikia „Windows 11“	Windows 11이 필요합니다
+Trūksta failų: išskleiskite visą aplanką	파일이 누락되었습니다. 전체 폴더의 압축을 푸세요
+Šalinama…	제거하는 중…
+Aura	오라
+Burtai	마법
+Drugeliai	나비
+Energija	에너지
+Fejerverkai	불꽃놀이
+Greičio linijos	속도선
+Holograma	홀로그램
+Laužas	모닥불
+Magiškas ratas	마법진
+Portalas	포털
+Sakura	벚꽃
+Skystas metalas	액체 금속
+Fono spalva	배경색
+Judantis fonas	움직이는 배경 화면
+Pradėti	시작하기
+Grąžinti viską, kaip buvo	모두 원래대로 되돌리기
+Programų langai	앱 창
+{0} eilutė|{0} eilutės|{0} eilučių	{0}줄
+Išjungti PC	시스템 종료
+Ištuštinti	비우기
+Failų sistema	파일 시스템
+Plėtiniai (Edge)	확장
+Kūrėjo režimas (Edge)	개발자 모드
+Įkelti neišpakuotą (Edge)	압축 풀린 파일 로드
+Naujas skirtukas (Edge)	새 탭
+Interneto naršyklė	웹 브라우저
+Be efekto	효과 없음
+Trūksta „Windows Media Feature Pack“	Windows Media Feature Pack이 없습니다
+Prisegta	고정됨
+Išdiegti	제거
+Pašalinti programą	제거
+Reaktorius	원자로
+Magijos bokštas	마법사의 탑
+Anime dangus	애니메이션 하늘
+Anime naktis	애니메이션 밤
+Naujas miestas	네오 시티
+Medūzos	해파리
+Iš tinklo	전원 사용
+Nepavyko pašalinti	제거하지 못했습니다
+Paprastų aplankų ikonos	일반 폴더 아이콘
+Paprastų aplankų ikonos liko Onyx: Windows neleido jų pakeisti.	일반 폴더 아이콘이 Onyx 아이콘으로 남아 있습니다. Windows에서 되돌리는 것을 허용하지 않았습니다.
+Valdymo skydas	제어판
+Pakeitus galūnę failas gali nebeatsidaryti	확장명을 변경하면 파일이 열리지 않을 수 있습니다
+Archyvas apsaugotas slaptažodžiu	압축 파일이 암호로 보호되어 있습니다
+Šio aplanko perkelti ar ištrinti negalima	이 폴더는 이동하거나 삭제할 수 없습니다
+Į šiukšlinę perkelti nepavyko	휴지통으로 이동하지 못했습니다
+Kopija išsaugota be fotografavimo duomenų	촬영 정보 없이 복사본을 저장했습니다
+Mikrofonas išjungtas	마이크 꺼짐
+Mikrofonas įjungtas	마이크 켜짐
+Darbalaukis {0}	바탕 화면 {0}
+Dabar niekas negroja	재생 중인 소리 없음
+Išbandyti mikrofoną	마이크 테스트
+{0} W	{0}W
+Nieko	아무것도 안 함
+Išjungti ir įsiminti	최대 절전 모드
+Uždarius dangtį	덮개를 닫을 때
+Maitinimo mygtukas	전원 단추
+Kuo atidaroma	연결 프로그램
+Interneto puslapiai	웹 페이지
+Failų galūnės	파일 확장명
+Paslėpti failai	숨김 파일
+Sisteminiai failai	시스템 파일
+Visas kelias lango viršuje	제목 표시줄에 전체 경로
+Kopijavimo langas	복사 창
+Numatytosios programos	기본 앱
+Skaičiuojama	계산 중
+Vieta diske	디스크 공간
+Disko žemėlapis	디스크 맵
+Kas tai daro	담당
+Garso ir ryškumo ženklas	볼륨 및 밝기 표시기
+Ekrano nuotraukos	스크린샷
+Aplankų ikonos	폴더 아이콘
+Ekrano nuotraukos ir iškarpinė	스크린샷 및 클립보드
+Paruošta vos atleidus pelę	마우스를 놓으면 바로 캡처
+Išsaugoti ir aplanke	폴더에도 저장
+Pamiršti iškarpinę užrakinus	잠금 시 클립보드 지우기
+Juosta ir pradžia	작업 표시줄 및 시작
+Caps Lock ir Num Lock ženklas	Caps Lock 및 Num Lock 표시기
+Dar Windows nustatymuose	Windows 설정에서 더 보기
+Skaidrūs Windows langai	Windows 투명 효과
+Windows langų judesiai	Windows 애니메이션
+Pasirinkti	선택
+Langas per visą ekraną	최대화된 창
+Baigiasi virš juostos	작업 표시줄 위까지
+Eina po juosta	작업 표시줄 아래까지
+Laikas	시간
+Kiti miestai	다른 도시
+Pridėti	추가
+24 valandos	24시간제
+Savaitė prasideda	한 주의 시작
+Dabar naudojama	지금 사용 중
+dabar	지금
+Dabar dirba	실행 중
+Pagrindinis ekranas	주 디스플레이
+Tinklai aplinkui	주변 네트워크
+Rodyti	표시
+Ryšys	연결
+Ratukas slenka langą po rodykle	포인터 아래 창 스크롤
+Num Lock įjungtas nuo pradžių	시작할 때 Num Lock 켜기
+Shift penkis kartus	Shift 다섯 번
+Lipnūs klavišai	고정 키
+Rodyklė	포인터
+Rodyklės dydis	포인터 크기
+Slėpti rašant	입력하는 동안 숨기기
+Rasti paspaudus Ctrl	Ctrl 키로 찾기
+Kaip buvo	이전 상태로
+Failai	파일
+Failų parinkimo langas	파일 선택
+Iškarpinė	클립보드
+Nėra teisės	권한이 없음
+Naudoja {0}	{0}에서 사용 중
+Jo čia nebėra	더 이상 없음
+Per ilgas pavadinimas	이름이 너무 긺
+Failas šiam diskui per didelis	파일이 이 드라이브에 비해 너무 큼
+Nutrūko ryšys	연결이 끊어짐
+Aplanko negalima įdėti į jį patį	폴더를 자신 안에 넣을 수 없음
+Perkelta	이동됨
+Pristabdyta	일시 중지됨
+Kopijuojama	복사 중
+Perkeliama	이동 중
+Grąžinama	실행 취소 중
+Trinama	삭제 중
+Liko {0} s	{0}초 남음
+į {0}	{0}(으)로
+Tęsti	다시 시작
+Pristabdyti	일시 중지
+{0} iš {1}	{0} / {1}
+{0}/s	{0}/초
+Laukia atsakymo	응답 대기 중
+Jau yra aplanke {0}	{0}에 이미 있음
+Atkeliaujantis	새 파일
+Esamas	기존 파일
+Visiems likusiems ({0})	나머지 모두 적용({0})
+Palikti abu	둘 다 유지
+Palikti naujesnius	최신 파일 유지
+Praleisti	건너뛰기
+Pakeisti	바꾸기
+Reikia	필요
+Vis tiek tęsti	계속 진행
+Ištrinti visam laikui?	영구적으로 삭제할까요?
+Išvalyti šiukšlinę?	휴지통을 비울까요?
+Nenukopijuota: {0}	복사되지 않음: {0}
+Neperkelta: {0}	이동되지 않음: {0}
+Neištrinta: {0}	삭제되지 않음: {0}
+Bandyti dar kartą	다시 시도
+Naujausi	최근 항목
+Nukopijuotas {0}	복사됨 {0}
+Programa ima failus tik iš vieno aplanko	이 앱은 한 폴더의 파일만 받습니다
+„{0}“ jau yra	‘{0}’이(가) 이미 있습니다
+Įrašyti	저장
+Įrašyti kaip	다른 이름으로 저장
+Rodyklė pelei	포인터
+Strėlė	화살표
+Linija	선
+Rėmelis	테두리
+Pieštukas	펜
+Žymeklis	형광펜
+Tekstas	텍스트
+Numeris	번호
+Kvadratėliai	모자이크
+Atšaukti veiksmą	실행 취소
+Grąžinti veiksmą	다시 실행
+Tekstas iš nuotraukos	이미지에서 텍스트 추출
+Įrašyti vaizdą	동영상 녹화
+Prisegti virš visko	맨 위에 고정
+Išsaugoti	저장
+Ekrano nuotrauka {0}	스크린샷 {0}
+Neseniai naudoti	최근 사용
+Įklijuoti be formatavimo	서식 없이 붙여넣기
+Jaustukai	이모지
+Ženklai	기호
+Veidukai	얼굴
+Žmonės	사람
+Gyvūnai ir gamta	동물과 자연
+Maistas ir gėrimai	음식과 음료
+Laisvalaikis	여가
+Kelionės ir vietos	여행과 장소
+Daiktai	사물
+Simboliai	상징
+Skyryba	문장 부호
+Valiutos	통화
+Matematika	수학
+Rodyklės	시곗바늘
+Raidės	글자
+šypsena, džiaugsmas	미소, 행복, 기쁨
+juokas, juokinga	웃음, 웃기다
+meilė, širdis	사랑, 하트
+bučinys	키스, 뽀뽀
+liūdesys, ašaros, verkti	슬픔, 눈물, 울다
+pyktis	화남, 분노
+baimė	무서움, 공포
+nuostaba	놀람, 깜짝
+miegas, pavargęs	잠, 피곤
+liga, serga	아픔, 감기
+karšta	더움, 뜨거움
+šalta	추움, 차가움
+galvoti, mintis	생각
+mirktelėti	윙크
+liežuvis	혀, 메롱
+tyla, paslaptis	조용, 비밀
+apkabinti	포옹
+šventė, vakarėlis	파티, 축하
+gimtadienis	생일
+mirtis, kaukolė	죽음, 해골
+velnias	악마
+vaiduoklis	유령
+robotas, ateivis	로봇, 외계인
+klounas	광대
+kakutis	똥
+ranka	손
+gerai, patinka, nykštys	좋아요, 엄지
+blogai, nepatinka	싫어요, 나쁨
+ploti, bravo	박수
+ačiū, prašau, malda	감사, 부탁, 기도
+jėga, raumuo	힘, 근육
+pirštas	손가락
+labas, sveikas, iki	안녕, 인사
+susitarta	약속, 악수
+pergalė, taika	승리, 평화
+akis, žiūrėti	눈, 보다
+burna, lūpos	입, 입술
+ausis	귀
+nosis	코
+kūdikis, vaikas	아기, 아이
+šeima, tėvai	가족, 부모
+vyras	남자
+moteris	여자
+darbas, biuras	일, 사무실
+gydytojas, vaistai, ligoninė	의사, 약, 병원
+policija	경찰
+gaisrininkas	소방관
+karalius, karūna	왕, 왕관
+virėjas, gaminti	요리사, 요리
+mokytojas, mokykla	선생님, 학교
+nežinau	몰라
+bėgti	달리기
+šokti	춤
+šuo	개, 강아지
+katė	고양이
+pelė	쥐, 마우스
+triušis, kiškis	토끼
+lapė, vilkas	여우, 늑대
+meška	곰
+arklys, vienaragis	말, 유니콘
+karvė	소
+kiaulė	돼지
+beždžionė	원숭이
+liūtas, tigras	사자, 호랑이
+paukštis, višta	새, 닭
+žuvis, banginis	물고기, 고래
+gyvatė, drakonas	뱀, 용
+vabzdys, bitė, voras	벌레, 벌, 거미
+gėlė, rožė	꽃, 장미
+medis, augalas, lapas	나무, 식물, 잎
+grybas	버섯
+saulė	태양, 해
+mėnulis, naktis	달, 밤
+žvaigždė	별
+debesis, lietus, orai	구름, 비, 날씨
+sniegas, žiema	눈, 겨울
+ugnis	불
+vanduo, lašas, jūra	물, 바다
+vaivorykštė	무지개
+žaibas, elektra	번개, 전기
+žemė, pasaulis	지구, 세계
+vaisius, obuolys, uogos	과일, 사과
+daržovė	채소
+duona	빵
+sūris	치즈
+mėsa	고기
+pica, mėsainis	피자, 햄버거
+kiaušinis	계란
+maistas, valgyti	음식, 먹다
+ryžiai, sušiai	밥, 초밥
+ledai	아이스크림
+tortas, saldumynai, šokoladas	케이크, 과자, 초콜릿
+kava, arbata	커피, 차
+alus	맥주
+vynas, šampanas	와인, 샴페인
+gėrimas	음료
+kamuolys, futbolas, krepšinis	공, 축구, 농구
+sportas	스포츠, 운동
+laimėti, taurė, medalis	우승, 트로피, 메달
+žaidimas	게임
+muzika, daina	음악, 노래
+filmas, kinas	영화
+nuotrauka, fotoaparatas	사진, 카메라
+menas, dažai	예술, 그림
+magija	마법
+automobilis	자동차
+autobusas, traukinys, metro	버스, 기차, 지하철
+sunkvežimis, traktorius	트럭, 트랙터
+lėktuvas, skrydis	비행기
+laivas	배
+dviratis, motociklas	자전거, 오토바이
+raketa, kosmosas	로켓, 우주
+namas, namai	집
+miestas, pastatas	도시, 건물
+kelionė, atostogos, paplūdimys	여행, 휴가, 해변
+kalnas, stovykla	산, 캠핑
+bažnyčia	교회
+laikas, laikrodis	시간, 시계
+kalendorius, data	달력, 날짜
+telefonas, skambinti	전화, 휴대폰
+kompiuteris	컴퓨터
+lemputė, šviesa, idėja	전구, 빛, 아이디어
+pinigai, mokėti	돈, 지불
+pirkti, parduotuvė	쇼핑, 가게
+dovana	선물
+laiškas, paštas, siunta	편지, 메일, 소포
+knyga, skaityti	책, 읽다
+rašyti, pieštukas	쓰다, 연필
+žirklės, kirpti	가위, 자르다
+failas, aplankas, dokumentas	파일, 폴더, 문서
+diagrama, augimas	차트, 성장
+vieta, prisegti	장소, 핀
+spyna, raktas, saugu	자물쇠, 열쇠, 안전
+įrankiai, taisyti	도구, 수리
+bomba, sprogimas	폭탄, 폭발
+šiukšlės, rūšiuoti	쓰레기, 재활용
+ieškoti	검색, 찾기
+skambutis, pranešimas, garsas	종, 알림, 소리
+mokslas	과학
+valyti, plauti	청소, 씻다
+dėmesio, pavojus	주의, 위험
+taip, varnelė, padaryta	네, 체크, 완료
+ne, kryžiukas	아니요, 엑스
+klausimas	질문, 물음표
+šauktukas, svarbu	느낌표, 중요
+rodyklė	화살표
+skaičius	숫자
+vėliava	깃발
+apskritimas	원, 동그라미
+kvadratas	네모, 사각형
+Helovinas	핼러윈
+vestuvės	결혼식
+drabužiai, suknelė	옷, 드레스
+batai	신발
+kepurė, skrybėlė	모자
+makiažas, grožis, nagai	화장, 미용, 네일
+krepšys, rankinė	가방
+akiniai	안경
+žiedas, deimantas	반지, 다이아몬드
+euras	유로
+doleris	달러
+svaras sterlingų	파운드
+laipsnis, temperatūra	도, 온도
+brūkšnys	대시, 하이픈
+kabutės	따옴표
+begalybė	무한
+autorių teisės, prekės ženklas	저작권, 상표
+pliusas, minusas, daugyba	더하기, 빼기, 곱하기
+lygu, nelygu	같다, 다르다
+raudona	빨강
+oranžinė	주황
+geltona	노랑
+žalia	초록
+mėlyna	파랑
+violetinė	보라
+rožinė	분홍
+juoda	검정
+balta	하양
+ruda	갈색
+Ekrano įrašas {0}	화면 녹화 {0}
+Atidaryti su %1	%1(으)로 열기
+Aplankų dydžiai	폴더 크기
+Atidaryti kitoje pusėje	반대쪽에서 열기
+Atsisiųsta	다운로드됨
+Ctrl+Shift+T	Ctrl+Shift+T
+Ctrl+T	Ctrl+T
+Ctrl+W	Ctrl+W
+Ctrl+H	Ctrl+H
+DIDŽIOSIOS RAIDĖS	대문자
+Dažni aplankai	자주 사용하는 폴더
+Dubliuoti	복제
+Dvi pusės	두 화면
+Grupuoti	그룹화
+Grąžinti uždarytą	닫은 탭 다시 열기
+Keisti dalį	일부 바꾸기
+Keisti į	바꿀 내용
+Kiekvienas Žodis	단어 첫 글자
+Kopijuoti į kitą pusę	반대쪽으로 복사
+Nauja kortelė	새 탭
+Naujas vardas	새 이름
+Nerodyti pradžioje	홈에 표시 안 함
+Perkelti į kitą pusę	반대쪽으로 이동
+Perkelti į naują langą	새 창으로 이동
+Pirma raidė	첫 글자
+Senas vardas	이전 이름
+Skirti didžiąsias raides	대/소문자 구분
+Stulpeliai	열
+Uždaryti kitas	다른 탭 닫기
+data	날짜
+mažosios raidės	소문자
+vardas	이름
+{0} nepavyko	{0}개 실패
+{0} vardas netinka|{0} vardai netinka|{0} vardų netinka	{0}개 이름 사용 불가
+Visur	전체
+Viršuje	위쪽
+Apačioje	아래쪽
+Apskritime	원 안
+Tik arti	가까운 곳만
+Tik toli	먼 곳만
+Kur nupiešta	칠한 곳
+Įprastai	보통
+Švelniai	부드럽게
+Šešėlis	그림자
+Ištirpimas	디졸브
+Šviesos banga	빛의 물결
+Kino juosta	영화 필름
+Auksinė valanda	골든 아워
+Šaltas rytas	차가운 아침
+Vakaro mėlis	블루 아워
+Matinė	매트
+Sidabras	실버
+Sodri	진하게
+Nespalvota	흑백
+Kryptis	방향
+Spalvos stiprumas	색 강도
+Žaibai	번개
+Tėkmė	흐름
+Siūbavimas	흔들림
+Bangos ilgis	파장
+Gūsiai	돌풍
+Iš apačios	아래에서
+Iš viršaus	위에서
+Iš kairės	왼쪽에서
+Iš dešinės	오른쪽에서
+Laikosi	고정
+Bangos	물결
+Blizgesys	반짝임
+Atspindys	반사
+Gyva šviesa	살아 있는 빛
+Švytėjimas	은은한 빛
+Kvėpavimas	숨쉬기
+Žvakė	촛불
+Neonas	네온
+Pobūdis	성격
+Karštis	아지랑이
+Garai	김
+Storis	두께
+Didelis	크게
+Viena eilutė	한 줄
+Dvi eilutės	두 줄
+Diena	날짜
+Jautrumas	감도
+Žiedas	고리
+Banga	파형
+Čia įrašyti negalima	여기에는 저장할 수 없습니다
+Paties fono failo nebėra	배경 파일이 없습니다
+Fonas per didelis	배경이 너무 큽니다
+Šis failas sugadintas	이 파일은 손상되었습니다
+Šiam fonui reikia naujesnio Onyx	이 배경에는 최신 Onyx가 필요합니다
+Šiame faile nėra paties fono	이 파일에는 배경이 없습니다
+Raibuliai	파문
+Perspektyva	원근감
+Biblioteka	라이브러리
+Studija	스튜디오
+Viskas	전체
+Scenos	장면
+Mano	내 배경
+Mėgstami	즐겨찾기
+Mėgstamas	즐겨찾기에 추가
+Nebemėgstamas	즐겨찾기에서 제거
+Mėgstamų dar nėra	아직 즐겨찾기가 없음
+Grojaraštis	재생 목록
+Grojaraščiai	재생 목록
+Naujas grojaraštis	새 재생 목록
+Grojaraštis tuščias	재생 목록이 비어 있음
+Į grojaraštį	재생 목록에 추가
+Išimti iš grojaraščio	재생 목록에서 제거
+Pašalinti grojaraštį	재생 목록 삭제
+Nustatyti grojaraštį	재생 목록 설정
+Čia dar nieko nėra	아직 아무것도 없음
+Pridėti failus	파일 추가
+Pridėti aplanką	폴더 추가
+Atverti studijoje	스튜디오에서 열기
+Atverti	열기
+Per visą ekraną	전체 화면
+Dar kartą su kitais nustatymais	다른 설정으로 복사
+Pašalinti iš sąrašo	목록에서 제거
+Grąžinti pašalintus	제거한 항목 복원
+Fonas išjungtas	배경 꺼짐
+{0} ekranas	디스플레이 {0}
+Onyx šablonas	Onyx 템플릿
+Šablonas	템플릿
+Šablonai	템플릿
+Naujas šablonas	새 템플릿
+Įrašyti kaip šabloną	템플릿으로 저장
+Įrašyti į failą	파일로 저장
+Įrašyta	저장됨
+Nepavyko įrašyti	저장할 수 없음
+Failo nepavyko perskaityti	파일을 읽을 수 없음
+Šio failo nepavyksta parodyti	이 파일은 표시할 수 없음
+Gerai	확인
+Kopijuoti nustatymus	설정 복사
+Įklijuoti nustatymus	설정 붙여넣기
+Atkurti pradinius	초기화
+Sluoksniai	레이어
+Derinimas	혼합
+Kur	범위
+Riba	경계
+Spindulys	반경
+Krašto minkštumas	가장자리 부드러움
+Oras ir šviesa	날씨와 빛
+Magija	마법
+Pagyvinti nuotraukos dalį	사진 일부에 생동감 주기
+Laikrodis ir muzika	시계와 음악
+Piešti sritį	영역 칠하기
+Keisti sritį	영역 편집
+Pažymėti, kas arti	가까운 부분 표시
+Keisti, kas arti	가까운 부분 편집
+Kas arti	가까운 부분
+Teptukas	브러시
+Trintukas	지우개
+Lazdelė	자동 선택
+Panašumas	유사도
+Minkštumas	부드러움
+Ieškoma	찾는 중
+Surasti	찾기
+Dangus	하늘
+Priglausti prie kraštų	가장자리에 맞추기
+Baigta	완료
+Panašių kadrų nerasta	비슷한 프레임을 찾을 수 없음
+Suderinti	맞추기
+Pabaigos jungtis	반복 연결
+Kadras	구도
+Artinimas	확대
+Grąžinti į vidurį	가운데로
+Kontrastas	대비
+Šešėliai	어두운 영역
+Šviesios vietos	밝은 영역
+Šiluma	따뜻함
+Atspalvio stiprumas	색조 강도
+Grūdėtumas	그레인
+Be spalvos	색조 없음
+Kadrai per sekundę	초당 프레임
+Ilsėtis, kai žaidžiama	게임 중 일시 중지
+Vienas vaizdas per visus ekranus	모든 디스플레이에 한 장으로 표시
+Šis fonas jau pridėtas	이미 추가된 배경
+Pridėti šį foną	이 배경 추가
+Kas kurį laiką	일정 간격으로
+Pagal valandą	시간대별로
+Įjungus	시작할 때
+Kas	간격
+Atsitiktine tvarka	무작위
+Vis kitoks	매번 다르게
+Kitas fonas	다음 배경
+Ramybė	고요
+Lietaus vakaras	비 오는 저녁
+Žiemos rytas	겨울 아침
+Kinas	시네마
+Sapnas	꿈
+Giedra naktis	맑은 밤
+Ruduo	가을
+Sena juosta	오래된 필름
+Švarus vaizdas	깨끗한 이미지
+Rašant eiti į failą	입력하면 파일로 이동
+Dainos mygtukai peržiūroje	미리 보기에 음악 컨트롤
+Ant ikonų	아이콘 위
+Eiga ir ženkleliai	진행률 및 배지
+Atverti užtemptus failus	끌어다 놓은 파일 열기
+Neseniai atverti failai meniu	메뉴에 최근 파일
+Klavišų deriniai	바로 가기 키
+Perjungti langus	창 전환
+Visi langai	모든 창
+Ekrano nuotrauka	스크린샷
+Ekrano įrašas	화면 녹화
+Filmuojant įrašyti kompiuterio garsą	녹화에 컴퓨터 소리 포함
+Filmuojant įrašyti mikrofoną	녹화에 마이크 포함
+Pažymėti viską	모두 선택
+Jungtis	연결
+Jungiamasi…	연결 중…
+Slaptažodis	암호
+Neteisingas slaptažodis	잘못된 암호
+Atsijungti nuo tinklo	연결 끊기
+Prisijungti nepavyko	연결하지 못했습니다
+Įjungti vietos nustatymą	위치 켜기
+Prisiminti skirtukus	탭 기억
+Neseniai atverti failai pradžioje	홈에 최근 파일 표시
+Prijungta prie elektros	전원 연결됨
+Pervadinti kelis failus kartu	여러 파일 이름 한 번에 바꾸기
+Už to, kas arti	전경 뒤에
+Apversti sritį	영역 반전
+Tikras gylis	실제 깊이
+Ratu	원을 그리며
+Gilyn	안쪽으로
+Į šoną	옆으로
+Iš rankų	핸드헬드
+Vertigo	현기증
+Pelės pėdsakas	마우스 자취
+Žvaigždžių dulkės	별가루
+Burbulai	비눗방울
+Redaguoti	편집
+Atidaryti aplanką	폴더 열기
+Laisvas	자유
+Originalus	원본
+Posvyris	기울기
+Prieš	이전
+Sodrumas	채도
+Spausdinti	인쇄
+Nepavyko išspausdinti	인쇄하지 못했습니다
+Pakartoti veiksmą	다시 실행
+Pakeitimai atmesti	변경 내용을 취소했습니다
+Išskleisti	압축 풀기
+Išskleisti viską	모두 압축 풀기
+Išskleidžiama	압축 푸는 중
+Išskleista	압축 풀림
+Suspaudžiama	압축 중
+Suspausta	압축됨
+Nepavyko atverti archyvo	압축 파일을 열 수 없습니다
+Ctrl+C	Ctrl+C
+Archyvai atsidaro kaip aplankai	압축 파일을 폴더처럼 열기
+Aplankai atsidaro iškart	폴더 바로 열기
+Vykdyti	실행
+Pasirinkti paveikslą	그림 선택
+Laikrodis, užrašai ir paveikslai	시계, 글자, 그림
+Užrašas	글자
+Paveikslas	그림
+Tarpai	간격
+Pasukimas	회전
+Paprastas	기본
+Platus	넓게
+Knyginis	명조
+Ranka rašytas	손글씨
+Siauras	좁게
+Raštas	글꼴
+Stovi	멈춤
+Plūduriuoja	떠다님
+Siūbuoja	흔들림
+Sukasi	회전함
+Pulsuoja	맥동
+Praskrenda	날아감
+Atgaivinti	생기 불어넣기
+Grafika	그래픽
+{0} MB/s	{0}MB/s
+Reikia administratoriaus	관리자 권한 필요
+Be jo Windows sustos	종료하면 Windows가 중지됩니다
+Vis tiek baigti	그래도 끝내기
+Pirmenybė	우선 순위
+Aukšta	높음
+Didesnė	보통 초과
+Normali	보통
+Mažesnė	보통 미만
+Žema	낮음
+Rodyti procesus	프로세스 표시
+Slėpti procesus	프로세스 숨기기
+Paleisti darbalaukį iš naujo	바탕 화면 다시 시작
+Rodyti langą	창 표시
+Baigti su viskuo, ką paleido	시작한 항목까지 모두 끝내기
+iš {0}	전체 {0}
+Skaito	읽기
+Rašo	쓰기
+Užimtas	사용률
+Gauna	받기
+Siunčia	보내기
+Neatsako	응답 없음
+Baigti	끝내기
+Virš kitų langų	항상 위에 표시
+Windows užduočių tvarkytuvė	Windows 작업 관리자
+Neužsidaro	닫히지 않음
+Plėtinys	확장 프로그램
+Efektyvumo režimas	효율 모드
+Puslapis	페이지
+Žodžiai	가사
+Eilė	재생 대기열
+Lygus	기본
+Bosai	저음
+Balsas	목소리
+Ryškus	고음
+Tyliai	작은 소리
+{0} neprijungtas	{0} 연결되지 않음
+Ieškoti visur	모든 위치에서 검색
+Pervadinta	이름 변경됨
+Išjungti Onyx?	Onyx를 종료할까요?
+Nutraukti ir išjungti	중단하고 종료
+Išjungti, kai baigs	완료되면 종료
+Siūlyti anuliuoti	실행 취소 표시
+PDF failų peržiūros	PDF 미리 보기
+Žiedai	고리
+Mėnulio vartai	달의 문
+Horizontas	지평선
+Paukščiai	새
+Planeta	행성
+Šviesos kryptis	빛의 방향
+Oras priešais	앞쪽 안개
+Mėnulis	달
+Su žiedais	고리 행성
+Dujų milžinė	가스 행성
+Žemė	지구
+Ugninė	불타는 행성
+Šiaurės naktis	북쪽의 밤
+Kitas pasaulis	다른 세계
+Mėnesiena	달빛
+Gylis pagal pelę	깊이가 마우스를 따름
+Langų išdėstymas	창 레이아웃
+Tarpas tarp langų	창 사이 간격
+Onyx dar kopijuoja failus. Palaukite, kol baigs, ir bandykite iš naujo.	Onyx가 아직 파일을 복사하고 있습니다. 끝난 뒤 다시 시도하세요.
+Dar kopijuojami failai. Nutraukti kopijavimą?	아직 파일을 복사하고 있습니다. 복사를 중단할까요?
+Palikti jūsų nustatymus, paveikslėlius ir prisegtą iškarpinę?	설정, 사진, 고정한 클립보드를 남겨 둘까요?
+Onyx pašalintas, bet ne viskas „Windows“ grąžinta, kaip buvo.	Onyx를 제거했지만 Windows의 일부가 이전 상태로 돌아오지 않았습니다.
+Įdiekite Onyx dar kartą ir vėl pašalinkite: jo užrašai palikti.	Onyx를 한 번 더 설치한 뒤 다시 제거하세요. 기록은 남아 있습니다.
+Rasta tekste	본문에서 찾음
+Ieškoti ir failų tekste	파일 내용도 검색
+Orbita	궤도
+Debesų aplankai šone	사이드바에 클라우드 폴더
+Telefonai ir fotoaparatai šone	사이드바에 휴대폰과 카메라
+Atrakinkite įrenginį ir leiskite prieigą jo ekrane	기기의 잠금을 해제하고 화면에서 접근을 허용하세요
+Kopijuoti į „{0}“	“{0}”에 복사
+{0} neatsako	{0}이(가) 응답하지 않습니다
+Dangaus salos	하늘섬
+Diskas apsaugotas nuo įrašymo	디스크가 쓰기 금지되어 있습니다
+Nepavyko sukurti	만들지 못했습니다
+Saugiai atjungti	안전하게 꺼내기
+Diskas užrakintas	드라이브가 잠겨 있습니다
+Atrakinti	잠금 해제
+Įjungti	켜기
+Pradžios juosta	작업 표시줄
+Visuose ekranuose	모든 디스플레이
+Tik pagrindiniame	주 디스플레이만
+Failo duomenys prie pelės	포인터 옆에 파일 정보 표시
+Dydis virš langų	창 위에서의 크기
+Sumažėjimo delsa	축소 전 지연

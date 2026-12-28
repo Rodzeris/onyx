@@ -1,0 +1,36 @@
+#include "tasks.h"
+#include <winsvc.h>
+/* What the Task Manager does to programs. A number of a process is given out again after it has ended, so each one is known by its number and the moment it began. */
+namespace tasks {
+/* a test touches only the one process it has begun itself */
+static bool may(DWORD pid) { if (!testing()) return true; static const wstring only = [] { auto e = _wgetenv(L"ONYX_TASK_MAY"); return L"," + wstring(e ? e : L"") + L","; }(); if (pid && only.find(L"," + std::to_wstring(pid) + L",") != wstring::npos) return true; dry(L"task", std::to_wstring(pid)); return false; }
+static uint64_t bornAt(HANDLE p) { FILETIME a{}, b, c, d; return GetProcessTimes(p, &a, &b, &c, &d) ? (uint64_t)a.dwHighDateTime << 32 | a.dwLowDateTime : 0; }
+static HANDLE hold(const Who &w, DWORD rights) { HANDLE p = OpenProcess(rights | PROCESS_QUERY_LIMITED_INFORMATION, FALSE, w.pid); if (p && w.born && bornAt(p) != w.born) { CloseHandle(p); SetLastError(ERROR_INVALID_PARAMETER); return nullptr; } return p; }
+bool vital(const wstring &exe, DWORD pid) {
+  static const wchar_t *k[] = {L"csrss.exe", L"wininit.exe", L"winlogon.exe", L"services.exe", L"smss.exe", L"lsass.exe", L"lsaiso.exe", L"dwm.exe", L"system", L"registry", L"secure system", L"memory compression", L"logonui.exe", L"fontdrvhost.exe"}; for (auto n : k) if (!_wcsicmp(exe.c_str(), n)) return true; BOOL c = FALSE; if (HANDLE p = OpenProcess(PROCESS_QUERY_LIMITED_INFORMATION, FALSE, pid)) { static auto f = (BOOL(WINAPI *)(HANDLE, PBOOL))(void *)GetProcAddress(GetModuleHandleW(L"kernel32.dll"), "IsProcessCritical"); if (f) f(p, &c); CloseHandle(p); } else if (!_wcsicmp(exe.c_str(), L"svchost.exe")) return true; return c;
+}
+/* the bar gives the taskbar of Windows back only when it ends by itself: it is never among them */
+static bool bar_(DWORD pid) { return pid == GetCurrentProcessId() || sys::ours(apps::processPath(pid)); }
+static vector<Who> strike(const vector<Who> &w, bool &any) { vector<Who> rest; vector<HANDLE> gone; for (auto &x : w) { if (x.pid < 5 || bar_(x.pid) || !may(x.pid)) continue; HANDLE p = hold(x, PROCESS_TERMINATE | SYNCHRONIZE); if (!p) { if (GetLastError() == ERROR_ACCESS_DENIED) rest.push_back(x); continue; } if (TerminateProcess(p, 1)) { any = true; gone.push_back(p); } else { rest.push_back(x); CloseHandle(p); } } double t = seconds(); for (auto p : gone) { WaitForSingleObject(p, (DWORD)max(0., 1500 - (seconds() - t) * 1000)); CloseHandle(p); } return rest; }
+void shut(const vector<Window> &w) { for (auto &x : w) if (may(x.pid)) PostMessageW(x.h, WM_SYSCOMMAND, SC_CLOSE, 0); }
+void end(vector<Who> w, std::function<void(Done, vector<Who>)> f) { apart([w, f] { bool any = false; auto rest = strike(w, any); ui([=] { f(rest.empty() ? Ended : any ? Partly : Refused, rest); }); }); }
+int endHere(const wchar_t *l) { vector<Who> v; for (const wchar_t *p = l; *p;) { wchar_t *e; DWORD pid = wcstoul(p, &e, 10); uint64_t b = *e == L':' ? wcstoull(e + 1, &e, 10) : 0; if (pid && b) v.push_back({pid, b}); p = *e == L',' ? e + 1 : wcschr(e, 0); } bool any = false; return strike(v, any).empty() ? 0 : 1; }
+/* only through the question of Windows itself */
+void endAsAdmin(const vector<Who> &w) { wstring l; for (auto &x : w) if (may(x.pid)) l += (l.empty() ? L"" : L",") + std::to_wstring(x.pid) + L":" + std::to_wstring(x.born); if (l.empty()) return; apart([l] { AllowSetForegroundWindow(ASFW_ANY); auto me = self(), a = L"--end-tasks " + l; SHELLEXECUTEINFOW s{sizeof s}; s.fMask = SEE_MASK_NOASYNC | SEE_MASK_FLAG_NO_UI; s.lpVerb = L"runas"; s.lpFile = me.c_str(); s.lpParameters = a.c_str(); s.nShow = SW_HIDE; if (!ShellExecuteExW(&s)) note("ending as administrator: %lu", GetLastError()); }); }
+vector<Who> below(const Look &l, const vector<Part> &of) {
+  std::unordered_map<DWORD, vector<const Part *>> kids; for (auto &g : l.groups) for (auto &p : g.parts) if (!g.ours) kids[p.parent].push_back(&p); vector<Who> o; std::unordered_map<DWORD, bool> had; std::deque<const Part *> todo; for (auto &p : of) todo.push_back(&p);
+  while (!todo.empty()) { auto p = todo.front(); todo.pop_front(); if (had[p->pid] || p->pid < 5) continue; had[p->pid] = true; o.push_back({p->pid, p->born}); auto k = kids.find(p->pid); if (k != kids.end()) for (auto c : k->second) if (c->born >= p->born && _wcsicmp(c->exe.c_str(), L"explorer.exe") && !vital(c->exe, c->pid)) todo.push_back(c); } return o;
+}
+void rank(const vector<Who> &w, DWORD cls) { for (auto &x : w) if (may(x.pid)) if (HANDLE p = hold(x, PROCESS_SET_INFORMATION)) { SetPriorityClass(p, cls); CloseHandle(p); } }
+DWORD rank(DWORD pid) { DWORD c = 0; if (HANDLE p = OpenProcess(PROCESS_QUERY_LIMITED_INFORMATION, FALSE, pid)) { c = GetPriorityClass(p); CloseHandle(p); } return c; }
+bool thrifty(DWORD pid) { PROCESS_POWER_THROTTLING_STATE s{PROCESS_POWER_THROTTLING_CURRENT_VERSION}; bool on = false; if (HANDLE p = OpenProcess(PROCESS_QUERY_INFORMATION, FALSE, pid)) { if (GetProcessInformation(p, ProcessPowerThrottling, &s, sizeof s)) on = s.StateMask & PROCESS_POWER_THROTTLING_EXECUTION_SPEED; CloseHandle(p); } return on; }
+/* the names of the services that live in a process, as Windows says them */
+wstring serviceOf(DWORD pid) {
+  static std::mutex m; static std::unordered_map<DWORD, wstring> of; static double when = -99; std::lock_guard<std::mutex> g(m); if (seconds() - when > 20) { when = seconds(); of.clear(); SC_HANDLE s = OpenSCManagerW(nullptr, nullptr, SC_MANAGER_CONNECT | SC_MANAGER_ENUMERATE_SERVICE); if (s) { DWORD need = 0, n = 0, on = 0; EnumServicesStatusExW(s, SC_ENUM_PROCESS_INFO, SERVICE_WIN32, SERVICE_ACTIVE, nullptr, 0, &need, &n, &on, nullptr); vector<BYTE> b(need + 4096); on = 0; if (EnumServicesStatusExW(s, SC_ENUM_PROCESS_INFO, SERVICE_WIN32, SERVICE_ACTIVE, b.data(), (DWORD)b.size(), &need, &n, &on, nullptr)) { auto e = (ENUM_SERVICE_STATUS_PROCESSW *)b.data(); for (DWORD i = 0; i < n; i++) { auto &t = of[e[i].ServiceStatusProcess.dwProcessId]; t += (t.empty() ? L"" : L", ") + wstring(e[i].lpDisplayName); } } CloseServiceHandle(s); } } auto i = of.find(pid); return i == of.end() ? L"" : i->second;
+}
+/* what a helper of a browser does, out of the line it was begun with */
+wstring roleOf(DWORD pid) {
+  static auto ask = (LONG(NTAPI *)(HANDLE, int, void *, ULONG, ULONG *))(void *)GetProcAddress(GetModuleHandleW(L"ntdll.dll"), "NtQueryInformationProcess"); HANDLE p = OpenProcess(PROCESS_QUERY_LIMITED_INFORMATION, FALSE, pid); if (!p || !ask) return L""; vector<BYTE> b(16384); ULONG n = 0; LONG r = ask(p, 60, b.data(), (ULONG)b.size(), &n); if (r == (LONG)0xC0000004 && n < (1 << 20)) { b.resize(n + 64); r = ask(p, 60, b.data(), (ULONG)b.size(), &n); } CloseHandle(p); if (r) return L""; struct S { USHORT l, most; wchar_t *p; } *s = (S *)b.data(); wstring l(s->p, s->l / 2); if (l.find(L"--type=") == wstring::npos) return L"";
+  auto has = [&](const wchar_t *w) { return l.find(w) != wstring::npos; }; if (has(L"--extension-process")) return tr(L"Plėtinys"); if (has(L"--type=renderer")) return tr(L"Puslapis"); if (has(L"--type=gpu-process")) return tr(L"Grafika"); if (has(L"network.mojom")) return tr(L"Tinklas"); if (has(L"audio.mojom")) return tr(L"Garsas"); if (has(L"storage.mojom")) return tr(L"Saugykla"); return L"";
+}
+}

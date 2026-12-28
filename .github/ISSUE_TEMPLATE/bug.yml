@@ -1,0 +1,60 @@
+name: Something is wrong
+description: Onyx does not do what it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: If you are left without a taskbar, run `"%LOCALAPPDATA%\Programs\Onyx\bar\onyx-bar.exe" --restore` first.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: What you did, what you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part
+      options:
+        - The bar
+        - Start and search
+        - Explorer, desktop, right-click menu
+        - Opening and saving files
+        - Wallpapers
+        - Photos
+        - Player
+        - Settings
+        - Task Manager
+        - Windows (layouts, Alt+Tab, Win+Tab)
+        - Screenshots, recording, clipboard, emoji
+        - Installing, updating, removing
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of Onyx
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Build of Windows
+      description: Press Win+R and type winver.
+      placeholder: "26300"
+    validations:
+      required: true
+  - type: input
+    id: screens
+    attributes:
+      label: Displays
+      description: How many, their resolution and scale.
+      placeholder: one, 3840 x 2160 at 175 %
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Lines from the log in %LOCALAPPDATA%\Onyx, a cropped picture. Please leave out private names and files.

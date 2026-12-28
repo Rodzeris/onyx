@@ -1,0 +1,51 @@
+#pragma code_page(65001)
+1 ICON "app.ico"
+1 24 "app.manifest"
+100 RCDATA "res/0.jpg"
+101 RCDATA "res/1.jpg"
+102 RCDATA "res/2.jpg"
+103 RCDATA "res/3.jpg"
+104 RCDATA "res/4.jpg"
+105 RCDATA "res/5.jpg"
+106 RCDATA "res/6.jpg"
+107 RCDATA "res/7.jpg"
+108 RCDATA "res/8.jpg"
+109 RCDATA "res/9.jpg"
+110 RCDATA "res/10.jpg"
+111 RCDATA "res/11.jpg"
+112 RCDATA "res/12.jpg"
+113 RCDATA "res/13.jpg"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "Onyx Wallpaper"
+      VALUE "CompanyName", "Onyx"
+      VALUE "ProductName", "Onyx"
+      VALUE "FileVersion", "1.0.0.0"
+      VALUE "ProductVersion", "1.0.0.0"
+      VALUE "InternalName", "onyx-wall"
+      VALUE "OriginalFilename", "onyx-wall.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0409, 0x04B0
+  END
+END
+114 RCDATA "res/14.jpg"
+115 RCDATA "res/15.jpg"
+116 RCDATA "res/16.jpg"
+117 RCDATA "res/17.jpg"
+118 RCDATA "res/18.jpg"
+119 RCDATA "res/19.jpg"
+120 RCDATA "res/20.jpg"
+121 RCDATA "res/21.jpg"
+122 RCDATA "res/22.jpg"
+123 RCDATA "res/23.jpg"

@@ -1,0 +1,27 @@
+// The window of the player and everything it can do.
+#pragma once
+#include "view.h"
+#include <array>
+struct Choice { wchar_t icon = 0; wstring text; std::function<void()> run; bool tick = false, line = false, head = false; wstring key; };
+struct Group { wstring title, sub; vector<int> songs; int year = 0; wstring sort; };
+struct Player : Pane {
+  /* what plays */
+  vector<wstring> queue; int at = -1; bool shuffle = false; int repeat = 0; vector<int> mix_; Song song; std::shared_ptr<Pixels> coverPx; Pic cover, coverOld; bool film = false; double a_ = -1, b_ = -1; vector<Words> words; int word = -1; std::shared_ptr<vector<Line>> lines; double placeAt = 0; float volume = .8f; bool mute = false; bool ranOut = false; wstring asked; double openedAt = 0; int bad_ = 0, way_ = 1; /* songs in a row that could not be opened */ double burst = -9; bool lone_ = false; uint32_t openNo = 0; std::atomic<int> saving{0}; bool down_ = false;
+  std::unordered_map<wstring, Song> known; std::unordered_map<wstring, Pic> thumbs; std::unordered_map<wstring, double> thumbUsed;
+  /* what is shown */
+  enum Tab { Now, Songs, Albums, Artists }; int tab = Songs; wstring group; int groupOf = -1; wstring search; bool typing = false; Spring scroll[7]; float scrollMax[7] = {}; vector<int> bySong; vector<Group> albums, artists; int found = -1; wstring foundFor = L"\x1"; vector<int> hits;
+  bool full = false, small_ = false, top_ = false; WINDOWPLACEMENT before{}; double stirred = -9, saidAt = -9; wstring said; float vis = 0; double clickAt = 0; float downX = 0, downY = 0; bool downOn = false; Box island; bool moving_ = false; HWND parentDialog = nullptr;
+  vector<Choice> pop_; float popX = 0, popY = 0; bool eqOpen = false; float eq[10] = {}; double dragTo = -1, dragSent = 0, peekT = -1, peekAsked = -9; Pic peek; float peekX = 0; std::map<int, Pic> peeks;
+  float loud[2] = {}; struct Heard_ { double t; float low, high; }; std::deque<Heard_> heard; int beats = 0; float energy = 0; Color tone[3], floorNow{0, 0, 0, 0}; bool behindFilm = false; int gone = 0;
+  /* the words of the song and the light of its cover */
+  std::shared_ptr<Sung> sung; bool singing = true, spread = false, swapping = false; double sangAt = -9; wstring lampKey; vector<Part_> parts; int page = -1, pageWay = 1; Box fly{}; int carry = -1, carrySlot = -1; float carryY = 0, grabAt = 0; bool carried = false;
+  void lampTo(const wstring &path); void layoutLamp(Color ink); vector<wstring> rowsOf(const wstring &t, float size, int weight, float width, Font f, int most); void drawSung(Box q); void drawQueue(Box q); void drawEq(float x, float y, float pw, float ph); void drawAfter(); const Part_ *partAt(double t) const { const Part_ *r = nullptr; for (auto &q : parts) if (q.t <= t + .01) r = &q; return r; }
+  /* doing */
+  void begin(); void open(vector<wstring> files, bool add = false); void taken(vector<wstring> v, bool add); void playAt(int i, double from = -1, bool go = true); void move(int by, bool self = false); int nextOf(int by); void prepareNext(); void tookSong(); void remember(bool force = false); void setVolume(float v); void setMute(bool m); void say(const wstring &t); void toggle(); void seekBy(double d); void speed(double r); void savePicture(); void setLoop(int r); void setShuffle(bool on); void section(); void chooseWords(int i); void otherProgram(); void openDialog(bool folder); void tellWindows(); void stir() { stirred = seconds(); poke(); } void play(bool on);
+  void setFull(bool on); void setSmall(bool on); void setTop(bool on); void fitFilm(); void quit(); void front(); void lift(); void insist(); bool mayFront = true; const Song &songOf(const wstring &p); Pic *thumbOf(const wstring &path, const wstring &key, int size); void index(); bool matches(const wstring &hay, const wstring &needle); void playList(const vector<int> &v, int first); void ended(); double watch(double t); void sized(int w, int h); void reshape(double a); void keepShape(WPARAM edge, RECT *r); bool shaped = false; double shapeWas = 0; POINT least() const; bool filmy() const { return film && tab == Now; }
+  /* drawing */
+  void layout() override; void tick(float dt) override; void draw() override; LRESULT message(UINT, WPARAM, LPARAM, bool &) override; void left() override { stir(); } void moved() override; bool follows() override;
+  void drawTop(); void drawIsland(); void drawNow(); void drawLibrary(); void drawSmallMusic(); void drawWords(); void drawPop(); void drawTrouble(); void pill(const wstring &t, float y); bool plate(uint32_t i, Box b, const wstring &t, std::function<void()> f); void drawPeek(float x, float y, float w, double t); void songRow(Box r, int n, const wstring &path, uint32_t k, bool cols, std::function<void()> f, std::function<void()> right); void seekLine(Box r, float al); float listScroll(int which, Box r, float tall);
+  bool button(uint32_t i, float cx, float cy, float r, wchar_t ic, float size, std::function<void()> f, bool on = false); void playStone(float cx, float cy, float r, Color c); void menuTracks(float x); void menuMore(float x); void menuSpeed(float x); void ask(vector<Choice> c, float x, float y); Color lightColor() const; bool wide(float w) { return W() >= w; } void key(WPARAM k); void typed(wchar_t c); void coverBox(const Pic &p, Box r, float round, float glyph);
+};
+extern Player *me; std::shared_ptr<Pixels> coverFor(const wstring &path, int size, bool plays = false);

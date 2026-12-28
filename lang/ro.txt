@@ -1,0 +1,1489 @@
+30 kadrų	30 fps
+Agatas	Agat
+Atspalvis	Nuanță
+Audra	Furtună
+Automatiškai	Automat
+Be perėjimo	Fără tranziție
+Bokeh	Bokeh
+Debesys	Nori
+Dulkės	Praf
+Efektai	Efecte
+Fonas	Fundal
+Galaktika	Galaxie
+Garsas	Sunet
+Gelmė	Adâncuri
+Greitis	Viteză
+Gylis	Profunzime
+Ieškoma panašiausių kadrų	Se caută cadrele cele mai asemănătoare
+Išjungti	Dezactivare
+Jonvabaliai	Licurici
+Judesys	Mișcare
+Juodoji skylė	Gaură neagră
+Kiekis	Cantitate
+Kopos	Dune
+Kraštų tamsa	Vignetă
+Kristalas	Cristal
+Lapai	Frunze
+Lašai	Picături
+Lietus	Ploaie
+Lietus už lango	Ploaie la fereastră
+Migla	Negură
+Monolitas	Monolit
+Muzikos ritmas	Ritmul muzicii
+Nakties kopos	Dune noaptea
+Naudojant bateriją	Pe baterie
+Nepavyko nustatyti fono	Nu s-a putut seta fundalul
+Nustatyta	Aplicat
+Nustatyti	Aplicare
+Nėra	Indisponibil
+Oniksas	Onix
+Pabaiga	Sfârșit
+Paros šviesa	Lumina zilei
+Pašvaistė	Aurora boreală
+Perėjimas	Tranziție lină
+Pilnai	Complet
+Pradžia	Început
+Rūkas	Ceață
+Slinkimas	Derivă
+Sniegas	Ninsoare
+Sotis	Saturație
+Spalva	Culoare
+Spinduliai	Raze de lumină
+Stabdyti	Pauză
+Stiklas	Sticlă
+Stiprumas	Intensitate
+Suderinti pradžią ir pabaigą	Potrivirea începutului cu sfârșitul
+Suliejimas	Estompare
+Trukmė	Durată
+Tušas	Cerneală
+Vaizdo įrašai ir nuotraukos	Videoclipuri și fotografii
+Vaizdo įrašas	Videoclip
+Vandenynas	Ocean
+Vanduo	Apă
+Visas	Complet
+Visi ekranai	Toate ecranele
+{0} %	{0}%
+{0} s	{0} s
+Šilkas	Mătase
+Šviesa	Lumină
+Šviesumas	Luminozitate
+Žarijos	Jar
+Žiedlapiai	Petale
+Žvaigždės	Stele
+(be temos)	(fără subiect)
+Administratorius	Administrator
+Adresatai	Persoane de contact
+Albumai	Albume
+Albumas	Album
+Alt+Enter	Alt+Enter
+Ametistas	Ametist
+Ankstesnė	Anterioara
+Antra Kalėdų diena	A doua zi de Crăciun
+Antra Velykų diena	A doua zi de Paște
+Anuliuoti	Anulare
+Aplankai	Foldere
+Aplankas	Folder
+Aplankas:	Folder:
+Aplankus atidaryti Onyx naršyklėje	Deschiderea folderelor în Onyx
+Aplankų spalva	Culoarea folderelor
+Apversti	Răsturnare
+Archyvai	Arhive
+Archyvas	Arhivă
+Archyvas sugadintas arba apsaugotas slaptažodžiu	Arhiva este deteriorată sau protejată prin parolă
+Atgal	Înapoi
+Atidaro	Se deschide cu
+Atidaryti	Deschidere
+Atidaryti Onyx	Deschidere Onyx
+Atidaryti Onyx Grotuve	Deschidere în Onyx Player
+Atidaryti failą…	Deschidere fișier…
+Atidaryti naujame lange	Deschidere în fereastră nouă
+Atidaryti su	Deschidere cu
+Atidaryti su…	Deschidere cu…
+Atidaryti terminale	Deschidere în Terminal
+Atidaryti šalinimo langą	Deschiderea ferestrei de dezinstalare
+Atidaryti „Onyx“ lange	Deschidere în Onyx
+Atkarpa nebekartojama	Fragmentul nu se mai repetă
+Atkarpa nuo {0}	Se repetă de la {0}
+Atkurti	Restaurare
+Atlikėjai	Artiști
+Atlikėjas	Artist
+Atmintis	Memorie
+Atnaujinimo dažnis	Rată de reîmprospătare
+Atnaujinti	Reîmprospătare
+Atsarginės kopijos	Backup
+Atsegti	Anulare fixare
+Atsegti nuo juostos	Anulare fixare de la bara de activități
+Atsijungti	Deconectare
+Atsisiuntimai	Descărcări
+Atstatyti	Resetare
+Atverti aplanką	Deschidere folder
+Atverti failą	Deschidere fișier
+Atverti kita programa	Deschidere în altă aplicație
+Atverti paštą	Deschidere e-mail
+Atvirkščiai	Descendent
+Atšaukti	Anulare
+Aukštis	Înălțime
+Autorius	Autor
+Baigti užduotį	Terminare activitate
+Balta šviesa	Lumină albă
+Baterija	Baterie
+Baterijos naudojimas	Utilizarea bateriei
+Be judesio	Fără mișcare
+Belaidis ekranas	Ecran wireless
+Bendrinti internetą telefonui	Hotspot mobil
+Bluetooth ir įrenginiai	Bluetooth și dispozitive
+Bluetooth nerasta	Bluetooth nu a fost găsit
+Būgnai kairėje, balsas dešinėje	Tobe în stânga, voce în dreapta
+Būklė	Stare
+Ctrl	Ctrl
+Ctrl+Shift+N	Ctrl+Shift+N
+Ctrl+V	Ctrl+V
+DNS ir adapteriai	DNS și adaptoare
+Dabar	Se redă acum
+Dabar neužmigti	Fără repaus acum
+Dainos	Melodii
+Dangtis ir maitinimo mygtukas	Capac și buton de alimentare
+Dar	Mai multe
+Darbalaukio fonas	Fundal desktop
+Darbalaukio fonas pakeistas	Fundalul desktopului a fost schimbat
+Darbalaukis	Desktop
+Darbo diena	Ziua Muncii
+Data	Dată
+Daugiau	Mai multe
+Dažnis	Rată de eșantionare
+Del	Del
+Demonstracija	Expunere de diapozitive
+Dešinio klavišo meniu	Meniu clic dreapta
+Dešinysis	Dreapta
+Dešinysis mygtukas dviem pirštais	Clic dreapta cu două degete
+Didelės	Mari
+Didelės nuotraukos	Fotografii mari
+Didelės piktogramos	Pictograme mari
+Didinti	Mărire
+Didinti dviem pirštais	Zoom cu două degete
+Didėjimas po žymekliu	Mărire la trecerea cursorului
+Dirbti taupiai	Mod eficiență
+Diskai	Unități
+Diskai ir skirsniai	Discuri și volume
+Diskas	Unitate
+Diskas {0}	Unitatea {0}
+Diske per mažai vietos	Spațiu insuficient pe disc
+Dokumentai	Documente
+Dokumentas	Document
+Duomenų naudojimas	Utilizarea datelor
+Dvi greta	Una lângă alta
+Dvigubas spustelėjimas	Dublu clic
+Dydis	Dimensiune
+Ekranas	Ecran
+Ekranas užgęsta po	Oprire ecran după
+Ekrano padėtis	Orientarea ecranului
+Ekspozicija	Expunere
+Ekvalaizeris	Egalizator
+El. paštas ir paskyros	E-mail și conturi
+Enter	Enter
+Failas	Fișier
+Failas tuščias	Fișierul este gol
+Failas {0}	Fișier {0}
+Failo atverti nepavyko	Fișierul nu s-a putut deschide
+Failo nebėra	Fișierul nu mai există
+Failo „{0}“ Windows atverti nemoka	Windows nu poate deschide „{0}”
+Failą naudoja kita programa	Fișierul este utilizat de altă aplicație
+Filmai	Filme
+Filmus atidaro	Videoclipurile se deschid cu
+Fono spalvingumas	Saturația fundalului
+Fotoaparatas	Aparat foto
+Fotografuota	Data fotografierii
+Galia	Mod de alimentare
+Gamintojas	Producător
+Garsas išjungtas	Sunet dezactivat
+Garsas {0}	Volum {0}
+Garsas įjungtas	Sunet activat
+Garso įrenginio nėra	Niciun dispozitiv audio
+Garsui trūksta „{0}“ kodeko	Lipsește codecul audio „{0}”
+Garsumas	Volum
+Gauta / išsiųsta	Primite / trimise
+Gauti kodeką	Obținere codec
+Geltona	Galben
+Grafitas	Grafit
+Greitas	Rapid
+Greiti jungikliai	Setări rapide
+Groja čia	Se redă aici
+Groti	Redare
+Groti kitą	Redare în continuare
+Grotuvas	Player
+Grotuvas juostoje	Player în bara de activități
+Grotuvo plotis	Lățimea playerului
+Grotuvo šviesa	Lumina playerului
+Grąžinta	Restaurat
+Grąžinti	Restaurare
+Grąžinti Windows juostą	Restaurare bară de activități Windows
+Gulsčias	Vedere
+Gulsčias apverstas	Vedere (răsturnat)
+IP adresas	Adresă IP
+Ieškoma dainų	Se caută melodii
+Ieškoti	Căutare
+Ieškoti internete	Căutare pe web
+Ieškoti internete „{0}“	Căutare „{0}” pe web
+Ieškoti naujinimų	Căutare actualizări
+Ieškoti programų, failų, nustatymų	Căutați aplicații, fișiere, setări
+Ieškoti tarp {0} programos|Ieškoti tarp {0} programų|Ieškoti tarp {0} programų	Căutare în {0} aplicație|Căutare în {0} aplicații|Căutare în {0} de aplicații
+Ikonos	Pictograme
+Ikonų dydis	Dimensiunea pictogramelor
+Ilgo pavadinimo greitis	Viteza titlurilor lungi
+Informacija	Informații
+Iš baterijos	Pe baterie
+Iš fono	Din fundal
+Iš viso	Total
+Išeiti iš viso ekrano	Ieșire din ecran complet
+Išjungta	Dezactivat
+Iškirpti	Decupare
+Išklotinės	Dale
+Išsamiai	Detalii
+Išsaugoti kadrą	Salvare cadru
+Išsaugoti kopiją	Salvare copie
+Išsaugoti tinklai	Rețele cunoscute
+Išskleisti čia	Extragere aici
+Ištrinta	Șters
+Ištrinti	Ștergere
+Ištrinti visam laikui	Ștergere definitivă
+Išvaizda	Aspect
+Išvaizda ir spalvos	Aspect și culori
+Išvalyti	Ștergere
+Išvalyti visas	Ștergere totală
+Išvalyti šiukšlinę	Golire Coș de reciclare
+Jautrumas garsui	Sensibilitate la sunet
+Joninės	Sânziene
+Judėjimas	Mișcare
+Juosta	Bara de activități
+Juosta ir muzika	Bara de activități și muzica
+Juosta ir muzikos šviesa	Bara de activități și lumina muzicii
+Jutiklinis kilimėlis	Touchpad
+Jūsų duomenys ir nuotrauka	Informațiile și fotografia dvs.
+Kadrai	Cadre video
+Kadrai per s	Cadre pe secundă
+Kadras išsaugotas	Cadru salvat
+Kadras nukopijuotas	Cadru copiat
+Kadras įrašytas	Cadru salvat
+Kadro įrašyti nepavyko	Cadrul nu s-a putut salva
+Kadrų dažnis	Rată de cadre
+Kaip Windows	Ca în Windows
+Kaip tema	Ca tema
+Kairysis	Stânga
+Kalba	Limbă
+Kalbos	Limbi
+Kalbos ir klaviatūros	Limbi și tastaturi
+Kalbėjimas	Vorbire
+Kalendorius	Calendar
+Kalėdos	Crăciunul
+Kamera	Cameră
+Kampų apvalumas	Rotunjirea colțurilor
+Kartojama	Se repetă
+Kartoti	Repetare
+Kartoti dainą	Repetare melodie
+Kartoti iki čia	Repetare până aici
+Kartoti nuo čia	Repetare de aici
+Kartoti pradeda po	Întârziere la repetare
+Kas prieinama programoms	Permisiuni pentru aplicații
+Kas rodoma juostoje	Afișate în bara de activități
+Kas užima vietą	Ce ocupă spațiu
+Keisti	Modificare
+Keli ekranai	Mai multe ecrane
+Kelias nukopijuotas	Cale copiată
+Kilimėlio greitis	Viteza touchpadului
+Kintanti	Schimbătoare
+Kita	Următoarea
+Kiti	Altele
+Kiti naudotojai	Alți utilizatori
+Kitų programų ženklai	Pictograme din zona de notificare
+Klaviatūra	Tastatură
+Klaviatūros kalba	Limba tastaturii
+Kodas	Cod
+Kodekas	Codec
+Kokybė	Calitate
+Kompiuterio apkrova	Încărcarea sistemului
+Kompiuteris	Computer
+Kompiuteris užmiega po	Computerul intră în repaus după
+Kopija išsaugota	Copie salvată
+Kopijuojama…	Se copiază…
+Kopijuoti	Copiere
+Kopijuoti adresą	Copiere adresă
+Kopijuoti kadrą	Copiere cadru
+Kopijuoti kelią	Copiere cale
+Kopijuoti nuotrauką	Copiere fotografie
+Kraunama	Se încarcă
+Krašto linija	Linia marginii
+Kur groja	Dispozitiv de ieșire
+Kūrinys	Titlu
+Kūrėjo režimas	Mod pentru dezvoltatori
+Kūčios	Ajunul Crăciunului
+Labai didelės	Foarte mari
+Laidinis	Ethernet
+Laidinis tinklas	Ethernet
+Laikas ir kalba	Oră și limbă
+Laikas ir laiko juosta	Oră și fus orar
+Laikas nustatomas automatiškai	Ora este setată automat
+Laikas nustatomas ranka	Ora este setată manual
+Laikinieji failai	Fișiere temporare
+Laikmena	Unitate amovibilă
+Laikrodis	Ceas
+Laisva	Liber
+Laisva diske	Liber pe unitate
+Laisva iš {0}	Liberi din {0}
+Laisva {0} iš {1}	{0} liberi din {1}
+Langai	Ferestre
+Langai per visą ekraną, juosta iškirpta	Ferestre pe tot ecranul, cu decupaj pentru bara de activități
+Langai virš ikonos	Previzualizări deasupra pictogramelor
+Lango peržiūra užvedus	Previzualizarea ferestrei la trecerea cursorului
+Langų pagrindas	Fundalul ferestrelor
+Langų peržiūra	Previzualizarea ferestrelor
+Langų stilius	Stilul ferestrelor
+Laukia	În așteptare
+Laukia {0} naujinimas|Laukia {0} naujinimai|Laukia {0} naujinimų	{0} actualizare în așteptare|{0} actualizări în așteptare|{0} de actualizări în așteptare
+Ledas	Gheață
+Leidžiama	Permis
+Leisti	Redare
+Lentelė	Foaie de calcul
+Lentelės	Foi de calcul
+Liko {0} min.	Mai sunt {0} min
+Liko {0} val. {1} min.	Mai sunt {0} h {1} min
+Linijos storis	Grosimea liniei
+Lėktuvo režimas	Mod avion
+Lėtas	Lent
+Maitinimas	Alimentare
+Maitinimas ir baterija	Alimentare și baterie
+Maišyti	Redare aleatorie
+Mastelis	Scalare
+Matmenys	Dimensiuni
+Mažinti	Micșorare
+Mažos	Mici
+Mažos nuotraukos	Fotografii mici
+Mažos piktogramos	Pictograme mici
+Metai	An
+Mikrofonas	Microfon
+Mikrofono jautrumas	Nivelul microfonului
+Mindaugo karūnavimas	Încoronarea regelui Mindaugas
+Miniatiūra	Miniatură
+Miškas	Pădure
+Muzika	Muzică
+Muzika ir vaizdo įrašai	Muzică și videoclipuri
+Muzikos aplankas tuščias	Folderul Muzică este gol
+Muzikos šviesa	Lumina muzicii
+Muziką atidaro	Muzica se deschide cu
+Mėlyna	Albastru
+Naktinė šviesa	Lumină de noapte
+Naktinės šviesos stiprumas	Intensitatea luminii de noapte
+Naktis	Noapte
+Namai	Pornire
+Naršyklė	Explorer
+Naršyklėje neprisijungta prie „Gmail“	Nu sunteți conectat la Gmail în browser
+Naudojama	În uz
+Naujas	Nou
+Naujas aplankas	Folder nou
+Naujas laiškas	Mesaj nou
+Naujas langas	Fereastră nouă
+Naujas skirtukas	Filă nouă
+Naujas tekstas	Text nou
+Nauji pranešimai	Notificări noi
+Naujieji metai	Anul Nou
+Naujinimai	Actualizări
+Naujinimai pristabdyti	Actualizări în pauză
+Naujų pranešimų nėra	Nicio notificare nouă
+Nebekartojama	Repetare dezactivată
+Nebekartoti atkarpos	Oprirea repetării fragmentului
+Nekeičiama	Nu se poate modifica
+Nepasirinkta	Nu este ales
+Nepavyko	Nereușit
+Nepavyko atidaryti	Nu s-a putut deschide
+Nepavyko atverti šio aplanko	Acest folder nu s-a putut deschide
+Nepavyko grąžinti	Nu s-a putut restaura
+Nepavyko išsaugoti	Nu s-a putut salva
+Nepavyko išskleisti	Nu s-a putut extrage
+Nepavyko ištrinti	Nu s-a putut șterge
+Nepavyko nukopijuoti	Nu s-a putut copia
+Nepavyko pakeisti fono	Fundalul nu s-a putut schimba
+Nepavyko paleisti	Nu s-a putut reda
+Nepavyko pervadinti	Nu s-a putut redenumi
+Nepavyko suspausti	Nu s-a putut comprima
+Nepriklausomybės atkūrimo diena	Ziua Restabilirii Independenței
+Neprisijungta	Neconectat
+Nerasta	Nu s-a găsit
+Nerodyti juostoje	Ascundere din bara de activități
+Nerodyti sąraše	Ascundere din listă
+Neseniai atidaryti	Deschise recent
+Neseniai atverta	Deschise recent
+Neseniai atverti	Deschise recent
+Neskaitytų laiškų nėra	Niciun e-mail necitit
+Netrukdyti	Nu deranjați
+Netrukdyti pagal laiką	Program pentru Nu deranjați
+Neturite teisės atverti šio aplanko	Nu aveți permisiunea de a deschide acest folder
+Neužmigti	Fără repaus
+Nežinomas atlikėjas	Artist necunoscut
+Niekada	Niciodată
+Niekas neprijungta	Nimic conectat
+Nieko nerasta	Nu s-a găsit nimic
+Nukopijuota	Copiat
+Nuotrauka	Fotografie
+Nuotrauka nukopijuota	Fotografie copiată
+Nuotraukas atidaro	Fotografiile se deschid cu
+Nuotraukos	Fotografii
+Nuotraukos ir vaizdo įrašai	Fotografii și videoclipuri
+Nuotraukų juosta	Bandă de fotografii
+Nuotraukų nėra	Nicio fotografie
+Nustatymai	Setări
+Nustatyti fonu	Setare ca fundal pentru desktop
+Nutildyta	Fără sunet
+Nutildyti	Dezactivare sunet
+Nėra teisės rašyti į šį aplanką	Nu aveți permisiunea de a scrie în acest folder
+Nėra tinklo	Nicio rețea
+Objektyvas	Obiectiv
+Onyx Grotuvas	Onyx Player
+Onyx Nuotraukos	Onyx Fotografii
+Onyx aplankų ikonos	Pictograme de foldere Onyx
+Onyx darbalaukis	Desktop Onyx
+Onyx nustatymai	Setări Onyx
+Oranžinė	Portocaliu
+Pagal rūšį	După tip
+Pagrindinis mygtukas	Buton principal
+Pagrindinė spalva	Culoare de accent
+Pagrindo spalva	Culoare de fundal
+Paieška	Căutare
+Pakeista	Modificat
+Paleidžiant	Pornire
+Paleisti iš naujo	Repornire
+Paleisti kartu su Windows	Pornire odată cu Windows
+Paleisti su Windows	Pornire odată cu Windows
+Palikti	Păstrare
+Palikti šį vaizdą?	Păstrați aceste setări de afișare?
+Palyginti	Comparare
+Pamiršti	Uitare
+Pamiršti šį tinklą	Uitarea acestei rețele
+Papildomos parinktys	Opțiuni suplimentare
+Paprastas naudotojas	Utilizator standard
+Pasirinkta {0}	Selectate: {0}
+Pasirinkti aplanką	Selectare Folder
+Pasiūlymai nustatymuose	Sugestii în Setări
+Paskutinis kartas	Ultima utilizare
+Paskyra	Cont
+Paslėptas	Ascuns
+Paspauskite šiuos du mygtukus	Apăsați pe aceste două butoane
+Pasukti	Rotire
+Pasukti dešinėn	Rotire la dreapta
+Pasukti kairėn	Rotire la stânga
+Pauzė	Pauză
+Pavadinimas	Nume
+Paveikslėliai	Imagini
+Pašalinti	Eliminare
+Pašalinti iš eilės	Eliminare din coadă
+Paštas	E-mail
+Paštas juostoje	E-mail în bara de activități
+Pelė	Mouse
+Pelė ir klaviatūra	Mouse și tastatură
+Pelės žymeklio dydis ir spalva	Dimensiunea și culoarea indicatorului
+Pervadinti	Redenumire
+Perėjimas į juodą	Estompare spre negru
+Peržiūros delsa	Întârzierea previzualizării
+Peržiūrėti	Previzualizare
+Photoshop nerasta	Photoshop nu a fost găsit
+Pikseliai	Pixeli
+Piktogramų dydis	Dimensiunea pictogramelor
+Pilka	Gri
+Plotis nuo vidurio	Lățimea de la mijloc
+Plėtiniai	Extensii
+Pradžioje rodyti neseniai atvertus failus	Afișarea fișierelor recente în Start
+Pradžioje rodyti paskutines paieškas	Afișarea căutărilor recente în Start
+Pranešimai	Notificări
+Pranešimų garsai	Sunete de notificare
+Pranešimų skaitymas	Acces la notificări
+Pridėti arba pašalinti įrenginį	Adăugarea sau eliminarea unui dispozitiv
+Pridėti į eilę	Adăugare în coadă
+Prijungta	Conectat
+Prijungtas {0} įrenginys|Prijungti {0} įrenginiai|Prijungta {0} įrenginių	{0} dispozitiv conectat|{0} dispozitive conectate|{0} de dispozitive conectate
+Prijungti	Conectare
+Prisegti	Fixare
+Prisegti prie juostos	Fixare la bara de activități
+Prisegti čia	Fixare aici
+Prisegtos	Fixate
+Prisijungimo būdai	Opțiuni de conectare
+Prisijungta	Conectat
+Prisijungti	Conectare
+Pristabdyti naujinimus	Întreruperea actualizărilor
+Pritaikymas neįgaliesiems	Accesibilitate
+Privatumas	Confidențialitate
+Procesorius	Procesor
+Profilis	Profil
+Programa	Aplicație
+Programos	Aplicații
+Programos paleidžiant	Aplicații de pornire
+Puslapiai	Pagini
+Puslapį	O pagină
+Raidės kartojimo greitis	Rată de repetare
+Raiška	Rezoluție
+Ramus	Calm
+Ratukas slenka po	Rotița derulează
+Raudona	Roșu
+Rašymas	Tastare
+Redaguoti su Photoshop	Editare în Photoshop
+Redaguoti su „Photoshop“	Editare în Photoshop
+Regionas ir formatai	Regiune și formate
+Reikia paleisti iš naujo	Este necesară repornirea
+Reklama pagal pomėgius	Reclame personalizate
+Rikiuoti	Sortare
+Ritmo bangos	Unde în ritm
+Rodinys	Vizualizare
+Rodo į	Destinație
+Rodoma	Elemente
+Rodyklės greitis	Viteza indicatorului
+Rodyti Wi-Fi tinklus	Afișare rețele Wi-Fi
+Rodyti aplanke	Afișare în folder
+Rodyti darbalaukį	Afișare desktop
+Rodyti piktogramas	Afișare pictograme
+Rodyti pranešimus	Afișare notificări
+Rodyti užrakto ekrane	Afișare pe ecranul de blocare
+Rožinė	Roz
+Ruda	Maro
+Ryšio greitis	Viteza legăturii
+Ryškumas	Luminozitate
+Ryškūs dainų viršeliai iš „YouTube“	Coperte clare de pe YouTube
+Sauga ir kita	Securitate și altele
+Sauga ir kiti	Securitate și altele
+Saugoma…	Se salvează…
+Saugykla	Stocare
+Sava	Particularizată
+Sava aplankų spalva	Culoare particularizată pentru foldere
+Sava nuotrauka	Fotografie particularizată
+Sava spalva	Culoare particularizată
+Sava šviesos spalva	Culoare particularizată a luminii
+Sekundės	Secunde
+Seniau	Mai vechi
+Shift	Shift
+Sistema	Sistem de fișiere
+Sistemos garsai ir įrenginių ypatybės	Sunete de sistem și proprietăți dispozitive
+Slinkti į priešingą pusę	Inversarea derulării
+Slėpti iš juostos	Ascundere din bara de activități
+Spalva pagrinde	Nuanța fundalului
+Spalva stikle	Nuanța sticlei
+Spalvos	Culori
+Spalvų profilis	Profil de culoare
+Spausdintuvai	Imprimante
+Spauskite „{0}“	Apăsați „{0}”
+Spustelėti bakstelėjus	Atingere pentru clic
+Srautas	Rată de biți
+Stačias	Portret
+Stačias apverstas	Portret (răsturnat)
+Stiklo skaidrumas	Transparența sticlei
+Stilius	Stil
+Subalansuotai	Echilibrat
+Subtitrai	Subtitrări
+Sukurta	Creat
+Susieta	Asociat
+Suspausti į ZIP	Comprimare în fișier ZIP
+Svetainėms rodyti mano kalbas	Afișarea limbilor mele pentru site-uri web
+Sąrašas	Listă
+Takelis {0}	Pista {0}
+Talpa	Capacitate
+Tamsumas	Întunecime
+Tamsus režimas	Mod întunecat
+Tarpai tarp ikonų	Spațiu între pictograme
+Tarpas nuo krašto	Distanța față de margine
+Tas pats abiejuose	Dublare
+Taupiai	Eficient
+Taupyti fono programas	Limitarea aplicațiilor din fundal
+Taškai	Megapixeli
+Teksto dokumentas	Document text
+Telefonas	Telefon
+Tema	Temă
+Temos spalva	Culoarea temei
+Terminalas	Terminal
+Tik kitas	Numai al doilea ecran
+Tik skaityti	Doar în citire
+Tik šis	Numai ecranul PC-ului
+Tik žadintuvai	Numai alarme
+Tikrinama	Se verifică
+Tikrinta: {0}	Verificat: {0}
+Tikslesnis judėjimas	Îmbunătățirea preciziei indicatorului
+Tinklas	Rețea
+Tinklas ir internetas	Rețea și internet
+Tinklas, garsas ir baterija	Rețea, sunet și baterie
+Tinklelis	Grilă
+Tipas	Tip
+Toliau	Următorul
+Tonai	Tonuri de gri
+Trūksta „{0}“ kodeko	Lipsește codecul „{0}”
+Tuščia	Gol
+Tuščias aplankas	Folder gol
+Tęsiama nuo {0}	Se reia de la {0}
+Uždaryta	Blocat
+Uždaryta visam kompiuteriui	Blocat pentru tot PC-ul
+Uždaryti	Închidere
+Uždaryti visus langus	Închiderea tuturor ferestrelor
+Užduočių tvarkytuvė	Manager de activități
+Užimta	Utilizat
+Užimta iš {0} GB	Utilizați din {0} GB
+Užmigdyti	Repaus
+Užrakinti	Blocare
+Užrakto ekranas	Ecran de blocare
+Vaizdas	Imagine
+Vaizdo plokštė	Placă video
+Vaizdo įrašai	Videoclipuri
+Vakar	Ieri
+Vakar {0}	Ieri, {0}
+Valstybės atkūrimo diena	Ziua Restabilirii Statului
+Varis	Cupru
+Veikti ir prijungus pelę	Activ și cu un mouse conectat
+Velykos	Paștele
+Versija	Versiune
+Viduje	Conține
+Vidutinės	Medii
+Vidutinės nuotraukos	Fotografii medii
+Vidutinės piktogramos	Pictograme medii
+Vienas platus	Extindere
+Vieta	Locație
+Vietinė paskyra	Cont local
+Vietos	Locuri
+Violetinė	Violet
+Virš langų	Deasupra ferestrelor
+Viršelio dydis	Dimensiunea copertei
+Viršelis	Copertă
+Visa galia	Maximă
+Visa istorija	Istoric complet
+Visa kita	Toate celelalte
+Visa nuotrauka	Fotografia întreagă
+Visada rodyti juostoje	Se afișează întotdeauna în bara de activități
+Visada viršuje	Întotdeauna deasupra
+Visas aplankas	Întregul folder
+Visas ekranas	Ecran complet
+Visi	Toate
+Visi failai	Toate fișierele
+Visi privatumo nustatymai	Toate setările de confidențialitate
+Visiems naudotojams	Toți utilizatorii
+Viskas įdiegta	Sunteți la zi
+Visos paleidimo programos	Toate aplicațiile de pornire
+Visos programos	Toate aplicațiile
+Visų šventųjų diena	Ziua Tuturor Sfinților
+Vykdyti administratoriaus teisėmis	Executare ca administrator
+Vynas	Vin
+Vėlinės	Ziua Morților
+Win + E atidaro Onyx	Win + E deschide Onyx
+Windows klavišas atidaro Onyx pradžią	Tasta Windows deschide meniul Start Onyx
+Windows langai	Ferestre Windows
+Windows naujinimai	Windows Update
+Windows nustatymai	Setări Windows
+Windows pradžios meniu	Meniul Start Windows
+Windows temos	Teme Windows
+Windows užduočių juosta	Bara de activități Windows
+Windows įrankiai	Instrumente Windows
+Ypatybės	Proprietăți
+ir dar {0} naujas laiškas|ir dar {0} nauji laiškai|ir dar {0} naujų laiškų	și încă {0} mesaj nou|și încă {0} mesaje noi|și încă {0} de mesaje noi
+ką tik	chiar acum
+laisva {0}	{0} liberi
+po {0} d.	peste {0} z
+prieš {0} d.	acum {0} zile
+prieš {0} min.	acum {0} min
+prieš {0} val.	acum {0} h
+rekomenduojama	recomandat
+rytoj	mâine
+tada	apoi
+vakar	ieri
+{0} B	{0} B
+{0} GB	{0} GB
+{0} Gb/s	{0} Gbps
+{0} Hz	{0} Hz
+{0} KB	{0} KB
+{0} MB	{0} MB
+{0} MP	{0} MP
+{0} Mb/s	{0} Mbps
+{0} TB	{0} TB
+{0} Wh	{0} Wh
+{0} aplankas|{0} aplankai|{0} aplankų	{0} folder|{0} foldere|{0} de foldere
+{0} bitas|{0} bitai|{0} bitų	{0} bit|{0} biți|{0} de biți
+{0} daina|{0} dainos|{0} dainų	{0} melodie|{0} melodii|{0} de melodii
+{0} elementas, {1}|{0} elementai, {1}|{0} elementų, {1}	{0} element, {1}|{0} elemente, {1}|{0} de elemente, {1}
+{0} elementas|{0} elementai|{0} elementų	{0} element|{0} elemente|{0} de elemente
+{0} failas|{0} failai|{0} failų	{0} fișier|{0} fișiere|{0} de fișiere
+{0} iš {1} GB	{0} din {1} GB
+{0} min	{0} min
+{0} min.	{0} min
+{0} mm	{0} mm
+{0} val.	{0} h
+{0} – kopija	{0} – Copie
+{0}, pagrindinis	{0}, principal
+Į dešinę	La dreapta
+Į kairę	La stânga
+Įdiegta	Instalate
+Įdiegti	Instalare
+Įdiegtos programos	Aplicații instalate
+Įgaliotasis serveris	Proxy
+Įjungta	Activat
+Įjungti garsą	Activare sunet
+Įkelti neišpakuotą	Încarcă extensia neîmpachetată
+Įklijuokite adresą į lauką „{0}“	Lipiți adresa în câmpul „{0}”
+Įklijuokite adresą „{0}“ viršuje	Lipiți adresa în partea de sus în {0}
+Įklijuoti	Lipire
+Įkrauta	Încărcată complet
+Įkrovimo ciklai	Cicluri de încărcare
+Įprasta	Implicit
+Įprastas	Normal
+Įrašyti kadrą	Salvare cadru
+Įrenginiai	Dispozitive
+Įsiminti paleistas programas	Memorarea aplicațiilor deschise
+Šalinti	Ștergere
+Šalinti programą	Dezinstalare
+Šiais metais	Anul acesta
+Šiandien	Astăzi
+Šiandien {0}	Astăzi, {0}
+Šio aplanko nebėra	Acest folder nu mai există
+Šio kompiuterio ekranas	Ecranul acestui PC
+Šis ekranas nepalaiko	Neacceptat de acest ecran
+Šis kompiuteris	Acest PC
+Šiukšlinė	Coș de reciclare
+Šią savaitę	Săptămâna aceasta
+Šriftai	Fonturi
+Šriftas	Font
+Šviesa iš viršaus	Lumină de sus
+Šviesa sustabdžius	Lumină în pauză
+Šviesos dydis	Dimensiunea luminii
+Šviesos ryškumas	Luminozitatea luminii
+Šviesos spalva	Culoarea luminii
+Šviesos spalvingumas	Saturația luminii
+Švytintis aktyvaus lango kraštas	Margine luminoasă la fereastra activă
+Švytėjimas juostoje	Strălucire în bara de activități
+Švytėjimas už juostos	Strălucire în spatele barei de activități
+Šį mėnesį	Luna aceasta
+šiandien	astăzi
+Žalia	Verde
+Žolinė	Adormirea Maicii Domnului
+Žydra	Cyan
+„Microsoft“ paskyra	Cont Microsoft
+„Windows“ sauga	Securitate Windows
+Diegiama…	Se instalează…
+Nepavyko įdiegti	Nu s-a putut instala
+Onyx Fonas	Onyx Fundal
+Onyx Naršyklė	Onyx Explorer
+Onyx pašalintas	Onyx a fost eliminat
+Paruošta	Gata
+Reikia „Windows 11“	Este necesar Windows 11
+Trūksta failų: išskleiskite visą aplanką	Lipsesc fișiere: extrageți întregul folder
+Šalinama…	Se elimină…
+Aura	Aură
+Burtai	Magie
+Drugeliai	Fluturi
+Energija	Energie
+Fejerverkai	Artificii
+Greičio linijos	Linii de viteză
+Holograma	Hologramă
+Laužas	Foc de tabără
+Magiškas ratas	Cerc magic
+Portalas	Portal
+Sakura	Sakura
+Skystas metalas	Metal lichid
+Fono spalva	Culoare de fundal
+Judantis fonas	Fundal animat
+Pradėti	Începere
+Grąžinti viską, kaip buvo	Restaurarea tuturor setărilor
+Programų langai	Ferestrele aplicațiilor
+{0} eilutė|{0} eilutės|{0} eilučių	{0} linie|{0} linii|{0} de linii
+Išjungti PC	Închidere
+Ištuštinti	Golire
+Failų sistema	Sistem de fișiere
+Plėtiniai (Edge)	Extensii
+Kūrėjo režimas (Edge)	Mod pentru dezvoltatori
+Įkelti neišpakuotą (Edge)	Încărcați despachetată
+Naujas skirtukas (Edge)	Filă nouă
+Be efekto	Niciunul
+Prisegta	Fixate
+Interneto naršyklė	Browser web
+Išdiegti	Dezinstalare
+Pašalinti programą	Dezinstalare
+Reaktorius	Reactor
+Magijos bokštas	Turnul magului
+Anime dangus	Cer anime
+Anime naktis	Noapte anime
+Naujas miestas	Neo-oraș
+Medūzos	Meduze
+Trūksta „Windows Media Feature Pack“	Lipsește Windows Media Feature Pack
+Iš tinklo	Conectat la priză
+Nepavyko pašalinti	Eliminarea nu a reușit
+Paprastų aplankų ikonos	Pictogramele folderelor obișnuite
+Paprastų aplankų ikonos liko Onyx: Windows neleido jų pakeisti.	Pictogramele folderelor obișnuite au rămas cele Onyx: Windows nu a permis restabilirea lor.
+Valdymo skydas	Panou de control
+Pakeitus galūnę failas gali nebeatsidaryti	Dacă modificați extensia, este posibil ca fișierul să nu se mai deschidă
+Archyvas apsaugotas slaptažodžiu	Arhiva este protejată prin parolă
+Šio aplanko perkelti ar ištrinti negalima	Acest folder nu poate fi mutat sau șters
+Į šiukšlinę perkelti nepavyko	Nu s-a putut muta în Coșul de reciclare
+Kopija išsaugota be fotografavimo duomenų	Copie salvată fără datele camerei
+Mikrofonas išjungtas	Microfon oprit
+Mikrofonas įjungtas	Microfon pornit
+Darbalaukis {0}	Desktop {0}
+Dabar niekas negroja	Nu se redă nimic
+Išbandyti mikrofoną	Testează microfonul
+{0} W	{0} W
+Nieko	Nimic
+Išjungti ir įsiminti	Hibernare
+Uždarius dangtį	La închiderea capacului
+Maitinimo mygtukas	Buton de alimentare
+Kuo atidaroma	Se deschide cu
+Interneto puslapiai	Pagini web
+Failų galūnės	Extensii de fișier
+Paslėpti failai	Fișiere ascunse
+Sisteminiai failai	Fișiere de sistem
+Visas kelias lango viršuje	Calea completă în bara de titlu
+Kopijavimo langas	Fereastra de copiere
+Numatytosios programos	Aplicații implicite
+Skaičiuojama	Se calculează
+Vieta diske	Spațiu pe disc
+Disko žemėlapis	Harta discului
+Kas tai daro	Gestionat de
+Garso ir ryškumo ženklas	Indicator de volum și luminozitate
+Ekrano nuotraukos	Capturi de ecran
+Aplankų ikonos	Pictograme de foldere
+Ekrano nuotraukos ir iškarpinė	Capturi de ecran și clipboard
+Paruošta vos atleidus pelę	Captură la eliberarea mouse-ului
+Išsaugoti ir aplanke	Salvează și într-un folder
+Pamiršti iškarpinę užrakinus	Golește clipboardul la blocare
+Juosta ir pradžia	Bara de activități și Start
+Caps Lock ir Num Lock ženklas	Indicator Caps Lock și Num Lock
+Dar Windows nustatymuose	Mai multe în setările Windows
+Skaidrūs Windows langai	Transparență în Windows
+Windows langų judesiai	Animații Windows
+Pasirinkti	Alege
+Langas per visą ekraną	Fereastră maximizată
+Baigiasi virš juostos	Se termină deasupra barei
+Eina po juosta	Continuă sub bară
+Laikas	Ora
+Kiti miestai	Alte orașe
+Pridėti	Adaugă
+24 valandos	Format de 24 de ore
+Savaitė prasideda	Săptămâna începe
+Dabar naudojama	În uz acum
+dabar	acum
+Dabar dirba	Rulează acum
+Pagrindinis ekranas	Ecran principal
+Tinklai aplinkui	Rețele din apropiere
+Rodyti	Afișează
+Ryšys	Conexiune
+Ratukas slenka langą po rodykle	Derulează fereastra de sub indicator
+Num Lock įjungtas nuo pradžių	Num Lock activ la pornire
+Shift penkis kartus	Shift de cinci ori
+Lipnūs klavišai	Taste adezive
+Rodyklė	Indicator
+Rodyklės dydis	Dimensiune indicator
+Slėpti rašant	Ascunde la tastare
+Rasti paspaudus Ctrl	Localizare cu Ctrl
+Kaip buvo	Cum era
+Failai	Fișiere
+Failų parinkimo langas	Selector de fișiere
+Iškarpinė	Clipboard
+Nėra teisės	Fără permisiune
+Naudoja {0}	Folosit de {0}
+Jo čia nebėra	Nu mai este aici
+Per ilgas pavadinimas	Nume prea lung
+Failas šiam diskui per didelis	Fișier prea mare pentru această unitate
+Nutrūko ryšys	Conexiune întreruptă
+Aplanko negalima įdėti į jį patį	Un folder nu poate fi pus în el însuși
+Perkelta	Mutat
+Pristabdyta	În pauză
+Kopijuojama	Se copiază
+Perkeliama	Se mută
+Grąžinama	Se anulează
+Trinama	Se șterge
+Liko {0} s	Au mai rămas {0} s
+į {0}	în {0}
+Tęsti	Reluați
+Pristabdyti	Întrerupeți
+{0} iš {1}	{0} din {1}
+{0}/s	{0}/s
+Laukia atsakymo	Se așteaptă răspunsul
+Jau yra aplanke {0}	Există deja în {0}
+Atkeliaujantis	Nou
+Esamas	Existent
+Visiems likusiems ({0})	Pentru toate cele rămase ({0})
+Palikti abu	Păstrați ambele
+Palikti naujesnius	Păstrați cele mai noi
+Praleisti	Omiteți
+Pakeisti	Înlocuiți
+Reikia	Necesar
+Vis tiek tęsti	Continuați oricum
+Ištrinti visam laikui?	Ștergeți definitiv?
+Išvalyti šiukšlinę?	Goliți Coșul de reciclare?
+Nenukopijuota: {0}	Necopiate: {0}
+Neperkelta: {0}	Nemutate: {0}
+Neištrinta: {0}	Neșterse: {0}
+Bandyti dar kartą	Încercați din nou
+Naujausi	Recente
+Nukopijuotas {0}	Copiat {0}
+Programa ima failus tik iš vieno aplanko	Această aplicație acceptă fișiere dintr-un singur dosar
+„{0}“ jau yra	„{0}” există deja
+Įrašyti	Salvează
+Įrašyti kaip	Salvare ca
+Rodyklė pelei	Indicator
+Strėlė	Săgeată
+Linija	Linie
+Rėmelis	Cadru
+Pieštukas	Creion
+Žymeklis	Evidențiator
+Tekstas	Text
+Numeris	Număr
+Kvadratėliai	Pixelare
+Atšaukti veiksmą	Anulare
+Grąžinti veiksmą	Refacere
+Tekstas iš nuotraukos	Text din imagine
+Įrašyti vaizdą	Înregistrare video
+Prisegti virš visko	Păstrare deasupra
+Išsaugoti	Salvare
+Ekrano nuotrauka {0}	Captură de ecran {0}
+Neseniai naudoti	Folosite recent
+Įklijuoti be formatavimo	Lipire fără formatare
+Jaustukai	Emoji
+Ženklai	Caractere
+Veidukai	Fețe
+Žmonės	Persoane
+Gyvūnai ir gamta	Animale și natură
+Maistas ir gėrimai	Mâncare și băuturi
+Laisvalaikis	Timp liber
+Kelionės ir vietos	Călătorii și locuri
+Daiktai	Obiecte
+Simboliai	Simboluri
+Skyryba	Punctuație
+Valiutos	Valute
+Matematika	Matematică
+Rodyklės	Ace de ceas
+Raidės	Litere
+šypsena, džiaugsmas	zâmbet, fericit, bucurie
+juokas, juokinga	râs, amuzant, a râde
+meilė, širdis	dragoste, inimă, iubire
+bučinys	sărut, pupic
+liūdesys, ašaros, verkti	trist, lacrimi, plâns
+pyktis	furie, supărat, nervos
+baimė	frică, speriat
+nuostaba	surpriză, uimire
+miegas, pavargęs	somn, obosit
+liga, serga	bolnav, boală
+karšta	cald, căldură
+šalta	frig, rece
+galvoti, mintis	gândire, gând
+mirktelėti	clipit, face cu ochiul
+liežuvis	limbă
+tyla, paslaptis	liniște, secret
+apkabinti	îmbrățișare
+šventė, vakarėlis	petrecere, sărbătoare
+gimtadienis	zi de naștere
+mirtis, kaukolė	moarte, craniu
+velnias	drac, diavol
+vaiduoklis	fantomă
+robotas, ateivis	robot, extraterestru
+klounas	clovn
+kakutis	caca
+ranka	mână
+gerai, patinka, nykštys	bine, îmi place, deget mare, ok
+blogai, nepatinka	rău, nu-mi place
+ploti, bravo	aplauze, bravo
+ačiū, prašau, malda	mulțumesc, te rog, rugăciune
+jėga, raumuo	putere, mușchi, puternic
+pirštas	deget
+labas, sveikas, iki	bună, salut, pa
+susitarta	înțelegere, acord
+pergalė, taika	victorie, pace
+akis, žiūrėti	ochi, a privi
+burna, lūpos	gură, buze
+ausis	ureche
+nosis	nas
+kūdikis, vaikas	bebeluș, copil
+šeima, tėvai	familie, părinți
+vyras	bărbat
+moteris	femeie
+darbas, biuras	muncă, birou
+gydytojas, vaistai, ligoninė	doctor, medicament, spital
+policija	poliție
+gaisrininkas	pompier
+karalius, karūna	rege, coroană
+virėjas, gaminti	bucătar, a găti
+mokytojas, mokykla	profesor, școală
+nežinau	nu știu
+bėgti	a alerga, alergare
+šokti	dans, a dansa
+šuo	câine
+katė	pisică
+pelė	șoarece, mouse
+triušis, kiškis	iepure
+lapė, vilkas	vulpe, lup
+meška	urs
+arklys, vienaragis	cal, unicorn
+karvė	vacă
+kiaulė	porc
+beždžionė	maimuță
+liūtas, tigras	leu, tigru
+paukštis, višta	pasăre, găină
+žuvis, banginis	pește, balenă
+gyvatė, drakonas	șarpe, dragon
+vabzdys, bitė, voras	insectă, albină, păianjen
+gėlė, rožė	floare, trandafir
+medis, augalas, lapas	copac, plantă, frunză
+grybas	ciupercă
+saulė	soare
+mėnulis, naktis	lună, noapte
+žvaigždė	stea
+debesis, lietus, orai	nor, ploaie, vreme
+sniegas, žiema	zăpadă, iarnă
+ugnis	foc
+vanduo, lašas, jūra	apă, picătură, mare
+vaivorykštė	curcubeu
+žaibas, elektra	fulger, electricitate
+žemė, pasaulis	pământ, lume
+vaisius, obuolys, uogos	fruct, măr
+daržovė	legumă
+duona	pâine
+sūris	brânză
+mėsa	carne
+pica, mėsainis	pizza, burger
+kiaušinis	ou
+maistas, valgyti	mâncare, a mânca
+ryžiai, sušiai	orez, sushi
+ledai	înghețată
+tortas, saldumynai, šokoladas	tort, dulciuri, ciocolată
+kava, arbata	cafea, ceai
+alus	bere
+vynas, šampanas	vin, șampanie
+gėrimas	băutură
+kamuolys, futbolas, krepšinis	minge, fotbal, baschet
+sportas	sport, antrenament
+laimėti, taurė, medalis	câștig, trofeu, medalie
+žaidimas	joc
+muzika, daina	muzică, cântec
+filmas, kinas	film, cinema
+nuotrauka, fotoaparatas	fotografie, aparat foto
+menas, dažai	artă, pictură
+magija	magie
+automobilis	mașină
+autobusas, traukinys, metro	autobuz, tren, metrou
+sunkvežimis, traktorius	camion, tractor
+lėktuvas, skrydis	avion, zbor
+laivas	navă, barcă
+dviratis, motociklas	bicicletă, motocicletă
+raketa, kosmosas	rachetă, spațiu
+namas, namai	casă, acasă
+miestas, pastatas	oraș, clădire
+kelionė, atostogos, paplūdimys	călătorie, vacanță, plajă
+kalnas, stovykla	munte, camping
+bažnyčia	biserică
+laikas, laikrodis	timp, ceas
+kalendorius, data	calendar, dată
+telefonas, skambinti	telefon, a suna
+kompiuteris	calculator
+lemputė, šviesa, idėja	bec, lumină, idee
+pinigai, mokėti	bani, a plăti
+pirkti, parduotuvė	cumpărături, magazin
+dovana	cadou
+laiškas, paštas, siunta	scrisoare, poștă, colet
+knyga, skaityti	carte, a citi
+rašyti, pieštukas	a scrie, creion
+žirklės, kirpti	foarfecă, a tăia
+failas, aplankas, dokumentas	fișier, dosar, document
+diagrama, augimas	grafic, creștere
+vieta, prisegti	loc, locație, pin
+spyna, raktas, saugu	lacăt, cheie, sigur
+įrankiai, taisyti	unelte, a repara
+bomba, sprogimas	bombă, explozie
+šiukšlės, rūšiuoti	gunoi, reciclare
+ieškoti	căutare
+skambutis, pranešimas, garsas	clopoțel, notificare, sunet
+mokslas	știință
+valyti, plauti	curățenie, a spăla
+dėmesio, pavojus	atenție, pericol
+taip, varnelė, padaryta	da, bifă, gata
+ne, kryžiukas	nu, cruce, greșit
+klausimas	întrebare
+šauktukas, svarbu	exclamare, important
+rodyklė	săgeată
+skaičius	număr, cifră
+vėliava	steag
+apskritimas	cerc
+kvadratas	pătrat
+Helovinas	Halloween
+vestuvės	nuntă
+drabužiai, suknelė	haine, rochie
+batai	pantofi
+kepurė, skrybėlė	pălărie, șapcă
+makiažas, grožis, nagai	machiaj, frumusețe, unghii
+krepšys, rankinė	geantă, poșetă
+akiniai	ochelari
+žiedas, deimantas	inel, diamant
+euras	euro
+doleris	dolar
+svaras sterlingų	liră sterlină
+laipsnis, temperatūra	grad, temperatură
+brūkšnys	liniuță, cratimă
+kabutės	ghilimele
+begalybė	infinit
+autorių teisės, prekės ženklas	copyright, drepturi de autor, marcă
+pliusas, minusas, daugyba	plus, minus, înmulțire
+lygu, nelygu	egal, diferit
+raudona	roșu
+oranžinė	portocaliu
+geltona	galben
+žalia	verde
+mėlyna	albastru
+violetinė	mov, violet
+rožinė	roz
+juoda	negru
+balta	alb
+ruda	maro
+Ekrano įrašas {0}	Înregistrare de ecran {0}
+Atidaryti su %1	Deschide cu %1
+Aplankų dydžiai	Dimensiunile folderelor
+Atidaryti kitoje pusėje	Deschide în cealaltă parte
+Atsisiųsta	Descărcate
+Ctrl+Shift+T	Ctrl+Shift+T
+Ctrl+T	Ctrl+T
+Ctrl+W	Ctrl+W
+Ctrl+H	Ctrl+H
+DIDŽIOSIOS RAIDĖS	MAJUSCULE
+Dažni aplankai	Foldere frecvente
+Dubliuoti	Duplică
+Dvi pusės	Două părți
+Grupuoti	Grupează
+Grąžinti uždarytą	Redeschide fila închisă
+Keisti dalį	Înlocuiește o parte
+Keisti į	Înlocuiește cu
+Kiekvienas Žodis	Fiecare Cuvânt
+Kopijuoti į kitą pusę	Copiază în cealaltă parte
+Nauja kortelė	Filă nouă
+Naujas vardas	Nume nou
+Nerodyti pradžioje	Nu afișa pe Acasă
+Perkelti į kitą pusę	Mută în cealaltă parte
+Perkelti į naują langą	Mută într-o fereastră nouă
+Pirma raidė	Prima literă
+Senas vardas	Nume vechi
+Skirti didžiąsias raides	Potrivire litere mari
+Stulpeliai	Coloane
+Uždaryti kitas	Închide celelalte
+data	data
+mažosios raidės	minuscule
+vardas	nume
+{0} nepavyko	{0} nereușite
+{0} vardas netinka|{0} vardai netinka|{0} vardų netinka	{0} nume nu se potrivește|{0} nume nu se potrivesc|{0} de nume nu se potrivesc
+Visur	Peste tot
+Viršuje	Sus
+Apačioje	Jos
+Apskritime	Într-un cerc
+Tik arti	Doar în prim-plan
+Tik toli	Doar în fundal
+Kur nupiešta	Unde s-a pictat
+Įprastai	Normal
+Švelniai	Delicat
+Šešėlis	Umbră
+Ištirpimas	Dizolvare
+Šviesos banga	Val de lumină
+Kino juosta	Peliculă
+Auksinė valanda	Ora de aur
+Šaltas rytas	Dimineață rece
+Vakaro mėlis	Ora albastră
+Matinė	Mat
+Sidabras	Argint
+Sodri	Intens
+Nespalvota	Alb-negru
+Kryptis	Direcție
+Spalvos stiprumas	Forța culorii
+Žaibai	Fulgere
+Tėkmė	Curgere
+Siūbavimas	Legănare
+Bangos ilgis	Lungimea undei
+Gūsiai	Rafale
+Iš apačios	De jos
+Iš viršaus	De sus
+Iš kairės	Din stânga
+Iš dešinės	Din dreapta
+Laikosi	Fixat
+Bangos	Valuri
+Blizgesys	Sclipire
+Atspindys	Reflexie
+Gyva šviesa	Lumină vie
+Švytėjimas	Strălucire
+Kvėpavimas	Respirație
+Žvakė	Lumânare
+Neonas	Neon
+Pobūdis	Caracter
+Karštis	Căldură
+Garai	Abur
+Storis	Grosime
+Didelis	Mare
+Viena eilutė	Un rând
+Dvi eilutės	Două rânduri
+Diena	Zi
+Jautrumas	Sensibilitate
+Žiedas	Inel
+Banga	Undă
+Čia įrašyti negalima	Nu se poate salva aici
+Paties fono failo nebėra	Fișierul fundalului nu mai există
+Fonas per didelis	Fundalul este prea mare
+Šis failas sugadintas	Acest fișier este deteriorat
+Šiam fonui reikia naujesnio Onyx	Acest fundal are nevoie de un Onyx mai nou
+Šiame faile nėra paties fono	Acest fișier nu conține un fundal
+Raibuliai	Unduiri
+Perspektyva	Perspectivă
+Biblioteka	Bibliotecă
+Studija	Studio
+Viskas	Toate
+Scenos	Scene
+Mano	Ale mele
+Mėgstami	Favorite
+Mėgstamas	Adăugați la favorite
+Nebemėgstamas	Eliminați din favorite
+Mėgstamų dar nėra	Încă nu există favorite
+Grojaraštis	Listă
+Grojaraščiai	Liste
+Naujas grojaraštis	Listă nouă
+Grojaraštis tuščias	Lista este goală
+Į grojaraštį	Adăugați la o listă
+Išimti iš grojaraščio	Eliminați din listă
+Pašalinti grojaraštį	Ștergeți lista
+Nustatyti grojaraštį	Setați lista
+Čia dar nieko nėra	Încă nu este nimic aici
+Pridėti failus	Adăugați fișiere
+Pridėti aplanką	Adăugați un folder
+Atverti studijoje	Deschideți în studio
+Atverti	Deschideți
+Per visą ekraną	Ecran complet
+Dar kartą su kitais nustatymais	Copie cu alte setări
+Pašalinti iš sąrašo	Eliminați din listă
+Grąžinti pašalintus	Restaurați elementele eliminate
+Fonas išjungtas	Fundalul este dezactivat
+{0} ekranas	Ecranul {0}
+Onyx šablonas	Șablon Onyx
+Šablonas	Șablon
+Šablonai	Șabloane
+Naujas šablonas	Șablon nou
+Įrašyti kaip šabloną	Salvați ca șablon
+Įrašyti į failą	Salvați în fișier
+Įrašyta	Salvat
+Nepavyko įrašyti	Nu s-a putut salva
+Failo nepavyko perskaityti	Fișierul nu a putut fi citit
+Šio failo nepavyksta parodyti	Acest fișier nu poate fi afișat
+Gerai	OK
+Kopijuoti nustatymus	Copiați setările
+Įklijuoti nustatymus	Lipiți setările
+Atkurti pradinius	Resetați
+Sluoksniai	Straturi
+Derinimas	Îmbinare
+Kur	Unde
+Riba	Limită
+Spindulys	Rază
+Krašto minkštumas	Finețea marginii
+Oras ir šviesa	Vreme și lumină
+Magija	Magie
+Pagyvinti nuotraukos dalį	Animați o parte din fotografie
+Laikrodis ir muzika	Ceas și muzică
+Piešti sritį	Pictați zona
+Keisti sritį	Modificați zona
+Pažymėti, kas arti	Marcați prim-planul
+Keisti, kas arti	Modificați prim-planul
+Kas arti	Prim-plan
+Teptukas	Pensulă
+Trintukas	Radieră
+Lazdelė	Baghetă
+Panašumas	Similaritate
+Minkštumas	Finețe
+Ieškoma	Se caută
+Surasti	Găsiți
+Dangus	Cer
+Priglausti prie kraštų	Aliniați la margini
+Baigta	Gata
+Panašių kadrų nerasta	Nu s-au găsit cadre asemănătoare
+Suderinti	Potriviți
+Pabaigos jungtis	Îmbinarea buclei
+Kadras	Încadrare
+Artinimas	Zoom
+Grąžinti į vidurį	Centrați
+Kontrastas	Contrast
+Šešėliai	Umbre
+Šviesios vietos	Zone luminoase
+Šiluma	Căldură
+Atspalvio stiprumas	Intensitatea nuanței
+Grūdėtumas	Granulație
+Be spalvos	Fără nuanță
+Kadrai per sekundę	Cadre pe secundă
+Ilsėtis, kai žaidžiama	Pauză în timpul jocurilor
+Vienas vaizdas per visus ekranus	O imagine pe toate ecranele
+Šis fonas jau pridėtas	Acest fundal este deja adăugat
+Pridėti šį foną	Adăugați acest fundal
+Kas kurį laiką	La intervale
+Pagal valandą	După oră
+Įjungus	La pornire
+Kas	La fiecare
+Atsitiktine tvarka	Ordine aleatorie
+Vis kitoks	Mereu diferit
+Kitas fonas	Fundalul următor
+Ramybė	Calm
+Lietaus vakaras	Seară ploioasă
+Žiemos rytas	Dimineață de iarnă
+Kinas	Cinema
+Sapnas	Vis
+Giedra naktis	Noapte senină
+Ruduo	Toamnă
+Sena juosta	Film vechi
+Švarus vaizdas	Imagine curată
+Rašant eiti į failą	Salt la fișier la tastare
+Dainos mygtukai peržiūroje	Comenzi muzicale în previzualizare
+Ant ikonų	Pe pictograme
+Eiga ir ženkleliai	Progres și insigne
+Atverti užtemptus failus	Deschide fișierele plasate
+Neseniai atverti failai meniu	Fișiere recente în meniu
+Klavišų deriniai	Comenzi rapide de la tastatură
+Perjungti langus	Comută între ferestre
+Visi langai	Toate ferestrele
+Ekrano nuotrauka	Captură de ecran
+Ekrano įrašas	Înregistrare ecran
+Filmuojant įrašyti kompiuterio garsą	Înregistrează sunetul computerului
+Filmuojant įrašyti mikrofoną	Înregistrează microfonul
+Pažymėti viską	Selectează tot
+Jungtis	Conectare
+Jungiamasi…	Se conectează…
+Slaptažodis	Parolă
+Neteisingas slaptažodis	Parolă greșită
+Atsijungti nuo tinklo	Deconectare
+Prisijungti nepavyko	Conectarea nu a reușit
+Įjungti vietos nustatymą	Activează localizarea
+Prisiminti skirtukus	Memorează filele
+Neseniai atverti failai pradžioje	Fișiere recente pe Acasă
+Prijungta prie elektros	Conectat la priză
+Pervadinti kelis failus kartu	Redenumește mai multe fișiere odată
+Už to, kas arti	În spatele prim-planului
+Apversti sritį	Inversați zona
+Tikras gylis	Adâncime reală
+Ratu	În cerc
+Gilyn	În adâncime
+Į šoną	Într-o parte
+Iš rankų	Din mână
+Vertigo	Vertigo
+Pelės pėdsakas	Urma mouse-ului
+Žvaigždžių dulkės	Praf de stele
+Burbulai	Bule
+Redaguoti	Editare
+Atidaryti aplanką	Deschide dosar
+Laisvas	Liber
+Originalus	Original
+Posvyris	Îndreptare
+Prieš	Înainte
+Sodrumas	Saturație
+Spausdinti	Imprimare
+Nepavyko išspausdinti	Imprimarea nu a reușit
+Pakartoti veiksmą	Refacere
+Pakeitimai atmesti	Modificări anulate
+Išskleisti	Extragere
+Išskleisti viską	Extragere totală
+Išskleidžiama	Se extrage
+Išskleista	Extras
+Suspaudžiama	Se comprimă
+Suspausta	Comprimat
+Nepavyko atverti archyvo	Arhiva nu a putut fi deschisă
+Ctrl+C	Ctrl+C
+Archyvai atsidaro kaip aplankai	Deschide arhivele ca foldere
+Aplankai atsidaro iškart	Deschide folderele instantaneu
+Vykdyti	Executare
+Pasirinkti paveikslą	Alegeți imaginea
+Laikrodis, užrašai ir paveikslai	Ceas, text și imagini
+Užrašas	Text
+Paveikslas	Imagine
+Tarpai	Spațiere
+Pasukimas	Rotire
+Paprastas	Simplu
+Platus	Lat
+Knyginis	Cu serife
+Ranka rašytas	Scris de mână
+Siauras	Îngust
+Raštas	Font
+Stovi	Nemișcată
+Plūduriuoja	Plutește
+Siūbuoja	Se leagănă
+Sukasi	Se rotește
+Pulsuoja	Pulsează
+Praskrenda	Trece în zbor
+Atgaivinti	Adu la viață
+Grafika	Grafică
+{0} MB/s	{0} MB/s
+Reikia administratoriaus	Necesită administrator
+Be jo Windows sustos	Windows se va opri fără el
+Vis tiek baigti	Terminare oricum
+Pirmenybė	Prioritate
+Aukšta	Ridicată
+Didesnė	Peste normal
+Normali	Normală
+Mažesnė	Sub normal
+Žema	Scăzută
+Rodyti procesus	Afișare procese
+Slėpti procesus	Ascundere procese
+Paleisti darbalaukį iš naujo	Repornire desktop
+Rodyti langą	Afișare fereastră
+Baigti su viskuo, ką paleido	Terminare cu tot ce a pornit
+iš {0}	din {0}
+Skaito	Citire
+Rašo	Scriere
+Užimtas	Ocupat
+Gauna	Recepție
+Siunčia	Trimitere
+Neatsako	Nu răspunde
+Baigti	Terminare
+Virš kitų langų	Mereu deasupra
+Windows užduočių tvarkytuvė	Manager de activități Windows
+Neužsidaro	Nu se închide
+Plėtinys	Extensie
+Efektyvumo režimas	Mod de eficiență
+Puslapis	Pagină
+Žodžiai	Versuri
+Eilė	Coadă
+Lygus	Neutru
+Bosai	Bas
+Balsas	Voce
+Ryškus	Clar
+Tyliai	Încet
+{0} neprijungtas	{0} nu este conectat
+Ieškoti visur	Căutare peste tot
+Pervadinta	Redenumit
+Išjungti Onyx?	Închizi Onyx?
+Nutraukti ir išjungti	Oprește și închide
+Išjungti, kai baigs	Închide la final
+Siūlyti anuliuoti	Oferă anularea
+PDF failų peržiūros	Previzualizări PDF
+Žiedai	Inele
+Mėnulio vartai	Poarta lunii
+Horizontas	Orizont
+Paukščiai	Păsări
+Planeta	Planetă
+Šviesos kryptis	Direcția luminii
+Oras priešais	Ceață în față
+Mėnulis	Lună
+Su žiedais	Cu inele
+Dujų milžinė	Gigant gazos
+Žemė	Pământ
+Ugninė	Incandescentă
+Šiaurės naktis	Noapte nordică
+Kitas pasaulis	Altă lume
+Mėnesiena	Clar de lună
+Gylis pagal pelę	Adâncimea urmează mouse-ul
+Langų išdėstymas	Aranjarea ferestrelor
+Tarpas tarp langų	Spațiu între ferestre
+Onyx dar kopijuoja failus. Palaukite, kol baigs, ir bandykite iš naujo.	Onyx încă copiază fișiere. Așteptați să termine, apoi încercați din nou.
+Dar kopijuojami failai. Nutraukti kopijavimą?	Încă se copiază fișiere. Opriți copierea?
+Palikti jūsų nustatymus, paveikslėlius ir prisegtą iškarpinę?	Păstrați setările, imaginile și clipboardul fixat?
+Onyx pašalintas, bet ne viskas „Windows“ grąžinta, kaip buvo.	Onyx a fost eliminat, dar nu totul în Windows a revenit la starea de dinainte.
+Įdiekite Onyx dar kartą ir vėl pašalinkite: jo užrašai palikti.	Instalați Onyx încă o dată și eliminați-l din nou: notițele lui au fost păstrate.
+Rasta tekste	Găsit în text
+Ieškoti ir failų tekste	Caută și în fișiere
+Orbita	Orbită
+Debesų aplankai šone	Foldere cloud în bara laterală
+Telefonai ir fotoaparatai šone	Telefoane și camere în bara laterală
+Atrakinkite įrenginį ir leiskite prieigą jo ekrane	Deblochează dispozitivul și permite accesul pe ecranul lui
+Kopijuoti į „{0}“	Copiază în „{0}”
+{0} neatsako	{0} nu răspunde
+Dangaus salos	Insulele cerului
+Diskas apsaugotas nuo įrašymo	Discul este protejat la scriere
+Nepavyko sukurti	Nu s-a putut crea
+Saugiai atjungti	Scoate în siguranță
+Diskas užrakintas	Unitatea este blocată
+Atrakinti	Deblochează
+Įjungti	Activați
+Pradžios juosta	Bara de activități
+Visuose ekranuose	Pe toate ecranele
+Tik pagrindiniame	Doar pe cel principal
+Failo duomenys prie pelės	Detaliile fișierului lângă cursor
+Dydis virš langų	Dimensiune peste ferestre
+Sumažėjimo delsa	Întârziere până la micșorare

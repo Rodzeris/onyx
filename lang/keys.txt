@@ -1,0 +1,1453 @@
+(be temos)	bar
+24 valandos	bar
+30 kadrų	wall
+Administratorius	bar
+Adresatai	bar
+Agatas	wall
+Albumai	play
+Albumas	cs
+Alt+Enter	cs
+Ametistas	bar
+Anime dangus	wall
+Anime naktis	wall
+Ant ikonų	bar
+Antra Kalėdų diena	bar
+Antra Velykų diena	bar
+Anuliuoti	cs view
+Apačioje	wall
+Aplankai	bar cs wall
+Aplankai atsidaro iškart	bar
+Aplankas	bar cs view wall
+Aplankas:	bar
+Aplanko negalima įdėti į jį patį	cs
+Aplankus atidaryti Onyx naršyklėje	bar
+Aplankų dydžiai	bar cs
+Aplankų ikonos	bar
+Aplankų spalva	bar
+Apskritime	wall
+Apversti	view
+Apversti sritį	wall
+Archyvai	bar cs
+Archyvai atsidaro kaip aplankai	bar
+Archyvas	cs
+Archyvas apsaugotas slaptažodžiu	cs
+Archyvas sugadintas arba apsaugotas slaptažodžiu	cs
+Artinimas	wall
+Atgaivinti	wall
+Atgal	bar
+Atidaro	cs
+Atidaryti	bar cs view
+Atidaryti Onyx	cs
+Atidaryti Onyx Grotuve	view
+Atidaryti aplanką	view
+Atidaryti failą…	view
+Atidaryti kitoje pusėje	cs
+Atidaryti naujame lange	cs
+Atidaryti su	cs
+Atidaryti su %1	bar
+Atidaryti su…	view
+Atidaryti terminale	cs
+Atidaryti šalinimo langą	bar
+Atidaryti „Onyx“ lange	cs
+Atkarpa nebekartojama	play
+Atkarpa nuo {0}	play
+Atkeliaujantis	cs
+Atkurti	cs
+Atkurti pradinius	wall
+Atlikėjai	play
+Atlikėjas	cs
+Atmintis	bar
+Atnaujinimo dažnis	bar
+Atnaujinti	bar cs
+Atrakinkite įrenginį ir leiskite prieigą jo ekrane	cs
+Atrakinti	cs
+Atsarginės kopijos	bar
+Atsegti	bar cs
+Atsegti nuo juostos	bar
+Atsijungti	bar
+Atsijungti nuo tinklo	bar
+Atsisiuntimai	bar cs
+Atsisiųsta	cs
+Atsitiktine tvarka	wall
+Atspalvio stiprumas	wall
+Atspalvis	view wall
+Atspindys	wall
+Atstatyti	bar view
+Atverti	wall
+Atverti aplanką	bar play
+Atverti failą	play wall
+Atverti kita programa	play view
+Atverti paštą	bar
+Atverti studijoje	wall
+Atverti užtemptus failus	bar
+Atvirkščiai	cs
+Atšaukti	bar cs view wall
+Atšaukti veiksmą	bar view
+Audra	wall
+Auksinė valanda	wall
+Aukšta	bar
+Aukštis	bar
+Aura	wall
+Automatiškai	bar view wall
+Autorius	cs
+Baigiasi virš juostos	bar
+Baigta	wall
+Baigti	bar
+Baigti su viskuo, ką paleido	bar
+Baigti užduotį	bar
+Balsas	play
+Balta šviesa	bar
+Bandyti dar kartą	cs
+Banga	wall
+Bangos	wall
+Bangos ilgis	wall
+Baterija	bar
+Baterijos naudojimas	bar
+Be jo Windows sustos	bar
+Be judesio	bar
+Be perėjimo	wall
+Be spalvos	wall
+Belaidis ekranas	bar
+Bendrinti internetą telefonui	bar
+Biblioteka	wall
+Blizgesys	wall
+Bluetooth ir įrenginiai	bar
+Bluetooth nerasta	bar
+Bokeh	wall
+Bosai	play
+Burbulai	wall
+Burtai	wall
+Būgnai kairėje, balsas dešinėje	bar
+Būklė	bar
+Caps Lock ir Num Lock ženklas	bar
+Ctrl	bar play view
+Ctrl+C	cs
+Ctrl+H	cs
+Ctrl+Shift+N	cs
+Ctrl+Shift+T	cs
+Ctrl+T	cs
+Ctrl+V	cs
+Ctrl+W	cs
+DIDŽIOSIOS RAIDĖS	cs
+DNS ir adapteriai	bar
+Dabar	play
+Dabar dirba	bar
+Dabar naudojama	bar
+Dabar neužmigti	bar
+Dabar niekas negroja	bar
+Daiktai	bar
+Dainos	play
+Dainos mygtukai peržiūroje	bar
+Dangaus salos	wall
+Dangtis ir maitinimo mygtukas	bar
+Dangus	wall
+Dar Windows nustatymuose	bar
+Dar kartą su kitais nustatymais	wall
+Dar kopijuojami failai. Nutraukti kopijavimą?	bar
+Darbalaukio fonas	bar view
+Darbalaukio fonas pakeistas	view
+Darbalaukis	bar cs
+Darbalaukis {0}	bar
+Darbo diena	bar
+Data	bar cs view
+Daugiau	cs view
+Dažni aplankai	cs
+Dažnis	cs
+Debesys	wall
+Debesų aplankai šone	bar
+Del	view
+Demonstracija	view
+Derinimas	wall
+Dešinio klavišo meniu	cs
+Dešinysis	bar
+Dešinysis mygtukas dviem pirštais	bar
+Didelis	wall
+Didelės	bar cs
+Didelės nuotraukos	cs
+Didelės piktogramos	cs
+Didesnė	bar
+Didinti dviem pirštais	bar
+Didėjimas po žymekliu	bar
+Diegiama…	pack
+Diena	wall
+Dirbti taupiai	bar
+Diskai	bar cs
+Diskai ir skirsniai	bar
+Diskas	bar
+Diskas apsaugotas nuo įrašymo	cs
+Diskas užrakintas	cs
+Diskas {0}	bar cs
+Diske per mažai vietos	cs wall
+Disko žemėlapis	bar
+Dokumentai	bar cs
+Dokumentas	cs
+Drugeliai	wall
+Dubliuoti	cs wall
+Dujų milžinė	wall
+Dulkės	wall
+Duomenų naudojimas	bar
+Dvi eilutės	wall
+Dvi greta	view
+Dvi pusės	cs
+Dvigubas spustelėjimas	bar
+Dydis	bar cs view wall
+Dydis virš langų	bar
+Efektyvumo režimas	bar
+Eiga ir ženkleliai	bar
+Eilė	play
+Eina po juosta	bar
+Ekranas	bar cs
+Ekranas užgęsta po	bar
+Ekrano nuotrauka	bar
+Ekrano nuotrauka {0}	bar
+Ekrano nuotraukos	bar
+Ekrano nuotraukos ir iškarpinė	bar
+Ekrano padėtis	bar
+Ekrano įrašas	bar
+Ekrano įrašas {0}	bar
+Ekspozicija	view
+Ekvalaizeris	play
+El. paštas ir paskyros	bar
+Energija	wall
+Enter	bar cs
+Esamas	cs
+Failai	bar cs wall
+Failas	cs
+Failas tuščias	play view
+Failas {0}	play
+Failas šiam diskui per didelis	cs
+Failo atverti nepavyko	play
+Failo duomenys prie pelės	bar
+Failo nebėra	cs play view
+Failo nepavyko perskaityti	wall
+Failo „{0}“ Windows atverti nemoka	play
+Failą naudoja kita programa	cs
+Failų galūnės	bar cs
+Failų parinkimo langas	bar cs
+Failų sistema	cs
+Fejerverkai	wall
+Filmai	bar
+Filmuojant įrašyti kompiuterio garsą	bar
+Filmuojant įrašyti mikrofoną	bar
+Fonas	bar cs wall
+Fonas išjungtas	wall
+Fonas per didelis	wall
+Fono spalva	view
+Fono spalvingumas	bar
+Fotoaparatas	cs view
+Fotografuota	cs
+Galaktika	wall
+Galia	bar
+Gamintojas	cs
+Garai	wall
+Garsas	bar play wall
+Garsas išjungtas	play
+Garsas {0}	play
+Garsas įjungtas	play
+Garso ir ryškumo ženklas	bar
+Garso įrenginio nėra	play
+Garsui trūksta „{0}“ kodeko	play
+Garsumas	bar
+Gauna	bar
+Gauta / išsiųsta	bar
+Gauti kodeką	play view
+Gelmė	wall
+Geltona	cs
+Gerai	wall
+Giedra naktis	wall
+Gilyn	wall
+Grafika	bar
+Grafitas	bar
+Greitas	bar
+Greiti jungikliai	bar
+Greitis	bar play wall
+Greičio linijos	wall
+Grojaraštis	wall
+Grojaraštis tuščias	wall
+Grojaraščiai	wall
+Groti	play
+Groti kitą	play
+Grotuvas	bar
+Grotuvas juostoje	bar
+Grotuvo plotis	bar
+Grupuoti	bar cs
+Grąžinama	cs
+Grąžinta	cs view
+Grąžinti	bar view
+Grąžinti Windows juostą	bar
+Grąžinti pašalintus	wall
+Grąžinti uždarytą	cs
+Grąžinti veiksmą	bar
+Grąžinti viską, kaip buvo	bar
+Grąžinti į vidurį	wall
+Grūdėtumas	wall
+Gulsčias	bar
+Gulsčias apverstas	bar
+Gylis	wall
+Gylis pagal pelę	wall
+Gyva šviesa	wall
+Gyvūnai ir gamta	bar
+Gūsiai	wall
+Helovinas	bar
+Holograma	wall
+Horizontas	wall
+IP adresas	bar
+Ieškoma	wall
+Ieškoma dainų	play
+Ieškoma panašiausių kadrų	wall
+Ieškoti	bar cs play wall
+Ieškoti internete	bar
+Ieškoti internete „{0}“	bar
+Ieškoti ir failų tekste	bar
+Ieškoti naujinimų	bar
+Ieškoti programų, failų, nustatymų	bar
+Ieškoti tarp {0} programos|Ieškoti tarp {0} programų|Ieškoti tarp {0} programų	bar
+Ieškoti visur	cs
+Ikonos	bar
+Ikonų dydis	bar
+Ilgo pavadinimo greitis	bar
+Ilsėtis, kai žaidžiama	wall
+Informacija	cs view
+Interneto naršyklė	bar
+Interneto puslapiai	bar
+Iš apačios	wall
+Iš baterijos	bar
+Iš dešinės	wall
+Iš fono	bar
+Iš kairės	wall
+Iš rankų	wall
+Iš tinklo	bar
+Iš viršaus	wall
+Iš viso	cs
+Išbandyti mikrofoną	bar
+Išeiti iš viso ekrano	view
+Išimti iš grojaraščio	wall
+Išjungta	bar wall
+Išjungti	bar cs play wall
+Išjungti Onyx?	cs
+Išjungti PC	bar
+Išjungti ir įsiminti	bar
+Išjungti, kai baigs	cs
+Iškarpinė	bar
+Iškirpti	bar cs
+Išklotinės	cs
+Išsamiai	cs
+Išsaugoti	bar
+Išsaugoti ir aplanke	bar
+Išsaugoti kadrą	view
+Išsaugoti kopiją	view
+Išsaugoti tinklai	bar
+Išskleidžiama	cs
+Išskleista	cs
+Išskleisti	cs
+Išskleisti viską	cs
+Išskleisti čia	cs
+Ištirpimas	wall
+Ištrinta	cs view
+Ištrinti	bar cs pack view
+Ištrinti visam laikui	cs view
+Ištrinti visam laikui?	cs
+Ištuštinti	bar
+Išvaizda	bar cs wall
+Išvaizda ir spalvos	bar
+Išvalyti	bar cs wall
+Išvalyti visas	bar
+Išvalyti šiukšlinę	cs
+Išvalyti šiukšlinę?	cs
+Jau yra aplanke {0}	cs
+Jaustukai	bar
+Jautrumas	wall
+Jautrumas garsui	bar
+Jo čia nebėra	cs
+Joninės	bar
+Jonvabaliai	wall
+Judantis fonas	bar
+Judesys	bar wall
+Judėjimas	bar
+Jungiamasi…	bar
+Jungtis	bar
+Juodoji skylė	wall
+Juosta	bar
+Juosta ir muzika	bar
+Juosta ir muzikos šviesa	bar
+Juosta ir pradžia	bar
+Jutiklinis kilimėlis	bar
+Jūsų duomenys ir nuotrauka	bar
+Kadrai	play
+Kadrai per s	view
+Kadrai per sekundę	wall
+Kadras	view wall
+Kadras išsaugotas	view
+Kadras nukopijuotas	view
+Kadras įrašytas	play
+Kadro įrašyti nepavyko	play
+Kadrų dažnis	cs
+Kaip Windows	bar
+Kaip buvo	bar
+Kaip tema	bar
+Kairysis	bar
+Kalba	bar
+Kalbos	bar
+Kalbos ir klaviatūros	bar
+Kalbėjimas	bar
+Kalendorius	bar
+Kalėdos	bar
+Kamera	bar wall
+Kampų apvalumas	bar
+Kartojama	play
+Kartoti	play
+Kartoti dainą	play
+Kartoti iki čia	play
+Kartoti nuo čia	play
+Kartoti pradeda po	bar
+Karštis	wall
+Kas	wall
+Kas arti	wall
+Kas kurį laiką	wall
+Kas prieinama programoms	bar
+Kas rodoma juostoje	bar
+Kas tai daro	bar
+Kas užima vietą	bar
+Keisti	bar cs wall
+Keisti dalį	cs
+Keisti sritį	wall
+Keisti į	cs
+Keisti, kas arti	wall
+Keli ekranai	bar
+Kelias nukopijuotas	view
+Kelionės ir vietos	bar
+Kiekis	wall
+Kiekvienas Žodis	cs
+Kilimėlio greitis	bar
+Kinas	wall
+Kino juosta	wall
+Kintanti	bar
+Kitas fonas	wall
+Kitas pasaulis	wall
+Kiti	cs
+Kiti miestai	bar
+Kiti naudotojai	bar
+Kitų programų ženklai	bar
+Klaviatūra	bar
+Klaviatūros kalba	bar
+Klavišų deriniai	bar
+Knyginis	wall
+Kodas	bar cs
+Kodekas	view
+Kokybė	cs
+Kompiuterio apkrova	bar
+Kompiuteris	bar cs
+Kompiuteris užmiega po	bar
+Kontrastas	view wall
+Kopija išsaugota	view
+Kopija išsaugota be fotografavimo duomenų	view
+Kopijavimo langas	bar
+Kopijuojama	cs
+Kopijuojama…	view
+Kopijuoti	bar cs
+Kopijuoti adresą	bar
+Kopijuoti kadrą	view
+Kopijuoti kelią	bar cs view
+Kopijuoti nuotrauką	view
+Kopijuoti nustatymus	wall
+Kopijuoti į kitą pusę	cs
+Kopijuoti į „{0}“	cs
+Kopos	wall
+Kraunama	bar
+Krašto linija	bar
+Krašto minkštumas	wall
+Kraštų tamsa	wall
+Kristalas	wall
+Kryptis	wall
+Kuo atidaroma	bar
+Kur	wall
+Kur groja	bar
+Kur nupiešta	wall
+Kvadratėliai	bar
+Kvėpavimas	wall
+Kūrinys	cs
+Kūrėjo režimas	bar
+Kūrėjo režimas (Edge)	bar
+Kūčios	bar
+Labai didelės	cs
+Laidinis	bar
+Laidinis tinklas	bar
+Laikas	bar wall
+Laikas ir kalba	bar
+Laikas ir laiko juosta	bar
+Laikas nustatomas automatiškai	bar
+Laikas nustatomas ranka	bar
+Laikinieji failai	bar
+Laikmena	bar
+Laikosi	wall
+Laikrodis	bar wall
+Laikrodis, užrašai ir paveikslai	wall
+Laisva	bar cs
+Laisva {0} iš {1}	bar
+Laisvalaikis	bar
+Laisvas	view
+Langai	wall
+Langai virš ikonos	bar
+Langas per visą ekraną	bar
+Lango peržiūra užvedus	bar
+Langų išdėstymas	bar
+Langų pagrindas	bar
+Langų peržiūra	bar
+Langų stilius	bar
+Lapai	wall
+Laukia	bar
+Laukia atsakymo	cs
+Laukia {0} naujinimas|Laukia {0} naujinimai|Laukia {0} naujinimų	bar
+Laužas	wall
+Lazdelė	wall
+Lašai	wall
+Ledas	bar
+Leidžiama	bar
+Leisti	view
+Lentelė	cs
+Lentelės	bar cs
+Lietaus vakaras	wall
+Lietus	wall
+Lietus už lango	wall
+Liko {0} min.	bar cs
+Liko {0} s	cs
+Liko {0} val. {1} min.	bar cs
+Linija	bar
+Linijos storis	bar
+Lipnūs klavišai	bar
+Lygus	play
+Lėktuvo režimas	bar
+Lėtas	bar
+Magija	wall
+Magijos bokštas	wall
+Magiškas ratas	wall
+Maistas ir gėrimai	bar
+Maitinimas	bar
+Maitinimas ir baterija	bar
+Maitinimo mygtukas	bar
+Maišyti	play
+Mano	wall
+Mastelis	bar
+Matematika	bar
+Matinė	wall
+Matmenys	cs view
+Mažesnė	bar
+Mažos	bar
+Mažos nuotraukos	cs
+Mažos piktogramos	cs
+Medūzos	wall
+Metai	cs
+Migla	wall
+Mikrofonas	bar
+Mikrofonas išjungtas	bar
+Mikrofonas įjungtas	bar
+Mikrofono jautrumas	bar
+Mindaugo karūnavimas	bar
+Miniatiūra	view
+Minkštumas	wall
+Miškas	bar
+Monolitas	wall
+Muzika	bar cs wall
+Muzika ir vaizdo įrašai	play
+Muzikos aplankas tuščias	play
+Muzikos ritmas	wall
+Muzikos šviesa	bar
+Mėgstamas	wall
+Mėgstami	wall
+Mėgstamų dar nėra	wall
+Mėlyna	cs
+Mėnesiena	wall
+Mėnulio vartai	wall
+Mėnulis	wall
+Nakties kopos	wall
+Naktinė šviesa	bar
+Naktinės šviesos stiprumas	bar
+Naktis	bar
+Namai	cs
+Naršyklė	bar
+Naršyklėje neprisijungta prie „Gmail“	bar
+Naudoja {0}	cs
+Naudojant bateriją	wall
+Nauja kortelė	cs
+Naujas	cs
+Naujas aplankas	cs
+Naujas grojaraštis	wall
+Naujas laiškas	bar
+Naujas langas	bar
+Naujas miestas	wall
+Naujas skirtukas	bar
+Naujas skirtukas (Edge)	bar
+Naujas tekstas	cs
+Naujas vardas	cs
+Naujas šablonas	wall
+Naujausi	cs
+Nauji pranešimai	bar
+Naujieji metai	bar
+Naujinimai	bar
+Naujinimai pristabdyti	bar
+Naujų pranešimų nėra	bar
+Neatsako	bar
+Nebekartojama	play
+Nebekartoti atkarpos	play
+Nebemėgstamas	wall
+Neištrinta: {0}	cs
+Nenukopijuota: {0}	cs
+Neonas	wall
+Nepasirinkta	bar cs
+Nepavyko	bar cs
+Nepavyko atidaryti	cs view
+Nepavyko atverti archyvo	cs
+Nepavyko atverti šio aplanko	cs
+Nepavyko grąžinti	view
+Nepavyko išsaugoti	view
+Nepavyko išskleisti	cs
+Nepavyko išspausdinti	view
+Nepavyko ištrinti	view
+Nepavyko nukopijuoti	cs view
+Nepavyko nustatyti fono	wall
+Nepavyko pakeisti fono	view
+Nepavyko paleisti	view
+Nepavyko pašalinti	pack
+Nepavyko pervadinti	cs view
+Nepavyko sukurti	cs
+Nepavyko suspausti	cs
+Nepavyko įdiegti	pack
+Nepavyko įrašyti	wall
+Neperkelta: {0}	cs
+Nepriklausomybės atkūrimo diena	bar
+Neprisijungta	bar
+Nerasta	bar
+Nerodyti juostoje	bar
+Nerodyti pradžioje	cs
+Nerodyti sąraše	bar
+Neseniai atverti	bar
+Neseniai atverti failai meniu	bar
+Neseniai atverti failai pradžioje	bar
+Neseniai naudoti	bar
+Neskaitytų laiškų nėra	bar
+Nespalvota	wall
+Neteisingas slaptažodis	bar
+Netrukdyti	bar
+Netrukdyti pagal laiką	bar
+Neturite teisės atverti šio aplanko	cs
+Neužmigti	bar
+Neužsidaro	bar
+Nežinomas atlikėjas	play
+Niekada	bar
+Niekas neprijungta	bar
+Nieko	bar
+Nieko nerasta	bar cs play wall
+Normali	bar
+Nukopijuota	bar cs wall
+Nukopijuotas {0}	cs
+Num Lock įjungtas nuo pradžių	bar
+Numatytosios programos	bar
+Numeris	bar cs
+Nuotrauka	bar cs
+Nuotrauka nukopijuota	view
+Nuotraukos	bar cs view wall
+Nuotraukos ir vaizdo įrašai	view
+Nuotraukų juosta	view
+Nuotraukų nėra	view
+Nustatymai	bar
+Nustatyta	wall
+Nustatyti	bar wall
+Nustatyti fonu	cs
+Nustatyti grojaraštį	wall
+Nutildyti	bar view
+Nutraukti ir išjungti	cs
+Nutrūko ryšys	cs
+Nėra	bar
+Nėra teisės	cs
+Nėra teisės rašyti į šį aplanką	cs
+Objektyvas	cs view
+Oniksas	wall
+Onyx Fonas	pack
+Onyx Grotuvas	bar cs pack play view
+Onyx Naršyklė	pack
+Onyx Nuotraukos	bar cs pack view
+Onyx aplankų ikonos	bar
+Onyx dar kopijuoja failus. Palaukite, kol baigs, ir bandykite iš naujo.	bar pack
+Onyx darbalaukis	cs
+Onyx nustatymai	bar
+Onyx pašalintas	pack
+Onyx pašalintas, bet ne viskas „Windows“ grąžinta, kaip buvo.	pack
+Onyx šablonas	wall
+Oranžinė	cs
+Oras ir šviesa	wall
+Oras priešais	wall
+Orbita	wall
+Originalus	view
+PDF failų peržiūros	bar
+Pabaiga	wall
+Pabaigos jungtis	wall
+Pagal rūšį	bar
+Pagal valandą	wall
+Pagrindinis ekranas	bar
+Pagrindinis mygtukas	bar
+Pagrindinė spalva	bar
+Pagrindo spalva	bar
+Pagyvinti nuotraukos dalį	wall
+Paieška	bar
+Pakartoti veiksmą	view
+Pakeista	cs view
+Pakeisti	cs view
+Pakeitimai atmesti	view
+Pakeitus galūnę failas gali nebeatsidaryti	cs
+Paleidžiant	bar
+Paleisti darbalaukį iš naujo	bar
+Paleisti iš naujo	bar
+Paleisti kartu su Windows	bar
+Paleisti su Windows	cs
+Palikti	bar pack
+Palikti abu	cs
+Palikti jūsų nustatymus, paveikslėlius ir prisegtą iškarpinę?	pack
+Palikti naujesnius	cs
+Palikti šį vaizdą?	bar
+Palyginti	view
+Pamiršti	bar
+Pamiršti iškarpinę užrakinus	bar
+Pamiršti šį tinklą	bar
+Panašių kadrų nerasta	wall
+Panašumas	wall
+Papildomos parinktys	bar
+Paprastas	wall
+Paprastas naudotojas	bar
+Paprastų aplankų ikonos	bar
+Paprastų aplankų ikonos liko Onyx: Windows neleido jų pakeisti.	bar
+Paros šviesa	wall
+Paruošta	pack
+Paruošta vos atleidus pelę	bar
+Pasirinkta {0}	cs
+Pasirinkti	bar
+Pasirinkti aplanką	bar cs
+Pasirinkti paveikslą	wall
+Pasiūlymai nustatymuose	bar
+Paskyra	bar
+Paslėptas	cs
+Paslėpti failai	bar cs
+Paspauskite šiuos du mygtukus	bar
+Pasukimas	wall
+Pasukti	cs
+Pasukti dešinėn	view
+Pasukti kairėn	view
+Paties fono failo nebėra	wall
+Paukščiai	wall
+Pauzė	view
+Pavadinimas	bar cs
+Paveikslas	wall
+Paveikslėliai	bar cs
+Pašalinti	bar wall
+Pašalinti grojaraštį	wall
+Pašalinti iš eilės	play
+Pašalinti iš sąrašo	bar wall
+Paštas	bar
+Paštas juostoje	bar
+Pašvaistė	wall
+Pažymėti viską	bar
+Pažymėti, kas arti	wall
+Pelė	bar
+Pelė ir klaviatūra	bar
+Pelės pėdsakas	wall
+Pelės žymeklio dydis ir spalva	bar
+Per ilgas pavadinimas	cs
+Per visą ekraną	wall
+Perjungti langus	bar
+Perkeliama	cs
+Perkelta	cs
+Perkelti į kitą pusę	cs
+Perkelti į naują langą	cs
+Perspektyva	wall
+Pervadinta	cs
+Pervadinti	cs view wall
+Pervadinti kelis failus kartu	bar
+Perėjimas	wall
+Perėjimas į juodą	bar
+Peržiūros delsa	bar
+Peržiūrėti	cs
+Photoshop nerasta	view
+Piešti sritį	wall
+Pieštukas	bar
+Pikseliai	view
+Piktogramų dydis	bar
+Pilka	cs
+Pilnai	wall
+Pirma raidė	cs
+Pirmenybė	bar
+Planeta	wall
+Platus	wall
+Plotis nuo vidurio	bar
+Plėtiniai	bar
+Plėtiniai (Edge)	bar
+Plėtinys	bar
+Plūduriuoja	wall
+Pobūdis	wall
+Portalas	wall
+Posvyris	view
+Pradėti	bar
+Pradžia	bar wall
+Pradžioje rodyti neseniai atvertus failus	bar
+Pradžioje rodyti paskutines paieškas	bar
+Pradžios juosta	bar
+Praleisti	cs
+Pranešimai	bar
+Pranešimų garsai	bar
+Pranešimų skaitymas	bar
+Praskrenda	wall
+Pridėti	bar wall
+Pridėti aplanką	wall
+Pridėti arba pašalinti įrenginį	bar
+Pridėti failus	wall
+Pridėti į eilę	play
+Pridėti šį foną	wall
+Prieš	view
+Priglausti prie kraštų	wall
+Prijungta	bar
+Prijungta prie elektros	bar
+Prijungti	bar
+Prisegta	bar cs
+Prisegti	bar cs
+Prisegti prie juostos	bar
+Prisegti virš visko	bar
+Prisegti čia	bar
+Prisegtos	bar
+Prisijungimo būdai	bar
+Prisijungta	bar
+Prisijungti	bar
+Prisijungti nepavyko	bar
+Prisiminti skirtukus	bar
+Pristabdyta	cs
+Pristabdyti	cs
+Pristabdyti naujinimus	bar
+Pritaikymas neįgaliesiems	bar
+Privatumas	bar
+Procesorius	bar
+Profilis	view
+Programa	bar cs
+Programa ima failus tik iš vieno aplanko	cs
+Programos	bar cs
+Programos paleidžiant	bar
+Programų langai	bar
+Pulsuoja	wall
+Puslapiai	cs
+Puslapis	bar
+Puslapį	bar
+Raibuliai	wall
+Raidės	bar cs
+Raidės kartojimo greitis	bar
+Raiška	bar wall
+Ramus	bar
+Ramybė	wall
+Ranka rašytas	wall
+Rasta tekste	cs
+Rasti paspaudus Ctrl	bar
+Ratu	wall
+Ratukas slenka langą po rodykle	bar
+Ratukas slenka po	bar
+Raudona	cs
+Rašant eiti į failą	bar
+Rašo	bar
+Raštas	wall
+Rašymas	bar
+Reaktorius	wall
+Redaguoti	view
+Redaguoti su Photoshop	view
+Redaguoti su „Photoshop“	cs
+Regionas ir formatai	bar
+Reikia	cs
+Reikia administratoriaus	bar
+Reikia paleisti iš naujo	bar
+Reikia „Windows 11“	pack
+Reklama pagal pomėgius	bar
+Riba	wall
+Rikiuoti	cs
+Ritmo bangos	bar
+Rodinys	cs
+Rodo į	cs
+Rodoma	bar
+Rodyklė	bar
+Rodyklė pelei	bar
+Rodyklės	bar wall
+Rodyklės dydis	bar
+Rodyklės greitis	bar
+Rodyti	bar
+Rodyti aplanke	bar play view wall
+Rodyti darbalaukį	bar
+Rodyti langą	bar
+Rodyti piktogramas	bar cs
+Rodyti pranešimus	bar
+Rodyti procesus	bar
+Rodyti užrakto ekrane	bar
+Rožinė	cs
+Ruda	cs
+Ruduo	wall
+Ryšio greitis	bar
+Ryškumas	bar view wall
+Ryškus	play
+Ryškūs dainų viršeliai iš „YouTube“	bar
+Ryšys	bar
+Rėmelis	bar
+Rūkas	wall
+Sakura	wall
+Sapnas	wall
+Sauga ir kita	cs
+Saugiai atjungti	cs
+Saugoma…	view
+Saugykla	bar
+Sava	bar
+Sava aplankų spalva	bar
+Sava nuotrauka	bar
+Sava spalva	bar
+Sava šviesos spalva	bar
+Savaitė prasideda	bar
+Scenos	wall
+Sekundės	bar
+Sena juosta	wall
+Senas vardas	cs
+Seniau	cs
+Shift	view
+Shift penkis kartus	bar
+Siauras	wall
+Sidabras	wall
+Simboliai	bar
+Sisteminiai failai	bar
+Sistemos garsai ir įrenginių ypatybės	bar
+Siunčia	bar
+Siūbavimas	wall
+Siūbuoja	wall
+Siūlyti anuliuoti	bar
+Skaidrūs Windows langai	bar
+Skaito	bar
+Skaičiuojama	bar
+Skirti didžiąsias raides	cs
+Skyryba	bar
+Skystas metalas	wall
+Slaptažodis	bar cs
+Slinkimas	wall
+Slinkti į priešingą pusę	bar
+Sluoksniai	wall
+Slėpti iš juostos	bar
+Slėpti procesus	bar
+Slėpti rašant	bar
+Sniegas	wall
+Sodri	wall
+Sodrumas	view
+Sotis	wall
+Spalva	bar cs wall
+Spalva pagrinde	bar
+Spalva stikle	bar
+Spalvos	bar
+Spalvos stiprumas	wall
+Spalvų profilis	bar
+Spausdinti	view
+Spausdintuvai	bar
+Spauskite „{0}“	bar
+Spinduliai	wall
+Spindulys	wall
+Spustelėti bakstelėjus	bar
+Srautas	cs
+Stabdyti	bar wall
+Stačias	bar view
+Stačias apverstas	bar
+Stiklas	bar wall
+Stiklo skaidrumas	bar
+Stilius	bar
+Stiprumas	wall
+Storis	wall
+Stovi	wall
+Strėlė	bar
+Studija	wall
+Stulpeliai	cs wall
+Su žiedais	wall
+Subalansuotai	bar
+Subtitrai	play
+Suderinti	wall
+Suderinti pradžią ir pabaigą	wall
+Sukasi	wall
+Sukurta	cs
+Suliejimas	bar wall
+Sumažėjimo delsa	bar
+Surasti	wall
+Susieta	bar
+Suspaudžiama	cs
+Suspausta	cs
+Suspausti į ZIP	cs
+Svetainėms rodyti mano kalbas	bar
+Sąrašas	cs
+Takelis {0}	play
+Talpa	bar
+Tamsumas	bar
+Tamsus režimas	bar
+Tarpai	wall
+Tarpai tarp ikonų	bar
+Tarpas nuo krašto	bar
+Tarpas tarp langų	bar
+Tas pats abiejuose	bar
+Taupiai	bar
+Taupyti fono programas	bar
+Taškai	cs
+Tekstas	bar
+Tekstas iš nuotraukos	bar
+Teksto dokumentas	cs
+Telefonai ir fotoaparatai šone	bar
+Telefonas	bar cs
+Tema	bar
+Teptukas	wall
+Terminalas	cs
+Tik arti	wall
+Tik kitas	bar
+Tik pagrindiniame	bar
+Tik skaityti	cs
+Tik toli	wall
+Tik šis	bar
+Tik žadintuvai	bar
+Tikras gylis	wall
+Tikrinama	bar
+Tikrinta: {0}	bar
+Tikslesnis judėjimas	bar
+Tinklai aplinkui	bar
+Tinklas	bar cs
+Tinklas ir internetas	bar
+Tinklas, garsas ir baterija	bar
+Tinklelis	cs
+Tipas	cs
+Toliau	bar
+Tonai	view
+Trinama	cs
+Trintukas	wall
+Trukmė	cs view wall
+Trūksta failų: išskleiskite visą aplanką	pack
+Trūksta „Windows Media Feature Pack“	play
+Trūksta „{0}“ kodeko	play view
+Tušas	wall
+Tuščia	bar cs
+Tuščias aplankas	cs
+Tyliai	play
+Tėkmė	wall
+Tęsiama nuo {0}	play
+Tęsti	cs
+Ugninė	wall
+Už to, kas arti	wall
+Uždarius dangtį	bar
+Uždaryta	bar
+Uždaryta visam kompiuteriui	bar
+Uždaryti	bar cs
+Uždaryti kitas	cs
+Uždaryti visus langus	bar
+Užduočių tvarkytuvė	bar
+Užimta	cs
+Užimtas	bar
+Užmigdyti	bar
+Užrakinti	bar
+Užrakto ekranas	bar
+Užrašas	wall
+Vaizdas	view wall
+Vaizdo plokštė	bar
+Vaizdo įrašai	bar cs wall
+Vaizdo įrašai ir nuotraukos	wall
+Vaizdo įrašas	bar cs
+Vakar	cs
+Vakar {0}	cs
+Vakaro mėlis	wall
+Valdymo skydas	cs
+Valiutos	bar
+Valstybės atkūrimo diena	bar
+Vandenynas	wall
+Vanduo	wall
+Varis	bar
+Veidukai	bar
+Veikti ir prijungus pelę	bar
+Velykos	bar
+Versija	cs
+Vertigo	wall
+Viduje	cs
+Vidutinės	bar cs
+Vidutinės nuotraukos	cs
+Vidutinės piktogramos	cs
+Viena eilutė	wall
+Vienas platus	bar
+Vienas vaizdas per visus ekranus	wall
+Vieta	bar
+Vieta diske	bar
+Vietinė paskyra	bar
+Vietos	bar cs
+Violetinė	cs
+Virš kitų langų	bar
+Virš langų	bar
+Viršelio dydis	bar
+Viršelis	bar
+Viršuje	wall
+Vis kitoks	wall
+Vis tiek baigti	bar
+Vis tiek tęsti	cs
+Visa galia	bar
+Visa istorija	bar
+Visa kita	bar
+Visa nuotrauka	view
+Visada rodyti juostoje	bar
+Visada viršuje	play
+Visas	bar wall
+Visas aplankas	view
+Visas ekranas	view
+Visas kelias lango viršuje	bar
+Visi	bar cs
+Visi ekranai	wall
+Visi failai	bar cs play view
+Visi langai	bar
+Visi privatumo nustatymai	bar
+Visiems likusiems ({0})	cs
+Visiems naudotojams	bar
+Viskas	wall
+Viskas įdiegta	bar
+Visos paleidimo programos	bar
+Visos programos	bar
+Visuose ekranuose	bar
+Visur	wall
+Visų šventųjų diena	bar
+Vykdyti	bar
+Vykdyti administratoriaus teisėmis	bar
+Vynas	bar
+Vėlinės	bar
+Win + E atidaro Onyx	cs
+Windows langų judesiai	bar
+Windows naujinimai	bar
+Windows nustatymai	bar
+Windows pradžios meniu	bar
+Windows temos	bar
+Windows užduočių juosta	bar
+Windows užduočių tvarkytuvė	bar
+Windows įrankiai	bar
+Ypatybės	cs
+akiniai	bar
+akis, žiūrėti	bar
+alus	bar
+apkabinti	bar
+apskritimas	bar
+arklys, vienaragis	bar
+ausis	bar
+autobusas, traukinys, metro	bar
+automobilis	bar
+autorių teisės, prekės ženklas	bar
+ačiū, prašau, malda	bar
+baimė	bar
+balta	bar
+batai	bar
+bažnyčia	bar
+begalybė	bar
+beždžionė	bar
+blogai, nepatinka	bar
+bomba, sprogimas	bar
+brūkšnys	bar
+burna, lūpos	bar
+bučinys	bar
+bėgti	bar
+dabar	bar
+darbas, biuras	bar
+daržovė	bar
+data	cs
+debesis, lietus, orai	bar
+diagrama, augimas	bar
+doleris	bar
+dovana	bar
+drabužiai, suknelė	bar
+duona	bar
+dviratis, motociklas	bar
+dėmesio, pavojus	bar
+euras	bar
+failas, aplankas, dokumentas	bar
+filmas, kinas	bar
+gaisrininkas	bar
+galvoti, mintis	bar
+geltona	bar
+gerai, patinka, nykštys	bar
+gimtadienis	bar
+grybas	bar
+gydytojas, vaistai, ligoninė	bar
+gyvatė, drakonas	bar
+gėlė, rožė	bar
+gėrimas	bar
+ieškoti	bar
+ir dar {0} naujas laiškas|ir dar {0} nauji laiškai|ir dar {0} naujų laiškų	bar
+iš {0}	bar
+juoda	bar
+juokas, juokinga	bar
+jėga, raumuo	bar
+kabutės	bar
+kakutis	bar
+kalendorius, data	bar
+kalnas, stovykla	bar
+kamuolys, futbolas, krepšinis	bar
+karalius, karūna	bar
+karvė	bar
+karšta	bar
+katė	bar
+kava, arbata	bar
+kelionė, atostogos, paplūdimys	bar
+kepurė, skrybėlė	bar
+kiaulė	bar
+kiaušinis	bar
+klausimas	bar
+klounas	bar
+knyga, skaityti	bar
+kompiuteris	bar
+krepšys, rankinė	bar
+kvadratas	bar
+ką tik	bar
+kūdikis, vaikas	bar
+labas, sveikas, iki	bar
+laikas, laikrodis	bar
+laimėti, taurė, medalis	bar
+laipsnis, temperatūra	bar
+laisva {0}	cs
+laivas	bar
+laiškas, paštas, siunta	bar
+lapė, vilkas	bar
+ledai	bar
+lemputė, šviesa, idėja	bar
+liežuvis	bar
+liga, serga	bar
+liūdesys, ašaros, verkti	bar
+liūtas, tigras	bar
+lygu, nelygu	bar
+lėktuvas, skrydis	bar
+magija	bar
+maistas, valgyti	bar
+makiažas, grožis, nagai	bar
+mažosios raidės	cs
+medis, augalas, lapas	bar
+meilė, širdis	bar
+menas, dažai	bar
+meška	bar
+miegas, pavargęs	bar
+miestas, pastatas	bar
+mirktelėti	bar
+mirtis, kaukolė	bar
+mokslas	bar
+mokytojas, mokykla	bar
+moteris	bar
+muzika, daina	bar
+mėlyna	bar
+mėnulis, naktis	bar
+mėsa	bar
+namas, namai	bar
+ne, kryžiukas	bar
+nežinau	bar
+nosis	bar
+nuostaba	bar
+nuotrauka, fotoaparatas	bar
+oranžinė	bar
+paukštis, višta	bar
+pelė	bar
+pergalė, taika	bar
+pica, mėsainis	bar
+pinigai, mokėti	bar
+pirkti, parduotuvė	bar
+pirštas	bar
+pliusas, minusas, daugyba	bar
+ploti, bravo	bar
+po {0} d.	bar
+policija	bar
+prieš {0} d.	bar
+prieš {0} min.	bar
+prieš {0} val.	bar
+pyktis	bar
+raketa, kosmosas	bar
+ranka	bar
+raudona	bar
+rašyti, pieštukas	bar
+rekomenduojama	bar
+robotas, ateivis	bar
+rodyklė	bar
+rožinė	bar
+ruda	bar
+rytoj	bar
+ryžiai, sušiai	bar
+saulė	bar
+skaičius	bar
+skambutis, pranešimas, garsas	bar
+sniegas, žiema	bar
+sportas	bar
+spyna, raktas, saugu	bar
+sunkvežimis, traktorius	bar
+susitarta	bar
+svaras sterlingų	bar
+sūris	bar
+tada	bar
+taip, varnelė, padaryta	bar
+telefonas, skambinti	bar
+tortas, saldumynai, šokoladas	bar
+triušis, kiškis	bar
+tyla, paslaptis	bar
+ugnis	bar
+vabzdys, bitė, voras	bar
+vaiduoklis	bar
+vaisius, obuolys, uogos	bar
+vaivorykštė	bar
+vakar	bar
+valyti, plauti	bar
+vanduo, lašas, jūra	bar
+vardas	cs
+velnias	bar
+vestuvės	bar
+vieta, prisegti	bar
+violetinė	bar
+virėjas, gaminti	bar
+vynas, šampanas	bar
+vyras	bar
+vėliava	bar
+{0} %	bar cs play view wall
+{0} B	cs
+{0} GB	bar cs view
+{0} Gb/s	bar
+{0} Hz	bar
+{0} KB	bar cs view
+{0} MB	bar cs view
+{0} MB/s	bar
+{0} MP	cs view
+{0} Mb/s	bar
+{0} TB	bar cs
+{0} W	bar
+{0} Wh	bar
+{0} aplankas|{0} aplankai|{0} aplankų	cs
+{0} bitas|{0} bitai|{0} bitų	bar
+{0} daina|{0} dainos|{0} dainų	play
+{0} eilutė|{0} eilutės|{0} eilučių	bar
+{0} ekranas	wall
+{0} elementas|{0} elementai|{0} elementų	cs
+{0} failas|{0} failai|{0} failų	bar cs
+{0} iš {1}	cs
+{0} iš {1} GB	bar
+{0} min	play wall
+{0} min.	bar
+{0} mm	view
+{0} neatsako	cs
+{0} nepavyko	cs
+{0} neprijungtas	cs
+{0} s	bar view wall
+{0} val.	bar wall
+{0} vardas netinka|{0} vardai netinka|{0} vardų netinka	cs
+{0} – kopija	view
+{0}/s	cs
+Čia dar nieko nėra	wall
+Čia įrašyti negalima	wall
+Į dešinę	cs
+Į grojaraštį	wall
+Į kairę	cs
+Į šiukšlinę perkelti nepavyko	view
+Į šoną	wall
+Įdiegta	bar
+Įdiegti	bar
+Įdiegtos programos	bar
+Įdiekite Onyx dar kartą ir vėl pašalinkite: jo užrašai palikti.	pack
+Įgaliotasis serveris	bar
+Įjungta	bar
+Įjungti	wall
+Įjungti garsą	view
+Įjungti vietos nustatymą	bar
+Įjungus	wall
+Įkelti neišpakuotą	bar
+Įkelti neišpakuotą (Edge)	bar
+Įklijuokite adresą į lauką „{0}“	bar
+Įklijuokite adresą „{0}“ viršuje	bar
+Įklijuoti	bar cs
+Įklijuoti be formatavimo	bar
+Įklijuoti nustatymus	wall
+Įkrauta	bar
+Įkrovimo ciklai	bar
+Įprasta	cs
+Įprastai	wall
+Įprastas	bar
+Įrašyta	wall
+Įrašyti	cs
+Įrašyti kadrą	play
+Įrašyti kaip	cs
+Įrašyti kaip šabloną	wall
+Įrašyti vaizdą	bar
+Įrašyti į failą	wall
+Įrenginiai	bar
+Įsiminti paleistas programas	bar
+įrankiai, taisyti	bar
+Šablonai	wall
+Šablonas	wall
+Šalinama…	pack
+Šalinti	bar cs
+Šalinti programą	bar
+Šaltas rytas	wall
+Šešėliai	view wall
+Šešėlis	wall
+Šiais metais	cs
+Šiam fonui reikia naujesnio Onyx	wall
+Šiame faile nėra paties fono	wall
+Šiandien	bar cs
+Šiandien {0}	cs
+Šiaurės naktis	wall
+Šilkas	wall
+Šiluma	view wall
+Šio aplanko nebėra	cs
+Šio aplanko perkelti ar ištrinti negalima	cs
+Šio failo nepavyksta parodyti	wall
+Šio kompiuterio ekranas	bar wall
+Šis ekranas nepalaiko	bar
+Šis failas sugadintas	wall
+Šis fonas jau pridėtas	wall
+Šis kompiuteris	bar cs
+Šiukšlinė	bar cs
+Šią savaitę	cs
+Šriftai	bar cs
+Šriftas	cs
+Švarus vaizdas	wall
+Švelniai	wall
+Šviesa	bar view wall
+Šviesa iš viršaus	bar
+Šviesa sustabdžius	bar
+Šviesios vietos	view wall
+Šviesos banga	wall
+Šviesos dydis	bar
+Šviesos kryptis	wall
+Šviesos ryškumas	bar
+Šviesos spalva	bar
+Šviesos spalvingumas	bar
+Šviesumas	wall
+Švytintis aktyvaus lango kraštas	bar
+Švytėjimas	wall
+Švytėjimas juostoje	bar
+Švytėjimas už juostos	bar
+Šį mėnesį	cs
+šalta	bar
+šauktukas, svarbu	bar
+šeima, tėvai	bar
+šiandien	bar
+šiukšlės, rūšiuoti	bar
+šokti	bar
+šuo	bar
+šventė, vakarėlis	bar
+šypsena, džiaugsmas	bar
+Žaibai	wall
+Žalia	cs
+Žarijos	wall
+Žema	bar
+Žemė	wall
+Ženklai	bar
+Žiedai	wall
+Žiedas	wall
+Žiedlapiai	wall
+Žiemos rytas	wall
+Žmonės	bar
+Žodžiai	play
+Žolinė	bar
+Žvaigždės	wall
+Žvaigždžių dulkės	wall
+Žvakė	wall
+Žydra	cs
+Žymeklis	bar
+žaibas, elektra	bar
+žaidimas	bar
+žalia	bar
+žemė, pasaulis	bar
+žiedas, deimantas	bar
+žirklės, kirpti	bar
+žuvis, banginis	bar
+žvaigždė	bar
+„Microsoft“ paskyra	bar
+„Windows“ sauga	bar
+„{0}“ jau yra	cs

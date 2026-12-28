@@ -1,0 +1,1490 @@
+30 kadrų	30 кадров/с
+Agatas	Агат
+Atspalvis	Оттенок
+Audra	Гроза
+Automatiškai	Автоматически
+Be perėjimo	Без перехода
+Bokeh	Боке
+Debesys	Облака
+Dulkės	Пыль
+Efektai	Эффекты
+Fonas	Обои
+Galaktika	Галактика
+Garsas	Звук
+Gelmė	Глубины
+Greitis	Скорость
+Gylis	Глубина
+Ieškoma panašiausių kadrų	Поиск самых похожих кадров
+Išjungti	Выключить
+Jonvabaliai	Светлячки
+Judesys	Движение
+Juodoji skylė	Чёрная дыра
+Kiekis	Количество
+Kopos	Дюны
+Kraštų tamsa	Виньетка
+Kristalas	Кристалл
+Lapai	Листья
+Lašai	Капли
+Lietus	Дождь
+Lietus už lango	Дождь за окном
+Migla	Дымка
+Monolitas	Монолит
+Muzikos ritmas	Ритм музыки
+Nakties kopos	Ночные дюны
+Naudojant bateriją	При работе от батареи
+Nepavyko nustatyti fono	Не удалось установить обои
+Nustatyta	Установлено
+Nustatyti	Установить
+Nėra	Недоступно
+Oniksas	Оникс
+Pabaiga	Конец
+Paros šviesa	Время суток
+Pašvaistė	Северное сияние
+Perėjimas	Плавный переход
+Pilnai	Без изменений
+Pradžia	Начало
+Rūkas	Туман
+Slinkimas	Дрейф
+Sniegas	Снег
+Sotis	Насыщенность
+Spalva	Цвет
+Spinduliai	Лучи света
+Stabdyti	Приостановить
+Stiklas	Стекло
+Stiprumas	Сила
+Suderinti pradžią ir pabaigą	Совместить начало и конец
+Suliejimas	Размытие
+Trukmė	Длительность
+Tušas	Тушь
+Vaizdo įrašai ir nuotraukos	Видео и фотографии
+Vaizdo įrašas	Видео
+Vandenynas	Океан
+Vanduo	Вода
+Visas	Полностью
+Visi ekranai	Все экраны
+{0} %	{0} %
+{0} s	{0} с
+Šilkas	Шёлк
+Šviesa	Свет
+Šviesumas	Яркость
+Žarijos	Искры
+Žiedlapiai	Лепестки
+Žvaigždės	Звёзды
+(be temos)	(без темы)
+Administratorius	Администратор
+Adresatai	Контакты
+Albumai	Альбомы
+Albumas	Альбом
+Alt+Enter	Alt+Enter
+Ametistas	Аметист
+Ankstesnė	Предыдущее
+Antra Kalėdų diena	Второй день Рождества
+Antra Velykų diena	Пасхальный понедельник
+Anuliuoti	Отменить
+Aplankai	Папки
+Aplankas	Папка
+Aplankas:	Папка:
+Aplankus atidaryti Onyx naršyklėje	Открывать папки в Onyx
+Aplankų spalva	Цвет папок
+Apversti	Отразить
+Archyvai	Архивы
+Archyvas	Архив
+Archyvas sugadintas arba apsaugotas slaptažodžiu	Архив повреждён или защищён паролем
+Atgal	Назад
+Atidaro	Открывает
+Atidaryti	Открыть
+Atidaryti Onyx	Открыть Onyx
+Atidaryti Onyx Grotuve	Открыть в Плеере Onyx
+Atidaryti failą…	Открыть файл…
+Atidaryti naujame lange	Открыть в новом окне
+Atidaryti su	Открыть с помощью
+Atidaryti su…	Открыть с помощью…
+Atidaryti terminale	Открыть в Терминале
+Atidaryti šalinimo langą	Открыть окно удаления
+Atidaryti „Onyx“ lange	Открыть в окне Onyx
+Atkarpa nebekartojama	Повтор фрагмента выключен
+Atkarpa nuo {0}	Фрагмент с {0}
+Atkurti	Восстановить
+Atlikėjai	Исполнители
+Atlikėjas	Исполнитель
+Atmintis	Память
+Atnaujinimo dažnis	Частота обновления
+Atnaujinti	Обновить
+Atsarginės kopijos	Резервное копирование
+Atsegti	Открепить
+Atsegti nuo juostos	Открепить от панели задач
+Atsijungti	Выйти
+Atsisiuntimai	Загрузки
+Atstatyti	Сбросить
+Atverti aplanką	Открыть папку
+Atverti failą	Открыть файл
+Atverti kita programa	Открыть в другом приложении
+Atverti paštą	Открыть почту
+Atvirkščiai	По убыванию
+Atšaukti	Отмена
+Aukštis	Высота
+Autorius	Автор
+Baigti užduotį	Снять задачу
+Balta šviesa	Белый свет
+Baterija	Батарея
+Baterijos naudojimas	Использование батареи
+Be judesio	Без движения
+Belaidis ekranas	Беспроводной дисплей
+Bendrinti internetą telefonui	Мобильный хот-спот
+Bluetooth ir įrenginiai	Bluetooth и устройства
+Bluetooth nerasta	Bluetooth не найден
+Būgnai kairėje, balsas dešinėje	Ударные слева, голос справа
+Būklė	Состояние
+Ctrl	Ctrl
+Ctrl+Shift+N	Ctrl+Shift+N
+Ctrl+V	Ctrl+V
+DNS ir adapteriai	DNS и адаптеры
+Dabar	Сейчас играет
+Dabar neužmigti	Не засыпать сейчас
+Dainos	Песни
+Dangtis ir maitinimo mygtukas	Крышка и кнопка питания
+Dar	Ещё
+Darbalaukio fonas	Фон рабочего стола
+Darbalaukio fonas pakeistas	Фон рабочего стола изменён
+Darbalaukis	Рабочий стол
+Darbo diena	Праздник труда
+Data	Дата
+Daugiau	Ещё
+Dažnis	Частота дискретизации
+Del	Del
+Demonstracija	Слайд-шоу
+Dešinio klavišo meniu	Меню правой кнопки мыши
+Dešinysis	Правая
+Dešinysis mygtukas dviem pirštais	Правый щелчок двумя пальцами
+Didelės	Крупные
+Didelės nuotraukos	Крупные фотографии
+Didelės piktogramos	Крупные значки
+Didinti	Увеличить
+Didinti dviem pirštais	Масштабирование двумя пальцами
+Didėjimas po žymekliu	Увеличение при наведении
+Dirbti taupiai	Режим эффективности
+Diskai	Диски
+Diskai ir skirsniai	Диски и тома
+Diskas	Диск
+Diskas {0}	Диск {0}
+Diske per mažai vietos	Недостаточно места на диске
+Dokumentai	Документы
+Dokumentas	Документ
+Duomenų naudojimas	Использование данных
+Dvi greta	Рядом
+Dvigubas spustelėjimas	Двойной щелчок
+Dydis	Размер
+Ekranas	Экран
+Ekranas užgęsta po	Отключать экран через
+Ekrano padėtis	Ориентация экрана
+Ekspozicija	Экспозиция
+Ekvalaizeris	Эквалайзер
+El. paštas ir paskyros	Электронная почта и учётные записи
+Enter	Enter
+Failas	Файл
+Failas tuščias	Файл пуст
+Failas {0}	Файл {0}
+Failo atverti nepavyko	Не удалось открыть файл
+Failo nebėra	Файла больше нет
+Failo „{0}“ Windows atverti nemoka	Windows не может открыть файл «{0}»
+Failą naudoja kita programa	Файл занят другим приложением
+Filmai	Фильмы
+Filmus atidaro	Видео открывает
+Fono spalvingumas	Насыщенность фона
+Fotoaparatas	Камера
+Fotografuota	Дата съёмки
+Galia	Режим питания
+Gamintojas	Производитель
+Garsas išjungtas	Звук выключен
+Garsas {0}	Громкость {0}
+Garsas įjungtas	Звук включён
+Garso įrenginio nėra	Нет аудиоустройства
+Garsui trūksta „{0}“ kodeko	Для звука нужен кодек «{0}»
+Garsumas	Громкость
+Gauta / išsiųsta	Получено / отправлено
+Gauti kodeką	Скачать кодек
+Geltona	Жёлтый
+Grafitas	Графит
+Greitas	Быстро
+Greiti jungikliai	Быстрые параметры
+Groja čia	Звук воспроизводится здесь
+Groti	Воспроизвести
+Groti kitą	Воспроизвести следующим
+Grotuvas	Плеер
+Grotuvas juostoje	Плеер на панели задач
+Grotuvo plotis	Ширина плеера
+Grotuvo šviesa	Подсветка плеера
+Grąžinta	Восстановлено
+Grąžinti	Вернуть
+Grąžinti Windows juostą	Вернуть панель задач Windows
+Gulsčias	Альбомная
+Gulsčias apverstas	Альбомная (перевёрнутая)
+IP adresas	IP-адрес
+Ieškoma dainų	Поиск песен
+Ieškoti	Поиск
+Ieškoti internete	Поиск в Интернете
+Ieškoti internete „{0}“	Искать в Интернете «{0}»
+Ieškoti naujinimų	Проверить обновления
+Ieškoti programų, failų, nustatymų	Поиск приложений, файлов и параметров
+Ieškoti tarp {0} programos|Ieškoti tarp {0} programų|Ieškoti tarp {0} programų	Поиск среди {0} приложения|Поиск среди {0} приложений|Поиск среди {0} приложений
+Ikonos	Значки
+Ikonų dydis	Размер значков
+Ilgo pavadinimo greitis	Скорость бегущей строки
+Informacija	Сведения
+Iš baterijos	От батареи
+Iš fono	Из обоев
+Iš viso	Всего
+Išeiti iš viso ekrano	Выйти из полноэкранного режима
+Išjungta	Выключено
+Iškirpti	Вырезать
+Išklotinės	Плитка
+Išsamiai	Таблица
+Išsaugoti kadrą	Сохранить кадр
+Išsaugoti kopiją	Сохранить копию
+Išsaugoti tinklai	Известные сети
+Išskleisti čia	Извлечь сюда
+Ištrinta	Удалено
+Ištrinti	Удалить
+Ištrinti visam laikui	Удалить навсегда
+Išvaizda	Внешний вид
+Išvaizda ir spalvos	Внешний вид и цвета
+Išvalyti	Очистить
+Išvalyti visas	Очистить всё
+Išvalyti šiukšlinę	Очистить корзину
+Jautrumas garsui	Чувствительность к звуку
+Joninės	Иванов день
+Judėjimas	Движение
+Juosta	Панель
+Juosta ir muzika	Панель задач и музыка
+Juosta ir muzikos šviesa	Панель задач и подсветка музыки
+Jutiklinis kilimėlis	Сенсорная панель
+Jūsų duomenys ir nuotrauka	Ваши данные и фото
+Kadrai	Кадры
+Kadrai per s	Кадров в секунду
+Kadras išsaugotas	Кадр сохранён
+Kadras nukopijuotas	Кадр скопирован
+Kadras įrašytas	Кадр сохранён
+Kadro įrašyti nepavyko	Не удалось сохранить кадр
+Kadrų dažnis	Частота кадров
+Kaip Windows	Как в Windows
+Kaip tema	Как у темы
+Kairysis	Левая
+Kalba	Язык
+Kalbos	Языки
+Kalbos ir klaviatūros	Языки и клавиатуры
+Kalbėjimas	Речь
+Kalendorius	Календарь
+Kalėdos	Рождество
+Kamera	Камера
+Kampų apvalumas	Скругление углов
+Kartojama	Повтор включён
+Kartoti	Повторять
+Kartoti dainą	Повторять песню
+Kartoti iki čia	Повторять до этого места
+Kartoti nuo čia	Повторять с этого места
+Kartoti pradeda po	Задержка перед повтором
+Kas prieinama programoms	Разрешения приложений
+Kas rodoma juostoje	Что показывать на панели задач
+Kas užima vietą	Что занимает место
+Keisti	Изменить
+Keli ekranai	Несколько дисплеев
+Kelias nukopijuotas	Путь скопирован
+Kilimėlio greitis	Скорость сенсорной панели
+Kintanti	Переливающийся
+Kita	Следующее
+Kiti	Другие
+Kiti naudotojai	Другие пользователи
+Kitų programų ženklai	Значки других приложений
+Klaviatūra	Клавиатура
+Klaviatūros kalba	Язык клавиатуры
+Kodas	Код
+Kodekas	Кодек
+Kokybė	Качество
+Kompiuterio apkrova	Нагрузка на компьютер
+Kompiuteris	Компьютер
+Kompiuteris užmiega po	Переводить в спящий режим через
+Kopija išsaugota	Копия сохранена
+Kopijuojama…	Копирование…
+Kopijuoti	Копировать
+Kopijuoti adresą	Копировать адрес
+Kopijuoti kadrą	Копировать кадр
+Kopijuoti kelią	Копировать путь
+Kopijuoti nuotrauką	Копировать фото
+Kraunama	Заряжается
+Krašto linija	Линия по краю
+Kur groja	Устройство вывода
+Kūrinys	Название
+Kūrėjo režimas	Режим разработчика
+Kūčios	Сочельник
+Labai didelės	Огромные
+Laidinis	Ethernet
+Laidinis tinklas	Ethernet
+Laikas ir kalba	Время и язык
+Laikas ir laiko juosta	Время и часовой пояс
+Laikas nustatomas automatiškai	Время устанавливается автоматически
+Laikas nustatomas ranka	Время установлено вручную
+Laikinieji failai	Временные файлы
+Laikmena	Съёмный диск
+Laikrodis	Часы
+Laisva	Свободно
+Laisva diske	Свободно на диске
+Laisva iš {0}	Свободно из {0}
+Laisva {0} iš {1}	Свободно {0} из {1}
+Langai	Окна
+Langai per visą ekraną, juosta iškirpta	Полноэкранные окна с вырезом под панель задач
+Langai virš ikonos	Эскизы окон над значком
+Lango peržiūra užvedus	Показывать окно при наведении
+Langų pagrindas	Фон окон
+Langų peržiūra	Предпросмотр окон
+Langų stilius	Стиль окон
+Laukia	Ожидают установки
+Laukia {0} naujinimas|Laukia {0} naujinimai|Laukia {0} naujinimų	{0} обновление ожидает|{0} обновления ожидают|{0} обновлений ожидают
+Ledas	Лёд
+Leidžiama	Разрешено
+Leisti	Воспроизвести
+Lentelė	Таблица
+Lentelės	Таблицы
+Liko {0} min.	Осталось {0} мин
+Liko {0} val. {1} min.	Осталось {0} ч {1} мин
+Linijos storis	Толщина линии
+Lėktuvo režimas	Режим «в самолёте»
+Lėtas	Медленно
+Maitinimas	Питание
+Maitinimas ir baterija	Питание и батарея
+Maišyti	Перемешать
+Mastelis	Масштаб
+Matmenys	Размеры
+Mažinti	Уменьшить
+Mažos	Мелкие
+Mažos nuotraukos	Мелкие фотографии
+Mažos piktogramos	Мелкие значки
+Metai	Год
+Mikrofonas	Микрофон
+Mikrofono jautrumas	Чувствительность микрофона
+Mindaugo karūnavimas	День коронации Миндаугаса
+Miniatiūra	Эскиз
+Miškas	Лес
+Muzika	Музыка
+Muzika ir vaizdo įrašai	Музыка и видео
+Muzikos aplankas tuščias	Папка «Музыка» пуста
+Muzikos šviesa	Подсветка музыки
+Muziką atidaro	Музыку открывает
+Mėlyna	Синий
+Naktinė šviesa	Ночной свет
+Naktinės šviesos stiprumas	Сила ночного света
+Naktis	Ночь
+Namai	Главная
+Naršyklė	Проводник
+Naršyklėje neprisijungta prie „Gmail“	В браузере не выполнен вход в Gmail
+Naudojama	Используется
+Naujas	Создать
+Naujas aplankas	Новая папка
+Naujas laiškas	Новое письмо
+Naujas langas	Новое окно
+Naujas skirtukas	Новая вкладка
+Naujas tekstas	Новый текст
+Nauji pranešimai	Новые уведомления
+Naujieji metai	Новый год
+Naujinimai	Обновления
+Naujinimai pristabdyti	Обновления приостановлены
+Naujų pranešimų nėra	Нет новых уведомлений
+Nebekartojama	Повтор выключен
+Nebekartoti atkarpos	Не повторять фрагмент
+Nekeičiama	Не изменяется
+Nepasirinkta	Не выбрано
+Nepavyko	Ошибка
+Nepavyko atidaryti	Не удалось открыть
+Nepavyko atverti šio aplanko	Не удалось открыть эту папку
+Nepavyko grąžinti	Не удалось восстановить
+Nepavyko išsaugoti	Не удалось сохранить
+Nepavyko išskleisti	Не удалось извлечь
+Nepavyko ištrinti	Не удалось удалить
+Nepavyko nukopijuoti	Не удалось скопировать
+Nepavyko pakeisti fono	Не удалось изменить фон
+Nepavyko paleisti	Не удалось воспроизвести
+Nepavyko pervadinti	Не удалось переименовать
+Nepavyko suspausti	Не удалось сжать
+Nepriklausomybės atkūrimo diena	День восстановления независимости Литвы
+Neprisijungta	Не подключено
+Nerasta	Не найдено
+Nerodyti juostoje	Не показывать на панели задач
+Nerodyti sąraše	Не показывать в списке
+Neseniai atidaryti	Недавно открытые
+Neseniai atverta	Недавно открытые
+Neseniai atverti	Недавно открытые
+Neskaitytų laiškų nėra	Нет непрочитанных писем
+Netrukdyti	Не беспокоить
+Netrukdyti pagal laiką	Расписание режима «Не беспокоить»
+Neturite teisės atverti šio aplanko	У вас нет разрешения на открытие этой папки
+Neužmigti	Не засыпать
+Nežinomas atlikėjas	Неизвестный исполнитель
+Niekada	Никогда
+Niekas neprijungta	Ничего не подключено
+Nieko nerasta	Ничего не найдено
+Nukopijuota	Скопировано
+Nuotrauka	Фото
+Nuotrauka nukopijuota	Фото скопировано
+Nuotraukas atidaro	Фото открывает
+Nuotraukos	Фотографии
+Nuotraukos ir vaizdo įrašai	Фото и видео
+Nuotraukų juosta	Лента фотографий
+Nuotraukų nėra	Нет фотографий
+Nustatymai	Параметры
+Nustatyti fonu	Сделать фоном
+Nutildyta	Звук отключён
+Nutildyti	Отключить звук
+Nėra teisės rašyti į šį aplanką	Нет разрешения на запись в эту папку
+Nėra tinklo	Нет сети
+Objektyvas	Объектив
+Onyx Grotuvas	Onyx Плеер
+Onyx Nuotraukos	Onyx Фотографии
+Onyx aplankų ikonos	Значки папок Onyx
+Onyx darbalaukis	Рабочий стол Onyx
+Onyx nustatymai	Параметры Onyx
+Oranžinė	Оранжевый
+Pagal rūšį	По типу
+Pagrindinis mygtukas	Основная кнопка
+Pagrindinė spalva	Цвет акцента
+Pagrindo spalva	Цвет фона
+Paieška	Поиск
+Pakeista	Дата изменения
+Paleidžiant	Автозагрузка
+Paleisti iš naujo	Перезапустить
+Paleisti kartu su Windows	Запускать вместе с Windows
+Paleisti su Windows	Запускать вместе с Windows
+Palikti	Сохранить
+Palikti šį vaizdą?	Сохранить эти параметры экрана?
+Palyginti	Сравнить
+Pamiršti	Забыть
+Pamiršti šį tinklą	Забыть эту сеть
+Papildomos parinktys	Дополнительные параметры
+Paprastas naudotojas	Стандартный пользователь
+Pasirinkta {0}	Выбрано: {0}
+Pasirinkti aplanką	Выбор папки
+Pasiūlymai nustatymuose	Рекомендации в параметрах
+Paskutinis kartas	Последнее использование
+Paskyra	Учётная запись
+Paslėptas	Скрытый
+Paspauskite šiuos du mygtukus	Нажмите эти две кнопки
+Pasukti	Повернуть
+Pasukti dešinėn	Повернуть вправо
+Pasukti kairėn	Повернуть влево
+Pauzė	Пауза
+Pavadinimas	Имя
+Paveikslėliai	Изображения
+Pašalinti	Удалить
+Pašalinti iš eilės	Удалить из очереди
+Paštas	Почта
+Paštas juostoje	Почта на панели задач
+Pelė	Мышь
+Pelė ir klaviatūra	Мышь и клавиатура
+Pelės žymeklio dydis ir spalva	Размер и цвет указателя мыши
+Pervadinti	Переименовать
+Perėjimas į juodą	Затемнение по краю
+Peržiūros delsa	Задержка предпросмотра
+Peržiūrėti	Просмотреть
+Photoshop nerasta	Photoshop не найден
+Pikseliai	Пиксели
+Piktogramų dydis	Размер значков
+Pilka	Серый
+Plotis nuo vidurio	Ширина от середины
+Plėtiniai	Расширения
+Pradžioje rodyti neseniai atvertus failus	Показывать недавние файлы в меню «Пуск»
+Pradžioje rodyti paskutines paieškas	Показывать недавние запросы в меню «Пуск»
+Pranešimai	Уведомления
+Pranešimų garsai	Звуки уведомлений
+Pranešimų skaitymas	Доступ к уведомлениям
+Pridėti arba pašalinti įrenginį	Добавить или удалить устройство
+Pridėti į eilę	Добавить в очередь
+Prijungta	Подключено
+Prijungtas {0} įrenginys|Prijungti {0} įrenginiai|Prijungta {0} įrenginių	Подключено {0} устройство|Подключено {0} устройства|Подключено {0} устройств
+Prijungti	Подключить
+Prisegti	Закрепить
+Prisegti prie juostos	Закрепить на панели задач
+Prisegti čia	Закрепить здесь
+Prisegtos	Закреплённые
+Prisijungimo būdai	Варианты входа
+Prisijungta	Подключено
+Prisijungti	Войти
+Pristabdyti naujinimus	Приостановить обновления
+Pritaikymas neįgaliesiems	Специальные возможности
+Privatumas	Конфиденциальность
+Procesorius	Процессор
+Profilis	Профиль
+Programa	Приложение
+Programos	Приложения
+Programos paleidžiant	Автозагружаемые приложения
+Puslapiai	Страницы
+Puslapį	Страница
+Raidės kartojimo greitis	Скорость повтора
+Raiška	Разрешение
+Ramus	Спокойно
+Ratukas slenka po	Прокрутка колёсиком
+Raudona	Красный
+Rašymas	Ввод
+Redaguoti su Photoshop	Изменить в Photoshop
+Redaguoti su „Photoshop“	Изменить в Photoshop
+Regionas ir formatai	Регион и форматы
+Reikia paleisti iš naujo	Требуется перезагрузка
+Reklama pagal pomėgius	Персонализированная реклама
+Rikiuoti	Сортировать
+Ritmo bangos	Волны в такт музыке
+Rodinys	Вид
+Rodo į	Указывает на
+Rodoma	Элементы
+Rodyklės greitis	Скорость указателя
+Rodyti Wi-Fi tinklus	Показать сети Wi-Fi
+Rodyti aplanke	Показать в папке
+Rodyti darbalaukį	Показать рабочий стол
+Rodyti piktogramas	Показывать значки
+Rodyti pranešimus	Показывать уведомления
+Rodyti užrakto ekrane	Показывать на экране блокировки
+Rožinė	Розовый
+Ruda	Коричневый
+Ryšio greitis	Скорость соединения
+Ryškumas	Яркость
+Ryškūs dainų viršeliai iš „YouTube“	Чёткие обложки песен из YouTube
+Sauga ir kita	Безопасность и другое
+Sauga ir kiti	Безопасность и другое
+Saugoma…	Сохранение…
+Saugykla	Хранилище
+Sava	Свой
+Sava aplankų spalva	Свой цвет папок
+Sava nuotrauka	Своё фото
+Sava spalva	Свой цвет
+Sava šviesos spalva	Свой цвет подсветки
+Sekundės	Секунды
+Seniau	Раньше
+Shift	Shift
+Sistema	Файловая система
+Sistemos garsai ir įrenginių ypatybės	Системные звуки и свойства устройств
+Slinkti į priešingą pusę	Обратная прокрутка
+Slėpti iš juostos	Скрыть с панели задач
+Spalva pagrinde	Оттенок фона
+Spalva stikle	Оттенок стекла
+Spalvos	Цвета
+Spalvų profilis	Цветовой профиль
+Spausdintuvai	Принтеры
+Spauskite „{0}“	Нажмите «{0}»
+Spustelėti bakstelėjus	Касание вместо щелчка
+Srautas	Битрейт
+Stačias	Книжная
+Stačias apverstas	Книжная (перевёрнутая)
+Stiklo skaidrumas	Прозрачность стекла
+Stilius	Стиль
+Subalansuotai	Сбалансированный
+Subtitrai	Субтитры
+Sukurta	Дата создания
+Susieta	Сопряжено
+Suspausti į ZIP	Сжать в ZIP
+Svetainėms rodyti mano kalbas	Сообщать сайтам мои языки
+Sąrašas	Список
+Takelis {0}	Дорожка {0}
+Talpa	Ёмкость
+Tamsumas	Затемнение
+Tamsus režimas	Тёмный режим
+Tarpai tarp ikonų	Расстояние между значками
+Tarpas nuo krašto	Отступ от края
+Tas pats abiejuose	Повторяющийся
+Taupiai	Экономичный
+Taupyti fono programas	Ограничивать фоновые приложения
+Taškai	Мегапиксели
+Teksto dokumentas	Текстовый документ
+Telefonas	Телефон
+Tema	Тема
+Temos spalva	Цвет темы
+Terminalas	Терминал
+Tik kitas	Только второй экран
+Tik skaityti	Только чтение
+Tik šis	Только экран компьютера
+Tik žadintuvai	Только будильники
+Tikrinama	Проверка
+Tikrinta: {0}	Проверено: {0}
+Tikslesnis judėjimas	Повышенная точность указателя
+Tinklas	Сеть
+Tinklas ir internetas	Сеть и Интернет
+Tinklas, garsas ir baterija	Сеть, звук и батарея
+Tinklelis	Сетка
+Tipas	Тип
+Toliau	Далее
+Tonai	Тона
+Trūksta „{0}“ kodeko	Нет кодека «{0}»
+Tuščia	Пусто
+Tuščias aplankas	Пустая папка
+Tęsiama nuo {0}	Продолжение с {0}
+Uždaryta	Запрещено
+Uždaryta visam kompiuteriui	Запрещено на всём компьютере
+Uždaryti	Закрыть
+Uždaryti visus langus	Закрыть все окна
+Užduočių tvarkytuvė	Диспетчер задач
+Užimta	Занято
+Užimta iš {0} GB	Занято из {0} ГБ
+Užmigdyti	Спящий режим
+Užrakinti	Заблокировать
+Užrakto ekranas	Экран блокировки
+Vaizdas	Изображение
+Vaizdo plokštė	Видеокарта
+Vaizdo įrašai	Видео
+Vakar	Вчера
+Vakar {0}	Вчера, {0}
+Valstybės atkūrimo diena	День восстановления Литовского государства
+Varis	Медь
+Veikti ir prijungus pelę	Работать при подключённой мыши
+Velykos	Пасха
+Versija	Версия
+Viduje	Содержит
+Vidutinės	Обычные
+Vidutinės nuotraukos	Обычные фотографии
+Vidutinės piktogramos	Обычные значки
+Vienas platus	Расширить
+Vieta	Расположение
+Vietinė paskyra	Локальная учётная запись
+Vietos	Места
+Violetinė	Фиолетовый
+Virš langų	Поверх окон
+Viršelio dydis	Размер обложки
+Viršelis	Обложка
+Visa galia	Максимум
+Visa istorija	Весь журнал
+Visa kita	Всё остальное
+Visa nuotrauka	Фото целиком
+Visada rodyti juostoje	Всегда показывать на панели задач
+Visada viršuje	Поверх всех окон
+Visas aplankas	Вся папка
+Visas ekranas	Во весь экран
+Visi	Все
+Visi failai	Все файлы
+Visi privatumo nustatymai	Все параметры конфиденциальности
+Visiems naudotojams	Для всех пользователей
+Viskas įdiegta	Установлены все обновления
+Visos paleidimo programos	Все приложения автозагрузки
+Visos programos	Все приложения
+Visų šventųjų diena	День Всех Святых
+Vykdyti administratoriaus teisėmis	Запуск от имени администратора
+Vynas	Вино
+Vėlinės	День поминовения усопших
+Win + E atidaro Onyx	Win + E открывает Onyx
+Windows klavišas atidaro Onyx pradžią	Клавиша Windows открывает «Пуск» Onyx
+Windows langai	Окна Windows
+Windows naujinimai	Центр обновления Windows
+Windows nustatymai	Параметры Windows
+Windows pradžios meniu	Меню «Пуск» Windows
+Windows temos	Темы Windows
+Windows užduočių juosta	Панель задач Windows
+Windows įrankiai	Инструменты Windows
+Ypatybės	Свойства
+ir dar {0} naujas laiškas|ir dar {0} nauji laiškai|ir dar {0} naujų laiškų	и ещё {0} новое письмо|и ещё {0} новых письма|и ещё {0} новых писем
+ką tik	только что
+laisva {0}	свободно {0}
+po {0} d.	через {0} дн.
+prieš {0} d.	{0} дн. назад
+prieš {0} min.	{0} мин назад
+prieš {0} val.	{0} ч назад
+rekomenduojama	рекомендуется
+rytoj	завтра
+tada	затем
+vakar	вчера
+{0} B	{0} Б
+{0} GB	{0} ГБ
+{0} Gb/s	{0} Гбит/с
+{0} Hz	{0} Гц
+{0} KB	{0} КБ
+{0} MB	{0} МБ
+{0} MP	{0} Мп
+{0} Mb/s	{0} Мбит/с
+{0} TB	{0} ТБ
+{0} Wh	{0} Вт·ч
+{0} aplankas|{0} aplankai|{0} aplankų	{0} папка|{0} папки|{0} папок
+{0} bitas|{0} bitai|{0} bitų	{0} бит|{0} бита|{0} бит
+{0} daina|{0} dainos|{0} dainų	{0} песня|{0} песни|{0} песен
+{0} eil.	{0}
+{0} elementas, {1}|{0} elementai, {1}|{0} elementų, {1}	{0} элемент, {1}|{0} элемента, {1}|{0} элементов, {1}
+{0} elementas|{0} elementai|{0} elementų	{0} элемент|{0} элемента|{0} элементов
+{0} failas|{0} failai|{0} failų	{0} файл|{0} файла|{0} файлов
+{0} iš {1} GB	{0} из {1} ГБ
+{0} min	{0} мин
+{0} min.	{0} мин
+{0} mm	{0} мм
+{0} val.	{0} ч
+{0} – kopija	{0} — копия
+{0}, pagrindinis	{0}, основной
+Į dešinę	Вправо
+Į kairę	Влево
+Įdiegta	Установлено
+Įdiegti	Установить
+Įdiegtos programos	Установленные приложения
+Įgaliotasis serveris	Прокси-сервер
+Įjungta	Включено
+Įjungti garsą	Включить звук
+Įkelti neišpakuotą	Загрузить распакованное расширение
+Įklijuokite adresą į lauką „{0}“	Вставьте адрес в поле «{0}»
+Įklijuokite adresą „{0}“ viršuje	Вставьте адрес вверху окна {0}
+Įklijuoti	Вставить
+Įkrauta	Заряжено
+Įkrovimo ciklai	Циклы зарядки
+Įprasta	По умолчанию
+Įprastas	Обычно
+Įrašyti kadrą	Сохранить кадр
+Įrenginiai	Устройства
+Įsiminti paleistas programas	Запоминать запущенные приложения
+Šalinti	Удалить
+Šalinti programą	Удалить приложение
+Šiais metais	В этом году
+Šiandien	Сегодня
+Šiandien {0}	Сегодня, {0}
+Šio aplanko nebėra	Этой папки больше нет
+Šio kompiuterio ekranas	Экран этого компьютера
+Šis ekranas nepalaiko	Не поддерживается этим экраном
+Šis kompiuteris	Этот компьютер
+Šiukšlinė	Корзина
+Šią savaitę	На этой неделе
+Šriftai	Шрифты
+Šriftas	Шрифт
+Šviesa iš viršaus	Свет сверху
+Šviesa sustabdžius	Подсветка на паузе
+Šviesos dydis	Размер подсветки
+Šviesos ryškumas	Яркость подсветки
+Šviesos spalva	Цвет подсветки
+Šviesos spalvingumas	Насыщенность подсветки
+Švytintis aktyvaus lango kraštas	Светящийся край активного окна
+Švytėjimas juostoje	Свечение на панели задач
+Švytėjimas už juostos	Свечение за панелью задач
+Šį mėnesį	В этом месяце
+šiandien	сегодня
+Žalia	Зелёный
+Žolinė	Успение Пресвятой Богородицы
+Žydra	Бирюзовый
+„Microsoft“ paskyra	Учётная запись Майкрософт
+„Windows“ sauga	Безопасность Windows
+Judantis fonas	Живые обои
+Pradėti	Начать
+Grąžinti viską, kaip buvo	Вернуть всё как было
+Programų langai	Окна приложений
+Drugeliai	Бабочки
+Fejerverkai	Фейерверк
+Burtai	Магия
+Magiškas ratas	Магический круг
+Portalas	Портал
+Aura	Аура
+Sakura	Сакура
+Greičio linijos	Линии скорости
+Energija	Энергия
+Holograma	Голограмма
+Skystas metalas	Жидкий металл
+Laužas	Костёр
+Fono spalva	Цвет фона
+Šalinama…	Удаление…
+Onyx pašalintas	Onyx удалён
+Reikia „Windows 11“	Требуется Windows 11
+Trūksta failų: išskleiskite visą aplanką	Не хватает файлов: извлеките папку целиком
+Diegiama…	Установка…
+Onyx Naršyklė	Onyx Проводник
+Onyx Fonas	Onyx Обои
+Paruošta	Готово
+Nepavyko įdiegti	Не удалось установить
+{0} eilutė|{0} eilutės|{0} eilučių	{0} строка|{0} строки|{0} строк
+Išjungti PC	Завершение работы
+Ištuštinti	Очистить
+Failų sistema	Файловая система
+Plėtiniai (Edge)	Расширения
+Kūrėjo režimas (Edge)	Режим разработчика
+Įkelti neišpakuotą (Edge)	Загрузить распакованное
+Naujas skirtukas (Edge)	Новая вкладка
+Be efekto	Без эффекта
+Prisegta	Закреплённые
+Interneto naršyklė	Веб-браузер
+Išdiegti	Удалить
+Pašalinti programą	Удалить
+Reaktorius	Реактор
+Magijos bokštas	Башня мага
+Anime dangus	Аниме-небо
+Anime naktis	Аниме-ночь
+Naujas miestas	Неогород
+Medūzos	Медузы
+Trūksta „Windows Media Feature Pack“	Не установлен Windows Media Feature Pack
+Iš tinklo	От сети
+Nepavyko pašalinti	Не удалось удалить
+Paprastų aplankų ikonos	Значки обычных папок
+Paprastų aplankų ikonos liko Onyx: Windows neleido jų pakeisti.	Значки обычных папок остались от Onyx: Windows не разрешила вернуть прежние.
+Valdymo skydas	Панель управления
+Pakeitus galūnę failas gali nebeatsidaryti	После изменения расширения файл может не открыться
+Archyvas apsaugotas slaptažodžiu	Архив защищён паролем
+Šio aplanko perkelti ar ištrinti negalima	Эту папку нельзя переместить или удалить
+Į šiukšlinę perkelti nepavyko	Не удалось переместить в корзину
+Kopija išsaugota be fotografavimo duomenų	Копия сохранена без данных съёмки
+Mikrofonas išjungtas	Микрофон выключен
+Mikrofonas įjungtas	Микрофон включён
+Darbalaukis {0}	Рабочий стол {0}
+Dabar niekas negroja	Сейчас ничего не играет
+Išbandyti mikrofoną	Проверить микрофон
+{0} W	{0} Вт
+Nieko	Ничего
+Išjungti ir įsiminti	Гибернация
+Uždarius dangtį	При закрытии крышки
+Maitinimo mygtukas	Кнопка питания
+Kuo atidaroma	Чем открывать
+Interneto puslapiai	Веб-страницы
+Failų galūnės	Расширения файлов
+Paslėpti failai	Скрытые файлы
+Sisteminiai failai	Системные файлы
+Visas kelias lango viršuje	Полный путь в заголовке окна
+Kopijavimo langas	Окно копирования
+Numatytosios programos	Приложения по умолчанию
+Skaičiuojama	Подсчёт
+Vieta diske	Место на диске
+Disko žemėlapis	Карта диска
+Kas tai daro	Кто это делает
+Garso ir ryškumo ženklas	Индикатор громкости и яркости
+Ekrano nuotraukos	Снимки экрана
+Aplankų ikonos	Значки папок
+Ekrano nuotraukos ir iškarpinė	Снимки экрана и буфер обмена
+Paruošta vos atleidus pelę	Снимок сразу при отпускании мыши
+Išsaugoti ir aplanke	Сохранять и в папку
+Pamiršti iškarpinę užrakinus	Очищать буфер при блокировке
+Juosta ir pradžia	Панель задач и «Пуск»
+Caps Lock ir Num Lock ženklas	Индикатор Caps Lock и Num Lock
+Dar Windows nustatymuose	Ещё в параметрах Windows
+Skaidrūs Windows langai	Прозрачность в Windows
+Windows langų judesiai	Анимация Windows
+Pasirinkti	Выбрать
+Langas per visą ekraną	Развёрнутое окно
+Baigiasi virš juostos	Заканчивается над панелью
+Eina po juosta	Уходит под панель
+Laikas	Время
+Kiti miestai	Другие города
+Pridėti	Добавить
+24 valandos	24-часовой формат
+Savaitė prasideda	Неделя начинается
+Dabar naudojama	Используется сейчас
+dabar	сейчас
+Dabar dirba	Сейчас работает
+Pagrindinis ekranas	Основной экран
+Tinklai aplinkui	Сети рядом
+Rodyti	Показать
+Ryšys	Подключение
+Ratukas slenka langą po rodykle	Прокручивать окно под указателем
+Num Lock įjungtas nuo pradžių	Num Lock включён при запуске
+Shift penkis kartus	Shift пять раз
+Lipnūs klavišai	Залипание клавиш
+Rodyklė	Указатель
+Rodyklės dydis	Размер указателя
+Slėpti rašant	Скрывать при вводе
+Rasti paspaudus Ctrl	Найти клавишей Ctrl
+Kaip buvo	Как было
+Failai	Файлы
+Failų parinkimo langas	Окно выбора файлов
+Iškarpinė	Буфер обмена
+Nėra teisės	Нет прав доступа
+Naudoja {0}	Используется: {0}
+Jo čia nebėra	Здесь больше нет
+Per ilgas pavadinimas	Слишком длинное имя
+Failas šiam diskui per didelis	Файл слишком велик для этого диска
+Nutrūko ryšys	Соединение прервано
+Aplanko negalima įdėti į jį patį	Папку нельзя поместить в неё саму
+Perkelta	Перемещено
+Pristabdyta	Приостановлено
+Kopijuojama	Копирование
+Perkeliama	Перемещение
+Grąžinama	Отмена
+Trinama	Удаление
+Liko {0} s	Осталось {0} с
+į {0}	в {0}
+Tęsti	Продолжить
+Pristabdyti	Приостановить
+{0} iš {1}	{0} из {1}
+{0}/s	{0}/с
+Laukia atsakymo	Ожидает ответа
+Jau yra aplanke {0}	Уже есть в папке {0}
+Atkeliaujantis	Новый
+Esamas	Текущий
+Visiems likusiems ({0})	Для всех остальных ({0})
+Palikti abu	Оставить оба
+Palikti naujesnius	Оставить новые
+Praleisti	Пропустить
+Pakeisti	Заменить
+Reikia	Нужно
+Vis tiek tęsti	Всё равно продолжить
+Ištrinti visam laikui?	Удалить навсегда?
+Išvalyti šiukšlinę?	Очистить корзину?
+Nenukopijuota: {0}	Не скопировано: {0}
+Neperkelta: {0}	Не перемещено: {0}
+Neištrinta: {0}	Не удалено: {0}
+Bandyti dar kartą	Повторить
+Naujausi	Недавние
+Nukopijuotas {0}	Скопировано {0}
+Programa ima failus tik iš vieno aplanko	Программа принимает файлы только из одной папки
+„{0}“ jau yra	«{0}» уже существует
+Įrašyti	Сохранить
+Įrašyti kaip	Сохранить как
+Rodyklė pelei	Указатель
+Strėlė	Стрелка
+Linija	Линия
+Rėmelis	Рамка
+Pieštukas	Карандаш
+Žymeklis	Маркер
+Tekstas	Текст
+Numeris	Номер
+Kvadratėliai	Пикселизация
+Atšaukti veiksmą	Отменить
+Grąžinti veiksmą	Повторить
+Tekstas iš nuotraukos	Текст с изображения
+Įrašyti vaizdą	Записать видео
+Prisegti virš visko	Закрепить поверх окон
+Išsaugoti	Сохранить
+Ekrano nuotrauka {0}	Снимок экрана {0}
+Neseniai naudoti	Недавние
+Įklijuoti be formatavimo	Вставить без форматирования
+Jaustukai	Эмодзи
+Ženklai	Знаки
+Veidukai	Смайлы
+Žmonės	Люди
+Gyvūnai ir gamta	Животные и природа
+Maistas ir gėrimai	Еда и напитки
+Laisvalaikis	Досуг
+Kelionės ir vietos	Путешествия и места
+Daiktai	Предметы
+Simboliai	Символы
+Skyryba	Пунктуация
+Valiutos	Валюты
+Matematika	Математика
+Rodyklės	Стрелки
+Raidės	Буквы
+šypsena, džiaugsmas	улыбка, радость, счастье
+juokas, juokinga	смех, смешно, ржу
+meilė, širdis	любовь, сердце
+bučinys	поцелуй
+liūdesys, ašaros, verkti	грусть, слёзы, плакать
+pyktis	злость, гнев, злой
+baimė	страх, испуг
+nuostaba	удивление, шок
+miegas, pavargęs	сон, спать, усталый
+liga, serga	болезнь, больной
+karšta	жарко, жара
+šalta	холодно, мороз
+galvoti, mintis	думать, мысль
+mirktelėti	подмигнуть
+liežuvis	язык
+tyla, paslaptis	тишина, тайна, тихо
+apkabinti	обнять, объятия
+šventė, vakarėlis	праздник, вечеринка
+gimtadienis	день рождения
+mirtis, kaukolė	смерть, череп
+velnias	дьявол, чёрт
+vaiduoklis	призрак, привидение
+robotas, ateivis	робот, инопланетянин
+klounas	клоун
+kakutis	какашка
+ranka	рука, ладонь
+gerai, patinka, nykštys	хорошо, нравится, палец, лайк
+blogai, nepatinka	плохо, не нравится, дизлайк
+ploti, bravo	браво, аплодисменты, хлопать
+ačiū, prašau, malda	спасибо, пожалуйста, молитва
+jėga, raumuo	сила, мышца
+pirštas	палец
+labas, sveikas, iki	привет, пока
+susitarta	договорились, сделка
+pergalė, taika	победа, мир
+akis, žiūrėti	глаз, смотреть
+burna, lūpos	рот, губы
+ausis	ухо
+nosis	нос
+kūdikis, vaikas	младенец, ребёнок
+šeima, tėvai	семья, родители
+vyras	мужчина
+moteris	женщина
+darbas, biuras	работа, офис
+gydytojas, vaistai, ligoninė	врач, лекарство, больница
+policija	полиция
+gaisrininkas	пожарный
+karalius, karūna	король, корона
+virėjas, gaminti	повар, готовить
+mokytojas, mokykla	учитель, школа
+nežinau	не знаю
+bėgti	бег, бежать
+šokti	танец, танцевать
+šuo	собака, пёс
+katė	кошка, кот
+pelė	мышь
+triušis, kiškis	кролик, заяц
+lapė, vilkas	лиса, волк
+meška	медведь
+arklys, vienaragis	лошадь, конь, единорог
+karvė	корова
+kiaulė	свинья
+beždžionė	обезьяна
+liūtas, tigras	лев, тигр
+paukštis, višta	птица, курица
+žuvis, banginis	рыба, кит
+gyvatė, drakonas	змея, дракон
+vabzdys, bitė, voras	насекомое, пчела, паук
+gėlė, rožė	цветок, роза
+medis, augalas, lapas	дерево, растение, лист
+grybas	гриб
+saulė	солнце
+mėnulis, naktis	луна, ночь
+žvaigždė	звезда
+debesis, lietus, orai	облако, дождь, погода
+sniegas, žiema	снег, зима
+ugnis	огонь
+vanduo, lašas, jūra	вода, капля, море
+vaivorykštė	радуга
+žaibas, elektra	молния, электричество
+žemė, pasaulis	земля, мир
+vaisius, obuolys, uogos	фрукт, яблоко, ягоды
+daržovė	овощ
+duona	хлеб
+sūris	сыр
+mėsa	мясо
+pica, mėsainis	пицца, бургер
+kiaušinis	яйцо
+maistas, valgyti	еда, есть
+ryžiai, sušiai	рис, суши
+ledai	мороженое
+tortas, saldumynai, šokoladas	торт, сладости, шоколад
+kava, arbata	кофе, чай
+alus	пиво
+vynas, šampanas	вино, шампанское
+gėrimas	напиток
+kamuolys, futbolas, krepšinis	мяч, футбол, баскетбол
+sportas	спорт, тренировка
+laimėti, taurė, medalis	победа, кубок, медаль
+žaidimas	игра
+muzika, daina	музыка, песня
+filmas, kinas	фильм, кино
+nuotrauka, fotoaparatas	фото, камера
+menas, dažai	искусство, краски
+magija	магия, волшебство
+automobilis	машина, автомобиль
+autobusas, traukinys, metro	автобус, поезд, метро
+sunkvežimis, traktorius	грузовик, трактор
+lėktuvas, skrydis	самолёт, полёт
+laivas	корабль, лодка
+dviratis, motociklas	велосипед, мотоцикл
+raketa, kosmosas	ракета, космос
+namas, namai	дом
+miestas, pastatas	город, здание
+kelionė, atostogos, paplūdimys	путешествие, отпуск, пляж
+kalnas, stovykla	гора, палатка, поход
+bažnyčia	церковь
+laikas, laikrodis	время, часы
+kalendorius, data	календарь, дата
+telefonas, skambinti	телефон, звонить
+kompiuteris	компьютер
+lemputė, šviesa, idėja	лампочка, свет, идея
+pinigai, mokėti	деньги, платить
+pirkti, parduotuvė	покупки, купить, магазин
+dovana	подарок
+laiškas, paštas, siunta	письмо, почта, посылка
+knyga, skaityti	книга, читать
+rašyti, pieštukas	писать, карандаш
+žirklės, kirpti	ножницы, резать
+failas, aplankas, dokumentas	файл, папка, документ
+diagrama, augimas	график, рост
+vieta, prisegti	место, булавка, метка
+spyna, raktas, saugu	замок, ключ, безопасность
+įrankiai, taisyti	инструменты, ремонт
+bomba, sprogimas	бомба, взрыв
+šiukšlės, rūšiuoti	мусор, переработка
+ieškoti	поиск, искать
+skambutis, pranešimas, garsas	звонок, уведомление, звук
+mokslas	наука
+valyti, plauti	уборка, мыть
+dėmesio, pavojus	внимание, опасность
+taip, varnelė, padaryta	да, галочка, готово
+ne, kryžiukas	нет, крестик, неверно
+klausimas	вопрос
+šauktukas, svarbu	восклицательный, важно
+rodyklė	стрелка
+skaičius	число, цифра
+vėliava	флаг
+apskritimas	круг
+kvadratas	квадрат
+Helovinas	Хэллоуин
+vestuvės	свадьба
+drabužiai, suknelė	одежда, платье
+batai	обувь, туфли
+kepurė, skrybėlė	шляпа, кепка
+makiažas, grožis, nagai	макияж, красота, ногти
+krepšys, rankinė	сумка
+akiniai	очки
+žiedas, deimantas	кольцо, бриллиант, алмаз
+euras	евро
+doleris	доллар
+svaras sterlingų	фунт стерлингов
+laipsnis, temperatūra	градус, температура
+brūkšnys	тире, дефис
+kabutės	кавычки
+begalybė	бесконечность
+autorių teisės, prekės ženklas	авторское право, товарный знак
+pliusas, minusas, daugyba	плюс, минус, умножить
+lygu, nelygu	равно, не равно
+raudona	красный
+oranžinė	оранжевый
+geltona	жёлтый
+žalia	зелёный
+mėlyna	синий, голубой
+violetinė	фиолетовый
+rožinė	розовый
+juoda	чёрный
+balta	белый
+ruda	коричневый
+Ekrano įrašas {0}	Запись экрана {0}
+Atidaryti su %1	Открыть в %1
+Aplankų dydžiai	Размеры папок
+Atidaryti kitoje pusėje	Открыть на другой стороне
+Atsisiųsta	Загруженное
+Ctrl+Shift+T	Ctrl+Shift+T
+Ctrl+T	Ctrl+T
+Ctrl+W	Ctrl+W
+Ctrl+H	Ctrl+H
+DIDŽIOSIOS RAIDĖS	ПРОПИСНЫЕ
+Dažni aplankai	Частые папки
+Dubliuoti	Дублировать
+Dvi pusės	Две стороны
+Grupuoti	Группировать
+Grąžinti uždarytą	Вернуть закрытую
+Keisti dalį	Заменить часть
+Keisti į	Заменить на
+Kiekvienas Žodis	Каждое Слово
+Kopijuoti į kitą pusę	Копировать на другую сторону
+Nauja kortelė	Новая вкладка
+Naujas vardas	Новое имя
+Nerodyti pradžioje	Не показывать на главной
+Perkelti į kitą pusę	Переместить на другую сторону
+Perkelti į naują langą	Переместить в новое окно
+Pirma raidė	Первая буква
+Senas vardas	Старое имя
+Skirti didžiąsias raides	Учитывать регистр
+Stulpeliai	Столбцы
+Uždaryti kitas	Закрыть остальные
+data	дата
+mažosios raidės	строчные
+vardas	имя
+{0} nepavyko	Не удалось: {0}
+{0} vardas netinka|{0} vardai netinka|{0} vardų netinka	{0} имя не подходит|{0} имени не подходят|{0} имён не подходит
+Visur	Везде
+Viršuje	Вверху
+Apačioje	Внизу
+Apskritime	В круге
+Tik arti	Только вблизи
+Tik toli	Только вдали
+Kur nupiešta	Где нарисовано
+Įprastai	Обычно
+Švelniai	Мягко
+Šešėlis	Тень
+Ištirpimas	Растворение
+Šviesos banga	Волна света
+Kino juosta	Киноплёнка
+Auksinė valanda	Золотой час
+Šaltas rytas	Холодное утро
+Vakaro mėlis	Синий час
+Matinė	Матовая
+Sidabras	Серебро
+Sodri	Сочная
+Nespalvota	Чёрно-белая
+Kryptis	Направление
+Spalvos stiprumas	Сила цвета
+Žaibai	Молнии
+Tėkmė	Течение
+Siūbavimas	Покачивание
+Bangos ilgis	Длина волны
+Gūsiai	Порывы
+Iš apačios	Снизу
+Iš viršaus	Сверху
+Iš kairės	Слева
+Iš dešinės	Справа
+Laikosi	Держится
+Bangos	Волны
+Blizgesys	Блеск
+Atspindys	Отражение
+Gyva šviesa	Живой свет
+Švytėjimas	Сияние
+Kvėpavimas	Дыхание
+Žvakė	Свеча
+Neonas	Неон
+Pobūdis	Характер
+Karštis	Марево
+Garai	Пар
+Storis	Толщина
+Didelis	Крупный
+Viena eilutė	Одна строка
+Dvi eilutės	Две строки
+Diena	День
+Jautrumas	Чувствительность
+Žiedas	Кольцо
+Banga	Волна
+Čia įrašyti negalima	Сюда сохранить нельзя
+Paties fono failo nebėra	Файла обоев больше нет
+Fonas per didelis	Обои слишком большие
+Šis failas sugadintas	Этот файл повреждён
+Šiam fonui reikia naujesnio Onyx	Этим обоям нужен более новый Onyx
+Šiame faile nėra paties fono	В этом файле нет обоев
+Raibuliai	Круги на воде
+Perspektyva	Перспектива
+Biblioteka	Библиотека
+Studija	Студия
+Viskas	Все
+Scenos	Сцены
+Mano	Мои
+Mėgstami	Избранное
+Mėgstamas	Добавить в избранное
+Nebemėgstamas	Удалить из избранного
+Mėgstamų dar nėra	В избранном пока пусто
+Grojaraštis	Плейлист
+Grojaraščiai	Плейлисты
+Naujas grojaraštis	Новый плейлист
+Grojaraštis tuščias	Плейлист пуст
+Į grojaraštį	В плейлист
+Išimti iš grojaraščio	Убрать из плейлиста
+Pašalinti grojaraštį	Удалить плейлист
+Nustatyti grojaraštį	Установить плейлист
+Čia dar nieko nėra	Здесь пока ничего нет
+Pridėti failus	Добавить файлы
+Pridėti aplanką	Добавить папку
+Atverti studijoje	Открыть в студии
+Atverti	Открыть
+Per visą ekraną	Во весь экран
+Dar kartą su kitais nustatymais	Копия с другими настройками
+Pašalinti iš sąrašo	Убрать из списка
+Grąžinti pašalintus	Вернуть убранные
+Fonas išjungtas	Обои отключены
+{0} ekranas	Экран {0}
+Onyx šablonas	Шаблон Onyx
+Šablonas	Шаблон
+Šablonai	Шаблоны
+Naujas šablonas	Новый шаблон
+Įrašyti kaip šabloną	Сохранить как шаблон
+Įrašyti į failą	Сохранить в файл
+Įrašyta	Сохранено
+Nepavyko įrašyti	Не удалось сохранить
+Failo nepavyko perskaityti	Не удалось прочитать файл
+Šio failo nepavyksta parodyti	Этот файл не удаётся показать
+Gerai	ОК
+Kopijuoti nustatymus	Копировать настройки
+Įklijuoti nustatymus	Вставить настройки
+Atkurti pradinius	Сбросить
+Sluoksniai	Слои
+Derinimas	Наложение
+Kur	Где
+Riba	Граница
+Spindulys	Радиус
+Krašto minkštumas	Мягкость края
+Oras ir šviesa	Погода и свет
+Magija	Магия
+Pagyvinti nuotraukos dalį	Оживить часть фото
+Laikrodis ir muzika	Часы и музыка
+Piešti sritį	Нарисовать область
+Keisti sritį	Изменить область
+Pažymėti, kas arti	Отметить ближнее
+Keisti, kas arti	Изменить ближнее
+Kas arti	Ближнее
+Teptukas	Кисть
+Trintukas	Ластик
+Lazdelė	Волшебная палочка
+Panašumas	Сходство
+Minkštumas	Мягкость
+Ieškoma	Поиск
+Surasti	Найти
+Dangus	Небо
+Priglausti prie kraštų	Прижать к краям
+Baigta	Готово
+Panašių kadrų nerasta	Похожие кадры не найдены
+Suderinti	Согласовать
+Pabaigos jungtis	Стык петли
+Kadras	Кадр
+Artinimas	Масштаб
+Grąžinti į vidurį	По центру
+Kontrastas	Контраст
+Šešėliai	Тени
+Šviesios vietos	Светлые участки
+Šiluma	Теплота
+Atspalvio stiprumas	Сила оттенка
+Grūdėtumas	Зерно
+Be spalvos	Без оттенка
+Kadrai per sekundę	Кадров в секунду
+Ilsėtis, kai žaidžiama	Пауза во время игр
+Vienas vaizdas per visus ekranus	Одно изображение на все экраны
+Šis fonas jau pridėtas	Эти обои уже добавлены
+Pridėti šį foną	Добавить эти обои
+Kas kurį laiką	Через время
+Pagal valandą	По времени суток
+Įjungus	При включении
+Kas	Каждые
+Atsitiktine tvarka	В случайном порядке
+Vis kitoks	Каждый раз новый
+Kitas fonas	Следующие обои
+Ramybė	Спокойствие
+Lietaus vakaras	Дождливый вечер
+Žiemos rytas	Зимнее утро
+Kinas	Кино
+Sapnas	Сон
+Giedra naktis	Ясная ночь
+Ruduo	Осень
+Sena juosta	Старая плёнка
+Švarus vaizdas	Чистое изображение
+Rašant eiti į failą	Переходить к файлу при вводе
+Dainos mygtukai peržiūroje	Управление музыкой в эскизе
+Ant ikonų	На значках
+Eiga ir ženkleliai	Ход выполнения и значки уведомлений
+Atverti užtemptus failus	Открывать перетащенные файлы
+Neseniai atverti failai meniu	Недавние файлы в меню
+Klavišų deriniai	Сочетания клавиш
+Perjungti langus	Переключение окон
+Visi langai	Все окна
+Ekrano nuotrauka	Снимок экрана
+Ekrano įrašas	Запись экрана
+Filmuojant įrašyti kompiuterio garsą	Записывать звук компьютера
+Filmuojant įrašyti mikrofoną	Записывать микрофон
+Pažymėti viską	Выделить всё
+Jungtis	Подключиться
+Jungiamasi…	Подключение…
+Slaptažodis	Пароль
+Neteisingas slaptažodis	Неверный пароль
+Atsijungti nuo tinklo	Отключиться
+Prisijungti nepavyko	Не удалось подключиться
+Įjungti vietos nustatymą	Включить геолокацию
+Prisiminti skirtukus	Запоминать вкладки
+Neseniai atverti failai pradžioje	Недавние файлы на главной
+Prijungta prie elektros	Подключено к сети
+Pervadinti kelis failus kartu	Переименовывать несколько файлов сразу
+Už to, kas arti	За ближним планом
+Apversti sritį	Инвертировать область
+Tikras gylis	Настоящая глубина
+Ratu	По кругу
+Gilyn	Вглубь
+Į šoną	В сторону
+Iš rankų	С рук
+Vertigo	Вертиго
+Pelės pėdsakas	След мыши
+Žvaigždžių dulkės	Звёздная пыль
+Burbulai	Пузыри
+Redaguoti	Редактировать
+Atidaryti aplanką	Открыть папку
+Laisvas	Свободно
+Originalus	Исходный
+Posvyris	Наклон
+Prieš	До
+Sodrumas	Насыщенность
+Spausdinti	Печать
+Nepavyko išspausdinti	Не удалось напечатать
+Pakartoti veiksmą	Повторить
+Pakeitimai atmesti	Изменения отменены
+Išskleisti	Извлечь
+Išskleisti viską	Извлечь всё
+Išskleidžiama	Извлечение
+Išskleista	Извлечено
+Suspaudžiama	Сжатие
+Suspausta	Сжато
+Nepavyko atverti archyvo	Не удалось открыть архив
+Ctrl+C	Ctrl+C
+Archyvai atsidaro kaip aplankai	Открывать архивы как папки
+Aplankai atsidaro iškart	Открывать папки мгновенно
+Vykdyti	Выполнить
+Pasirinkti paveikslą	Выбрать картинку
+Laikrodis, užrašai ir paveikslai	Часы, надписи и картинки
+Užrašas	Надпись
+Paveikslas	Картинка
+Tarpai	Интервал
+Pasukimas	Поворот
+Paprastas	Простой
+Platus	Широкий
+Knyginis	С засечками
+Ranka rašytas	Рукописный
+Siauras	Узкий
+Raštas	Шрифт
+Stovi	Стоит
+Plūduriuoja	Парит
+Siūbuoja	Качается
+Sukasi	Вращается
+Pulsuoja	Пульсирует
+Praskrenda	Пролетает
+Atgaivinti	Оживить
+Grafika	Графика
+{0} MB/s	{0} МБ/с
+Reikia administratoriaus	Нужны права администратора
+Be jo Windows sustos	Без него Windows остановится
+Vis tiek baigti	Всё равно завершить
+Pirmenybė	Приоритет
+Aukšta	Высокий
+Didesnė	Выше среднего
+Normali	Обычный
+Mažesnė	Ниже среднего
+Žema	Низкий
+Rodyti procesus	Показать процессы
+Slėpti procesus	Скрыть процессы
+Paleisti darbalaukį iš naujo	Перезапустить рабочий стол
+Rodyti langą	Показать окно
+Baigti su viskuo, ką paleido	Завершить со всем, что запущено им
+iš {0}	из {0}
+Skaito	Чтение
+Rašo	Запись
+Užimtas	Занят
+Gauna	Приём
+Siunčia	Отправка
+Neatsako	Не отвечает
+Baigti	Завершить
+Virš kitų langų	Поверх других окон
+Windows užduočių tvarkytuvė	Диспетчер задач Windows
+Neužsidaro	Не закрывается
+Plėtinys	Расширение
+Efektyvumo režimas	Режим эффективности
+Puslapis	Страница
+Žodžiai	Текст
+Eilė	Очередь
+Lygus	Ровный
+Bosai	Басы
+Balsas	Голос
+Ryškus	Звонкий
+Tyliai	Тихо
+{0} neprijungtas	{0} не подключён
+Ieškoti visur	Искать везде
+Pervadinta	Переименовано
+Išjungti Onyx?	Завершить Onyx?
+Nutraukti ir išjungti	Прервать и завершить
+Išjungti, kai baigs	Завершить по окончании
+Siūlyti anuliuoti	Предлагать отмену
+PDF failų peržiūros	Эскизы PDF
+Žiedai	Кольца
+Mėnulio vartai	Лунные врата
+Horizontas	Горизонт
+Paukščiai	Птицы
+Planeta	Планета
+Šviesos kryptis	Направление света
+Oras priešais	Дымка перед ней
+Mėnulis	Луна
+Su žiedais	С кольцами
+Dujų milžinė	Газовый гигант
+Žemė	Земля
+Ugninė	Огненная
+Šiaurės naktis	Северная ночь
+Kitas pasaulis	Другой мир
+Mėnesiena	Лунный свет
+Gylis pagal pelę	Глубина следует за мышью
+Langų išdėstymas	Расположение окон
+Tarpas tarp langų	Отступ между окнами
+Onyx dar kopijuoja failus. Palaukite, kol baigs, ir bandykite iš naujo.	Onyx ещё копирует файлы. Дождитесь окончания и попробуйте снова.
+Dar kopijuojami failai. Nutraukti kopijavimą?	Файлы ещё копируются. Прервать копирование?
+Palikti jūsų nustatymus, paveikslėlius ir prisegtą iškarpinę?	Сохранить ваши настройки, изображения и закреплённое в буфере обмена?
+Onyx pašalintas, bet ne viskas „Windows“ grąžinta, kaip buvo.	Onyx удалён, но не всё в Windows вернулось к прежнему виду.
+Įdiekite Onyx dar kartą ir vėl pašalinkite: jo užrašai palikti.	Установите Onyx ещё раз и снова удалите: его записи сохранены.
+Rasta tekste	Найдено в тексте
+Ieškoti ir failų tekste	Искать и внутри файлов
+Orbita	Орбита
+Debesų aplankai šone	Облачные папки на боковой панели
+Telefonai ir fotoaparatai šone	Телефоны и камеры на боковой панели
+Atrakinkite įrenginį ir leiskite prieigą jo ekrane	Разблокируйте устройство и разрешите доступ на его экране
+Kopijuoti į „{0}“	Копировать в «{0}»
+{0} neatsako	{0} не отвечает
+Dangaus salos	Небесные острова
+Diskas apsaugotas nuo įrašymo	Диск защищён от записи
+Nepavyko sukurti	Не удалось создать
+Saugiai atjungti	Безопасно извлечь
+Diskas užrakintas	Диск заблокирован
+Atrakinti	Разблокировать
+Įjungti	Включить
+Pradžios juosta	Панель задач
+Visuose ekranuose	На всех экранах
+Tik pagrindiniame	Только на основном
+Failo duomenys prie pelės	Сведения о файле у указателя
+Dydis virš langų	Размер поверх окон
+Sumažėjimo delsa	Задержка уменьшения

@@ -1,0 +1,25 @@
+ONYX 1.0
+
+English
+1. Right-click the zip, "Extract All".
+2. Open the extracted folder and double-click "Install Onyx".
+3. Windows may ask whether to run a file from the internet, because Onyx has no paid signature. Choose "Run".
+4. Pick what you want switched on. Done.
+
+If Windows says "Smart App Control blocked", Onyx cannot run on that PC for now.
+Remove: Settings > Apps > Installed apps > Onyx > Uninstall. Windows returns to how it was. You are asked whether to keep your settings and pictures.
+Only a daily changing Windows Spotlight background has to be chosen again in Settings.
+Needs Windows 11, 64-bit. No administrator rights, no internet.
+Free software under the GNU GPL, version 3. Source: https://github.com/Rodzeris/onyx
+
+Lietuviškai
+1. Dešiniu pelės mygtuku spustelėkite ZIP failą ir pasirinkite „Išskleisti viską“.
+2. Atverkite išskleistą aplanką ir du kartus spustelėkite „Install Onyx“.
+3. „Windows“ gali paklausti, ar paleisti failą iš interneto, nes Onyx neturi mokamo parašo. Spauskite „Vykdyti“.
+4. Pasirinkite, ką įjungti. Viskas.
+
+Jei „Windows“ parašo, kad blokavo „Smart App Control“, tame kompiuteryje Onyx kol kas neveiks.
+Pašalinti: Nustatymai > Programos > Įdiegtos programos > Onyx > Pašalinti. „Windows“ grįš į tokią būseną, kokia buvo. Paklausime, ar palikti jūsų nustatymus ir paveikslėlius.
+Tik kasdien besikeičiantį „Windows“ foną („Spotlight“) reikia nustatymuose pasirinkti iš naujo.
+Reikia 64 bitų „Windows 11“. Administratoriaus teisių ir interneto nereikia.
+Laisva programa pagal GNU GPL 3 licenciją. Kodas: https://github.com/Rodzeris/onyx

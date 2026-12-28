@@ -1,0 +1,1490 @@
+30 kadrų	30 帧/秒
+Agatas	玛瑙
+Atspalvis	色调
+Audra	暴风雨
+Automatiškai	自动
+Be perėjimo	无过渡
+Bokeh	散景
+Debesys	云
+Dulkės	微尘
+Efektai	效果
+Fonas	壁纸
+Galaktika	银河
+Garsas	声音
+Gelmė	深海
+Greitis	速度
+Gylis	深度
+Ieškoma panašiausių kadrų	正在查找匹配的帧
+Išjungti	关闭
+Jonvabaliai	萤火虫
+Judesys	运动
+Juodoji skylė	黑洞
+Kiekis	数量
+Kopos	沙丘
+Kraštų tamsa	暗角
+Kristalas	水晶
+Lapai	落叶
+Lašai	水滴
+Lietus	雨
+Lietus už lango	雨窗
+Migla	薄雾
+Monolitas	巨石碑
+Muzikos ritmas	音乐节拍
+Nakties kopos	夜色沙丘
+Naudojant bateriją	使用电池时
+Nepavyko nustatyti fono	无法设置壁纸
+Nustatyta	已应用
+Nustatyti	应用
+Nėra	不可用
+Oniksas	缟玛瑙
+Pabaiga	结束
+Paros šviesa	昼夜光线
+Pašvaistė	极光
+Perėjimas	交叉淡化
+Pilnai	全速
+Pradžia	开始
+Rūkas	雾
+Slinkimas	漂移
+Sniegas	雪
+Sotis	饱和度
+Spalva	颜色
+Spinduliai	光束
+Stabdyti	暂停
+Stiklas	玻璃
+Stiprumas	强度
+Suderinti pradžią ir pabaigą	匹配开头和结尾
+Suliejimas	模糊
+Trukmė	时长
+Tušas	水墨
+Vaizdo įrašai ir nuotraukos	视频和照片
+Vaizdo įrašas	视频
+Vandenynas	海洋
+Vanduo	水
+Visas	完整
+Visi ekranai	所有显示器
+{0} %	{0}%
+{0} s	{0} 秒
+Šilkas	丝绸
+Šviesa	光
+Šviesumas	亮度
+Žarijos	余烬
+Žiedlapiai	花瓣
+Žvaigždės	星星
+(be temos)	(无主题)
+Administratorius	管理员
+Adresatai	联系人
+Albumai	专辑
+Albumas	专辑
+Alt+Enter	Alt+Enter
+Ametistas	紫水晶
+Ankstesnė	上一个
+Antra Kalėdų diena	圣诞节次日
+Antra Velykų diena	复活节星期一
+Anuliuoti	撤消
+Aplankai	文件夹
+Aplankas	文件夹
+Aplankas:	文件夹:
+Aplankus atidaryti Onyx naršyklėje	在 Onyx 中打开文件夹
+Aplankų spalva	文件夹颜色
+Apversti	翻转
+Archyvai	压缩文件
+Archyvas	压缩文件
+Archyvas sugadintas arba apsaugotas slaptažodžiu	压缩文件已损坏或受密码保护
+Atgal	返回
+Atidaro	打开方式
+Atidaryti	打开
+Atidaryti Onyx	打开 Onyx
+Atidaryti Onyx Grotuve	在 Onyx 播放器中打开
+Atidaryti failą…	打开文件…
+Atidaryti naujame lange	在新窗口中打开
+Atidaryti su	打开方式
+Atidaryti su…	打开方式…
+Atidaryti terminale	在终端中打开
+Atidaryti šalinimo langą	打开卸载窗口
+Atidaryti „Onyx“ lange	在 Onyx 中打开
+Atkarpa nebekartojama	已关闭片段循环
+Atkarpa nuo {0}	从 {0} 开始循环
+Atkurti	还原
+Atlikėjai	艺术家
+Atlikėjas	艺术家
+Atmintis	内存
+Atnaujinimo dažnis	刷新率
+Atnaujinti	刷新
+Atsarginės kopijos	备份
+Atsegti	取消固定
+Atsegti nuo juostos	从任务栏取消固定
+Atsijungti	注销
+Atsisiuntimai	下载
+Atstatyti	重置
+Atverti aplanką	打开文件夹
+Atverti failą	打开文件
+Atverti kita programa	在其他应用中打开
+Atverti paštą	打开邮箱
+Atvirkščiai	递减
+Atšaukti	取消
+Aukštis	高度
+Autorius	作者
+Baigti užduotį	结束任务
+Balta šviesa	白光
+Baterija	电池
+Baterijos naudojimas	电池使用情况
+Be judesio	无动画
+Belaidis ekranas	无线显示器
+Bendrinti internetą telefonui	移动热点
+Bluetooth ir įrenginiai	蓝牙和其他设备
+Bluetooth nerasta	未找到蓝牙
+Būgnai kairėje, balsas dešinėje	鼓点在左，人声在右
+Būklė	电池健康度
+Ctrl	Ctrl
+Ctrl+Shift+N	Ctrl+Shift+N
+Ctrl+V	Ctrl+V
+DNS ir adapteriai	DNS 和适配器
+Dabar	正在播放
+Dabar neužmigti	立即保持唤醒
+Dainos	歌曲
+Dangtis ir maitinimo mygtukas	盖子和电源按钮
+Dar	更多
+Darbalaukio fonas	桌面背景
+Darbalaukio fonas pakeistas	已更改桌面背景
+Darbalaukis	桌面
+Darbo diena	劳动节
+Data	日期
+Daugiau	更多
+Dažnis	采样率
+Del	Del
+Demonstracija	幻灯片放映
+Dešinio klavišo meniu	右键菜单
+Dešinysis	右
+Dešinysis mygtukas dviem pirštais	双指右键单击
+Didelės	大
+Didelės nuotraukos	大照片
+Didelės piktogramos	大图标
+Didinti	放大
+Didinti dviem pirštais	双指缩放
+Didėjimas po žymekliu	悬停时放大
+Dirbti taupiai	效率模式
+Diskai	驱动器
+Diskai ir skirsniai	磁盘和卷
+Diskas	驱动器
+Diskas {0}	驱动器 {0}
+Diske per mažai vietos	磁盘空间不足
+Dokumentai	文档
+Dokumentas	文档
+Duomenų naudojimas	数据使用量
+Dvi greta	并排
+Dvigubas spustelėjimas	双击
+Dydis	大小
+Ekranas	显示器
+Ekranas užgęsta po	关闭屏幕前的等待时间
+Ekrano padėtis	显示方向
+Ekspozicija	曝光
+Ekvalaizeris	均衡器
+El. paštas ir paskyros	电子邮件和帐户
+Enter	Enter
+Failas	文件
+Failas tuščias	文件为空
+Failas {0}	{0} 文件
+Failo atverti nepavyko	无法打开文件
+Failo nebėra	文件已不存在
+Failo „{0}“ Windows atverti nemoka	Windows 无法打开“{0}”
+Failą naudoja kita programa	其他应用正在使用该文件
+Filmai	电影
+Filmus atidaro	视频打开方式
+Fono spalvingumas	背景饱和度
+Fotoaparatas	相机
+Fotografuota	拍摄日期
+Galia	电源模式
+Gamintojas	制造商
+Garsas išjungtas	声音已关闭
+Garsas {0}	音量 {0}
+Garsas įjungtas	声音已开启
+Garso įrenginio nėra	没有音频设备
+Garsui trūksta „{0}“ kodeko	缺少“{0}”音频编解码器
+Garsumas	音量
+Gauta / išsiųsta	已接收/已发送
+Gauti kodeką	获取编解码器
+Geltona	黄色
+Grafitas	石墨
+Greitas	快
+Greiti jungikliai	快速设置
+Groja čia	正在此设备播放
+Groti	播放
+Groti kitą	下一首播放
+Grotuvas	播放器
+Grotuvas juostoje	任务栏播放器
+Grotuvo plotis	播放器宽度
+Grotuvo šviesa	播放器灯光
+Grąžinta	已恢复
+Grąžinti	恢复
+Grąžinti Windows juostą	恢复 Windows 任务栏
+Gulsčias	横向
+Gulsčias apverstas	横向(翻转)
+IP adresas	IP 地址
+Ieškoma dainų	正在查找歌曲
+Ieškoti	搜索
+Ieškoti internete	搜索网页
+Ieškoti internete „{0}“	在网上搜索“{0}”
+Ieškoti naujinimų	检查更新
+Ieškoti programų, failų, nustatymų	搜索应用、文件和设置
+Ieškoti tarp {0} programos|Ieškoti tarp {0} programų|Ieškoti tarp {0} programų	在 {0} 个应用中搜索
+Ikonos	图标
+Ikonų dydis	图标大小
+Ilgo pavadinimo greitis	长标题滚动速度
+Informacija	详细信息
+Iš baterijos	使用电池
+Iš fono	取自壁纸
+Iš viso	总容量
+Išeiti iš viso ekrano	退出全屏
+Išjungta	关
+Iškirpti	剪切
+Išklotinės	平铺
+Išsamiai	详细信息
+Išsaugoti kadrą	保存当前帧
+Išsaugoti kopiją	保存副本
+Išsaugoti tinklai	已知网络
+Išskleisti čia	解压到此处
+Ištrinta	已删除
+Ištrinti	删除
+Ištrinti visam laikui	永久删除
+Išvaizda	外观
+Išvaizda ir spalvos	外观和颜色
+Išvalyti	全部清除
+Išvalyti visas	全部清除
+Išvalyti šiukšlinę	清空回收站
+Jautrumas garsui	声音灵敏度
+Joninės	仲夏节
+Judėjimas	动画
+Juosta	任务栏
+Juosta ir muzika	任务栏和音乐
+Juosta ir muzikos šviesa	任务栏和音乐灯光
+Jutiklinis kilimėlis	触摸板
+Jūsų duomenys ir nuotrauka	你的信息和照片
+Kadrai	视频截图
+Kadrai per s	每秒帧数
+Kadras išsaugotas	已保存当前帧
+Kadras nukopijuotas	已复制当前帧
+Kadras įrašytas	已保存当前帧
+Kadro įrašyti nepavyko	无法保存当前帧
+Kadrų dažnis	帧速率
+Kaip Windows	跟随 Windows
+Kaip tema	跟随主题
+Kairysis	左
+Kalba	语言
+Kalbos	语言
+Kalbos ir klaviatūros	语言和键盘
+Kalbėjimas	语音
+Kalendorius	日历
+Kalėdos	圣诞节
+Kamera	镜头
+Kampų apvalumas	圆角
+Kartojama	已开启循环
+Kartoti	循环
+Kartoti dainą	单曲循环
+Kartoti iki čia	循环到此处
+Kartoti nuo čia	从此处开始循环
+Kartoti pradeda po	重复延迟
+Kas prieinama programoms	应用权限
+Kas rodoma juostoje	任务栏显示内容
+Kas užima vietą	空间占用情况
+Keisti	更改
+Keli ekranai	多显示器
+Kelias nukopijuotas	已复制路径
+Kilimėlio greitis	触摸板速度
+Kintanti	变幻
+Kita	下一个
+Kiti	其他
+Kiti naudotojai	其他用户
+Kitų programų ženklai	系统托盘图标
+Klaviatūra	键盘
+Klaviatūros kalba	键盘语言
+Kodas	代码
+Kodekas	编解码器
+Kokybė	音质
+Kompiuterio apkrova	系统负载
+Kompiuteris	计算机
+Kompiuteris užmiega po	进入睡眠状态前的等待时间
+Kopija išsaugota	已保存副本
+Kopijuojama…	正在复制…
+Kopijuoti	复制
+Kopijuoti adresą	复制地址
+Kopijuoti kadrą	复制当前帧
+Kopijuoti kelią	复制路径
+Kopijuoti nuotrauką	复制照片
+Kraunama	正在充电
+Krašto linija	边缘线
+Kur groja	输出设备
+Kūrinys	标题
+Kūrėjo režimas	开发者模式
+Kūčios	平安夜
+Labai didelės	超大
+Laidinis	以太网
+Laidinis tinklas	以太网
+Laikas ir kalba	时间和语言
+Laikas ir laiko juosta	时间和时区
+Laikas nustatomas automatiškai	自动设置时间
+Laikas nustatomas ranka	手动设置时间
+Laikinieji failai	临时文件
+Laikmena	可移动驱动器
+Laikrodis	时钟
+Laisva	可用空间
+Laisva diske	驱动器可用空间
+Laisva iš {0}	可用，共 {0}
+Laisva {0} iš {1}	{0} 可用，共 {1}
+Langai	窗口
+Langai per visą ekraną, juosta iškirpta	全屏窗口为任务栏留出缺口
+Langai virš ikonos	在图标上方显示预览
+Lango peržiūra užvedus	悬停时预览窗口
+Langų pagrindas	窗口背景
+Langų peržiūra	窗口预览
+Langų stilius	窗口样式
+Laukia	等待中
+Laukia {0} naujinimas|Laukia {0} naujinimai|Laukia {0} naujinimų	{0} 个更新待安装
+Ledas	冰
+Leidžiama	已允许
+Leisti	播放
+Lentelė	电子表格
+Lentelės	电子表格
+Liko {0} min.	剩余 {0} 分钟
+Liko {0} val. {1} min.	剩余 {0} 小时 {1} 分钟
+Linijos storis	线条粗细
+Lėktuvo režimas	飞行模式
+Lėtas	慢
+Maitinimas	电源
+Maitinimas ir baterija	电源和电池
+Maišyti	随机播放
+Mastelis	缩放
+Matmenys	尺寸
+Mažinti	缩小
+Mažos	小
+Mažos nuotraukos	小照片
+Mažos piktogramos	小图标
+Metai	年份
+Mikrofonas	麦克风
+Mikrofono jautrumas	麦克风音量
+Mindaugo karūnavimas	明道加斯国王加冕日
+Miniatiūra	缩略图
+Miškas	森林
+Muzika	音乐
+Muzika ir vaizdo įrašai	音乐和视频
+Muzikos aplankas tuščias	“音乐”文件夹为空
+Muzikos šviesa	音乐灯光
+Muziką atidaro	音乐打开方式
+Mėlyna	蓝色
+Naktinė šviesa	夜间模式
+Naktinės šviesos stiprumas	夜间模式强度
+Naktis	夜晚
+Namai	主页
+Naršyklė	文件资源管理器
+Naršyklėje neprisijungta prie „Gmail“	尚未在浏览器中登录 Gmail
+Naudojama	使用中
+Naujas	新建
+Naujas aplankas	新建文件夹
+Naujas laiškas	新邮件
+Naujas langas	新窗口
+Naujas skirtukas	新标签页
+Naujas tekstas	新文本
+Nauji pranešimai	新通知
+Naujieji metai	元旦
+Naujinimai	更新
+Naujinimai pristabdyti	更新已暂停
+Naujų pranešimų nėra	没有新通知
+Nebekartojama	已关闭循环
+Nebekartoti atkarpos	停止片段循环
+Nekeičiama	固定
+Nepasirinkta	未选择
+Nepavyko	失败
+Nepavyko atidaryti	无法打开
+Nepavyko atverti šio aplanko	无法打开此文件夹
+Nepavyko grąžinti	无法恢复
+Nepavyko išsaugoti	无法保存
+Nepavyko išskleisti	无法解压
+Nepavyko ištrinti	无法删除
+Nepavyko nukopijuoti	无法复制
+Nepavyko pakeisti fono	无法更改背景
+Nepavyko paleisti	无法播放
+Nepavyko pervadinti	无法重命名
+Nepavyko suspausti	无法压缩
+Nepriklausomybės atkūrimo diena	立陶宛恢复独立日
+Neprisijungta	未连接
+Nerasta	未找到
+Nerodyti juostoje	不在任务栏中显示
+Nerodyti sąraše	不在列表中显示
+Neseniai atidaryti	最近打开
+Neseniai atverta	最近打开
+Neseniai atverti	最近打开
+Neskaitytų laiškų nėra	没有未读邮件
+Netrukdyti	请勿打扰
+Netrukdyti pagal laiką	请勿打扰时间安排
+Neturite teisės atverti šio aplanko	你没有权限打开此文件夹
+Neužmigti	保持唤醒
+Nežinomas atlikėjas	未知艺术家
+Niekada	从不
+Niekas neprijungta	未连接任何设备
+Nieko nerasta	未找到任何内容
+Nukopijuota	已复制
+Nuotrauka	照片
+Nuotrauka nukopijuota	已复制照片
+Nuotraukas atidaro	照片打开方式
+Nuotraukos	照片
+Nuotraukos ir vaizdo įrašai	照片和视频
+Nuotraukų juosta	胶片
+Nuotraukų nėra	没有照片
+Nustatymai	设置
+Nustatyti fonu	设为背景
+Nutildyta	已静音
+Nutildyti	静音
+Nėra teisės rašyti į šį aplanką	没有权限写入此文件夹
+Nėra tinklo	无网络
+Objektyvas	镜头
+Onyx Grotuvas	Onyx 播放器
+Onyx Nuotraukos	Onyx 照片
+Onyx aplankų ikonos	Onyx 文件夹图标
+Onyx darbalaukis	Onyx 桌面
+Onyx nustatymai	Onyx 设置
+Oranžinė	橙色
+Pagal rūšį	按类型
+Pagrindinis mygtukas	主按钮
+Pagrindinė spalva	主题色
+Pagrindo spalva	背景颜色
+Paieška	搜索
+Pakeista	修改日期
+Paleidžiant	启动
+Paleisti iš naujo	重启
+Paleisti kartu su Windows	随 Windows 启动
+Paleisti su Windows	随 Windows 启动
+Palikti	保留
+Palikti šį vaizdą?	保留此显示模式？
+Palyginti	比较
+Pamiršti	忘记
+Pamiršti šį tinklą	忘记此网络
+Papildomos parinktys	更多选项
+Paprastas naudotojas	标准用户
+Pasirinkta {0}	已选择 {0} 项
+Pasirinkti aplanką	选择文件夹
+Pasiūlymai nustatymuose	“设置”中的建议内容
+Paskutinis kartas	上次使用
+Paskyra	帐户
+Paslėptas	隐藏
+Paspauskite šiuos du mygtukus	请按这两个按钮
+Pasukti	旋转
+Pasukti dešinėn	向右旋转
+Pasukti kairėn	向左旋转
+Pauzė	暂停
+Pavadinimas	名称
+Paveikslėliai	图片
+Pašalinti	移除
+Pašalinti iš eilės	从队列中移除
+Paštas	邮件
+Paštas juostoje	任务栏邮件
+Pelė	鼠标
+Pelė ir klaviatūra	鼠标和键盘
+Pelės žymeklio dydis ir spalva	鼠标指针大小和颜色
+Pervadinti	重命名
+Perėjimas į juodą	渐变到黑色
+Peržiūros delsa	预览延迟
+Peržiūrėti	预览
+Photoshop nerasta	未找到 Photoshop
+Pikseliai	像素
+Piktogramų dydis	图标大小
+Pilka	灰色
+Plotis nuo vidurio	从中间算起的宽度
+Plėtiniai	扩展程序
+Pradžioje rodyti neseniai atvertus failus	在“开始”中显示最近打开的文件
+Pradžioje rodyti paskutines paieškas	在“开始”中显示最近的搜索
+Pranešimai	通知
+Pranešimų garsai	通知声音
+Pranešimų skaitymas	通知访问权限
+Pridėti arba pašalinti įrenginį	添加或删除设备
+Pridėti į eilę	添加到队列
+Prijungta	已连接
+Prijungtas {0} įrenginys|Prijungti {0} įrenginiai|Prijungta {0} įrenginių	已连接 {0} 个设备
+Prijungti	连接
+Prisegti	固定
+Prisegti prie juostos	固定到任务栏
+Prisegti čia	固定到此处
+Prisegtos	已固定
+Prisijungimo būdai	登录选项
+Prisijungta	已连接
+Prisijungti	登录
+Pristabdyti naujinimus	暂停更新
+Pritaikymas neįgaliesiems	辅助功能
+Privatumas	隐私
+Procesorius	处理器
+Profilis	配置文件
+Programa	应用
+Programos	应用
+Programos paleidžiant	启动应用
+Puslapiai	页数
+Puslapį	一个屏幕
+Raidės kartojimo greitis	重复速度
+Raiška	分辨率
+Ramus	柔和
+Ratukas slenka po	滚轮每次滚动
+Raudona	红色
+Rašymas	输入
+Redaguoti su Photoshop	在 Photoshop 中编辑
+Redaguoti su „Photoshop“	在 Photoshop 中编辑
+Regionas ir formatai	区域和格式
+Reikia paleisti iš naujo	需要重启
+Reklama pagal pomėgius	个性化广告
+Rikiuoti	排序
+Ritmo bangos	节拍波纹
+Rodinys	查看
+Rodo į	目标
+Rodoma	显示内容
+Rodyklės greitis	指针速度
+Rodyti Wi-Fi tinklus	显示 Wi-Fi 网络
+Rodyti aplanke	在文件夹中显示
+Rodyti darbalaukį	显示桌面
+Rodyti piktogramas	显示图标
+Rodyti pranešimus	显示通知
+Rodyti užrakto ekrane	在锁屏界面上显示
+Rožinė	粉色
+Ruda	棕色
+Ryšio greitis	链接速度
+Ryškumas	亮度
+Ryškūs dainų viršeliai iš „YouTube“	来自 YouTube 的高清歌曲封面
+Sauga ir kita	安全及其他
+Sauga ir kiti	安全及其他
+Saugoma…	正在保存…
+Saugykla	存储
+Sava	自定义
+Sava aplankų spalva	自定义文件夹颜色
+Sava nuotrauka	自定义照片
+Sava spalva	自定义颜色
+Sava šviesos spalva	自定义灯光颜色
+Sekundės	秒
+Seniau	更早
+Shift	Shift
+Sistema	文件系统
+Sistemos garsai ir įrenginių ypatybės	系统声音和设备属性
+Slinkti į priešingą pusę	反向滚动
+Slėpti iš juostos	不在任务栏中显示
+Spalva pagrinde	背景染色
+Spalva stikle	玻璃染色
+Spalvos	颜色
+Spalvų profilis	颜色配置文件
+Spausdintuvai	打印机
+Spauskite „{0}“	按“{0}”
+Spustelėti bakstelėjus	轻触以单击
+Srautas	比特率
+Stačias	纵向
+Stačias apverstas	纵向(翻转)
+Stiklo skaidrumas	玻璃透明度
+Stilius	样式
+Subalansuotai	平衡
+Subtitrai	字幕
+Sukurta	创建日期
+Susieta	已配对
+Suspausti į ZIP	压缩为 ZIP
+Svetainėms rodyti mano kalbas	向网站显示我的语言
+Sąrašas	列表
+Takelis {0}	曲目 {0}
+Talpa	容量
+Tamsumas	暗度
+Tamsus režimas	深色模式
+Tarpai tarp ikonų	图标间距
+Tarpas nuo krašto	与边缘的距离
+Tas pats abiejuose	复制
+Taupiai	节能
+Taupyti fono programas	限制后台应用
+Taškai	像素数
+Teksto dokumentas	文本文档
+Telefonas	手机
+Tema	主题
+Temos spalva	主题颜色
+Terminalas	终端
+Tik kitas	仅第二屏幕
+Tik skaityti	只读
+Tik šis	仅电脑屏幕
+Tik žadintuvai	仅限闹钟
+Tikrinama	正在检查
+Tikrinta: {0}	上次检查: {0}
+Tikslesnis judėjimas	提高指针精确度
+Tinklas	网络
+Tinklas ir internetas	网络和 Internet
+Tinklas, garsas ir baterija	网络、声音和电池
+Tinklelis	网格
+Tipas	类型
+Toliau	下一步
+Tonai	灰度
+Trūksta „{0}“ kodeko	缺少“{0}”编解码器
+Tuščia	空
+Tuščias aplankas	空文件夹
+Tęsiama nuo {0}	从 {0} 继续播放
+Uždaryta	已阻止
+Uždaryta visam kompiuteriui	已在整台电脑上阻止
+Uždaryti	关闭
+Uždaryti visus langus	关闭所有窗口
+Užduočių tvarkytuvė	任务管理器
+Užimta	已用空间
+Užimta iš {0} GB	已使用，共 {0} GB
+Užmigdyti	睡眠
+Užrakinti	锁定
+Užrakto ekranas	锁屏界面
+Vaizdas	图像
+Vaizdo plokštė	显卡
+Vaizdo įrašai	视频
+Vakar	昨天
+Vakar {0}	昨天 {0}
+Valstybės atkūrimo diena	立陶宛国家重建日
+Varis	铜
+Veikti ir prijungus pelę	连接鼠标时保持开启
+Velykos	复活节
+Versija	版本
+Viduje	内容
+Vidutinės	中
+Vidutinės nuotraukos	中等照片
+Vidutinės piktogramos	中等图标
+Vienas platus	扩展
+Vieta	位置
+Vietinė paskyra	本地帐户
+Vietos	位置
+Violetinė	紫色
+Virš langų	位于窗口上方时
+Viršelio dydis	封面大小
+Viršelis	封面
+Visa galia	最佳性能
+Visa istorija	全部历史记录
+Visa kita	其他所有内容
+Visa nuotrauka	整张照片
+Visada rodyti juostoje	始终在任务栏中显示
+Visada viršuje	始终置顶
+Visas aplankas	整个文件夹
+Visas ekranas	全屏
+Visi	全部
+Visi failai	所有文件
+Visi privatumo nustatymai	所有隐私设置
+Visiems naudotojams	所有用户
+Viskas įdiegta	你使用的是最新版本
+Visos paleidimo programos	所有启动应用
+Visos programos	所有应用
+Visų šventųjų diena	诸圣节
+Vykdyti administratoriaus teisėmis	以管理员身份运行
+Vynas	酒红
+Vėlinės	追思亡者节
+Win + E atidaro Onyx	用 Win + E 打开 Onyx
+Windows klavišas atidaro Onyx pradžią	用 Windows 键打开 Onyx 开始菜单
+Windows langai	Windows 窗口
+Windows naujinimai	Windows 更新
+Windows nustatymai	Windows 设置
+Windows pradžios meniu	Windows 开始菜单
+Windows temos	Windows 主题
+Windows užduočių juosta	Windows 任务栏
+Windows įrankiai	Windows 工具
+Ypatybės	属性
+ir dar {0} naujas laiškas|ir dar {0} nauji laiškai|ir dar {0} naujų laiškų	还有 {0} 封新邮件
+ką tik	刚刚
+laisva {0}	{0} 可用
+po {0} d.	{0} 天后
+prieš {0} d.	{0} 天前
+prieš {0} min.	{0} 分钟前
+prieš {0} val.	{0} 小时前
+rekomenduojama	推荐
+rytoj	明天
+tada	然后
+vakar	昨天
+{0} B	{0} B
+{0} GB	{0} GB
+{0} Gb/s	{0} Gbps
+{0} Hz	{0} Hz
+{0} KB	{0} KB
+{0} MB	{0} MB
+{0} MP	{0} MP
+{0} Mb/s	{0} Mbps
+{0} TB	{0} TB
+{0} Wh	{0} Wh
+{0} aplankas|{0} aplankai|{0} aplankų	{0} 个文件夹
+{0} bitas|{0} bitai|{0} bitų	{0} 位
+{0} daina|{0} dainos|{0} dainų	{0} 首歌曲
+{0} eil.	{0} 行
+{0} elementas, {1}|{0} elementai, {1}|{0} elementų, {1}	{0} 个项目，{1}
+{0} elementas|{0} elementai|{0} elementų	{0} 个项目
+{0} failas|{0} failai|{0} failų	{0} 个文件
+{0} iš {1} GB	{0} / {1} GB
+{0} min	{0} 分钟
+{0} min.	{0} 分钟
+{0} mm	{0} 毫米
+{0} val.	{0} 小时
+{0} – kopija	{0} – 副本
+{0}, pagrindinis	{0}，主显示器
+Į dešinę	向右旋转
+Į kairę	向左旋转
+Įdiegta	已安装
+Įdiegti	安装
+Įdiegtos programos	安装的应用
+Įgaliotasis serveris	代理
+Įjungta	开
+Įjungti garsą	取消静音
+Įkelti neišpakuotą	加载未打包的扩展程序
+Įklijuokite adresą į lauką „{0}“	将地址粘贴到“{0}”
+Įklijuokite adresą „{0}“ viršuje	将地址粘贴到 {0} 顶部
+Įklijuoti	粘贴
+Įkrauta	已充满
+Įkrovimo ciklai	充电循环次数
+Įprasta	默认
+Įprastas	正常
+Įrašyti kadrą	保存当前帧
+Įrenginiai	设备
+Įsiminti paleistas programas	记住打开过的应用
+Šalinti	删除
+Šalinti programą	卸载
+Šiais metais	今年
+Šiandien	今天
+Šiandien {0}	今天 {0}
+Šio aplanko nebėra	此文件夹已不存在
+Šio kompiuterio ekranas	本机屏幕
+Šis ekranas nepalaiko	此显示器不支持
+Šis kompiuteris	此电脑
+Šiukšlinė	回收站
+Šią savaitę	本周
+Šriftai	字体
+Šriftas	字体
+Šviesa iš viršaus	顶部光线
+Šviesa sustabdžius	暂停时的灯光
+Šviesos dydis	灯光大小
+Šviesos ryškumas	灯光亮度
+Šviesos spalva	灯光颜色
+Šviesos spalvingumas	灯光饱和度
+Švytintis aktyvaus lango kraštas	活动窗口发光边缘
+Švytėjimas juostoje	任务栏光晕
+Švytėjimas už juostos	任务栏后方光晕
+Šį mėnesį	本月
+šiandien	今天
+Žalia	绿色
+Žolinė	圣母升天节
+Žydra	青色
+„Microsoft“ paskyra	Microsoft 帐户
+„Windows“ sauga	Windows 安全中心
+Diegiama…	正在安装…
+Nepavyko įdiegti	无法安装
+Onyx Fonas	Onyx 壁纸
+Onyx Naršyklė	Onyx 文件资源管理器
+Onyx pašalintas	已移除 Onyx
+Paruošta	准备就绪
+Reikia „Windows 11“	需要 Windows 11
+Trūksta failų: išskleiskite visą aplanką	缺少文件：请解压整个文件夹
+Šalinama…	正在移除…
+Aura	灵光
+Burtai	魔法
+Drugeliai	蝴蝶
+Energija	能量
+Fejerverkai	烟花
+Greičio linijos	速度线
+Holograma	全息
+Laužas	篝火
+Magiškas ratas	魔法阵
+Portalas	传送门
+Sakura	樱花
+Skystas metalas	液态金属
+Fono spalva	背景颜色
+Judantis fonas	动态壁纸
+Pradėti	开始使用
+Grąžinti viską, kaip buvo	全部恢复原状
+Programų langai	应用窗口
+{0} eilutė|{0} eilutės|{0} eilučių	{0} 行
+Išjungti PC	关机
+Ištuštinti	清空
+Failų sistema	文件系统
+Plėtiniai (Edge)	扩展
+Kūrėjo režimas (Edge)	开发人员模式
+Įkelti neišpakuotą (Edge)	加载解压缩的扩展
+Naujas skirtukas (Edge)	新建标签页
+Interneto naršyklė	浏览器
+Be efekto	无效果
+Trūksta „Windows Media Feature Pack“	缺少 Windows Media Feature Pack
+Prisegta	已固定
+Išdiegti	卸载
+Pašalinti programą	卸载
+Reaktorius	反应堆
+Magijos bokštas	法师塔
+Anime dangus	动漫天空
+Anime naktis	动漫之夜
+Naujas miestas	霓虹都市
+Medūzos	水母
+Iš tinklo	已接通电源
+Nepavyko pašalinti	无法移除
+Paprastų aplankų ikonos	普通文件夹图标
+Paprastų aplankų ikonos liko Onyx: Windows neleido jų pakeisti.	普通文件夹图标仍为 Onyx 图标：Windows 不允许还原。
+Valdymo skydas	控制面板
+Pakeitus galūnę failas gali nebeatsidaryti	更改扩展名后，文件可能无法打开
+Archyvas apsaugotas slaptažodžiu	压缩包受密码保护
+Šio aplanko perkelti ar ištrinti negalima	此文件夹无法移动或删除
+Į šiukšlinę perkelti nepavyko	无法移到回收站
+Kopija išsaugota be fotografavimo duomenų	已保存副本，但不含拍摄信息
+Mikrofonas išjungtas	麦克风已关闭
+Mikrofonas įjungtas	麦克风已打开
+Darbalaukis {0}	桌面 {0}
+Dabar niekas negroja	当前没有播放
+Išbandyti mikrofoną	测试麦克风
+{0} W	{0} 瓦
+Nieko	无操作
+Išjungti ir įsiminti	休眠
+Uždarius dangtį	合上盖子时
+Maitinimo mygtukas	电源按钮
+Kuo atidaroma	打开方式
+Interneto puslapiai	网页
+Failų galūnės	文件扩展名
+Paslėpti failai	隐藏的文件
+Sisteminiai failai	系统文件
+Visas kelias lango viršuje	标题栏中显示完整路径
+Kopijavimo langas	复制窗口
+Numatytosios programos	默认应用
+Skaičiuojama	正在计算
+Vieta diske	磁盘空间
+Disko žemėlapis	磁盘地图
+Kas tai daro	由谁处理
+Garso ir ryškumo ženklas	音量和亮度提示
+Ekrano nuotraukos	屏幕截图
+Aplankų ikonos	文件夹图标
+Ekrano nuotraukos ir iškarpinė	截图和剪贴板
+Paruošta vos atleidus pelę	松开鼠标即完成截图
+Išsaugoti ir aplanke	同时保存到文件夹
+Pamiršti iškarpinę užrakinus	锁定时清空剪贴板
+Juosta ir pradžia	任务栏和“开始”
+Caps Lock ir Num Lock ženklas	大写锁定和数字锁定提示
+Dar Windows nustatymuose	Windows 设置中的更多选项
+Skaidrūs Windows langai	Windows 透明效果
+Windows langų judesiai	Windows 动画
+Pasirinkti	选择
+Langas per visą ekraną	最大化的窗口
+Baigiasi virš juostos	止于任务栏上方
+Eina po juosta	延伸到任务栏下方
+Laikas	时间
+Kiti miestai	其他城市
+Pridėti	添加
+24 valandos	24 小时制
+Savaitė prasideda	每周开始于
+Dabar naudojama	正在使用
+dabar	现在
+Dabar dirba	正在运行
+Pagrindinis ekranas	主显示器
+Tinklai aplinkui	附近的网络
+Rodyti	显示
+Ryšys	连接
+Ratukas slenka langą po rodykle	滚动指针下的窗口
+Num Lock įjungtas nuo pradžių	启动时开启 Num Lock
+Shift penkis kartus	连按五次 Shift
+Lipnūs klavišai	粘滞键
+Rodyklė	指针
+Rodyklės dydis	指针大小
+Slėpti rašant	键入时隐藏
+Rasti paspaudus Ctrl	按 Ctrl 定位
+Kaip buvo	恢复原状
+Failai	文件
+Failų parinkimo langas	文件选择器
+Iškarpinė	剪贴板
+Nėra teisės	没有权限
+Naudoja {0}	正被 {0} 使用
+Jo čia nebėra	已不在此处
+Per ilgas pavadinimas	名称过长
+Failas šiam diskui per didelis	文件对此驱动器来说太大
+Nutrūko ryšys	连接已断开
+Aplanko negalima įdėti į jį patį	文件夹不能放入其自身
+Perkelta	已移动
+Pristabdyta	已暂停
+Kopijuojama	正在复制
+Perkeliama	正在移动
+Grąžinama	正在撤消
+Trinama	正在删除
+Liko {0} s	剩余 {0} 秒
+į {0}	到 {0}
+Tęsti	继续
+Pristabdyti	暂停
+{0} iš {1}	{0} / {1}
+{0}/s	{0}/秒
+Laukia atsakymo	等待答复
+Jau yra aplanke {0}	{0} 中已存在
+Atkeliaujantis	新文件
+Esamas	现有文件
+Visiems likusiems ({0})	应用于其余全部 ({0})
+Palikti abu	两个都保留
+Palikti naujesnius	保留较新的
+Praleisti	跳过
+Pakeisti	替换
+Reikia	所需
+Vis tiek tęsti	仍然继续
+Ištrinti visam laikui?	永久删除?
+Išvalyti šiukšlinę?	清空回收站?
+Nenukopijuota: {0}	未复制: {0}
+Neperkelta: {0}	未移动: {0}
+Neištrinta: {0}	未删除: {0}
+Bandyti dar kartą	重试
+Naujausi	最近
+Nukopijuotas {0}	已复制 {0}
+Programa ima failus tik iš vieno aplanko	此应用只接受同一文件夹中的文件
+„{0}“ jau yra	“{0}”已存在
+Įrašyti	保存
+Įrašyti kaip	另存为
+Rodyklė pelei	指针
+Strėlė	箭头
+Linija	直线
+Rėmelis	方框
+Pieštukas	画笔
+Žymeklis	荧光笔
+Tekstas	文字
+Numeris	编号
+Kvadratėliai	马赛克
+Atšaukti veiksmą	撤销
+Grąžinti veiksmą	重做
+Tekstas iš nuotraukos	提取图中文字
+Įrašyti vaizdą	录制视频
+Prisegti virš visko	置顶显示
+Išsaugoti	保存
+Ekrano nuotrauka {0}	屏幕截图 {0}
+Neseniai naudoti	最近使用
+Įklijuoti be formatavimo	无格式粘贴
+Jaustukai	表情符号
+Ženklai	符号
+Veidukai	笑脸
+Žmonės	人物
+Gyvūnai ir gamta	动物与自然
+Maistas ir gėrimai	食物与饮料
+Laisvalaikis	休闲
+Kelionės ir vietos	旅行与地点
+Daiktai	物品
+Simboliai	标志
+Skyryba	标点
+Valiutos	货币
+Matematika	数学
+Rodyklės	指针
+Raidės	字母
+šypsena, džiaugsmas	微笑, 开心, 高兴
+juokas, juokinga	大笑, 搞笑, 哈哈
+meilė, širdis	爱, 心, 爱心
+bučinys	亲吻, 吻
+liūdesys, ašaros, verkti	难过, 眼泪, 哭
+pyktis	生气, 愤怒
+baimė	害怕, 恐惧
+nuostaba	惊讶, 震惊
+miegas, pavargęs	睡觉, 困, 累
+liga, serga	生病, 感冒
+karšta	热, 炎热
+šalta	冷, 寒冷
+galvoti, mintis	思考, 想法
+mirktelėti	眨眼
+liežuvis	舌头, 吐舌
+tyla, paslaptis	安静, 秘密
+apkabinti	拥抱
+šventė, vakarėlis	派对, 庆祝
+gimtadienis	生日
+mirtis, kaukolė	死亡, 骷髅
+velnias	魔鬼, 恶魔
+vaiduoklis	幽灵, 鬼
+robotas, ateivis	机器人, 外星人
+klounas	小丑
+kakutis	便便
+ranka	手
+gerai, patinka, nykštys	好, 赞, 点赞
+blogai, nepatinka	不好, 踩
+ploti, bravo	鼓掌, 棒
+ačiū, prašau, malda	谢谢, 请, 祈祷
+jėga, raumuo	力量, 肌肉, 加油
+pirštas	手指
+labas, sveikas, iki	你好, 再见
+susitarta	成交, 握手
+pergalė, taika	胜利, 和平
+akis, žiūrėti	眼睛, 看
+burna, lūpos	嘴, 嘴唇
+ausis	耳朵
+nosis	鼻子
+kūdikis, vaikas	宝宝, 孩子
+šeima, tėvai	家庭, 父母
+vyras	男人
+moteris	女人
+darbas, biuras	工作, 办公室
+gydytojas, vaistai, ligoninė	医生, 药, 医院
+policija	警察
+gaisrininkas	消防员
+karalius, karūna	国王, 王冠
+virėjas, gaminti	厨师, 做饭
+mokytojas, mokykla	老师, 学校
+nežinau	不知道, 耸肩
+bėgti	跑步
+šokti	跳舞
+šuo	狗
+katė	猫
+pelė	老鼠, 鼠标
+triušis, kiškis	兔子
+lapė, vilkas	狐狸, 狼
+meška	熊
+arklys, vienaragis	马, 独角兽
+karvė	牛
+kiaulė	猪
+beždžionė	猴子
+liūtas, tigras	狮子, 老虎
+paukštis, višta	鸟, 鸡
+žuvis, banginis	鱼, 鲸鱼
+gyvatė, drakonas	蛇, 龙
+vabzdys, bitė, voras	昆虫, 蜜蜂, 蜘蛛
+gėlė, rožė	花, 玫瑰
+medis, augalas, lapas	树, 植物, 叶子
+grybas	蘑菇
+saulė	太阳
+mėnulis, naktis	月亮, 夜晚
+žvaigždė	星星
+debesis, lietus, orai	云, 雨, 天气
+sniegas, žiema	雪, 冬天
+ugnis	火
+vanduo, lašas, jūra	水, 水滴, 海
+vaivorykštė	彩虹
+žaibas, elektra	闪电, 电
+žemė, pasaulis	地球, 世界
+vaisius, obuolys, uogos	水果, 苹果
+daržovė	蔬菜
+duona	面包
+sūris	奶酪
+mėsa	肉
+pica, mėsainis	披萨, 汉堡
+kiaušinis	鸡蛋
+maistas, valgyti	食物, 吃饭
+ryžiai, sušiai	米饭, 寿司
+ledai	冰淇淋
+tortas, saldumynai, šokoladas	蛋糕, 糖果, 巧克力
+kava, arbata	咖啡, 茶
+alus	啤酒
+vynas, šampanas	葡萄酒, 香槟
+gėrimas	饮料
+kamuolys, futbolas, krepšinis	球, 足球, 篮球
+sportas	运动, 健身
+laimėti, taurė, medalis	冠军, 奖杯, 奖牌
+žaidimas	游戏
+muzika, daina	音乐, 歌
+filmas, kinas	电影
+nuotrauka, fotoaparatas	照片, 相机
+menas, dažai	艺术, 绘画
+magija	魔法
+automobilis	汽车
+autobusas, traukinys, metro	公交, 火车, 地铁
+sunkvežimis, traktorius	卡车, 拖拉机
+lėktuvas, skrydis	飞机, 航班
+laivas	船
+dviratis, motociklas	自行车, 摩托车
+raketa, kosmosas	火箭, 太空
+namas, namai	房子, 家
+miestas, pastatas	城市, 建筑
+kelionė, atostogos, paplūdimys	旅行, 假期, 海滩
+kalnas, stovykla	山, 露营
+bažnyčia	教堂
+laikas, laikrodis	时间, 钟表
+kalendorius, data	日历, 日期
+telefonas, skambinti	电话, 手机
+kompiuteris	电脑
+lemputė, šviesa, idėja	灯泡, 光, 主意
+pinigai, mokėti	钱, 付款
+pirkti, parduotuvė	购物, 商店
+dovana	礼物
+laiškas, paštas, siunta	信, 邮件, 包裹
+knyga, skaityti	书, 阅读
+rašyti, pieštukas	写, 铅笔
+žirklės, kirpti	剪刀, 剪
+failas, aplankas, dokumentas	文件, 文件夹, 文档
+diagrama, augimas	图表, 增长
+vieta, prisegti	位置, 图钉
+spyna, raktas, saugu	锁, 钥匙, 安全
+įrankiai, taisyti	工具, 修理
+bomba, sprogimas	炸弹, 爆炸
+šiukšlės, rūšiuoti	垃圾, 回收
+ieškoti	搜索, 查找
+skambutis, pranešimas, garsas	铃铛, 通知, 声音
+mokslas	科学
+valyti, plauti	打扫, 清洗
+dėmesio, pavojus	注意, 警告, 危险
+taip, varnelė, padaryta	是, 对勾, 完成
+ne, kryžiukas	不, 叉, 错误
+klausimas	问题, 问号
+šauktukas, svarbu	感叹号, 重要
+rodyklė	箭头
+skaičius	数字
+vėliava	旗帜
+apskritimas	圆, 圆圈
+kvadratas	方块, 正方形
+Helovinas	万圣节
+vestuvės	婚礼
+drabužiai, suknelė	衣服, 裙子
+batai	鞋子
+kepurė, skrybėlė	帽子
+makiažas, grožis, nagai	化妆, 美容, 指甲
+krepšys, rankinė	包, 手提包
+akiniai	眼镜
+žiedas, deimantas	戒指, 钻石
+euras	欧元
+doleris	美元
+svaras sterlingų	英镑
+laipsnis, temperatūra	度, 温度
+brūkšnys	破折号, 连字符
+kabutės	引号
+begalybė	无穷
+autorių teisės, prekės ženklas	版权, 商标
+pliusas, minusas, daugyba	加, 减, 乘
+lygu, nelygu	等于, 不等于
+raudona	红色
+oranžinė	橙色
+geltona	黄色
+žalia	绿色
+mėlyna	蓝色
+violetinė	紫色
+rožinė	粉色
+juoda	黑色
+balta	白色
+ruda	棕色
+Ekrano įrašas {0}	屏幕录制 {0}
+Atidaryti su %1	用 %1 打开
+Aplankų dydžiai	文件夹大小
+Atidaryti kitoje pusėje	在另一侧打开
+Atsisiųsta	已下载
+Ctrl+Shift+T	Ctrl+Shift+T
+Ctrl+T	Ctrl+T
+Ctrl+W	Ctrl+W
+Ctrl+H	Ctrl+H
+DIDŽIOSIOS RAIDĖS	大写
+Dažni aplankai	常用文件夹
+Dubliuoti	复制标签页
+Dvi pusės	双栏
+Grupuoti	分组
+Grąžinti uždarytą	重新打开已关闭的
+Keisti dalį	替换部分
+Keisti į	替换为
+Kiekvienas Žodis	每个单词
+Kopijuoti į kitą pusę	复制到另一侧
+Nauja kortelė	新建标签页
+Naujas vardas	新名称
+Nerodyti pradžioje	不在主页显示
+Perkelti į kitą pusę	移动到另一侧
+Perkelti į naują langą	移到新窗口
+Pirma raidė	首字母
+Senas vardas	原名称
+Skirti didžiąsias raides	区分大小写
+Stulpeliai	列
+Uždaryti kitas	关闭其他
+data	日期
+mažosios raidės	小写
+vardas	名称
+{0} nepavyko	{0} 个失败
+{0} vardas netinka|{0} vardai netinka|{0} vardų netinka	{0} 个名称不可用
+Visur	全部
+Viršuje	上方
+Apačioje	下方
+Apskritime	圆形区域
+Tik arti	仅近处
+Tik toli	仅远处
+Kur nupiešta	涂抹处
+Įprastai	正常
+Švelniai	柔和
+Šešėlis	阴影
+Ištirpimas	溶解
+Šviesos banga	光波
+Kino juosta	电影胶片
+Auksinė valanda	黄金时刻
+Šaltas rytas	清冷早晨
+Vakaro mėlis	蓝调时刻
+Matinė	哑光
+Sidabras	银色
+Sodri	浓郁
+Nespalvota	黑白
+Kryptis	方向
+Spalvos stiprumas	颜色强度
+Žaibai	闪电
+Tėkmė	流动
+Siūbavimas	摇曳
+Bangos ilgis	波长
+Gūsiai	阵风
+Iš apačios	从下方
+Iš viršaus	从上方
+Iš kairės	从左侧
+Iš dešinės	从右侧
+Laikosi	固定端
+Bangos	波浪
+Blizgesys	闪光
+Atspindys	倒影
+Gyva šviesa	灵动之光
+Švytėjimas	光晕
+Kvėpavimas	呼吸
+Žvakė	烛光
+Neonas	霓虹
+Pobūdis	特性
+Karštis	热浪
+Garai	蒸汽
+Storis	粗细
+Didelis	大
+Viena eilutė	单行
+Dvi eilutės	双行
+Diena	日期
+Jautrumas	灵敏度
+Žiedas	圆环
+Banga	波形
+Čia įrašyti negalima	无法保存到此处
+Paties fono failo nebėra	壁纸文件已不存在
+Fonas per didelis	壁纸过大
+Šis failas sugadintas	此文件已损坏
+Šiam fonui reikia naujesnio Onyx	此壁纸需要更新版本的 Onyx
+Šiame faile nėra paties fono	此文件中没有壁纸
+Raibuliai	涟漪
+Perspektyva	透视
+Biblioteka	库
+Studija	工作室
+Viskas	全部
+Scenos	场景
+Mano	我的
+Mėgstami	收藏
+Mėgstamas	添加到收藏
+Nebemėgstamas	取消收藏
+Mėgstamų dar nėra	还没有收藏
+Grojaraštis	播放列表
+Grojaraščiai	播放列表
+Naujas grojaraštis	新建播放列表
+Grojaraštis tuščias	播放列表为空
+Į grojaraštį	添加到播放列表
+Išimti iš grojaraščio	从播放列表移除
+Pašalinti grojaraštį	删除播放列表
+Nustatyti grojaraštį	设为当前播放列表
+Čia dar nieko nėra	这里还没有内容
+Pridėti failus	添加文件
+Pridėti aplanką	添加文件夹
+Atverti studijoje	在工作室中打开
+Atverti	打开
+Per visą ekraną	全屏
+Dar kartą su kitais nustatymais	以其他设置再添加一份
+Pašalinti iš sąrašo	从列表中移除
+Grąžinti pašalintus	恢复已移除的
+Fonas išjungtas	壁纸已关闭
+{0} ekranas	显示器 {0}
+Onyx šablonas	Onyx 模板
+Šablonas	模板
+Šablonai	模板
+Naujas šablonas	新建模板
+Įrašyti kaip šabloną	另存为模板
+Įrašyti į failą	保存到文件
+Įrašyta	已保存
+Nepavyko įrašyti	无法保存
+Failo nepavyko perskaityti	无法读取文件
+Šio failo nepavyksta parodyti	无法显示此文件
+Gerai	确定
+Kopijuoti nustatymus	复制设置
+Įklijuoti nustatymus	粘贴设置
+Atkurti pradinius	重置
+Sluoksniai	图层
+Derinimas	混合
+Kur	位置
+Riba	边界
+Spindulys	半径
+Krašto minkštumas	边缘柔和度
+Oras ir šviesa	天气与光线
+Magija	魔法
+Pagyvinti nuotraukos dalį	让照片局部动起来
+Laikrodis ir muzika	时钟与音乐
+Piešti sritį	涂抹区域
+Keisti sritį	编辑区域
+Pažymėti, kas arti	标记近处
+Keisti, kas arti	编辑近处
+Kas arti	近处
+Teptukas	画笔
+Trintukas	橡皮擦
+Lazdelė	魔棒
+Panašumas	相似度
+Minkštumas	柔和度
+Ieškoma	正在查找
+Surasti	查找
+Dangus	天空
+Priglausti prie kraštų	贴合边缘
+Baigta	完成
+Panašių kadrų nerasta	未找到相似的画面
+Suderinti	匹配
+Pabaigos jungtis	循环衔接
+Kadras	取景
+Artinimas	缩放
+Grąžinti į vidurį	居中
+Kontrastas	对比度
+Šešėliai	阴影
+Šviesios vietos	高光
+Šiluma	色温
+Atspalvio stiprumas	色调强度
+Grūdėtumas	颗粒
+Be spalvos	无色调
+Kadrai per sekundę	每秒帧数
+Ilsėtis, kai žaidžiama	玩游戏时暂停
+Vienas vaizdas per visus ekranus	一张图横跨所有显示器
+Šis fonas jau pridėtas	此壁纸已添加
+Pridėti šį foną	添加此壁纸
+Kas kurį laiką	按间隔
+Pagal valandą	按时间
+Įjungus	启动时
+Kas	每隔
+Atsitiktine tvarka	随机顺序
+Vis kitoks	每次不同
+Kitas fonas	下一张壁纸
+Ramybė	宁静
+Lietaus vakaras	雨夜
+Žiemos rytas	冬日清晨
+Kinas	电影
+Sapnas	梦境
+Giedra naktis	晴夜
+Ruduo	秋天
+Sena juosta	老胶片
+Švarus vaizdas	纯净画面
+Rašant eiti į failą	键入时跳转到文件
+Dainos mygtukai peržiūroje	预览中显示音乐控件
+Ant ikonų	图标上
+Eiga ir ženkleliai	进度和角标
+Atverti užtemptus failus	打开拖放的文件
+Neseniai atverti failai meniu	菜单中显示最近的文件
+Klavišų deriniai	键盘快捷键
+Perjungti langus	切换窗口
+Visi langai	所有窗口
+Ekrano nuotrauka	屏幕截图
+Ekrano įrašas	屏幕录制
+Filmuojant įrašyti kompiuterio garsą	录屏时录制电脑声音
+Filmuojant įrašyti mikrofoną	录屏时录制麦克风
+Pažymėti viską	全选
+Jungtis	连接
+Jungiamasi…	正在连接…
+Slaptažodis	密码
+Neteisingas slaptažodis	密码错误
+Atsijungti nuo tinklo	断开连接
+Prisijungti nepavyko	无法连接
+Įjungti vietos nustatymą	打开定位
+Prisiminti skirtukus	记住标签页
+Neseniai atverti failai pradžioje	主页显示最近文件
+Prijungta prie elektros	已接通电源
+Pervadinti kelis failus kartu	同时重命名多个文件
+Už to, kas arti	前景之后
+Apversti sritį	反转区域
+Tikras gylis	真实景深
+Ratu	环绕
+Gilyn	向深处
+Į šoną	向侧面
+Iš rankų	手持
+Vertigo	眩晕
+Pelės pėdsakas	鼠标轨迹
+Žvaigždžių dulkės	星尘
+Burbulai	泡泡
+Redaguoti	编辑
+Atidaryti aplanką	打开文件夹
+Laisvas	自由
+Originalus	原始
+Posvyris	拉直
+Prieš	编辑前
+Sodrumas	饱和度
+Spausdinti	打印
+Nepavyko išspausdinti	无法打印
+Pakartoti veiksmą	重做
+Pakeitimai atmesti	已放弃更改
+Išskleisti	解压
+Išskleisti viską	全部解压
+Išskleidžiama	正在解压
+Išskleista	已解压
+Suspaudžiama	正在压缩
+Suspausta	已压缩
+Nepavyko atverti archyvo	无法打开压缩包
+Ctrl+C	Ctrl+C
+Archyvai atsidaro kaip aplankai	像文件夹一样打开压缩包
+Aplankai atsidaro iškart	立即打开文件夹
+Vykdyti	运行
+Pasirinkti paveikslą	选择图片
+Laikrodis, užrašai ir paveikslai	时钟、文字和图片
+Užrašas	文字
+Paveikslas	图片
+Tarpai	间距
+Pasukimas	旋转
+Paprastas	简洁
+Platus	宽体
+Knyginis	衬线
+Ranka rašytas	手写
+Siauras	窄体
+Raštas	字体
+Stovi	静止
+Plūduriuoja	漂浮
+Siūbuoja	摇摆
+Sukasi	转动
+Pulsuoja	脉动
+Praskrenda	飞过
+Atgaivinti	赋予生机
+Grafika	图形
+{0} MB/s	{0} MB/秒
+Reikia administratoriaus	需要管理员权限
+Be jo Windows sustos	结束后 Windows 将停止运行
+Vis tiek baigti	仍要结束
+Pirmenybė	优先级
+Aukšta	高
+Didesnė	高于正常
+Normali	正常
+Mažesnė	低于正常
+Žema	低
+Rodyti procesus	显示进程
+Slėpti procesus	隐藏进程
+Paleisti darbalaukį iš naujo	重启桌面
+Rodyti langą	显示窗口
+Baigti su viskuo, ką paleido	连同其启动的全部结束
+iš {0}	共 {0}
+Skaito	读取
+Rašo	写入
+Užimtas	占用
+Gauna	接收
+Siunčia	发送
+Neatsako	未响应
+Baigti	结束
+Virš kitų langų	置于顶层
+Windows užduočių tvarkytuvė	Windows 任务管理器
+Neužsidaro	无法关闭
+Plėtinys	扩展
+Efektyvumo režimas	效率模式
+Puslapis	页面
+Žodžiai	歌词
+Eilė	播放队列
+Lygus	平直
+Bosai	低音
+Balsas	人声
+Ryškus	高音
+Tyliai	小音量
+{0} neprijungtas	{0} 未连接
+Ieškoti visur	在所有位置搜索
+Pervadinta	已重命名
+Išjungti Onyx?	退出 Onyx?
+Nutraukti ir išjungti	停止并退出
+Išjungti, kai baigs	完成后退出
+Siūlyti anuliuoti	提供撤消
+PDF failų peržiūros	PDF 预览
+Žiedai	星环
+Mėnulio vartai	月之门
+Horizontas	地平线
+Paukščiai	飞鸟
+Planeta	行星
+Šviesos kryptis	光线方向
+Oras priešais	前方薄雾
+Mėnulis	月球
+Su žiedais	带环
+Dujų milžinė	气态巨行星
+Žemė	地球
+Ugninė	熔岩
+Šiaurės naktis	北国之夜
+Kitas pasaulis	另一个世界
+Mėnesiena	月光
+Gylis pagal pelę	景深跟随鼠标
+Langų išdėstymas	窗口布局
+Tarpas tarp langų	窗口间距
+Onyx dar kopijuoja failus. Palaukite, kol baigs, ir bandykite iš naujo.	Onyx 仍在复制文件。请等待完成后再试。
+Dar kopijuojami failai. Nutraukti kopijavimą?	仍在复制文件。要停止复制吗？
+Palikti jūsų nustatymus, paveikslėlius ir prisegtą iškarpinę?	保留您的设置、图片和已固定的剪贴板内容吗？
+Onyx pašalintas, bet ne viskas „Windows“ grąžinta, kaip buvo.	Onyx 已删除，但 Windows 中并非所有内容都已恢复原样。
+Įdiekite Onyx dar kartą ir vėl pašalinkite: jo užrašai palikti.	请重新安装 Onyx，然后再次删除：它的记录已保留。
+Rasta tekste	在文本中找到
+Ieškoti ir failų tekste	同时搜索文件内容
+Orbita	轨道
+Debesų aplankai šone	在侧边栏显示云文件夹
+Telefonai ir fotoaparatai šone	在侧边栏显示手机和相机
+Atrakinkite įrenginį ir leiskite prieigą jo ekrane	请解锁设备并在其屏幕上允许访问
+Kopijuoti į „{0}“	复制到“{0}”
+{0} neatsako	{0} 没有响应
+Dangaus salos	天空之岛
+Diskas apsaugotas nuo įrašymo	磁盘受写保护
+Nepavyko sukurti	无法创建
+Saugiai atjungti	安全弹出
+Diskas užrakintas	驱动器已锁定
+Atrakinti	解锁
+Įjungti	打开
+Pradžios juosta	任务栏
+Visuose ekranuose	所有显示器
+Tik pagrindiniame	仅主显示器
+Failo duomenys prie pelės	在指针旁显示文件信息
+Dydis virš langų	在窗口上方的大小
+Sumažėjimo delsa	缩小前的延迟

@@ -1,0 +1,1490 @@
+30 kadrų	30 fps
+Agatas	Akik
+Atspalvis	Renk tonu
+Audra	Fırtına
+Automatiškai	Otomatik
+Be perėjimo	Geçişsiz
+Bokeh	Bokeh
+Debesys	Bulutlar
+Dulkės	Toz
+Efektai	Efektler
+Fonas	Duvar kağıdı
+Galaktika	Galaksi
+Garsas	Ses
+Gelmė	Derinlikler
+Greitis	Hız
+Gylis	Derinlik
+Ieškoma panašiausių kadrų	Eşleşen kareler aranıyor
+Išjungti	Kapat
+Jonvabaliai	Ateş böcekleri
+Judesys	Hareket
+Juodoji skylė	Kara delik
+Kiekis	Miktar
+Kopos	Kum tepeleri
+Kraštų tamsa	Vinyet
+Kristalas	Kristal
+Lapai	Yapraklar
+Lašai	Damlalar
+Lietus	Yağmur
+Lietus už lango	Yağmurlu pencere
+Migla	Pus
+Monolitas	Monolit
+Muzikos ritmas	Müzik ritmi
+Nakties kopos	Gece kum tepeleri
+Naudojant bateriją	Pildeyken
+Nepavyko nustatyti fono	Duvar kağıdı ayarlanamadı
+Nustatyta	Uygulandı
+Nustatyti	Uygula
+Nėra	Kullanılamıyor
+Oniksas	Oniks
+Pabaiga	Bitiş
+Paros šviesa	Günün saati
+Pašvaistė	Kuzey ışıkları
+Perėjimas	Çapraz geçiş
+Pilnai	Tam
+Pradžia	Başlangıç
+Rūkas	Sis
+Slinkimas	Kayma
+Sniegas	Kar
+Sotis	Doygunluk
+Spalva	Renk
+Spinduliai	Işık huzmeleri
+Stabdyti	Duraklat
+Stiklas	Cam
+Stiprumas	Yoğunluk
+Suderinti pradžią ir pabaigą	Başlangıç ve bitişi eşleştir
+Suliejimas	Bulanıklık
+Trukmė	Süre
+Tušas	Mürekkep
+Vaizdo įrašai ir nuotraukos	Videolar ve fotoğraflar
+Vaizdo įrašas	Video
+Vandenynas	Okyanus
+Vanduo	Su
+Visas	Tam
+Visi ekranai	Tüm ekranlar
+{0} %	%{0}
+{0} s	{0} sn
+Šilkas	İpek
+Šviesa	Işık
+Šviesumas	Parlaklık
+Žarijos	Korlar
+Žiedlapiai	Taç yapraklar
+Žvaigždės	Yıldızlar
+(be temos)	(konu yok)
+Administratorius	Yönetici
+Adresatai	Kişiler
+Albumai	Albümler
+Albumas	Albüm
+Alt+Enter	Alt+Enter
+Ametistas	Ametist
+Ankstesnė	Önceki
+Antra Kalėdų diena	Noel'in ikinci günü
+Antra Velykų diena	Paskalya Pazartesisi
+Anuliuoti	Geri al
+Aplankai	Klasörler
+Aplankas	Klasör
+Aplankas:	Klasör:
+Aplankus atidaryti Onyx naršyklėje	Klasörleri Onyx'te aç
+Aplankų spalva	Klasör rengi
+Apversti	Çevir
+Archyvai	Arşivler
+Archyvas	Arşiv
+Archyvas sugadintas arba apsaugotas slaptažodžiu	Arşiv bozuk veya parola korumalı
+Atgal	Geri
+Atidaro	Açan uygulama
+Atidaryti	Aç
+Atidaryti Onyx	Onyx'i aç
+Atidaryti Onyx Grotuve	Onyx Oynatıcı'da aç
+Atidaryti failą…	Dosya aç…
+Atidaryti naujame lange	Yeni pencerede aç
+Atidaryti su	Birlikte aç
+Atidaryti su…	Birlikte aç…
+Atidaryti terminale	Terminalde aç
+Atidaryti šalinimo langą	Kaldırma penceresini aç
+Atidaryti „Onyx“ lange	Onyx'te aç
+Atkarpa nebekartojama	Bölüm artık yinelenmiyor
+Atkarpa nuo {0}	Yineleme başlangıcı: {0}
+Atkurti	Geri yükle
+Atlikėjai	Sanatçılar
+Atlikėjas	Sanatçı
+Atmintis	Bellek
+Atnaujinimo dažnis	Yenileme hızı
+Atnaujinti	Yenile
+Atsarginės kopijos	Yedekleme
+Atsegti	Sabitlemeyi kaldır
+Atsegti nuo juostos	Görev çubuğundan kaldır
+Atsijungti	Oturumu kapat
+Atsisiuntimai	İndirilenler
+Atstatyti	Sıfırla
+Atverti aplanką	Klasör aç
+Atverti failą	Dosya aç
+Atverti kita programa	Başka bir uygulamada aç
+Atverti paštą	E-postayı aç
+Atvirkščiai	Azalan
+Atšaukti	İptal
+Aukštis	Yükseklik
+Autorius	Yazar
+Baigti užduotį	Görevi sonlandır
+Balta šviesa	Beyaz ışık
+Baterija	Pil
+Baterijos naudojimas	Pil kullanımı
+Be judesio	Hareket yok
+Belaidis ekranas	Kablosuz ekran
+Bendrinti internetą telefonui	Mobil etkin nokta
+Bluetooth ir įrenginiai	Bluetooth ve cihazlar
+Bluetooth nerasta	Bluetooth bulunamadı
+Būgnai kairėje, balsas dešinėje	Davullar solda, vokal sağda
+Būklė	Pil sağlığı
+Ctrl	Ctrl
+Ctrl+Shift+N	Ctrl+Shift+N
+Ctrl+V	Ctrl+V
+DNS ir adapteriai	DNS ve bağdaştırıcılar
+Dabar	Şu an çalan
+Dabar neužmigti	Şimdi uyanık tut
+Dainos	Şarkılar
+Dangtis ir maitinimo mygtukas	Kapak ve güç düğmesi
+Dar	Diğer
+Darbalaukio fonas	Masaüstü arka planı
+Darbalaukio fonas pakeistas	Masaüstü arka planı değiştirildi
+Darbalaukis	Masaüstü
+Darbo diena	İşçi Bayramı
+Data	Tarih
+Daugiau	Diğer
+Dažnis	Örnekleme hızı
+Del	Del
+Demonstracija	Slayt gösterisi
+Dešinio klavišo meniu	Sağ tıklama menüsü
+Dešinysis	Sağ
+Dešinysis mygtukas dviem pirštais	İki parmakla sağ tıklama
+Didelės	Büyük
+Didelės nuotraukos	Büyük fotoğraflar
+Didelės piktogramos	Büyük simgeler
+Didinti	Yakınlaştır
+Didinti dviem pirštais	Sıkıştırarak yakınlaştırma
+Didėjimas po žymekliu	Üzerine gelince büyütme
+Dirbti taupiai	Verimlilik modu
+Diskai	Sürücüler
+Diskai ir skirsniai	Diskler ve birimler
+Diskas	Sürücü
+Diskas {0}	Sürücü {0}
+Diske per mažai vietos	Diskte yeterli yer yok
+Dokumentai	Belgeler
+Dokumentas	Belge
+Duomenų naudojimas	Veri kullanımı
+Dvi greta	Yan yana
+Dvigubas spustelėjimas	Çift tıklama
+Dydis	Boyut
+Ekranas	Ekran
+Ekranas užgęsta po	Ekranın kapanma süresi
+Ekrano padėtis	Ekran yönü
+Ekspozicija	Pozlama
+Ekvalaizeris	Ekolayzer
+El. paštas ir paskyros	E-posta ve hesaplar
+Enter	Enter
+Failas	Dosya
+Failas tuščias	Dosya boş
+Failas {0}	{0} dosyası
+Failo atverti nepavyko	Dosya açılamadı
+Failo nebėra	Dosya artık yok
+Failo „{0}“ Windows atverti nemoka	Windows “{0}” dosyasını açamıyor
+Failą naudoja kita programa	Dosya başka bir uygulama tarafından kullanılıyor
+Filmai	Filmler
+Filmus atidaro	Videoları açan uygulama
+Fono spalvingumas	Arka plan doygunluğu
+Fotoaparatas	Kamera
+Fotografuota	Çekim tarihi
+Galia	Güç modu
+Gamintojas	Üretici
+Garsas išjungtas	Ses kapalı
+Garsas {0}	Ses düzeyi {0}
+Garsas įjungtas	Ses açık
+Garso įrenginio nėra	Ses cihazı yok
+Garsui trūksta „{0}“ kodeko	“{0}” ses codec'i eksik
+Garsumas	Ses düzeyi
+Gauta / išsiųsta	Alınan / gönderilen
+Gauti kodeką	Codec'i edinin
+Geltona	Sarı
+Grafitas	Grafit
+Greitas	Hızlı
+Greiti jungikliai	Hızlı ayarlar
+Groja čia	Burada çalıyor
+Groti	Çal
+Groti kitą	Sıradaki olarak çal
+Grotuvas	Oynatıcı
+Grotuvas juostoje	Görev çubuğunda oynatıcı
+Grotuvo plotis	Oynatıcı genişliği
+Grotuvo šviesa	Oynatıcı ışığı
+Grąžinta	Geri getirildi
+Grąžinti	Geri getir
+Grąžinti Windows juostą	Windows görev çubuğunu geri getir
+Gulsčias	Yatay
+Gulsčias apverstas	Yatay (çevrilmiş)
+IP adresas	IP adresi
+Ieškoma dainų	Şarkılar aranıyor
+Ieškoti	Ara
+Ieškoti internete	Web'de ara
+Ieškoti internete „{0}“	Web'de “{0}” ara
+Ieškoti naujinimų	Güncelleştirmeleri denetle
+Ieškoti programų, failų, nustatymų	Uygulama, dosya ve ayar ara
+Ieškoti tarp {0} programos|Ieškoti tarp {0} programų|Ieškoti tarp {0} programų	{0} uygulama içinde ara|{0} uygulama içinde ara
+Ikonos	Simgeler
+Ikonų dydis	Simge boyutu
+Ilgo pavadinimo greitis	Uzun başlık kayma hızı
+Informacija	Ayrıntılar
+Iš baterijos	Pil gücüyle
+Iš fono	Duvar kağıdından
+Iš viso	Toplam
+Išeiti iš viso ekrano	Tam ekrandan çık
+Išjungta	Kapalı
+Iškirpti	Kes
+Išklotinės	Döşemeler
+Išsamiai	Ayrıntılar
+Išsaugoti kadrą	Kareyi kaydet
+Išsaugoti kopiją	Kopyasını kaydet
+Išsaugoti tinklai	Bilinen ağlar
+Išskleisti čia	Buraya ayıkla
+Ištrinta	Silindi
+Ištrinti	Sil
+Ištrinti visam laikui	Kalıcı olarak sil
+Išvaizda	Görünüm
+Išvaizda ir spalvos	Görünüm ve renkler
+Išvalyti	Temizle
+Išvalyti visas	Tümünü temizle
+Išvalyti šiukšlinę	Geri Dönüşüm Kutusu'nu boşalt
+Jautrumas garsui	Sese duyarlılık
+Joninės	Yaz Dönümü Bayramı
+Judėjimas	Hareket
+Juosta	Görev çubuğu
+Juosta ir muzika	Görev çubuğu ve müzik
+Juosta ir muzikos šviesa	Görev çubuğu ve müzik ışığı
+Jutiklinis kilimėlis	Dokunmatik yüzey
+Jūsų duomenys ir nuotrauka	Bilgileriniz ve fotoğrafınız
+Kadrai	Kareler
+Kadrai per s	Saniyedeki kare sayısı
+Kadras išsaugotas	Kare kaydedildi
+Kadras nukopijuotas	Kare kopyalandı
+Kadras įrašytas	Kare kaydedildi
+Kadro įrašyti nepavyko	Kare kaydedilemedi
+Kadrų dažnis	Kare hızı
+Kaip Windows	Windows ile aynı
+Kaip tema	Tema ile aynı
+Kairysis	Sol
+Kalba	Dil
+Kalbos	Diller
+Kalbos ir klaviatūros	Diller ve klavyeler
+Kalbėjimas	Konuşma
+Kalendorius	Takvim
+Kalėdos	Noel
+Kamera	Kamera
+Kampų apvalumas	Köşe yuvarlaklığı
+Kartojama	Yineleme açık
+Kartoti	Yinele
+Kartoti dainą	Şarkıyı yinele
+Kartoti iki čia	Buraya kadar yinele
+Kartoti nuo čia	Buradan itibaren yinele
+Kartoti pradeda po	Yineleme gecikmesi
+Kas prieinama programoms	Uygulama izinleri
+Kas rodoma juostoje	Görev çubuğunda gösterilenler
+Kas užima vietą	Yer kaplayanlar
+Keisti	Değiştir
+Keli ekranai	Birden çok ekran
+Kelias nukopijuotas	Yol kopyalandı
+Kilimėlio greitis	Dokunmatik yüzey hızı
+Kintanti	Değişen
+Kita	Sonraki
+Kiti	Diğer
+Kiti naudotojai	Diğer kullanıcılar
+Kitų programų ženklai	Sistem tepsisi simgeleri
+Klaviatūra	Klavye
+Klaviatūros kalba	Klavye dili
+Kodas	Kod
+Kodekas	Codec
+Kokybė	Kalite
+Kompiuterio apkrova	Sistem yükü
+Kompiuteris	Bilgisayar
+Kompiuteris užmiega po	Bilgisayarın uyku süresi
+Kopija išsaugota	Kopya kaydedildi
+Kopijuojama…	Kopyalanıyor…
+Kopijuoti	Kopyala
+Kopijuoti adresą	Adresi kopyala
+Kopijuoti kadrą	Kareyi kopyala
+Kopijuoti kelią	Yolu kopyala
+Kopijuoti nuotrauką	Fotoğrafı kopyala
+Kraunama	Şarj oluyor
+Krašto linija	Kenar çizgisi
+Kur groja	Çıkış cihazı
+Kūrinys	Başlık
+Kūrėjo režimas	Geliştirici modu
+Kūčios	Noel arifesi
+Labai didelės	Çok büyük
+Laidinis	Ethernet
+Laidinis tinklas	Ethernet
+Laikas ir kalba	Zaman ve dil
+Laikas ir laiko juosta	Saat ve saat dilimi
+Laikas nustatomas automatiškai	Saat otomatik ayarlanıyor
+Laikas nustatomas ranka	Saat elle ayarlanıyor
+Laikinieji failai	Geçici dosyalar
+Laikmena	Çıkarılabilir sürücü
+Laikrodis	Saat
+Laisva	Boş
+Laisva diske	Sürücüde boş
+Laisva iš {0}	Boş / {0}
+Laisva {0} iš {1}	{0} boş / {1}
+Langai	Pencereler
+Langai per visą ekraną, juosta iškirpta	Görev çubuğu için oyuk bırakan tam ekran pencereler
+Langai virš ikonos	Simgenin üstünde önizleme
+Lango peržiūra užvedus	Üzerine gelince pencereye göz at
+Langų pagrindas	Pencere arka planı
+Langų peržiūra	Pencere önizlemeleri
+Langų stilius	Pencere stili
+Laukia	Bekleyenler
+Laukia {0} naujinimas|Laukia {0} naujinimai|Laukia {0} naujinimų	{0} güncelleştirme bekliyor|{0} güncelleştirme bekliyor
+Ledas	Buz
+Leidžiama	İzin verildi
+Leisti	Oynat
+Lentelė	Elektronik tablo
+Lentelės	Elektronik tablolar
+Liko {0} min.	{0} dk kaldı
+Liko {0} val. {1} min.	{0} sa {1} dk kaldı
+Linijos storis	Çizgi kalınlığı
+Lėktuvo režimas	Uçak modu
+Lėtas	Yavaş
+Maitinimas	Güç
+Maitinimas ir baterija	Güç ve pil
+Maišyti	Karıştır
+Mastelis	Ölçek
+Matmenys	Boyutlar
+Mažinti	Uzaklaştır
+Mažos	Küçük
+Mažos nuotraukos	Küçük fotoğraflar
+Mažos piktogramos	Küçük simgeler
+Metai	Yıl
+Mikrofonas	Mikrofon
+Mikrofono jautrumas	Mikrofon düzeyi
+Mindaugo karūnavimas	Kral Mindaugas'ın taç giyme günü
+Miniatiūra	Küçük resim
+Miškas	Orman
+Muzika	Müzik
+Muzika ir vaizdo įrašai	Müzik ve videolar
+Muzikos aplankas tuščias	Müzik klasörü boş
+Muzikos šviesa	Müzik ışığı
+Muziką atidaro	Müzikleri açan uygulama
+Mėlyna	Mavi
+Naktinė šviesa	Gece ışığı
+Naktinės šviesos stiprumas	Gece ışığı yoğunluğu
+Naktis	Gece
+Namai	Giriş
+Naršyklė	Dosya Gezgini
+Naršyklėje neprisijungta prie „Gmail“	Tarayıcıda Gmail oturumu açık değil
+Naudojama	Kullanımda
+Naujas	Yeni
+Naujas aplankas	Yeni klasör
+Naujas laiškas	Yeni ileti
+Naujas langas	Yeni pencere
+Naujas skirtukas	Yeni sekme
+Naujas tekstas	Yeni metin
+Nauji pranešimai	Yeni bildirimler
+Naujieji metai	Yılbaşı
+Naujinimai	Güncelleştirmeler
+Naujinimai pristabdyti	Güncelleştirmeler duraklatıldı
+Naujų pranešimų nėra	Yeni bildirim yok
+Nebekartojama	Yineleme kapalı
+Nebekartoti atkarpos	Bölümü yinelemeyi durdur
+Nekeičiama	Sabit
+Nepasirinkta	Seçilmedi
+Nepavyko	Başarısız oldu
+Nepavyko atidaryti	Açılamadı
+Nepavyko atverti šio aplanko	Bu klasör açılamadı
+Nepavyko grąžinti	Geri getirilemedi
+Nepavyko išsaugoti	Kaydedilemedi
+Nepavyko išskleisti	Ayıklanamadı
+Nepavyko ištrinti	Silinemedi
+Nepavyko nukopijuoti	Kopyalanamadı
+Nepavyko pakeisti fono	Arka plan değiştirilemedi
+Nepavyko paleisti	Oynatılamadı
+Nepavyko pervadinti	Yeniden adlandırılamadı
+Nepavyko suspausti	Sıkıştırılamadı
+Nepriklausomybės atkūrimo diena	Litvanya Bağımsızlığının Yeniden Tesisi Günü
+Neprisijungta	Bağlı değil
+Nerasta	Bulunamadı
+Nerodyti juostoje	Görev çubuğunda gizle
+Nerodyti sąraše	Listede gizle
+Neseniai atidaryti	Son açılanlar
+Neseniai atverta	Son açılanlar
+Neseniai atverti	Son açılanlar
+Neskaitytų laiškų nėra	Okunmamış e-posta yok
+Netrukdyti	Rahatsız etmeyin
+Netrukdyti pagal laiką	Rahatsız etmeyin zamanlaması
+Neturite teisės atverti šio aplanko	Bu klasörü açma izniniz yok
+Neužmigti	Uyanık tut
+Nežinomas atlikėjas	Bilinmeyen sanatçı
+Niekada	Hiçbir zaman
+Niekas neprijungta	Bağlı cihaz yok
+Nieko nerasta	Hiçbir şey bulunamadı
+Nukopijuota	Kopyalandı
+Nuotrauka	Fotoğraf
+Nuotrauka nukopijuota	Fotoğraf kopyalandı
+Nuotraukas atidaro	Fotoğrafları açan uygulama
+Nuotraukos	Fotoğraflar
+Nuotraukos ir vaizdo įrašai	Fotoğraflar ve videolar
+Nuotraukų juosta	Film şeridi
+Nuotraukų nėra	Fotoğraf yok
+Nustatymai	Ayarlar
+Nustatyti fonu	Arka plan olarak ayarla
+Nutildyta	Ses kapalı
+Nutildyti	Sesi kapat
+Nėra teisės rašyti į šį aplanką	Bu klasöre yazma izniniz yok
+Nėra tinklo	Ağ yok
+Objektyvas	Lens
+Onyx Grotuvas	Onyx Oynatıcı
+Onyx Nuotraukos	Onyx Fotoğraflar
+Onyx aplankų ikonos	Onyx klasör simgeleri
+Onyx darbalaukis	Onyx masaüstü
+Onyx nustatymai	Onyx ayarları
+Oranžinė	Turuncu
+Pagal rūšį	Türe göre
+Pagrindinis mygtukas	Birincil düğme
+Pagrindinė spalva	Vurgu rengi
+Pagrindo spalva	Arka plan rengi
+Paieška	Arama
+Pakeista	Değiştirme tarihi
+Paleidžiant	Başlangıç
+Paleisti iš naujo	Yeniden başlat
+Paleisti kartu su Windows	Windows ile başlat
+Paleisti su Windows	Windows ile başlat
+Palikti	Koru
+Palikti šį vaizdą?	Bu görüntü modu korunsun mu?
+Palyginti	Karşılaştır
+Pamiršti	Unut
+Pamiršti šį tinklą	Bu ağı unut
+Papildomos parinktys	Ek seçenekler
+Paprastas naudotojas	Standart kullanıcı
+Pasirinkta {0}	{0} öğe seçildi
+Pasirinkti aplanką	Klasör Seç
+Pasiūlymai nustatymuose	Ayarlar'da öneriler
+Paskutinis kartas	Son kullanım
+Paskyra	Hesap
+Paslėptas	Gizli
+Paspauskite šiuos du mygtukus	Bu iki düğmeye basın
+Pasukti	Döndür
+Pasukti dešinėn	Sağa döndür
+Pasukti kairėn	Sola döndür
+Pauzė	Duraklat
+Pavadinimas	Ad
+Paveikslėliai	Resimler
+Pašalinti	Kaldır
+Pašalinti iš eilės	Sıradan kaldır
+Paštas	E-posta
+Paštas juostoje	Görev çubuğunda e-posta
+Pelė	Fare
+Pelė ir klaviatūra	Fare ve klavye
+Pelės žymeklio dydis ir spalva	Fare işaretçisi boyutu ve rengi
+Pervadinti	Yeniden adlandır
+Perėjimas į juodą	Siyaha geçiş
+Peržiūros delsa	Önizleme gecikmesi
+Peržiūrėti	Önizle
+Photoshop nerasta	Photoshop bulunamadı
+Pikseliai	Piksel
+Piktogramų dydis	Simge boyutu
+Pilka	Gri
+Plotis nuo vidurio	Ortadan genişlik
+Plėtiniai	Uzantılar
+Pradžioje rodyti neseniai atvertus failus	Son kullanılan dosyaları Başlat'ta göster
+Pradžioje rodyti paskutines paieškas	Son aramaları Başlat'ta göster
+Pranešimai	Bildirimler
+Pranešimų garsai	Bildirim sesleri
+Pranešimų skaitymas	Bildirim erişimi
+Pridėti arba pašalinti įrenginį	Cihaz ekle veya kaldır
+Pridėti į eilę	Sıraya ekle
+Prijungta	Bağlı
+Prijungtas {0} įrenginys|Prijungti {0} įrenginiai|Prijungta {0} įrenginių	{0} cihaz bağlı|{0} cihaz bağlı
+Prijungti	Bağlan
+Prisegti	Sabitle
+Prisegti prie juostos	Görev çubuğuna sabitle
+Prisegti čia	Buraya sabitle
+Prisegtos	Sabitlenenler
+Prisijungimo būdai	Oturum açma seçenekleri
+Prisijungta	Bağlı
+Prisijungti	Oturum aç
+Pristabdyti naujinimus	Güncelleştirmeleri duraklat
+Pritaikymas neįgaliesiems	Erişilebilirlik
+Privatumas	Gizlilik
+Procesorius	İşlemci
+Profilis	Profil
+Programa	Uygulama
+Programos	Uygulamalar
+Programos paleidžiant	Başlangıç uygulamaları
+Puslapiai	Sayfa sayısı
+Puslapį	Bir sayfa
+Raidės kartojimo greitis	Yineleme hızı
+Raiška	Çözünürlük
+Ramus	Sakin
+Ratukas slenka po	Tekerlek kaydırma miktarı
+Raudona	Kırmızı
+Rašymas	Yazma
+Redaguoti su Photoshop	Photoshop'ta düzenle
+Redaguoti su „Photoshop“	Photoshop'ta düzenle
+Regionas ir formatai	Bölge ve biçimler
+Reikia paleisti iš naujo	Yeniden başlatma gerekiyor
+Reklama pagal pomėgius	Kişiselleştirilmiş reklamlar
+Rikiuoti	Sırala
+Ritmo bangos	Ritim dalgaları
+Rodinys	Görünüm
+Rodo į	Hedef
+Rodoma	Gösterilenler
+Rodyklės greitis	İşaretçi hızı
+Rodyti Wi-Fi tinklus	Wi-Fi ağlarını göster
+Rodyti aplanke	Klasörde göster
+Rodyti darbalaukį	Masaüstünü göster
+Rodyti piktogramas	Simgeleri göster
+Rodyti pranešimus	Bildirimleri göster
+Rodyti užrakto ekrane	Kilit ekranında göster
+Rožinė	Pembe
+Ruda	Kahverengi
+Ryšio greitis	Bağlantı hızı
+Ryškumas	Parlaklık
+Ryškūs dainų viršeliai iš „YouTube“	YouTube'dan net şarkı kapakları
+Sauga ir kita	Güvenlik ve diğer
+Sauga ir kiti	Güvenlik ve diğer
+Saugoma…	Kaydediliyor…
+Saugykla	Depolama
+Sava	Özel
+Sava aplankų spalva	Özel klasör rengi
+Sava nuotrauka	Özel fotoğraf
+Sava spalva	Özel renk
+Sava šviesos spalva	Özel ışık rengi
+Sekundės	Saniyeler
+Seniau	Daha eski
+Shift	Shift
+Sistema	Dosya sistemi
+Sistemos garsai ir įrenginių ypatybės	Sistem sesleri ve cihaz özellikleri
+Slinkti į priešingą pusę	Ters kaydırma
+Slėpti iš juostos	Görev çubuğunda gizle
+Spalva pagrinde	Arka planda renk tonu
+Spalva stikle	Camda renk tonu
+Spalvos	Renkler
+Spalvų profilis	Renk profili
+Spausdintuvai	Yazıcılar
+Spauskite „{0}“	“{0}” düğmesine basın
+Spustelėti bakstelėjus	Dokunarak tıklama
+Srautas	Bit hızı
+Stačias	Dikey
+Stačias apverstas	Dikey (çevrilmiş)
+Stiklo skaidrumas	Cam saydamlığı
+Stilius	Stil
+Subalansuotai	Dengeli
+Subtitrai	Altyazılar
+Sukurta	Oluşturma tarihi
+Susieta	Eşleştirildi
+Suspausti į ZIP	ZIP olarak sıkıştır
+Svetainėms rodyti mano kalbas	Dillerimi web sitelerine göster
+Sąrašas	Liste
+Takelis {0}	Parça {0}
+Talpa	Kapasite
+Tamsumas	Koyuluk
+Tamsus režimas	Koyu mod
+Tarpai tarp ikonų	Simge aralığı
+Tarpas nuo krašto	Kenardan uzaklık
+Tas pats abiejuose	Çoğalt
+Taupiai	Verimli
+Taupyti fono programas	Arka plan uygulamalarını sınırla
+Taškai	Megapiksel
+Teksto dokumentas	Metin belgesi
+Telefonas	Telefon
+Tema	Tema
+Temos spalva	Tema rengi
+Terminalas	Terminal
+Tik kitas	Yalnızca ikinci ekran
+Tik skaityti	Salt okunur
+Tik šis	Yalnızca bilgisayar ekranı
+Tik žadintuvai	Yalnızca alarmlar
+Tikrinama	Denetleniyor
+Tikrinta: {0}	Son denetim: {0}
+Tikslesnis judėjimas	Gelişmiş hassasiyet
+Tinklas	Ağ
+Tinklas ir internetas	Ağ ve İnternet
+Tinklas, garsas ir baterija	Ağ, ses ve pil
+Tinklelis	Izgara
+Tipas	Tür
+Toliau	İleri
+Tonai	Gri tonlar
+Trūksta „{0}“ kodeko	“{0}” codec'i eksik
+Tuščia	Boş
+Tuščias aplankas	Boş klasör
+Tęsiama nuo {0}	{0} konumundan devam ediliyor
+Uždaryta	Engellendi
+Uždaryta visam kompiuteriui	Tüm bilgisayarda engellendi
+Uždaryti	Kapat
+Uždaryti visus langus	Tüm pencereleri kapat
+Užduočių tvarkytuvė	Görev Yöneticisi
+Užimta	Kullanılan
+Užimta iš {0} GB	Kullanılan / {0} GB
+Užmigdyti	Uyku
+Užrakinti	Kilitle
+Užrakto ekranas	Kilit ekranı
+Vaizdas	Görüntü
+Vaizdo plokštė	Ekran kartı
+Vaizdo įrašai	Videolar
+Vakar	Dün
+Vakar {0}	Dün {0}
+Valstybės atkūrimo diena	Litvanya Devletinin Yeniden Kuruluş Günü
+Varis	Bakır
+Veikti ir prijungus pelę	Fare bağlıyken açık bırak
+Velykos	Paskalya
+Versija	Sürüm
+Viduje	İçerik
+Vidutinės	Orta
+Vidutinės nuotraukos	Orta boy fotoğraflar
+Vidutinės piktogramos	Orta boy simgeler
+Vienas platus	Genişlet
+Vieta	Konum
+Vietinė paskyra	Yerel hesap
+Vietos	Yerler
+Violetinė	Mor
+Virš langų	Pencerelerin üzerinde
+Viršelio dydis	Kapak boyutu
+Viršelis	Kapak
+Visa galia	Tam güç
+Visa istorija	Tüm geçmiş
+Visa kita	Diğer her şey
+Visa nuotrauka	Fotoğrafın tamamı
+Visada rodyti juostoje	Her zaman görev çubuğunda göster
+Visada viršuje	Her zaman üstte
+Visas aplankas	Klasörün tamamı
+Visas ekranas	Tam ekran
+Visi	Tümü
+Visi failai	Tüm dosyalar
+Visi privatumo nustatymai	Tüm gizlilik ayarları
+Visiems naudotojams	Tüm kullanıcılar
+Viskas įdiegta	Güncelsiniz
+Visos paleidimo programos	Tüm başlangıç uygulamaları
+Visos programos	Tüm uygulamalar
+Visų šventųjų diena	Azizler Günü
+Vykdyti administratoriaus teisėmis	Yönetici olarak çalıştır
+Vynas	Şarap
+Vėlinės	Ruhlar Günü
+Win + E atidaro Onyx	Win + E Onyx'i açar
+Windows klavišas atidaro Onyx pradžią	Windows tuşu Onyx Başlat'ı açar
+Windows langai	Windows pencereleri
+Windows naujinimai	Windows Update
+Windows nustatymai	Windows ayarları
+Windows pradžios meniu	Windows Başlat menüsü
+Windows temos	Windows temaları
+Windows užduočių juosta	Windows görev çubuğu
+Windows įrankiai	Windows Araçları
+Ypatybės	Özellikler
+ir dar {0} naujas laiškas|ir dar {0} nauji laiškai|ir dar {0} naujų laiškų	ve {0} yeni ileti daha|ve {0} yeni ileti daha
+ką tik	az önce
+laisva {0}	{0} boş
+po {0} d.	{0} gün sonra
+prieš {0} d.	{0} gün önce
+prieš {0} min.	{0} dk önce
+prieš {0} val.	{0} sa önce
+rekomenduojama	önerilen
+rytoj	yarın
+tada	sonra
+vakar	dün
+{0} B	{0} B
+{0} GB	{0} GB
+{0} Gb/s	{0} Gb/sn
+{0} Hz	{0} Hz
+{0} KB	{0} KB
+{0} MB	{0} MB
+{0} MP	{0} MP
+{0} Mb/s	{0} Mb/sn
+{0} TB	{0} TB
+{0} Wh	{0} Wh
+{0} aplankas|{0} aplankai|{0} aplankų	{0} klasör|{0} klasör
+{0} bitas|{0} bitai|{0} bitų	{0} bit|{0} bit
+{0} daina|{0} dainos|{0} dainų	{0} şarkı|{0} şarkı
+{0} eil.	{0} satır
+{0} elementas, {1}|{0} elementai, {1}|{0} elementų, {1}	{0} öğe, {1}|{0} öğe, {1}
+{0} elementas|{0} elementai|{0} elementų	{0} öğe|{0} öğe
+{0} failas|{0} failai|{0} failų	{0} dosya|{0} dosya
+{0} iš {1} GB	{0} / {1} GB
+{0} min	{0} dk
+{0} min.	{0} dk
+{0} mm	{0} mm
+{0} val.	{0} sa
+{0} – kopija	{0} – kopya
+{0}, pagrindinis	{0}, birincil
+Į dešinę	Sağa döndür
+Į kairę	Sola döndür
+Įdiegta	Yüklendi
+Įdiegti	Yükle
+Įdiegtos programos	Yüklü uygulamalar
+Įgaliotasis serveris	Ara sunucu
+Įjungta	Açık
+Įjungti garsą	Sesi aç
+Įkelti neišpakuotą	Paketlenmemiş öğe yükle
+Įklijuokite adresą į lauką „{0}“	Adresi “{0}” alanına yapıştırın
+Įklijuokite adresą „{0}“ viršuje	Adresi {0} penceresinin üst kısmına yapıştırın
+Įklijuoti	Yapıştır
+Įkrauta	Tam şarjlı
+Įkrovimo ciklai	Şarj döngüsü
+Įprasta	Varsayılan
+Įprastas	Normal
+Įrašyti kadrą	Kareyi kaydet
+Įrenginiai	Cihazlar
+Įsiminti paleistas programas	Açılan uygulamaları hatırla
+Šalinti	Sil
+Šalinti programą	Kaldır
+Šiais metais	Bu yıl
+Šiandien	Bugün
+Šiandien {0}	Bugün {0}
+Šio aplanko nebėra	Bu klasör artık yok
+Šio kompiuterio ekranas	Bu bilgisayarın ekranı
+Šis ekranas nepalaiko	Bu ekran desteklemiyor
+Šis kompiuteris	Bu bilgisayar
+Šiukšlinė	Geri Dönüşüm Kutusu
+Šią savaitę	Bu hafta
+Šriftai	Yazı tipleri
+Šriftas	Yazı tipi
+Šviesa iš viršaus	Yukarıdan ışık
+Šviesa sustabdžius	Duraklatıldığında ışık
+Šviesos dydis	Işık boyutu
+Šviesos ryškumas	Işık parlaklığı
+Šviesos spalva	Işık rengi
+Šviesos spalvingumas	Işık doygunluğu
+Švytintis aktyvaus lango kraštas	Etkin pencerede parlayan kenar
+Švytėjimas juostoje	Görev çubuğunda parıltı
+Švytėjimas už juostos	Görev çubuğunun arkasında parıltı
+Šį mėnesį	Bu ay
+šiandien	bugün
+Žalia	Yeşil
+Žolinė	Meryem Ana'nın Göğe Alınışı
+Žydra	Camgöbeği
+„Microsoft“ paskyra	Microsoft hesabı
+„Windows“ sauga	Windows Güvenliği
+Diegiama…	Yükleniyor…
+Nepavyko įdiegti	Yüklenemedi
+Onyx Fonas	Onyx Duvar Kağıdı
+Onyx Naršyklė	Onyx Dosya Gezgini
+Onyx pašalintas	Onyx kaldırıldı
+Paruošta	Hazır
+Reikia „Windows 11“	Windows 11 gerekiyor
+Trūksta failų: išskleiskite visą aplanką	Eksik dosyalar var: klasörün tamamını ayıklayın
+Šalinama…	Kaldırılıyor…
+Aura	Aura
+Burtai	Büyü
+Drugeliai	Kelebekler
+Energija	Enerji
+Fejerverkai	Havai fişekler
+Greičio linijos	Hız çizgileri
+Holograma	Hologram
+Laužas	Kamp ateşi
+Magiškas ratas	Büyü çemberi
+Portalas	Portal
+Sakura	Sakura
+Skystas metalas	Sıvı metal
+Fono spalva	Arka plan rengi
+Judantis fonas	Canlı duvar kağıdı
+Pradėti	Başla
+Grąžinti viską, kaip buvo	Her şeyi eski haline getir
+Programų langai	Uygulama pencereleri
+{0} eilutė|{0} eilutės|{0} eilučių	{0} satır|{0} satır
+Išjungti PC	Bilgisayarı kapat
+Ištuštinti	Boşalt
+Failų sistema	Dosya sistemi
+Plėtiniai (Edge)	Uzantılar
+Kūrėjo režimas (Edge)	Geliştirici modu
+Įkelti neišpakuotą (Edge)	Açılmışı yükle
+Naujas skirtukas (Edge)	Yeni sekme
+Interneto naršyklė	Web tarayıcısı
+Be efekto	Efekt yok
+Trūksta „Windows Media Feature Pack“	Windows Media Feature Pack eksik
+Prisegta	Sabitlenenler
+Išdiegti	Kaldır
+Pašalinti programą	Kaldır
+Reaktorius	Reaktör
+Magijos bokštas	Büyücü kulesi
+Anime dangus	Anime gökyüzü
+Anime naktis	Anime gecesi
+Naujas miestas	Neo şehir
+Medūzos	Denizanaları
+Iš tinklo	Prize takılı
+Nepavyko pašalinti	Kaldırılamadı
+Paprastų aplankų ikonos	Sıradan klasör simgeleri
+Paprastų aplankų ikonos liko Onyx: Windows neleido jų pakeisti.	Sıradan klasör simgeleri Onyx simgeleri olarak kaldı: Windows geri değiştirilmelerine izin vermedi.
+Valdymo skydas	Denetim Masası
+Pakeitus galūnę failas gali nebeatsidaryti	Uzantıyı değiştirirseniz dosya artık açılmayabilir
+Archyvas apsaugotas slaptažodžiu	Arşiv parola korumalı
+Šio aplanko perkelti ar ištrinti negalima	Bu klasör taşınamaz veya silinemez
+Į šiukšlinę perkelti nepavyko	Geri Dönüşüm Kutusu'na taşınamadı
+Kopija išsaugota be fotografavimo duomenų	Kopya, kamera bilgileri olmadan kaydedildi
+Mikrofonas išjungtas	Mikrofon kapalı
+Mikrofonas įjungtas	Mikrofon açık
+Darbalaukis {0}	Masaüstü {0}
+Dabar niekas negroja	Şu anda hiçbir şey çalmıyor
+Išbandyti mikrofoną	Mikrofonu dene
+{0} W	{0} W
+Nieko	Hiçbir şey
+Išjungti ir įsiminti	Hazırda beklet
+Uždarius dangtį	Kapak kapandığında
+Maitinimo mygtukas	Güç düğmesi
+Kuo atidaroma	Birlikte açılır
+Interneto puslapiai	Web sayfaları
+Failų galūnės	Dosya uzantıları
+Paslėpti failai	Gizli dosyalar
+Sisteminiai failai	Sistem dosyaları
+Visas kelias lango viršuje	Başlık çubuğunda tam yol
+Kopijavimo langas	Kopyalama penceresi
+Numatytosios programos	Varsayılan uygulamalar
+Skaičiuojama	Hesaplanıyor
+Vieta diske	Disk alanı
+Disko žemėlapis	Disk haritası
+Kas tai daro	Kim yapıyor
+Garso ir ryškumo ženklas	Ses ve parlaklık göstergesi
+Ekrano nuotraukos	Ekran görüntüleri
+Aplankų ikonos	Klasör simgeleri
+Ekrano nuotraukos ir iškarpinė	Ekran görüntüleri ve pano
+Paruošta vos atleidus pelę	Fare bırakılınca hemen yakala
+Išsaugoti ir aplanke	Klasöre de kaydet
+Pamiršti iškarpinę užrakinus	Kilitlenince panoyu temizle
+Juosta ir pradžia	Görev çubuğu ve Başlat
+Caps Lock ir Num Lock ženklas	Caps Lock ve Num Lock göstergesi
+Dar Windows nustatymuose	Windows ayarlarında daha fazlası
+Skaidrūs Windows langai	Windows saydamlığı
+Windows langų judesiai	Windows animasyonları
+Pasirinkti	Seç
+Langas per visą ekraną	Ekranı kaplayan pencere
+Baigiasi virš juostos	Çubuğun üstünde biter
+Eina po juosta	Çubuğun altına uzanır
+Laikas	Saat
+Kiti miestai	Diğer şehirler
+Pridėti	Ekle
+24 valandos	24 saat biçimi
+Savaitė prasideda	Haftanın ilk günü
+Dabar naudojama	Şu anda kullanılıyor
+dabar	şimdi
+Dabar dirba	Şimdi çalışıyor
+Pagrindinis ekranas	Ana ekran
+Tinklai aplinkui	Yakındaki ağlar
+Rodyti	Göster
+Ryšys	Bağlantı
+Ratukas slenka langą po rodykle	İşaretçinin altındaki pencereyi kaydır
+Num Lock įjungtas nuo pradžių	Başlangıçta Num Lock açık
+Shift penkis kartus	Beş kez Shift
+Lipnūs klavišai	Yapışkan Tuşlar
+Rodyklė	İşaretçi
+Rodyklės dydis	İşaretçi boyutu
+Slėpti rašant	Yazarken gizle
+Rasti paspaudus Ctrl	Ctrl ile bul
+Kaip buvo	Eskisi gibi
+Failai	Dosyalar
+Failų parinkimo langas	Dosya seçici
+Iškarpinė	Pano
+Nėra teisės	İzin yok
+Naudoja {0}	Kullanan: {0}
+Jo čia nebėra	Artık burada değil
+Per ilgas pavadinimas	Ad çok uzun
+Failas šiam diskui per didelis	Dosya bu sürücü için çok büyük
+Nutrūko ryšys	Bağlantı kesildi
+Aplanko negalima įdėti į jį patį	Klasör kendi içine yerleştirilemez
+Perkelta	Taşındı
+Pristabdyta	Duraklatıldı
+Kopijuojama	Kopyalanıyor
+Perkeliama	Taşınıyor
+Grąžinama	Geri alınıyor
+Trinama	Siliniyor
+Liko {0} s	{0} sn kaldı
+į {0}	hedef: {0}
+Tęsti	Sürdür
+Pristabdyti	Duraklat
+{0} iš {1}	{0} / {1}
+{0}/s	{0}/sn
+Laukia atsakymo	Yanıt bekleniyor
+Jau yra aplanke {0}	{0} içinde zaten var
+Atkeliaujantis	Yeni
+Esamas	Mevcut
+Visiems likusiems ({0})	Kalanların tümü için ({0})
+Palikti abu	İkisini de tut
+Palikti naujesnius	Yeni olanları tut
+Praleisti	Atla
+Pakeisti	Değiştir
+Reikia	Gerekli
+Vis tiek tęsti	Yine de devam et
+Ištrinti visam laikui?	Kalıcı olarak silinsin mi?
+Išvalyti šiukšlinę?	Geri Dönüşüm Kutusu boşaltılsın mı?
+Nenukopijuota: {0}	Kopyalanamadı: {0}
+Neperkelta: {0}	Taşınamadı: {0}
+Neištrinta: {0}	Silinemedi: {0}
+Bandyti dar kartą	Yeniden dene
+Naujausi	Son kullanılanlar
+Nukopijuotas {0}	Kopyalanan {0}
+Programa ima failus tik iš vieno aplanko	Bu uygulama yalnızca tek bir klasörden dosya alır
+„{0}“ jau yra	“{0}” zaten var
+Įrašyti	Kaydet
+Įrašyti kaip	Farklı kaydet
+Rodyklė pelei	İmleç
+Strėlė	Ok
+Linija	Çizgi
+Rėmelis	Çerçeve
+Pieštukas	Kalem
+Žymeklis	Vurgulayıcı
+Tekstas	Metin
+Numeris	Numara
+Kvadratėliai	Pikselleştir
+Atšaukti veiksmą	Geri al
+Grąžinti veiksmą	Yinele
+Tekstas iš nuotraukos	Resimdeki metin
+Įrašyti vaizdą	Video kaydet
+Prisegti virš visko	Üstte tut
+Išsaugoti	Kaydet
+Ekrano nuotrauka {0}	Ekran görüntüsü {0}
+Neseniai naudoti	Son kullanılanlar
+Įklijuoti be formatavimo	Biçimlendirmeden yapıştır
+Jaustukai	Emojiler
+Ženklai	İşaretler
+Veidukai	Yüzler
+Žmonės	İnsanlar
+Gyvūnai ir gamta	Hayvanlar ve doğa
+Maistas ir gėrimai	Yiyecek ve içecek
+Laisvalaikis	Eğlence
+Kelionės ir vietos	Seyahat ve yerler
+Daiktai	Nesneler
+Simboliai	Simgeler
+Skyryba	Noktalama
+Valiutos	Para birimleri
+Matematika	Matematik
+Rodyklės	Akrep ve yelkovan
+Raidės	Harfler
+šypsena, džiaugsmas	gülümseme, mutlu, sevinç
+juokas, juokinga	gülmek, komik, kahkaha
+meilė, širdis	aşk, kalp, sevgi
+bučinys	öpücük
+liūdesys, ašaros, verkti	üzgün, gözyaşı, ağlamak
+pyktis	kızgın, öfke
+baimė	korku, korkmuş
+nuostaba	şaşkın, sürpriz
+miegas, pavargęs	uyku, yorgun
+liga, serga	hasta, hastalık
+karšta	sıcak
+šalta	soğuk
+galvoti, mintis	düşünmek, düşünce
+mirktelėti	göz kırpma
+liežuvis	dil
+tyla, paslaptis	sessiz, sır
+apkabinti	sarılmak
+šventė, vakarėlis	parti, kutlama
+gimtadienis	doğum günü
+mirtis, kaukolė	ölüm, kurukafa
+velnias	şeytan
+vaiduoklis	hayalet
+robotas, ateivis	robot, uzaylı
+klounas	palyaço
+kakutis	kaka
+ranka	el
+gerai, patinka, nykštys	iyi, beğen, başparmak
+blogai, nepatinka	kötü, beğenme
+ploti, bravo	alkış, bravo
+ačiū, prašau, malda	teşekkürler, lütfen, dua
+jėga, raumuo	güç, kas
+pirštas	parmak
+labas, sveikas, iki	merhaba, selam, hoşça kal
+susitarta	anlaştık, el sıkışma
+pergalė, taika	zafer, barış
+akis, žiūrėti	göz, bakmak
+burna, lūpos	ağız, dudak
+ausis	kulak
+nosis	burun
+kūdikis, vaikas	bebek, çocuk
+šeima, tėvai	aile, ebeveyn
+vyras	erkek, adam
+moteris	kadın
+darbas, biuras	iş, ofis
+gydytojas, vaistai, ligoninė	doktor, ilaç, hastane
+policija	polis
+gaisrininkas	itfaiye
+karalius, karūna	kral, taç
+virėjas, gaminti	aşçı, yemek pişirmek
+mokytojas, mokykla	öğretmen, okul
+nežinau	bilmiyorum
+bėgti	koşmak
+šokti	dans
+šuo	köpek
+katė	kedi
+pelė	fare
+triušis, kiškis	tavşan
+lapė, vilkas	tilki, kurt
+meška	ayı
+arklys, vienaragis	at, tek boynuzlu
+karvė	inek
+kiaulė	domuz
+beždžionė	maymun
+liūtas, tigras	aslan, kaplan
+paukštis, višta	kuş, tavuk
+žuvis, banginis	balık, balina
+gyvatė, drakonas	yılan, ejderha
+vabzdys, bitė, voras	böcek, arı, örümcek
+gėlė, rožė	çiçek, gül
+medis, augalas, lapas	ağaç, bitki, yaprak
+grybas	mantar
+saulė	güneş
+mėnulis, naktis	ay, gece
+žvaigždė	yıldız
+debesis, lietus, orai	bulut, yağmur, hava
+sniegas, žiema	kar, kış
+ugnis	ateş
+vanduo, lašas, jūra	su, damla, deniz
+vaivorykštė	gökkuşağı
+žaibas, elektra	şimşek, elektrik
+žemė, pasaulis	dünya
+vaisius, obuolys, uogos	meyve, elma
+daržovė	sebze
+duona	ekmek
+sūris	peynir
+mėsa	et
+pica, mėsainis	pizza, hamburger
+kiaušinis	yumurta
+maistas, valgyti	yemek
+ryžiai, sušiai	pirinç, suşi
+ledai	dondurma
+tortas, saldumynai, šokoladas	pasta, tatlı, çikolata
+kava, arbata	kahve, çay
+alus	bira
+vynas, šampanas	şarap, şampanya
+gėrimas	içecek
+kamuolys, futbolas, krepšinis	top, futbol, basketbol
+sportas	spor, antrenman
+laimėti, taurė, medalis	kazanmak, kupa, madalya
+žaidimas	oyun
+muzika, daina	müzik, şarkı
+filmas, kinas	film, sinema
+nuotrauka, fotoaparatas	fotoğraf, kamera
+menas, dažai	sanat, boya
+magija	sihir
+automobilis	araba
+autobusas, traukinys, metro	otobüs, tren, metro
+sunkvežimis, traktorius	kamyon, traktör
+lėktuvas, skrydis	uçak, uçuş
+laivas	gemi, tekne
+dviratis, motociklas	bisiklet, motosiklet
+raketa, kosmosas	roket, uzay
+namas, namai	ev
+miestas, pastatas	şehir, bina
+kelionė, atostogos, paplūdimys	seyahat, tatil, plaj
+kalnas, stovykla	dağ, kamp
+bažnyčia	kilise
+laikas, laikrodis	zaman, saat
+kalendorius, data	takvim, tarih
+telefonas, skambinti	telefon, aramak
+kompiuteris	bilgisayar
+lemputė, šviesa, idėja	ampul, ışık, fikir
+pinigai, mokėti	para, ödemek
+pirkti, parduotuvė	alışveriş, mağaza
+dovana	hediye
+laiškas, paštas, siunta	mektup, posta, paket
+knyga, skaityti	kitap, okumak
+rašyti, pieštukas	yazmak, kalem
+žirklės, kirpti	makas, kesmek
+failas, aplankas, dokumentas	dosya, klasör, belge
+diagrama, augimas	grafik, büyüme
+vieta, prisegti	yer, konum, raptiye
+spyna, raktas, saugu	kilit, anahtar, güvenli
+įrankiai, taisyti	aletler, tamir
+bomba, sprogimas	bomba, patlama
+šiukšlės, rūšiuoti	çöp, geri dönüşüm
+ieškoti	aramak
+skambutis, pranešimas, garsas	zil, bildirim, ses
+mokslas	bilim
+valyti, plauti	temizlik, yıkamak
+dėmesio, pavojus	dikkat, tehlike
+taip, varnelė, padaryta	evet, tik, tamam
+ne, kryžiukas	hayır, çarpı, yanlış
+klausimas	soru
+šauktukas, svarbu	ünlem, önemli
+rodyklė	ok
+skaičius	sayı, rakam
+vėliava	bayrak
+apskritimas	daire
+kvadratas	kare
+Helovinas	Cadılar Bayramı
+vestuvės	düğün
+drabužiai, suknelė	giysi, elbise
+batai	ayakkabı
+kepurė, skrybėlė	şapka
+makiažas, grožis, nagai	makyaj, güzellik, tırnak
+krepšys, rankinė	çanta
+akiniai	gözlük
+žiedas, deimantas	yüzük, elmas
+euras	euro
+doleris	dolar
+svaras sterlingų	sterlin
+laipsnis, temperatūra	derece, sıcaklık
+brūkšnys	tire, kısa çizgi
+kabutės	tırnak işareti
+begalybė	sonsuz
+autorių teisės, prekės ženklas	telif hakkı, ticari marka
+pliusas, minusas, daugyba	artı, eksi, çarpı
+lygu, nelygu	eşittir, eşit değil
+raudona	kırmızı
+oranžinė	turuncu
+geltona	sarı
+žalia	yeşil
+mėlyna	mavi
+violetinė	mor
+rožinė	pembe
+juoda	siyah
+balta	beyaz
+ruda	kahverengi
+Ekrano įrašas {0}	Ekran kaydı {0}
+Atidaryti su %1	%1 ile aç
+Aplankų dydžiai	Klasör boyutları
+Atidaryti kitoje pusėje	Diğer tarafta aç
+Atsisiųsta	İndirilenler
+Ctrl+Shift+T	Ctrl+Shift+T
+Ctrl+T	Ctrl+T
+Ctrl+W	Ctrl+W
+Ctrl+H	Ctrl+H
+DIDŽIOSIOS RAIDĖS	BÜYÜK HARF
+Dažni aplankai	Sık kullanılan klasörler
+Dubliuoti	Çoğalt
+Dvi pusės	İki taraf
+Grupuoti	Grupla
+Grąžinti uždarytą	Kapatılanı geri aç
+Keisti dalį	Bir kısmı değiştir
+Keisti į	Yenisi
+Kiekvienas Žodis	Her Kelime
+Kopijuoti į kitą pusę	Diğer tarafa kopyala
+Nauja kortelė	Yeni sekme
+Naujas vardas	Yeni ad
+Nerodyti pradžioje	Ana sayfada gösterme
+Perkelti į kitą pusę	Diğer tarafa taşı
+Perkelti į naują langą	Yeni pencereye taşı
+Pirma raidė	İlk harf
+Senas vardas	Eski ad
+Skirti didžiąsias raides	Büyük/küçük harf
+Stulpeliai	Sütunlar
+Uždaryti kitas	Diğerlerini kapat
+data	tarih
+mažosios raidės	küçük harf
+vardas	ad
+{0} nepavyko	{0} başarısız
+{0} vardas netinka|{0} vardai netinka|{0} vardų netinka	{0} ad uygun değil|{0} ad uygun değil
+Visur	Her yerde
+Viršuje	Üstte
+Apačioje	Altta
+Apskritime	Daire içinde
+Tik arti	Yalnızca yakında
+Tik toli	Yalnızca uzakta
+Kur nupiešta	Boyanan yerde
+Įprastai	Normal
+Švelniai	Yumuşak
+Šešėlis	Gölge
+Ištirpimas	Erime
+Šviesos banga	Işık dalgası
+Kino juosta	Sinema filmi
+Auksinė valanda	Altın saat
+Šaltas rytas	Soğuk sabah
+Vakaro mėlis	Mavi saat
+Matinė	Mat
+Sidabras	Gümüş
+Sodri	Zengin
+Nespalvota	Siyah beyaz
+Kryptis	Yön
+Spalvos stiprumas	Renk gücü
+Žaibai	Şimşekler
+Tėkmė	Akış
+Siūbavimas	Salınım
+Bangos ilgis	Dalga boyu
+Gūsiai	Esintiler
+Iš apačios	Alttan
+Iš viršaus	Üstten
+Iš kairės	Soldan
+Iš dešinės	Sağdan
+Laikosi	Tutunma
+Bangos	Dalgalar
+Blizgesys	Parıltı
+Atspindys	Yansıma
+Gyva šviesa	Canlı ışık
+Švytėjimas	Işıltı
+Kvėpavimas	Nefes
+Žvakė	Mum
+Neonas	Neon
+Pobūdis	Karakter
+Karštis	Sıcaklık
+Garai	Buhar
+Storis	Kalınlık
+Didelis	Büyük
+Viena eilutė	Tek satır
+Dvi eilutės	İki satır
+Diena	Gün
+Jautrumas	Duyarlılık
+Žiedas	Halka
+Banga	Dalga
+Čia įrašyti negalima	Buraya kaydedilemiyor
+Paties fono failo nebėra	Duvar kağıdı dosyası artık yok
+Fonas per didelis	Duvar kağıdı çok büyük
+Šis failas sugadintas	Bu dosya bozuk
+Šiam fonui reikia naujesnio Onyx	Bu duvar kağıdı daha yeni bir Onyx istiyor
+Šiame faile nėra paties fono	Bu dosyada duvar kağıdı yok
+Raibuliai	Dalgacıklar
+Perspektyva	Perspektif
+Biblioteka	Kitaplık
+Studija	Stüdyo
+Viskas	Tümü
+Scenos	Sahneler
+Mano	Benim
+Mėgstami	Sık kullanılanlar
+Mėgstamas	Sık kullanılanlara ekle
+Nebemėgstamas	Sık kullanılanlardan kaldır
+Mėgstamų dar nėra	Henüz sık kullanılan yok
+Grojaraštis	Çalma listesi
+Grojaraščiai	Çalma listeleri
+Naujas grojaraštis	Yeni çalma listesi
+Grojaraštis tuščias	Çalma listesi boş
+Į grojaraštį	Çalma listesine ekle
+Išimti iš grojaraščio	Çalma listesinden kaldır
+Pašalinti grojaraštį	Çalma listesini sil
+Nustatyti grojaraštį	Çalma listesini ayarla
+Čia dar nieko nėra	Burada henüz bir şey yok
+Pridėti failus	Dosya ekle
+Pridėti aplanką	Klasör ekle
+Atverti studijoje	Stüdyoda aç
+Atverti	Aç
+Per visą ekraną	Tam ekran
+Dar kartą su kitais nustatymais	Farklı ayarlarla kopya
+Pašalinti iš sąrašo	Listeden kaldır
+Grąžinti pašalintus	Kaldırılanları geri getir
+Fonas išjungtas	Duvar kâğıdı kapalı
+{0} ekranas	Ekran {0}
+Onyx šablonas	Onyx şablonu
+Šablonas	Şablon
+Šablonai	Şablonlar
+Naujas šablonas	Yeni şablon
+Įrašyti kaip šabloną	Şablon olarak kaydet
+Įrašyti į failą	Dosyaya kaydet
+Įrašyta	Kaydedildi
+Nepavyko įrašyti	Kaydedilemedi
+Failo nepavyko perskaityti	Dosya okunamadı
+Šio failo nepavyksta parodyti	Bu dosya gösterilemiyor
+Gerai	Tamam
+Kopijuoti nustatymus	Ayarları kopyala
+Įklijuoti nustatymus	Ayarları yapıştır
+Atkurti pradinius	Sıfırla
+Sluoksniai	Katmanlar
+Derinimas	Karıştırma
+Kur	Nerede
+Riba	Sınır
+Spindulys	Yarıçap
+Krašto minkštumas	Kenar yumuşaklığı
+Oras ir šviesa	Hava ve ışık
+Magija	Büyü
+Pagyvinti nuotraukos dalį	Fotoğrafın bir bölümünü canlandır
+Laikrodis ir muzika	Saat ve müzik
+Piešti sritį	Alanı boya
+Keisti sritį	Alanı düzenle
+Pažymėti, kas arti	Yakındakileri işaretle
+Keisti, kas arti	Yakındakileri düzenle
+Kas arti	Yakındakiler
+Teptukas	Fırça
+Trintukas	Silgi
+Lazdelė	Değnek
+Panašumas	Benzerlik
+Minkštumas	Yumuşaklık
+Ieškoma	Aranıyor
+Surasti	Bul
+Dangus	Gökyüzü
+Priglausti prie kraštų	Kenarlara oturt
+Baigta	Bitti
+Panašių kadrų nerasta	Benzer kare bulunamadı
+Suderinti	Eşleştir
+Pabaigos jungtis	Döngü birleşimi
+Kadras	Kadraj
+Artinimas	Yakınlaştırma
+Grąžinti į vidurį	Ortala
+Kontrastas	Kontrast
+Šešėliai	Gölgeler
+Šviesios vietos	Parlak alanlar
+Šiluma	Sıcaklık
+Atspalvio stiprumas	Ton gücü
+Grūdėtumas	Gren
+Be spalvos	Ton yok
+Kadrai per sekundę	Saniyedeki kare sayısı
+Ilsėtis, kai žaidžiama	Oyun oynarken duraklat
+Vienas vaizdas per visus ekranus	Tüm ekranlarda tek görüntü
+Šis fonas jau pridėtas	Bu duvar kâğıdı zaten ekli
+Pridėti šį foną	Bu duvar kâğıdını ekle
+Kas kurį laiką	Belirli aralıklarla
+Pagal valandą	Saate göre
+Įjungus	Açılışta
+Kas	Her
+Atsitiktine tvarka	Karışık
+Vis kitoks	Her seferinde farklı
+Kitas fonas	Sonraki duvar kâğıdı
+Ramybė	Dinginlik
+Lietaus vakaras	Yağmurlu akşam
+Žiemos rytas	Kış sabahı
+Kinas	Sinema
+Sapnas	Rüya
+Giedra naktis	Açık gece
+Ruduo	Sonbahar
+Sena juosta	Eski film
+Švarus vaizdas	Temiz görüntü
+Rašant eiti į failą	Yazarken dosyaya git
+Dainos mygtukai peržiūroje	Önizlemede müzik denetimleri
+Ant ikonų	Simgelerde
+Eiga ir ženkleliai	İlerleme ve rozetler
+Atverti užtemptus failus	Bırakılan dosyaları aç
+Neseniai atverti failai meniu	Menüde son dosyalar
+Klavišų deriniai	Klavye kısayolları
+Perjungti langus	Pencere değiştir
+Visi langai	Tüm pencereler
+Ekrano nuotrauka	Ekran görüntüsü
+Ekrano įrašas	Ekran kaydı
+Filmuojant įrašyti kompiuterio garsą	Bilgisayar sesini kaydet
+Filmuojant įrašyti mikrofoną	Mikrofonu kaydet
+Pažymėti viską	Tümünü seç
+Jungtis	Bağlan
+Jungiamasi…	Bağlanıyor…
+Slaptažodis	Parola
+Neteisingas slaptažodis	Yanlış parola
+Atsijungti nuo tinklo	Bağlantıyı kes
+Prisijungti nepavyko	Bağlanılamadı
+Įjungti vietos nustatymą	Konumu aç
+Prisiminti skirtukus	Sekmeleri hatırla
+Neseniai atverti failai pradžioje	Ana sayfada son dosyalar
+Prijungta prie elektros	Prize takılı
+Pervadinti kelis failus kartu	Birden çok dosyayı birlikte yeniden adlandır
+Už to, kas arti	Yakındakilerin arkasında
+Apversti sritį	Alanı ters çevir
+Tikras gylis	Gerçek derinlik
+Ratu	Daire çizerek
+Gilyn	Derine doğru
+Į šoną	Yana doğru
+Iš rankų	Elde
+Vertigo	Vertigo
+Pelės pėdsakas	Fare izi
+Žvaigždžių dulkės	Yıldız tozu
+Burbulai	Baloncuklar
+Redaguoti	Düzenle
+Atidaryti aplanką	Klasör aç
+Laisvas	Serbest
+Originalus	Özgün
+Posvyris	Düzelt
+Prieš	Önce
+Sodrumas	Doygunluk
+Spausdinti	Yazdır
+Nepavyko išspausdinti	Yazdırılamadı
+Pakartoti veiksmą	Yinele
+Pakeitimai atmesti	Değişiklikler atıldı
+Išskleisti	Ayıkla
+Išskleisti viską	Tümünü ayıkla
+Išskleidžiama	Ayıklanıyor
+Išskleista	Ayıklandı
+Suspaudžiama	Sıkıştırılıyor
+Suspausta	Sıkıştırıldı
+Nepavyko atverti archyvo	Arşiv açılamadı
+Ctrl+C	Ctrl+C
+Archyvai atsidaro kaip aplankai	Arşivleri klasör gibi aç
+Aplankai atsidaro iškart	Klasörleri anında aç
+Vykdyti	Çalıştır
+Pasirinkti paveikslą	Resim seç
+Laikrodis, užrašai ir paveikslai	Saat, yazı ve resimler
+Užrašas	Yazı
+Paveikslas	Resim
+Tarpai	Aralık
+Pasukimas	Döndürme
+Paprastas	Sade
+Platus	Geniş
+Knyginis	Tırnaklı
+Ranka rašytas	El yazısı
+Siauras	Dar
+Raštas	Yazı tipi
+Stovi	Sabit
+Plūduriuoja	Süzülür
+Siūbuoja	Sallanır
+Sukasi	Döner
+Pulsuoja	Nabız gibi atar
+Praskrenda	Uçup geçer
+Atgaivinti	Canlandır
+Grafika	Grafik
+{0} MB/s	{0} MB/sn
+Reikia administratoriaus	Yönetici gerekiyor
+Be jo Windows sustos	Bu olmadan Windows durur
+Vis tiek baigti	Yine de sonlandır
+Pirmenybė	Öncelik
+Aukšta	Yüksek
+Didesnė	Normalin üstünde
+Normali	Normal
+Mažesnė	Normalin altında
+Žema	Düşük
+Rodyti procesus	İşlemleri göster
+Slėpti procesus	İşlemleri gizle
+Paleisti darbalaukį iš naujo	Masaüstünü yeniden başlat
+Rodyti langą	Pencereyi göster
+Baigti su viskuo, ką paleido	Başlattığı her şeyle sonlandır
+iš {0}	toplam {0}
+Skaito	Okuma
+Rašo	Yazma
+Užimtas	Meşgul
+Gauna	Alınan
+Siunčia	Gönderilen
+Neatsako	Yanıt vermiyor
+Baigti	Sonlandır
+Virš kitų langų	Her zaman üstte
+Windows užduočių tvarkytuvė	Windows Görev Yöneticisi
+Neužsidaro	Kapanmıyor
+Plėtinys	Uzantı
+Efektyvumo režimas	Verimlilik modu
+Puslapis	Sayfa
+Žodžiai	Sözler
+Eilė	Sıra
+Lygus	Düz
+Bosai	Bas
+Balsas	Ses
+Ryškus	Parlak
+Tyliai	Kısık
+{0} neprijungtas	{0} bağlı değil
+Ieškoti visur	Her yerde ara
+Pervadinta	Yeniden adlandırıldı
+Išjungti Onyx?	Onyx kapatılsın mı?
+Nutraukti ir išjungti	Durdur ve kapat
+Išjungti, kai baigs	Bitince kapat
+Siūlyti anuliuoti	Geri almayı öner
+PDF failų peržiūros	PDF önizlemeleri
+Žiedai	Halkalar
+Mėnulio vartai	Ay kapısı
+Horizontas	Ufuk
+Paukščiai	Kuşlar
+Planeta	Gezegen
+Šviesos kryptis	Işık yönü
+Oras priešais	Öndeki pus
+Mėnulis	Ay
+Su žiedais	Halkalı
+Dujų milžinė	Gaz devi
+Žemė	Dünya
+Ugninė	Ateşli
+Šiaurės naktis	Kuzey gecesi
+Kitas pasaulis	Başka bir dünya
+Mėnesiena	Ay ışığı
+Gylis pagal pelę	Derinlik fareyi izler
+Langų išdėstymas	Pencere düzeni
+Tarpas tarp langų	Pencereler arası boşluk
+Onyx dar kopijuoja failus. Palaukite, kol baigs, ir bandykite iš naujo.	Onyx hâlâ dosya kopyalıyor. Bitmesini bekleyip yeniden deneyin.
+Dar kopijuojami failai. Nutraukti kopijavimą?	Dosyalar hâlâ kopyalanıyor. Kopyalama durdurulsun mu?
+Palikti jūsų nustatymus, paveikslėlius ir prisegtą iškarpinę?	Ayarlarınız, resimleriniz ve sabitlenmiş pano kalsın mı?
+Onyx pašalintas, bet ne viskas „Windows“ grąžinta, kaip buvo.	Onyx kaldırıldı, ancak Windows’ta her şey eski haline dönmedi.
+Įdiekite Onyx dar kartą ir vėl pašalinkite: jo užrašai palikti.	Onyx’i bir kez daha yükleyip yeniden kaldırın: notları saklandı.
+Rasta tekste	Metinde bulundu
+Ieškoti ir failų tekste	Dosyaların içinde de ara
+Orbita	Yörünge
+Debesų aplankai šone	Kenar çubuğunda bulut klasörleri
+Telefonai ir fotoaparatai šone	Kenar çubuğunda telefonlar ve kameralar
+Atrakinkite įrenginį ir leiskite prieigą jo ekrane	Cihazın kilidini açın ve ekranından erişime izin verin
+Kopijuoti į „{0}“	“{0}” klasörüne kopyala
+{0} neatsako	{0} yanıt vermiyor
+Dangaus salos	Gök adaları
+Diskas apsaugotas nuo įrašymo	Disk yazmaya karşı korumalı
+Nepavyko sukurti	Oluşturulamadı
+Saugiai atjungti	Güvenle çıkar
+Diskas užrakintas	Sürücü kilitli
+Atrakinti	Kilidi aç
+Įjungti	Aç
+Pradžios juosta	Görev çubuğu
+Visuose ekranuose	Tüm ekranlarda
+Tik pagrindiniame	Yalnızca ana ekranda
+Failo duomenys prie pelės	İşaretçinin yanında dosya bilgileri
+Dydis virš langų	Pencerelerin üstündeki boyut
+Sumažėjimo delsa	Küçülmeden önceki gecikme

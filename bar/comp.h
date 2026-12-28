@@ -1,0 +1,30 @@
+#pragma once
+#include "ui.h"
+/* Small things laid once and moved by the compositor of Windows: for the switcher and the capsule of the level. */
+namespace comp_ {
+inline Ref<IDCompositionDesktopDevice> dc; inline Ref<IDCompositionSurface> white_, black_;
+inline bool device() { if (dc) return true; auto dx = gfx.d3d.as<IDXGIDevice>(); static auto make = (HRESULT(WINAPI *)(IUnknown *, REFIID, void **))(void *)GetProcAddress(GetModuleHandleW(L"dcomp.dll"), "DCompositionCreateDevice3"); return make && SUCCEEDED(make(dx, __uuidof(IDCompositionDesktopDevice), (void **)&dc)); }
+/* a hand that draws text and signs into a small surface */
+struct Pen : Pane { void draw() override {} };
+inline Pen *pen() { static Pen *p = nullptr; if (!p) { p = new Pen; p->offscreen = true; p->place(0, 0, 8, 8, 1); } return p->d ? p : nullptr; }
+inline Ref<IDCompositionSurface> paint(float w, float h, float s, const std::function<void(Pane &)> &f) {
+  int pw = max(1, (int)std::ceil(w * s)), ph = max(1, (int)std::ceil(h * s)); Ref<IDCompositionSurface> q; if (FAILED(dc->CreateSurface(pw, ph, DXGI_FORMAT_B8G8R8A8_UNORM, DXGI_ALPHA_MODE_PREMULTIPLIED, &q))) return q; auto &p = *pen(); POINT o{}; Ref<IDXGISurface> x; RECT r{0, 0, pw, ph}; if (FAILED(q->BeginDraw(&r, __uuidof(IDXGISurface), (void **)&x, &o))) return q;
+  D2D1_BITMAP_PROPERTIES1 bp = D2D1::BitmapProperties1(D2D1_BITMAP_OPTIONS(D2D1_BITMAP_OPTIONS_TARGET | D2D1_BITMAP_OPTIONS_CANNOT_DRAW), D2D1::PixelFormat(DXGI_FORMAT_B8G8R8A8_UNORM, D2D1_ALPHA_MODE_PREMULTIPLIED), 96, 96); Ref<ID2D1Bitmap1> b; if (SUCCEEDED(p.d->CreateBitmapFromDxgiSurface(x, &bp, &b))) { float os = p.s; p.s = s; p.d->SetTarget(b); p.d->BeginDraw(); p.d->SetTransform(D2D1::Matrix3x2F::Identity()); p.d->PushAxisAlignedClip({(float)o.x, (float)o.y, (float)o.x + pw, (float)o.y + ph}, D2D1_ANTIALIAS_MODE_ALIASED); p.d->Clear({0, 0, 0, 0}); p.stack.clear(); p.alpha = 1; p.now = D2D1::Matrix3x2F::Scale(s, s) * D2D1::Matrix3x2F::Translation((float)o.x, (float)o.y); p.d->SetTransform(p.now); f(p); p.d->SetTransform(D2D1::Matrix3x2F::Identity()); p.d->PopAxisAlignedClip(); p.d->EndDraw(); p.d->SetTarget(nullptr); p.s = os; } b.drop(); x.drop(); q->EndDraw(); return q;
+}
+/* a plain white field of any size; a clip and an opacity make a plate of it */
+inline void white(IDCompositionVisual2 *v, float w, float h) { if (!white_) white_ = paint(8, 8, 1, [](Pane &p) { p.fill({0, 0, 8, 8}, 0, {1, 1, 1, 1}); }); v->SetContent(white_); v->SetBitmapInterpolationMode(DCOMPOSITION_BITMAP_INTERPOLATION_MODE_NEAREST_NEIGHBOR); v->SetTransform(D2D1::Matrix3x2F::Scale(w / 8, h / 8)); }
+inline void box(IDCompositionRectangleClip *c, float l, float t, float r, float b) { c->SetLeft(l); c->SetTop(t); c->SetRight(r); c->SetBottom(b); }
+template <class V> void round(IDCompositionRectangleClip *c, V r) { c->SetTopLeftRadiusX(r); c->SetTopLeftRadiusY(r); c->SetTopRightRadiusX(r); c->SetTopRightRadiusY(r); c->SetBottomLeftRadiusX(r); c->SetBottomLeftRadiusY(r); c->SetBottomRightRadiusX(r); c->SetBottomRightRadiusY(r); }
+inline void black(IDCompositionVisual2 *v, float w, float h) { if (!black_) black_ = paint(8, 8, 1, [](Pane &p) { p.fill({0, 0, 8, 8}, 0, {0, 0, 0, 1}); }); v->SetContent(black_); v->SetBitmapInterpolationMode(DCOMPOSITION_BITMAP_INTERPOLATION_MODE_NEAREST_NEIGHBOR); v->SetTransform(D2D1::Matrix3x2F::Scale(w / 8, h / 8)); }
+/* one value on its way: it begins at once and comes to rest softly, and can be sent elsewhere at any moment */
+struct Move { float a = 0, b = 0; double t = 0, T = 0; Move(float v = 0) : a(v), b(v) {} float at(double n) const { if (T <= 0 || n >= t + T) return b; double u = 1 - max(0., n - t) / T; return (float)(b + (a - b) * u * u * u); } void scale(float f) { double n = seconds(); a = b = at(n) * f; T = 0; } };
+template <class F> void drive(Move &m, float to, double T, F set) {
+  double n = seconds(); float v = m.at(n); if (motion_ == 2) T = 0; else if (motion_ == 1) T *= .7; if (T <= 0 || std::fabs(v - to) < 1e-4f) { m = Move(to); set(to + .001f); /* the compositor passes over a number it believes to have, even when a motion lies over it */ set(to); return; } if (std::fabs(m.b - to) < 1e-4f && m.T > 0) return; /* on its way there already */
+  m.a = v; m.b = to; m.t = n; m.T = T; Ref<IDCompositionAnimation> an; if (FAILED(dc->CreateAnimation(&an))) { m = Move(to); set(to); return; } float D = to - v, k = (float)T; an->AddCubic(0, v, 3 * D / k, -3 * D / (k * k), D / (k * k * k)); an->End(T, to); set((IDCompositionAnimation *)an);
+}
+/* ---- the live picture of a window as a thing the compositor can move, clip and fade. Not written down by Microsoft: looked up by number, and without it Windows' own switcher stays ---- */
+typedef HRESULT(WINAPI *MakeThumb)(HWND, HWND, DWORD, DWM_THUMBNAIL_PROPERTIES *, void *, void **, HTHUMBNAIL *); typedef HRESULT(WINAPI *SizeThumb)(HWND, BOOL, SIZE *); inline MakeThumb makeThumb; inline SizeThumb sizeOf;
+inline bool thumbs() { static int have = -1; if (have < 0) { auto l = GetModuleHandleW(L"dwmapi.dll"); makeThumb = (MakeThumb)(void *)GetProcAddress(l, (LPCSTR)147); sizeOf = (SizeThumb)(void *)GetProcAddress(l, (LPCSTR)162); wchar_t me[64] = L""; DWORD n = sizeof me; RegGetValueW(HKEY_LOCAL_MACHINE, L"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion", L"CurrentBuildNumber", RRF_RT_REG_SZ, nullptr, me, &n); have = makeThumb && sizeOf && _wtoi(me) >= 19041; } return have; }
+inline void place(HTHUMBNAIL t, RECT to) { DWM_THUMBNAIL_PROPERTIES p{}; p.dwFlags = DWM_TNP_RECTDESTINATION; p.rcDestination = to; DwmUpdateThumbnailProperties(t, &p); }
+inline bool thumb(HWND host_, HWND of, RECT to, Ref<IDCompositionVisual> &v, HTHUMBNAIL &t) { DWM_THUMBNAIL_PROPERTIES p{}; p.dwFlags = DWM_TNP_VISIBLE | DWM_TNP_RECTDESTINATION | DWM_TNP_OPACITY | DWM_TNP_SOURCECLIENTAREAONLY; p.fVisible = TRUE; p.opacity = 255; p.rcDestination = to; if (SUCCEEDED(makeThumb(host_, of, 2, &p, (IDCompositionDesktopDevice *)dc, (void **)&v, &t)) && v) return true; if (t) DwmUnregisterThumbnail(t); t = nullptr; return false; }
+}

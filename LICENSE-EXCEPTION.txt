@@ -1,0 +1,13 @@
+Onyx: additional permission under section 7 of the GNU General Public License, version 3
+
+Onyx is free software under the GNU General Public License, version 3 (see LICENSE).
+
+If you modify Onyx, or any covered work, by linking or combining it with
+  - the Microsoft .NET runtime and its libraries, including the Windows Desktop runtime,
+  - the projection of the Windows Runtime for .NET (Microsoft.Windows.SDK.NET.dll and WinRT.Runtime.dll), or
+  - libraries and components that are part of Microsoft Windows,
+or with modified versions of these, containing parts covered by the terms of their own licences, the licensors of
+Onyx grant you additional permission to convey the resulting work. This permission also covers conveying the listed
+parts together with Onyx in one package, each under its own licence.
+
+You may remove this additional permission from your own copy, as section 7 describes.

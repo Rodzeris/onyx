@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Onyx",
+  "version": "1.0",
+  "description": "Onyx",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0q9Tv4f3+DGRlY1J345+YW7qnWFJCvp3Lxem0NTROV2/YNK6XC+kPzcvDqg+T4gRQ5f8yZKi0npiZldvSJbIdx0CQkdlhDoGRrGtCWAc9SHw5GK8RSeEkPXihZPJ9aL2tOptItuHZlAhlbEcy9YA7Gu5pmDavGh8QnkSRdZpW/6/N+9jD9EjqwuJFiBqy+RIFeqeop+FNjU2DEpf+iA4NNzYBoBtFxd7i5jtWOAkOZyYWeOYpU3HlxvXw9kodUAtp5NRc+RArOcmtzLUu5AmN/PwTM45fzlGzd41ojh2QYBZF0vo0NU/KDz3JSLnk9o7/LXlGzDVQ2PfazRcuazrnwIDAQAB",
+  "icons": {
+    "128": "icon.png"
+  },
+  "permissions": [
+    "alarms",
+    "nativeMessaging"
+  ],
+  "host_permissions": [
+    "https://mail.google.com/*",
+    "https://outlook.live.com/*",
+    "https://outlook.office.com/*",
+    "https://outlook.office365.com/*",
+    "https://outlook.cloud.microsoft/*"
+  ],
+  "background": {
+    "service_worker": "back.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://outlook.live.com/*",
+        "https://outlook.office.com/*",
+        "https://outlook.office365.com/*",
+        "https://outlook.cloud.microsoft/*"
+      ],
+      "js": [
+        "outlook.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

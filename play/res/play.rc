@@ -1,0 +1,37 @@
+#pragma code_page(65001)
+1 ICON "play.ico"
+1 24 "play.manifest"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "Onyx Player"
+      VALUE "CompanyName", "Onyx"
+      VALUE "ProductName", "Onyx"
+      VALUE "FileVersion", "1.0.0.0"
+      VALUE "ProductVersion", "1.0.0.0"
+      VALUE "InternalName", "onyx-play"
+      VALUE "OriginalFilename", "onyx-play.exe"
+    END
+    BLOCK "042704B0"
+    BEGIN
+      VALUE "FileDescription", "Onyx Grotuvas"
+      VALUE "CompanyName", "Onyx"
+      VALUE "ProductName", "Onyx"
+      VALUE "FileVersion", "1.0.0.0"
+      VALUE "ProductVersion", "1.0.0.0"
+      VALUE "InternalName", "onyx-play"
+      VALUE "OriginalFilename", "onyx-play.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0409, 0x04B0, 0x0427, 0x04B0
+  END
+END

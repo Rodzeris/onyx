@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="44" viewBox="0 0 188 44" role="img" aria-label="Buy me a coffee">
+  <defs>
+    <linearGradient id="slab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A292F"/><stop offset="1" stop-color="#151418"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6A6872"/><stop offset=".5" stop-color="#C9C6D2"/><stop offset="1" stop-color="#6A6872"/></linearGradient>
+  </defs>
+  <rect x=".75" y=".75" width="186.5" height="42.5" rx="14" fill="url(#slab)" stroke="url(#edge)" stroke-width="1"/>
+  <g fill="none" stroke="#EDEBF2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19 19.5h14.5V26a6 6 0 0 1-6 6H25a6 6 0 0 1-6-6z"/>
+    <path d="M33.5 21h1.6a3.2 3.2 0 0 1 0 6.4h-1.8"/>
+    <path d="M23.4 12c-1.3 1.5 1.3 2.7 0 4.3M29.1 12c-1.3 1.5 1.3 2.7 0 4.3" opacity=".55"/>
+  </g>
+  <text x="51" y="27" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#F3F2F6" textLength="115">Buy me a coffee</text>
+</svg>

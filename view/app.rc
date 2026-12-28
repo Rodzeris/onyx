@@ -1,0 +1,37 @@
+#pragma code_page(65001)
+1 ICON "app.ico"
+1 24 "app.manifest"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "Onyx Photos"
+      VALUE "CompanyName", "Onyx"
+      VALUE "ProductName", "Onyx"
+      VALUE "FileVersion", "1.0.0.0"
+      VALUE "ProductVersion", "1.0.0.0"
+      VALUE "InternalName", "onyx-view"
+      VALUE "OriginalFilename", "onyx-view.exe"
+    END
+    BLOCK "042704B0"
+    BEGIN
+      VALUE "FileDescription", "Onyx Nuotraukos"
+      VALUE "CompanyName", "Onyx"
+      VALUE "ProductName", "Onyx"
+      VALUE "FileVersion", "1.0.0.0"
+      VALUE "ProductVersion", "1.0.0.0"
+      VALUE "InternalName", "onyx-view"
+      VALUE "OriginalFilename", "onyx-view.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0409, 0x04B0, 0x0427, 0x04B0
+  END
+END

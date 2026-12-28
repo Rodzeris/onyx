@@ -1,0 +1,1489 @@
+30 kadrų	30 fps
+Agatas	Agaat
+Atspalvis	Kleurtoon
+Audra	Storm
+Automatiškai	Automatisch
+Be perėjimo	Geen overgang
+Bokeh	Bokeh
+Debesys	Wolken
+Dulkės	Stof
+Efektai	Effecten
+Fonas	Achtergrond
+Galaktika	Sterrenstelsel
+Garsas	Geluid
+Gelmė	Diepzee
+Greitis	Snelheid
+Gylis	Diepte
+Ieškoma panašiausių kadrų	Best passende beelden zoeken
+Išjungti	Uitschakelen
+Jonvabaliai	Vuurvliegjes
+Judesys	Beweging
+Juodoji skylė	Zwart gat
+Kiekis	Hoeveelheid
+Kopos	Duinen
+Kraštų tamsa	Vignet
+Kristalas	Kristal
+Lapai	Bladeren
+Lašai	Druppels
+Lietus	Regen
+Lietus už lango	Regen op het raam
+Migla	Nevel
+Monolitas	Monoliet
+Muzikos ritmas	Ritme van de muziek
+Nakties kopos	Duinen bij nacht
+Naudojant bateriją	Op batterij
+Nepavyko nustatyti fono	Kan de achtergrond niet instellen
+Nustatyta	Toegepast
+Nustatyti	Toepassen
+Nėra	Niet beschikbaar
+Oniksas	Onyx
+Pabaiga	Einde
+Paros šviesa	Daglicht
+Pašvaistė	Noorderlicht
+Perėjimas	Overvloeien
+Pilnai	Volledig
+Pradžia	Start
+Rūkas	Mist
+Slinkimas	Zweven
+Sniegas	Sneeuw
+Sotis	Verzadiging
+Spalva	Kleur
+Spinduliai	Lichtstralen
+Stabdyti	Pauzeren
+Stiklas	Glas
+Stiprumas	Sterkte
+Suderinti pradžią ir pabaigą	Begin en einde laten aansluiten
+Suliejimas	Vervagen
+Trukmė	Duur
+Tušas	Inkt
+Vaizdo įrašai ir nuotraukos	Video's en foto's
+Vaizdo įrašas	Video
+Vandenynas	Oceaan
+Vanduo	Water
+Visas	Volledig
+Visi ekranai	Alle beeldschermen
+{0} %	{0}%
+{0} s	{0} s
+Šilkas	Zijde
+Šviesa	Licht
+Šviesumas	Helderheid
+Žarijos	Gloed
+Žiedlapiai	Bloemblaadjes
+Žvaigždės	Sterren
+(be temos)	(geen onderwerp)
+Administratorius	Administrator
+Adresatai	Contactpersonen
+Albumai	Albums
+Albumas	Album
+Alt+Enter	Alt+Enter
+Ametistas	Amethist
+Ankstesnė	Vorige
+Antra Kalėdų diena	Tweede kerstdag
+Antra Velykų diena	Tweede paasdag
+Anuliuoti	Ongedaan maken
+Aplankai	Mappen
+Aplankas	Map
+Aplankas:	Map:
+Aplankus atidaryti Onyx naršyklėje	Mappen openen in Onyx
+Aplankų spalva	Kleur van mappen
+Apversti	Spiegelen
+Archyvai	Archieven
+Archyvas	Archief
+Archyvas sugadintas arba apsaugotas slaptažodžiu	Het archief is beschadigd of beveiligd met een wachtwoord
+Atgal	Terug
+Atidaro	Openen met
+Atidaryti	Openen
+Atidaryti Onyx	Onyx openen
+Atidaryti Onyx Grotuve	Openen in Onyx Speler
+Atidaryti failą…	Bestand openen…
+Atidaryti naujame lange	Openen in nieuw venster
+Atidaryti su	Openen met
+Atidaryti su…	Openen met…
+Atidaryti terminale	Openen in Terminal
+Atidaryti šalinimo langą	Verwijdervenster openen
+Atidaryti „Onyx“ lange	Openen in Onyx
+Atkarpa nebekartojama	Lus uit
+Atkarpa nuo {0}	Lus vanaf {0}
+Atkurti	Terugzetten
+Atlikėjai	Artiesten
+Atlikėjas	Artiest
+Atmintis	Geheugen
+Atnaujinimo dažnis	Vernieuwingsfrequentie
+Atnaujinti	Vernieuwen
+Atsarginės kopijos	Back-up
+Atsegti	Losmaken
+Atsegti nuo juostos	Losmaken van taakbalk
+Atsijungti	Afmelden
+Atsisiuntimai	Downloads
+Atstatyti	Opnieuw instellen
+Atverti aplanką	Map openen
+Atverti failą	Bestand openen
+Atverti kita programa	Openen in een andere app
+Atverti paštą	E-mail openen
+Atvirkščiai	Aflopend
+Atšaukti	Annuleren
+Aukštis	Hoogte
+Autorius	Auteur
+Baigti užduotį	Taak beëindigen
+Balta šviesa	Wit licht
+Baterija	Batterij
+Baterijos naudojimas	Batterijgebruik
+Be judesio	Geen beweging
+Belaidis ekranas	Draadloos beeldscherm
+Bendrinti internetą telefonui	Mobiele hotspot
+Bluetooth ir įrenginiai	Bluetooth en apparaten
+Bluetooth nerasta	Bluetooth niet gevonden
+Būgnai kairėje, balsas dešinėje	Drums links, stem rechts
+Būklė	Conditie
+Ctrl	Ctrl
+Ctrl+Shift+N	Ctrl+Shift+N
+Ctrl+V	Ctrl+V
+DNS ir adapteriai	DNS en adapters
+Dabar	Speelt nu
+Dabar neužmigti	Nu wakker houden
+Dainos	Nummers
+Dangtis ir maitinimo mygtukas	Klep en aan/uit-knop
+Dar	Meer
+Darbalaukio fonas	Bureaubladachtergrond
+Darbalaukio fonas pakeistas	Bureaubladachtergrond gewijzigd
+Darbalaukis	Bureaublad
+Darbo diena	Dag van de Arbeid
+Data	Datum
+Daugiau	Meer
+Dažnis	Samplefrequentie
+Del	Del
+Demonstracija	Diavoorstelling
+Dešinio klavišo meniu	Snelmenu
+Dešinysis	Rechts
+Dešinysis mygtukas dviem pirštais	Rechtsklikken met twee vingers
+Didelės	Groot
+Didelės nuotraukos	Grote foto's
+Didelės piktogramos	Grote pictogrammen
+Didinti	Inzoomen
+Didinti dviem pirštais	Zoomen met twee vingers
+Didėjimas po žymekliu	Vergroten bij aanwijzen
+Dirbti taupiai	Efficiëntiemodus
+Diskai	Stations
+Diskai ir skirsniai	Schijven en volumes
+Diskas	Station
+Diskas {0}	Station {0}
+Diske per mažai vietos	Te weinig schijfruimte
+Dokumentai	Documenten
+Dokumentas	Document
+Duomenų naudojimas	Gegevensgebruik
+Dvi greta	Naast elkaar
+Dvigubas spustelėjimas	Dubbelklikken
+Dydis	Grootte
+Ekranas	Beeldscherm
+Ekranas užgęsta po	Beeldscherm uitschakelen na
+Ekrano padėtis	Beeldschermstand
+Ekspozicija	Belichting
+Ekvalaizeris	Equalizer
+El. paštas ir paskyros	E-mail en accounts
+Enter	Enter
+Failas	Bestand
+Failas tuščias	Het bestand is leeg
+Failas {0}	{0}-bestand
+Failo atverti nepavyko	Kan het bestand niet openen
+Failo nebėra	Het bestand bestaat niet meer
+Failo „{0}“ Windows atverti nemoka	Windows kan “{0}” niet openen
+Failą naudoja kita programa	Het bestand is in gebruik door een andere app
+Filmai	Films
+Filmus atidaro	Video's openen met
+Fono spalvingumas	Verzadiging van achtergrond
+Fotoaparatas	Camera
+Fotografuota	Genomen op
+Galia	Energiemodus
+Gamintojas	Fabrikant
+Garsas išjungtas	Geluid uit
+Garsas {0}	Volume {0}
+Garsas įjungtas	Geluid aan
+Garso įrenginio nėra	Geen audioapparaat
+Garsui trūksta „{0}“ kodeko	De audiocodec “{0}” ontbreekt
+Garsumas	Volume
+Gauta / išsiųsta	Ontvangen / verzonden
+Gauti kodeką	Codec downloaden
+Geltona	Geel
+Grafitas	Grafiet
+Greitas	Snel
+Greiti jungikliai	Snelle instellingen
+Groja čia	Speelt hier af
+Groti	Afspelen
+Groti kitą	Hierna afspelen
+Grotuvas	Speler
+Grotuvas juostoje	Speler in de taakbalk
+Grotuvo plotis	Breedte van speler
+Grotuvo šviesa	Licht van speler
+Grąžinta	Teruggezet
+Grąžinti	Terugzetten
+Grąžinti Windows juostą	Windows-taakbalk terugzetten
+Gulsčias	Liggend
+Gulsčias apverstas	Liggend (gespiegeld)
+IP adresas	IP-adres
+Ieškoma dainų	Nummers zoeken
+Ieškoti	Zoeken
+Ieškoti internete	Zoeken op internet
+Ieškoti internete „{0}“	Op internet zoeken naar “{0}”
+Ieškoti naujinimų	Naar updates zoeken
+Ieškoti programų, failų, nustatymų	Apps, bestanden en instellingen zoeken
+Ieškoti tarp {0} programos|Ieškoti tarp {0} programų|Ieškoti tarp {0} programų	Zoeken in {0} app|Zoeken in {0} apps
+Ikonos	Pictogrammen
+Ikonų dydis	Pictogramgrootte
+Ilgo pavadinimo greitis	Snelheid van lange titels
+Informacija	Informatie
+Iš baterijos	Op batterij
+Iš fono	Van achtergrond
+Iš viso	Totaal
+Išeiti iš viso ekrano	Volledig scherm afsluiten
+Išjungta	Uit
+Iškirpti	Knippen
+Išklotinės	Tegels
+Išsamiai	Details
+Išsaugoti kadrą	Beeld opslaan
+Išsaugoti kopiją	Een kopie opslaan
+Išsaugoti tinklai	Bekende netwerken
+Išskleisti čia	Hier uitpakken
+Ištrinta	Verwijderd
+Ištrinti	Verwijderen
+Ištrinti visam laikui	Definitief verwijderen
+Išvaizda	Uiterlijk
+Išvaizda ir spalvos	Uiterlijk en kleuren
+Išvalyti	Wissen
+Išvalyti visas	Alles wissen
+Išvalyti šiukšlinę	Prullenbak leegmaken
+Jautrumas garsui	Gevoeligheid voor geluid
+Joninės	Sint-Jan
+Judėjimas	Beweging
+Juosta	Taakbalk
+Juosta ir muzika	Taakbalk en muziek
+Juosta ir muzikos šviesa	Taakbalk en muzieklicht
+Jutiklinis kilimėlis	Touchpad
+Jūsų duomenys ir nuotrauka	Je gegevens en foto
+Kadrai	Videobeelden
+Kadrai per s	Frames per seconde
+Kadras išsaugotas	Beeld opgeslagen
+Kadras nukopijuotas	Beeld gekopieerd
+Kadras įrašytas	Beeld opgeslagen
+Kadro įrašyti nepavyko	Kan het beeld niet opslaan
+Kadrų dažnis	Framesnelheid
+Kaip Windows	Zoals Windows
+Kaip tema	Zoals thema
+Kairysis	Links
+Kalba	Taal
+Kalbos	Talen
+Kalbos ir klaviatūros	Talen en toetsenborden
+Kalbėjimas	Spraak
+Kalendorius	Agenda
+Kalėdos	Eerste kerstdag
+Kamera	Camera
+Kampų apvalumas	Afronding van hoeken
+Kartojama	Wordt herhaald
+Kartoti	Herhalen
+Kartoti dainą	Nummer herhalen
+Kartoti iki čia	Lus tot hier
+Kartoti nuo čia	Lus vanaf hier
+Kartoti pradeda po	Vertraging voor herhalen
+Kas prieinama programoms	App-machtigingen
+Kas rodoma juostoje	Weergegeven in de taakbalk
+Kas užima vietą	Wat ruimte inneemt
+Keisti	Wijzigen
+Keli ekranai	Meerdere beeldschermen
+Kelias nukopijuotas	Pad gekopieerd
+Kilimėlio greitis	Snelheid van touchpad
+Kintanti	Wisselend
+Kita	Volgende
+Kiti	Overig
+Kiti naudotojai	Andere gebruikers
+Kitų programų ženklai	Systeemvakpictogrammen
+Klaviatūra	Toetsenbord
+Klaviatūros kalba	Toetsenbordtaal
+Kodas	Code
+Kodekas	Codec
+Kokybė	Kwaliteit
+Kompiuterio apkrova	Systeembelasting
+Kompiuteris	Computer
+Kompiuteris užmiega po	Computer in slaapstand na
+Kopija išsaugota	Kopie opgeslagen
+Kopijuojama…	Kopiëren…
+Kopijuoti	Kopiëren
+Kopijuoti adresą	Adres kopiëren
+Kopijuoti kadrą	Beeld kopiëren
+Kopijuoti kelią	Pad kopiëren
+Kopijuoti nuotrauką	Foto kopiëren
+Kraunama	Wordt opgeladen
+Krašto linija	Randlijn
+Kur groja	Uitvoerapparaat
+Kūrinys	Titel
+Kūrėjo režimas	Ontwikkelaarsmodus
+Kūčios	Kerstavond
+Labai didelės	Extra groot
+Laidinis	Ethernet
+Laidinis tinklas	Ethernet
+Laikas ir kalba	Tijd en taal
+Laikas ir laiko juosta	Tijd en tijdzone
+Laikas nustatomas automatiškai	Tijd wordt automatisch ingesteld
+Laikas nustatomas ranka	Tijd wordt handmatig ingesteld
+Laikinieji failai	Tijdelijke bestanden
+Laikmena	Verwisselbaar station
+Laikrodis	Klok
+Laisva	Vrij
+Laisva diske	Vrij op station
+Laisva iš {0}	Vrij van {0}
+Laisva {0} iš {1}	{0} van {1} beschikbaar
+Langai	Vensters
+Langai per visą ekraną, juosta iškirpta	Vensters op volledig scherm met uitsparing voor de taakbalk
+Langai virš ikonos	Voorbeelden boven pictogrammen
+Lango peržiūra užvedus	Venstervoorbeeld bij aanwijzen
+Langų pagrindas	Vensterachtergrond
+Langų peržiūra	Venstervoorbeelden
+Langų stilius	Vensterstijl
+Laukia	Beschikbaar
+Laukia {0} naujinimas|Laukia {0} naujinimai|Laukia {0} naujinimų	{0} update beschikbaar|{0} updates beschikbaar
+Ledas	IJs
+Leidžiama	Toegestaan
+Leisti	Afspelen
+Lentelė	Spreadsheet
+Lentelės	Spreadsheets
+Liko {0} min.	Nog {0} min
+Liko {0} val. {1} min.	Nog {0} u {1} min
+Linijos storis	Lijndikte
+Lėktuvo režimas	Vliegtuigstand
+Lėtas	Langzaam
+Maitinimas	Energie
+Maitinimas ir baterija	Energie en batterij
+Maišyti	In willekeurige volgorde
+Mastelis	Schaal
+Matmenys	Afmetingen
+Mažinti	Uitzoomen
+Mažos	Klein
+Mažos nuotraukos	Kleine foto's
+Mažos piktogramos	Kleine pictogrammen
+Metai	Jaar
+Mikrofonas	Microfoon
+Mikrofono jautrumas	Microfoonniveau
+Mindaugo karūnavimas	Kroning van koning Mindaugas
+Miniatiūra	Miniatuur
+Miškas	Bos
+Muzika	Muziek
+Muzika ir vaizdo įrašai	Muziek en video's
+Muzikos aplankas tuščias	De map Muziek is leeg
+Muzikos šviesa	Muzieklicht
+Muziką atidaro	Muziek openen met
+Mėlyna	Blauw
+Naktinė šviesa	Nachtlamp
+Naktinės šviesos stiprumas	Sterkte van nachtlamp
+Naktis	Nacht
+Namai	Start
+Naršyklė	Verkenner
+Naršyklėje neprisijungta prie „Gmail“	Niet aangemeld bij Gmail in de browser
+Naudojama	In gebruik
+Naujas	Nieuw
+Naujas aplankas	Nieuwe map
+Naujas laiškas	Nieuw bericht
+Naujas langas	Nieuw venster
+Naujas skirtukas	Nieuw tabblad
+Naujas tekstas	Nieuwe tekst
+Nauji pranešimai	Nieuwe meldingen
+Naujieji metai	Nieuwjaarsdag
+Naujinimai	Updates
+Naujinimai pristabdyti	Updates onderbroken
+Naujų pranešimų nėra	Geen nieuwe meldingen
+Nebekartojama	Herhalen uit
+Nebekartoti atkarpos	Lus stoppen
+Nekeičiama	Niet wijzigbaar
+Nepasirinkta	Niet gekozen
+Nepavyko	Mislukt
+Nepavyko atidaryti	Openen is mislukt
+Nepavyko atverti šio aplanko	Kan deze map niet openen
+Nepavyko grąžinti	Terugzetten is mislukt
+Nepavyko išsaugoti	Opslaan is mislukt
+Nepavyko išskleisti	Uitpakken is mislukt
+Nepavyko ištrinti	Verwijderen is mislukt
+Nepavyko nukopijuoti	Kopiëren is mislukt
+Nepavyko pakeisti fono	Kan de achtergrond niet wijzigen
+Nepavyko paleisti	Afspelen is mislukt
+Nepavyko pervadinti	Naam wijzigen is mislukt
+Nepavyko suspausti	Comprimeren is mislukt
+Nepriklausomybės atkūrimo diena	Dag van het herstel van de onafhankelijkheid
+Neprisijungta	Niet verbonden
+Nerasta	Niet gevonden
+Nerodyti juostoje	Niet in taakbalk weergeven
+Nerodyti sąraše	Niet in lijst weergeven
+Neseniai atidaryti	Onlangs geopend
+Neseniai atverta	Onlangs geopend
+Neseniai atverti	Onlangs geopend
+Neskaitytų laiškų nėra	Geen ongelezen e-mail
+Netrukdyti	Niet storen
+Netrukdyti pagal laiką	Schema voor Niet storen
+Neturite teisės atverti šio aplanko	Je hebt geen machtiging om deze map te openen
+Neužmigti	Wakker houden
+Nežinomas atlikėjas	Onbekende artiest
+Niekada	Nooit
+Niekas neprijungta	Niets verbonden
+Nieko nerasta	Niets gevonden
+Nukopijuota	Gekopieerd
+Nuotrauka	Foto
+Nuotrauka nukopijuota	Foto gekopieerd
+Nuotraukas atidaro	Foto's openen met
+Nuotraukos	Foto's
+Nuotraukos ir vaizdo įrašai	Foto's en video's
+Nuotraukų juosta	Filmstrip
+Nuotraukų nėra	Geen foto's
+Nustatymai	Instellingen
+Nustatyti fonu	Als bureaubladachtergrond instellen
+Nutildyta	Gedempt
+Nutildyti	Dempen
+Nėra teisės rašyti į šį aplanką	Geen machtiging om naar deze map te schrijven
+Nėra tinklo	Geen netwerk
+Objektyvas	Lens
+Onyx Grotuvas	Onyx Speler
+Onyx Nuotraukos	Onyx Foto's
+Onyx aplankų ikonos	Onyx-mappictogrammen
+Onyx darbalaukis	Onyx-bureaublad
+Onyx nustatymai	Onyx-instellingen
+Oranžinė	Oranje
+Pagal rūšį	Op type
+Pagrindinis mygtukas	Primaire knop
+Pagrindinė spalva	Accentkleur
+Pagrindo spalva	Achtergrondkleur
+Paieška	Zoeken
+Pakeista	Gewijzigd
+Paleidžiant	Opstarten
+Paleisti iš naujo	Opnieuw opstarten
+Paleisti kartu su Windows	Starten met Windows
+Paleisti su Windows	Starten met Windows
+Palikti	Behouden
+Palikti šį vaizdą?	Deze beeldscherminstellingen behouden?
+Palyginti	Vergelijken
+Pamiršti	Vergeten
+Pamiršti šį tinklą	Dit netwerk vergeten
+Papildomos parinktys	Extra opties
+Paprastas naudotojas	Standaardgebruiker
+Pasirinkta {0}	{0} geselecteerd
+Pasirinkti aplanką	Map selecteren
+Pasiūlymai nustatymuose	Suggesties in Instellingen
+Paskutinis kartas	Laatst gebruikt
+Paskyra	Account
+Paslėptas	Verborgen
+Paspauskite šiuos du mygtukus	Klik op deze twee knoppen
+Pasukti	Draaien
+Pasukti dešinėn	Rechtsom draaien
+Pasukti kairėn	Linksom draaien
+Pauzė	Pauzeren
+Pavadinimas	Naam
+Paveikslėliai	Afbeeldingen
+Pašalinti	Verwijderen
+Pašalinti iš eilės	Uit wachtrij verwijderen
+Paštas	E-mail
+Paštas juostoje	E-mail in de taakbalk
+Pelė	Muis
+Pelė ir klaviatūra	Muis en toetsenbord
+Pelės žymeklio dydis ir spalva	Grootte en kleur van aanwijzer
+Pervadinti	Naam wijzigen
+Perėjimas į juodą	Overgang naar zwart
+Peržiūros delsa	Vertraging van voorbeeld
+Peržiūrėti	Voorbeeld
+Photoshop nerasta	Photoshop niet gevonden
+Pikseliai	Pixels
+Piktogramų dydis	Pictogramgrootte
+Pilka	Grijs
+Plotis nuo vidurio	Breedte vanaf het midden
+Plėtiniai	Extensies
+Pradžioje rodyti neseniai atvertus failus	Recente bestanden weergeven in Start
+Pradžioje rodyti paskutines paieškas	Recente zoekopdrachten weergeven in Start
+Pranešimai	Meldingen
+Pranešimų garsai	Meldingsgeluiden
+Pranešimų skaitymas	Toegang tot meldingen
+Pridėti arba pašalinti įrenginį	Een apparaat toevoegen of verwijderen
+Pridėti į eilę	Aan wachtrij toevoegen
+Prijungta	Verbonden
+Prijungtas {0} įrenginys|Prijungti {0} įrenginiai|Prijungta {0} įrenginių	{0} apparaat verbonden|{0} apparaten verbonden
+Prijungti	Verbinden
+Prisegti	Vastmaken
+Prisegti prie juostos	Aan taakbalk vastmaken
+Prisegti čia	Hier vastmaken
+Prisegtos	Vastgemaakt
+Prisijungimo būdai	Aanmeldingsopties
+Prisijungta	Verbonden
+Prisijungti	Aanmelden
+Pristabdyti naujinimus	Updates onderbreken
+Pritaikymas neįgaliesiems	Toegankelijkheid
+Privatumas	Privacy
+Procesorius	Processor
+Profilis	Profiel
+Programa	App
+Programos	Apps
+Programos paleidžiant	Opstart-apps
+Puslapiai	Pagina's
+Puslapį	Eén pagina
+Raidės kartojimo greitis	Herhalingssnelheid
+Raiška	Resolutie
+Ramus	Rustig
+Ratukas slenka po	Muiswiel scrolt
+Raudona	Rood
+Rašymas	Typen
+Redaguoti su Photoshop	Bewerken in Photoshop
+Redaguoti su „Photoshop“	Bewerken in Photoshop
+Regionas ir formatai	Regio en notaties
+Reikia paleisti iš naujo	Opnieuw opstarten vereist
+Reklama pagal pomėgius	Gepersonaliseerde advertenties
+Rikiuoti	Sorteren
+Ritmo bangos	Golven op het ritme
+Rodinys	Beeld
+Rodo į	Doel
+Rodoma	Onderdelen
+Rodyklės greitis	Aanwijzersnelheid
+Rodyti Wi-Fi tinklus	Wi-Fi-netwerken weergeven
+Rodyti aplanke	Weergeven in map
+Rodyti darbalaukį	Bureaublad weergeven
+Rodyti piktogramas	Pictogrammen weergeven
+Rodyti pranešimus	Meldingen weergeven
+Rodyti užrakto ekrane	Weergeven op vergrendelingsscherm
+Rožinė	Roze
+Ruda	Bruin
+Ryšio greitis	Verbindingssnelheid
+Ryškumas	Helderheid
+Ryškūs dainų viršeliai iš „YouTube“	Scherpe albumhoezen van YouTube
+Sauga ir kita	Beveiliging en meer
+Sauga ir kiti	Beveiliging en meer
+Saugoma…	Opslaan…
+Saugykla	Opslag
+Sava	Aangepast
+Sava aplankų spalva	Aangepaste mapkleur
+Sava nuotrauka	Aangepaste foto
+Sava spalva	Aangepaste kleur
+Sava šviesos spalva	Aangepaste lichtkleur
+Sekundės	Seconden
+Seniau	Ouder
+Shift	Shift
+Sistema	Bestandssysteem
+Sistemos garsai ir įrenginių ypatybės	Systeemgeluiden en apparaateigenschappen
+Slinkti į priešingą pusę	Scrolrichting omkeren
+Slėpti iš juostos	Niet in taakbalk weergeven
+Spalva pagrinde	Achtergrondtint
+Spalva stikle	Glastint
+Spalvos	Kleuren
+Spalvų profilis	Kleurprofiel
+Spausdintuvai	Printers
+Spauskite „{0}“	Druk op “{0}”
+Spustelėti bakstelėjus	Tikken om te klikken
+Srautas	Bitsnelheid
+Stačias	Staand
+Stačias apverstas	Staand (gespiegeld)
+Stiklo skaidrumas	Doorzichtigheid van glas
+Stilius	Stijl
+Subalansuotai	Gebalanceerd
+Subtitrai	Ondertiteling
+Sukurta	Gemaakt
+Susieta	Gekoppeld
+Suspausti į ZIP	Comprimeren naar ZIP-bestand
+Svetainėms rodyti mano kalbas	Mijn talen aan websites doorgeven
+Sąrašas	Lijst
+Takelis {0}	Nummer {0}
+Talpa	Capaciteit
+Tamsumas	Donkerheid
+Tamsus režimas	Donkere modus
+Tarpai tarp ikonų	Ruimte tussen pictogrammen
+Tarpas nuo krašto	Afstand tot de rand
+Tas pats abiejuose	Dupliceren
+Taupiai	Zuinig
+Taupyti fono programas	Achtergrond-apps beperken
+Taškai	Megapixels
+Teksto dokumentas	Tekstdocument
+Telefonas	Telefoon
+Tema	Thema
+Temos spalva	Themakleur
+Terminalas	Terminal
+Tik kitas	Alleen tweede scherm
+Tik skaityti	Alleen-lezen
+Tik šis	Alleen pc-scherm
+Tik žadintuvai	Alleen alarmen
+Tikrinama	Controleren
+Tikrinta: {0}	Gecontroleerd: {0}
+Tikslesnis judėjimas	Precisie van aanwijzer verbeteren
+Tinklas	Netwerk
+Tinklas ir internetas	Netwerk en internet
+Tinklas, garsas ir baterija	Netwerk, geluid en batterij
+Tinklelis	Raster
+Tipas	Type
+Toliau	Volgende
+Tonai	Grijstinten
+Trūksta „{0}“ kodeko	De codec “{0}” ontbreekt
+Tuščia	Leeg
+Tuščias aplankas	Lege map
+Tęsiama nuo {0}	Hervat vanaf {0}
+Uždaryta	Geblokkeerd
+Uždaryta visam kompiuteriui	Geblokkeerd voor de hele pc
+Uždaryti	Sluiten
+Uždaryti visus langus	Alle vensters sluiten
+Užduočių tvarkytuvė	Taakbeheer
+Užimta	Gebruikt
+Užimta iš {0} GB	Gebruikt van {0} GB
+Užmigdyti	Slaapstand
+Užrakinti	Vergrendelen
+Užrakto ekranas	Vergrendelingsscherm
+Vaizdas	Afbeelding
+Vaizdo plokštė	Grafische kaart
+Vaizdo įrašai	Video's
+Vakar	Gisteren
+Vakar {0}	Gisteren {0}
+Valstybės atkūrimo diena	Dag van het herstel van de staat Litouwen
+Varis	Koper
+Veikti ir prijungus pelę	Aan laten wanneer een muis is aangesloten
+Velykos	Eerste paasdag
+Versija	Versie
+Viduje	Bevat
+Vidutinės	Normaal
+Vidutinės nuotraukos	Normale foto's
+Vidutinės piktogramos	Normale pictogrammen
+Vienas platus	Uitbreiden
+Vieta	Locatie
+Vietinė paskyra	Lokaal account
+Vietos	Locaties
+Violetinė	Paars
+Virš langų	Boven vensters
+Viršelio dydis	Grootte van albumhoes
+Viršelis	Albumhoes
+Visa galia	Vol vermogen
+Visa istorija	Volledige geschiedenis
+Visa kita	Al het overige
+Visa nuotrauka	Hele foto
+Visada rodyti juostoje	Altijd weergeven in taakbalk
+Visada viršuje	Altijd op voorgrond
+Visas aplankas	Hele map
+Visas ekranas	Volledig scherm
+Visi	Alles
+Visi failai	Alle bestanden
+Visi privatumo nustatymai	Alle privacyinstellingen
+Visiems naudotojams	Alle gebruikers
+Viskas įdiegta	Je bent up-to-date
+Visos paleidimo programos	Alle opstart-apps
+Visos programos	Alle apps
+Visų šventųjų diena	Allerheiligen
+Vykdyti administratoriaus teisėmis	Als administrator uitvoeren
+Vynas	Wijn
+Vėlinės	Allerzielen
+Win + E atidaro Onyx	Win + E opent Onyx
+Windows klavišas atidaro Onyx pradžią	Windows-toets opent het startmenu van Onyx
+Windows langai	Windows-vensters
+Windows naujinimai	Windows Update
+Windows nustatymai	Windows-instellingen
+Windows pradžios meniu	Startmenu van Windows
+Windows temos	Windows-thema's
+Windows užduočių juosta	Windows-taakbalk
+Windows įrankiai	Windows-hulpprogramma's
+Ypatybės	Eigenschappen
+ir dar {0} naujas laiškas|ir dar {0} nauji laiškai|ir dar {0} naujų laiškų	en nog {0} nieuw bericht|en nog {0} nieuwe berichten
+ką tik	zojuist
+laisva {0}	{0} vrij
+po {0} d.	over {0} dagen
+prieš {0} d.	{0} dagen geleden
+prieš {0} min.	{0} min geleden
+prieš {0} val.	{0} uur geleden
+rekomenduojama	aanbevolen
+rytoj	morgen
+tada	daarna
+vakar	gisteren
+{0} B	{0} B
+{0} GB	{0} GB
+{0} Gb/s	{0} Gbps
+{0} Hz	{0} Hz
+{0} KB	{0} KB
+{0} MB	{0} MB
+{0} MP	{0} MP
+{0} Mb/s	{0} Mbps
+{0} TB	{0} TB
+{0} Wh	{0} Wh
+{0} aplankas|{0} aplankai|{0} aplankų	{0} map|{0} mappen
+{0} bitas|{0} bitai|{0} bitų	{0} bit|{0} bits
+{0} daina|{0} dainos|{0} dainų	{0} nummer|{0} nummers
+{0} elementas, {1}|{0} elementai, {1}|{0} elementų, {1}	{0} item, {1}|{0} items, {1}
+{0} elementas|{0} elementai|{0} elementų	{0} item|{0} items
+{0} failas|{0} failai|{0} failų	{0} bestand|{0} bestanden
+{0} iš {1} GB	{0} van {1} GB
+{0} min	{0} min
+{0} min.	{0} min
+{0} mm	{0} mm
+{0} val.	{0} uur
+{0} – kopija	{0} – kopie
+{0}, pagrindinis	{0}, hoofdscherm
+Į dešinę	Rechtsom
+Į kairę	Linksom
+Įdiegta	Geïnstalleerd
+Įdiegti	Installeren
+Įdiegtos programos	Geïnstalleerde apps
+Įgaliotasis serveris	Proxy
+Įjungta	Aan
+Įjungti garsą	Dempen opheffen
+Įkelti neišpakuotą	Uitgepakte extensie laden
+Įklijuokite adresą į lauką „{0}“	Plak het adres in het veld “{0}”
+Įklijuokite adresą „{0}“ viršuje	Plak het adres bovenaan in {0}
+Įklijuoti	Plakken
+Įkrauta	Volledig opgeladen
+Įkrovimo ciklai	Laadcycli
+Įprasta	Standaard
+Įprastas	Normaal
+Įrašyti kadrą	Beeld opslaan
+Įrenginiai	Apparaten
+Įsiminti paleistas programas	Geopende apps onthouden
+Šalinti	Verwijderen
+Šalinti programą	Verwijderen
+Šiais metais	Dit jaar
+Šiandien	Vandaag
+Šiandien {0}	Vandaag {0}
+Šio aplanko nebėra	Deze map bestaat niet meer
+Šio kompiuterio ekranas	Scherm van deze pc
+Šis ekranas nepalaiko	Niet ondersteund door dit beeldscherm
+Šis kompiuteris	Deze pc
+Šiukšlinė	Prullenbak
+Šią savaitę	Deze week
+Šriftai	Lettertypen
+Šriftas	Lettertype
+Šviesa iš viršaus	Licht van boven
+Šviesa sustabdžius	Licht tijdens pauze
+Šviesos dydis	Grootte van licht
+Šviesos ryškumas	Helderheid van licht
+Šviesos spalva	Lichtkleur
+Šviesos spalvingumas	Verzadiging van licht
+Švytintis aktyvaus lango kraštas	Lichtgevende rand om het actieve venster
+Švytėjimas juostoje	Gloed in de taakbalk
+Švytėjimas už juostos	Gloed achter de taakbalk
+Šį mėnesį	Deze maand
+šiandien	vandaag
+Žalia	Groen
+Žolinė	Maria-Tenhemelopneming
+Žydra	Cyaan
+„Microsoft“ paskyra	Microsoft-account
+„Windows“ sauga	Windows-beveiliging
+Diegiama…	Installeren…
+Nepavyko įdiegti	Installeren is mislukt
+Onyx Fonas	Onyx Achtergrond
+Onyx Naršyklė	Onyx Verkenner
+Onyx pašalintas	Onyx is verwijderd
+Paruošta	Gereed
+Reikia „Windows 11“	Windows 11 is vereist
+Trūksta failų: išskleiskite visą aplanką	Er ontbreken bestanden: pak de hele map uit
+Šalinama…	Verwijderen…
+Aura	Aura
+Burtai	Magie
+Drugeliai	Vlinders
+Energija	Energie
+Fejerverkai	Vuurwerk
+Greičio linijos	Snelheidslijnen
+Holograma	Hologram
+Laužas	Kampvuur
+Magiškas ratas	Magische cirkel
+Portalas	Portaal
+Sakura	Sakura
+Skystas metalas	Vloeibaar metaal
+Fono spalva	Achtergrondkleur
+Judantis fonas	Bewegende achtergrond
+Pradėti	Beginnen
+Grąžinti viską, kaip buvo	Alles terugzetten
+Programų langai	App-vensters
+{0} eilutė|{0} eilutės|{0} eilučių	{0} regel|{0} regels
+Išjungti PC	Afsluiten
+Ištuštinti	Leegmaken
+Failų sistema	Bestandssysteem
+Plėtiniai (Edge)	Extensies
+Kūrėjo režimas (Edge)	Ontwikkelaarsmodus
+Įkelti neišpakuotą (Edge)	Uitgepakte extensie laden
+Naujas skirtukas (Edge)	Nieuw tabblad
+Be efekto	Geen
+Prisegta	Vastgemaakt
+Interneto naršyklė	Webbrowser
+Išdiegti	Verwijderen
+Pašalinti programą	Verwijderen
+Reaktorius	Reactor
+Magijos bokštas	Magiërstoren
+Anime dangus	Animelucht
+Anime naktis	Animenacht
+Naujas miestas	Neostad
+Medūzos	Kwallen
+Trūksta „Windows Media Feature Pack“	Windows Media Feature Pack ontbreekt
+Iš tinklo	Netstroom
+Nepavyko pašalinti	Verwijderen mislukt
+Paprastų aplankų ikonos	Pictogrammen van gewone mappen
+Paprastų aplankų ikonos liko Onyx: Windows neleido jų pakeisti.	De pictogrammen van gewone mappen zijn nog van Onyx: Windows stond niet toe ze terug te zetten.
+Valdymo skydas	Configuratiescherm
+Pakeitus galūnę failas gali nebeatsidaryti	Als u de extensie wijzigt, kan het bestand mogelijk niet meer worden geopend
+Archyvas apsaugotas slaptažodžiu	Het archief is beveiligd met een wachtwoord
+Šio aplanko perkelti ar ištrinti negalima	Deze map kan niet worden verplaatst of verwijderd
+Į šiukšlinę perkelti nepavyko	Verplaatsen naar de Prullenbak is mislukt
+Kopija išsaugota be fotografavimo duomenų	Kopie opgeslagen zonder cameragegevens
+Mikrofonas išjungtas	Microfoon uit
+Mikrofonas įjungtas	Microfoon aan
+Darbalaukis {0}	Bureaublad {0}
+Dabar niekas negroja	Er speelt nu niets
+Išbandyti mikrofoną	Microfoon testen
+{0} W	{0} W
+Nieko	Niets
+Išjungti ir įsiminti	Slaapstand
+Uždarius dangtį	Bij sluiten van het deksel
+Maitinimo mygtukas	Aan/uit-knop
+Kuo atidaroma	Openen met
+Interneto puslapiai	Webpagina’s
+Failų galūnės	Bestandsextensies
+Paslėpti failai	Verborgen bestanden
+Sisteminiai failai	Systeembestanden
+Visas kelias lango viršuje	Volledig pad in de titelbalk
+Kopijavimo langas	Kopieervenster
+Numatytosios programos	Standaard-apps
+Skaičiuojama	Berekenen
+Vieta diske	Schijfruimte
+Disko žemėlapis	Schijfkaart
+Kas tai daro	Afgehandeld door
+Garso ir ryškumo ženklas	Volume- en helderheidsindicator
+Ekrano nuotraukos	Schermafbeeldingen
+Aplankų ikonos	Mappictogrammen
+Ekrano nuotraukos ir iškarpinė	Schermafbeeldingen en klembord
+Paruošta vos atleidus pelę	Vastleggen zodra de muis wordt losgelaten
+Išsaugoti ir aplanke	Ook in een map opslaan
+Pamiršti iškarpinę užrakinus	Klembord wissen bij vergrendelen
+Juosta ir pradžia	Taakbalk en Start
+Caps Lock ir Num Lock ženklas	Indicator voor Caps Lock en Num Lock
+Dar Windows nustatymuose	Meer in Windows-instellingen
+Skaidrūs Windows langai	Transparantie in Windows
+Windows langų judesiai	Windows-animaties
+Pasirinkti	Kiezen
+Langas per visą ekraną	Gemaximaliseerd venster
+Baigiasi virš juostos	Eindigt boven de taakbalk
+Eina po juosta	Loopt door onder de taakbalk
+Laikas	Tijd
+Kiti miestai	Andere steden
+Pridėti	Toevoegen
+24 valandos	24-uursklok
+Savaitė prasideda	Week begint op
+Dabar naudojama	Nu in gebruik
+dabar	nu
+Dabar dirba	Nu actief
+Pagrindinis ekranas	Hoofdscherm
+Tinklai aplinkui	Netwerken in de buurt
+Rodyti	Weergeven
+Ryšys	Verbinding
+Ratukas slenka langą po rodykle	Venster onder de aanwijzer scrollen
+Num Lock įjungtas nuo pradžių	Num Lock aan bij opstarten
+Shift penkis kartus	Vijfmaal Shift
+Lipnūs klavišai	Plaktoetsen
+Rodyklė	Aanwijzer
+Rodyklės dydis	Grootte van aanwijzer
+Slėpti rašant	Verbergen tijdens typen
+Rasti paspaudus Ctrl	Zoeken met Ctrl
+Kaip buvo	Zoals het was
+Failai	Bestanden
+Failų parinkimo langas	Bestandskiezer
+Iškarpinė	Klembord
+Nėra teisės	Geen machtiging
+Naudoja {0}	In gebruik door {0}
+Jo čia nebėra	Niet meer aanwezig
+Per ilgas pavadinimas	Naam te lang
+Failas šiam diskui per didelis	Bestand te groot voor dit station
+Nutrūko ryšys	Verbinding verbroken
+Aplanko negalima įdėti į jį patį	Een map kan niet in zichzelf worden geplaatst
+Perkelta	Verplaatst
+Pristabdyta	Gepauzeerd
+Kopijuojama	Kopiëren
+Perkeliama	Verplaatsen
+Grąžinama	Ongedaan maken
+Trinama	Verwijderen
+Liko {0} s	Nog {0} s
+į {0}	naar {0}
+Tęsti	Hervatten
+Pristabdyti	Pauzeren
+{0} iš {1}	{0} van {1}
+{0}/s	{0}/s
+Laukia atsakymo	Wacht op uw antwoord
+Jau yra aplanke {0}	Bestaat al in {0}
+Atkeliaujantis	Nieuw
+Esamas	Huidig
+Visiems likusiems ({0})	Voor alle resterende ({0})
+Palikti abu	Beide behouden
+Palikti naujesnius	Nieuwere behouden
+Praleisti	Overslaan
+Pakeisti	Vervangen
+Reikia	Nodig
+Vis tiek tęsti	Toch doorgaan
+Ištrinti visam laikui?	Definitief verwijderen?
+Išvalyti šiukšlinę?	Prullenbak leegmaken?
+Nenukopijuota: {0}	Niet gekopieerd: {0}
+Neperkelta: {0}	Niet verplaatst: {0}
+Neištrinta: {0}	Niet verwijderd: {0}
+Bandyti dar kartą	Opnieuw proberen
+Naujausi	Recent
+Nukopijuotas {0}	Gekopieerd {0}
+Programa ima failus tik iš vieno aplanko	Deze app neemt alleen bestanden uit één map aan
+„{0}“ jau yra	“{0}” bestaat al
+Įrašyti	Opslaan
+Įrašyti kaip	Opslaan als
+Rodyklė pelei	Aanwijzer
+Strėlė	Pijl
+Linija	Lijn
+Rėmelis	Kader
+Pieštukas	Pen
+Žymeklis	Markeerstift
+Tekstas	Tekst
+Numeris	Nummer
+Kvadratėliai	Pixels
+Atšaukti veiksmą	Ongedaan maken
+Grąžinti veiksmą	Opnieuw
+Tekstas iš nuotraukos	Tekst uit afbeelding
+Įrašyti vaizdą	Video opnemen
+Prisegti virš visko	Bovenop houden
+Išsaugoti	Opslaan
+Ekrano nuotrauka {0}	Schermafbeelding {0}
+Neseniai naudoti	Onlangs gebruikt
+Įklijuoti be formatavimo	Plakken zonder opmaak
+Jaustukai	Emoji's
+Ženklai	Tekens
+Veidukai	Smileys
+Žmonės	Mensen
+Gyvūnai ir gamta	Dieren en natuur
+Maistas ir gėrimai	Eten en drinken
+Laisvalaikis	Vrije tijd
+Kelionės ir vietos	Reizen en plaatsen
+Daiktai	Voorwerpen
+Simboliai	Symbolen
+Skyryba	Leestekens
+Valiutos	Valuta's
+Matematika	Wiskunde
+Rodyklės	Wijzers
+Raidės	Letters
+šypsena, džiaugsmas	glimlach, blij, vreugde
+juokas, juokinga	lachen, grappig
+meilė, širdis	liefde, hart
+bučinys	kus, zoen
+liūdesys, ašaros, verkti	verdrietig, tranen, huilen
+pyktis	boos, woede
+baimė	angst, bang
+nuostaba	verrassing, verbaasd
+miegas, pavargęs	slaap, slapen, moe
+liga, serga	ziek, ziekte
+karšta	heet, warm
+šalta	koud
+galvoti, mintis	denken, gedachte
+mirktelėti	knipoog
+liežuvis	tong
+tyla, paslaptis	stil, stilte, geheim
+apkabinti	knuffel
+šventė, vakarėlis	feest
+gimtadienis	verjaardag
+mirtis, kaukolė	dood, schedel
+velnias	duivel
+vaiduoklis	spook
+robotas, ateivis	robot, alien
+klounas	clown
+kakutis	drol, poep
+ranka	hand
+gerai, patinka, nykštys	goed, leuk, duim, ok
+blogai, nepatinka	slecht, niet leuk
+ploti, bravo	klappen, bravo, applaus
+ačiū, prašau, malda	bedankt, alsjeblieft, bidden
+jėga, raumuo	sterk, spier, kracht
+pirštas	vinger
+labas, sveikas, iki	hallo, hoi, doei
+susitarta	afgesproken, akkoord
+pergalė, taika	overwinning, vrede
+akis, žiūrėti	oog, kijken
+burna, lūpos	mond, lippen
+ausis	oor
+nosis	neus
+kūdikis, vaikas	baby, kind
+šeima, tėvai	familie, gezin, ouders
+vyras	man
+moteris	vrouw
+darbas, biuras	werk, kantoor
+gydytojas, vaistai, ligoninė	dokter, medicijn, ziekenhuis
+policija	politie
+gaisrininkas	brandweer
+karalius, karūna	koning, kroon
+virėjas, gaminti	kok, koken
+mokytojas, mokykla	leraar, school
+nežinau	weet niet, geen idee
+bėgti	rennen, hardlopen
+šokti	dansen
+šuo	hond
+katė	kat, poes
+pelė	muis
+triušis, kiškis	konijn, haas
+lapė, vilkas	vos, wolf
+meška	beer
+arklys, vienaragis	paard, eenhoorn
+karvė	koe
+kiaulė	varken
+beždžionė	aap
+liūtas, tigras	leeuw, tijger
+paukštis, višta	vogel, kip
+žuvis, banginis	vis, walvis
+gyvatė, drakonas	slang, draak
+vabzdys, bitė, voras	insect, bij, spin
+gėlė, rožė	bloem, roos
+medis, augalas, lapas	boom, plant, blad
+grybas	paddenstoel
+saulė	zon
+mėnulis, naktis	maan, nacht
+žvaigždė	ster
+debesis, lietus, orai	wolk, regen, weer
+sniegas, žiema	sneeuw, winter
+ugnis	vuur, vlam
+vanduo, lašas, jūra	water, druppel, zee
+vaivorykštė	regenboog
+žaibas, elektra	bliksem, stroom
+žemė, pasaulis	aarde, wereld
+vaisius, obuolys, uogos	fruit, appel, bessen
+daržovė	groente
+duona	brood
+sūris	kaas
+mėsa	vlees
+pica, mėsainis	pizza, hamburger
+kiaušinis	ei
+maistas, valgyti	eten
+ryžiai, sušiai	rijst, sushi
+ledai	ijs
+tortas, saldumynai, šokoladas	taart, snoep, chocolade
+kava, arbata	koffie, thee
+alus	bier
+vynas, šampanas	wijn, champagne
+gėrimas	drank, drinken
+kamuolys, futbolas, krepšinis	bal, voetbal, basketbal
+sportas	sport, training
+laimėti, taurė, medalis	winnen, beker, medaille
+žaidimas	spel
+muzika, daina	muziek, lied
+filmas, kinas	film, bioscoop
+nuotrauka, fotoaparatas	foto, camera
+menas, dažai	kunst, verf
+magija	magie, toveren
+automobilis	auto
+autobusas, traukinys, metro	bus, trein, metro
+sunkvežimis, traktorius	vrachtwagen, tractor
+lėktuvas, skrydis	vliegtuig, vlucht
+laivas	schip, boot
+dviratis, motociklas	fiets, motor
+raketa, kosmosas	raket, ruimte
+namas, namai	huis, thuis
+miestas, pastatas	stad, gebouw
+kelionė, atostogos, paplūdimys	reis, vakantie, strand
+kalnas, stovykla	berg, kamperen
+bažnyčia	kerk
+laikas, laikrodis	tijd, klok, horloge
+kalendorius, data	kalender, datum
+telefonas, skambinti	telefoon, bellen
+kompiuteris	computer
+lemputė, šviesa, idėja	lamp, licht, idee
+pinigai, mokėti	geld, betalen
+pirkti, parduotuvė	kopen, winkelen, winkel
+dovana	cadeau
+laiškas, paštas, siunta	brief, post, pakket
+knyga, skaityti	boek, lezen
+rašyti, pieštukas	schrijven, potlood
+žirklės, kirpti	schaar, knippen
+failas, aplankas, dokumentas	bestand, map, document
+diagrama, augimas	grafiek, groei
+vieta, prisegti	plaats, locatie, punaise
+spyna, raktas, saugu	slot, sleutel, veilig
+įrankiai, taisyti	gereedschap, repareren
+bomba, sprogimas	bom, explosie
+šiukšlės, rūšiuoti	afval, prullenbak, recyclen
+ieškoti	zoeken
+skambutis, pranešimas, garsas	bel, melding, geluid
+mokslas	wetenschap
+valyti, plauti	schoonmaken, wassen
+dėmesio, pavojus	let op, waarschuwing, gevaar
+taip, varnelė, padaryta	ja, vinkje, klaar
+ne, kryžiukas	nee, kruis, fout
+klausimas	vraag
+šauktukas, svarbu	uitroepteken, belangrijk
+rodyklė	pijl
+skaičius	getal, cijfer
+vėliava	vlag
+apskritimas	cirkel
+kvadratas	vierkant
+Helovinas	Halloween
+vestuvės	bruiloft
+drabužiai, suknelė	kleding, jurk
+batai	schoenen
+kepurė, skrybėlė	hoed, pet
+makiažas, grožis, nagai	make-up, schoonheid, nagels
+krepšys, rankinė	tas, handtas
+akiniai	bril
+žiedas, deimantas	ring, diamant
+euras	euro
+doleris	dollar
+svaras sterlingų	pond sterling
+laipsnis, temperatūra	graad, temperatuur
+brūkšnys	streepje, gedachtestreepje
+kabutės	aanhalingstekens
+begalybė	oneindig
+autorių teisės, prekės ženklas	copyright, auteursrecht, handelsmerk
+pliusas, minusas, daugyba	plus, min, keer
+lygu, nelygu	gelijk, ongelijk
+raudona	rood
+oranžinė	oranje
+geltona	geel
+žalia	groen
+mėlyna	blauw
+violetinė	paars
+rožinė	roze
+juoda	zwart
+balta	wit
+ruda	bruin
+Ekrano įrašas {0}	Schermopname {0}
+Atidaryti su %1	Openen met %1
+Aplankų dydžiai	Mapgroottes
+Atidaryti kitoje pusėje	Aan de andere kant openen
+Atsisiųsta	Gedownload
+Ctrl+Shift+T	Ctrl+Shift+T
+Ctrl+T	Ctrl+T
+Ctrl+W	Ctrl+W
+Ctrl+H	Ctrl+H
+DIDŽIOSIOS RAIDĖS	HOOFDLETTERS
+Dažni aplankai	Veelgebruikte mappen
+Dubliuoti	Dupliceren
+Dvi pusės	Twee kanten
+Grupuoti	Groeperen
+Grąžinti uždarytą	Gesloten tabblad heropenen
+Keisti dalį	Deel vervangen
+Keisti į	Vervangen door
+Kiekvienas Žodis	Elk Woord
+Kopijuoti į kitą pusę	Naar de andere kant kopiëren
+Nauja kortelė	Nieuw tabblad
+Naujas vardas	Nieuwe naam
+Nerodyti pradžioje	Niet op Start tonen
+Perkelti į kitą pusę	Naar de andere kant verplaatsen
+Perkelti į naują langą	Naar nieuw venster verplaatsen
+Pirma raidė	Eerste letter
+Senas vardas	Oude naam
+Skirti didžiąsias raides	Hoofdlettergevoelig
+Stulpeliai	Kolommen
+Uždaryti kitas	Andere sluiten
+data	datum
+mažosios raidės	kleine letters
+vardas	naam
+{0} nepavyko	{0} mislukt
+{0} vardas netinka|{0} vardai netinka|{0} vardų netinka	{0} naam past niet|{0} namen passen niet
+Visur	Overal
+Viršuje	Boven
+Apačioje	Onder
+Apskritime	In een cirkel
+Tik arti	Alleen dichtbij
+Tik toli	Alleen veraf
+Kur nupiešta	Waar geschilderd
+Įprastai	Normaal
+Švelniai	Zacht
+Šešėlis	Schaduw
+Ištirpimas	Overvloeien
+Šviesos banga	Lichtgolf
+Kino juosta	Filmrol
+Auksinė valanda	Gouden uur
+Šaltas rytas	Koude ochtend
+Vakaro mėlis	Blauw uur
+Matinė	Mat
+Sidabras	Zilver
+Sodri	Vol
+Nespalvota	Zwart-wit
+Kryptis	Richting
+Spalvos stiprumas	Kleursterkte
+Žaibai	Bliksem
+Tėkmė	Stroming
+Siūbavimas	Wiegen
+Bangos ilgis	Golflengte
+Gūsiai	Windvlagen
+Iš apačios	Van onderen
+Iš viršaus	Van boven
+Iš kairės	Van links
+Iš dešinės	Van rechts
+Laikosi	Vast
+Bangos	Golven
+Blizgesys	Schittering
+Atspindys	Weerspiegeling
+Gyva šviesa	Levend licht
+Švytėjimas	Gloed
+Kvėpavimas	Ademen
+Žvakė	Kaars
+Neonas	Neon
+Pobūdis	Aard
+Karštis	Hitte
+Garai	Stoom
+Storis	Dikte
+Didelis	Groot
+Viena eilutė	Eén regel
+Dvi eilutės	Twee regels
+Diena	Dag
+Jautrumas	Gevoeligheid
+Žiedas	Ring
+Banga	Golf
+Čia įrašyti negalima	Hier kan niet worden opgeslagen
+Paties fono failo nebėra	Het achtergrondbestand is er niet meer
+Fonas per didelis	De achtergrond is te groot
+Šis failas sugadintas	Dit bestand is beschadigd
+Šiam fonui reikia naujesnio Onyx	Deze achtergrond vraagt een nieuwere Onyx
+Šiame faile nėra paties fono	Dit bestand bevat geen achtergrond
+Raibuliai	Rimpelingen
+Perspektyva	Perspectief
+Biblioteka	Bibliotheek
+Studija	Studio
+Viskas	Alles
+Scenos	Scènes
+Mano	Eigen
+Mėgstami	Favorieten
+Mėgstamas	Toevoegen aan favorieten
+Nebemėgstamas	Verwijderen uit favorieten
+Mėgstamų dar nėra	Nog geen favorieten
+Grojaraštis	Afspeellijst
+Grojaraščiai	Afspeellijsten
+Naujas grojaraštis	Nieuwe afspeellijst
+Grojaraštis tuščias	De afspeellijst is leeg
+Į grojaraštį	Aan afspeellijst toevoegen
+Išimti iš grojaraščio	Uit afspeellijst verwijderen
+Pašalinti grojaraštį	Afspeellijst verwijderen
+Nustatyti grojaraštį	Afspeellijst instellen
+Čia dar nieko nėra	Hier is nog niets
+Pridėti failus	Bestanden toevoegen
+Pridėti aplanką	Map toevoegen
+Atverti studijoje	Openen in Studio
+Atverti	Openen
+Per visą ekraną	Volledig scherm
+Dar kartą su kitais nustatymais	Kopie met andere instellingen
+Pašalinti iš sąrašo	Uit lijst verwijderen
+Grąžinti pašalintus	Verwijderde terugzetten
+Fonas išjungtas	Achtergrond is uit
+{0} ekranas	Beeldscherm {0}
+Onyx šablonas	Onyx-sjabloon
+Šablonas	Sjabloon
+Šablonai	Sjablonen
+Naujas šablonas	Nieuw sjabloon
+Įrašyti kaip šabloną	Opslaan als sjabloon
+Įrašyti į failą	Opslaan naar bestand
+Įrašyta	Opgeslagen
+Nepavyko įrašyti	Opslaan is mislukt
+Failo nepavyko perskaityti	Het bestand kan niet worden gelezen
+Šio failo nepavyksta parodyti	Dit bestand kan niet worden weergegeven
+Gerai	OK
+Kopijuoti nustatymus	Instellingen kopiëren
+Įklijuoti nustatymus	Instellingen plakken
+Atkurti pradinius	Standaardwaarden herstellen
+Sluoksniai	Lagen
+Derinimas	Overvloeien
+Kur	Waar
+Riba	Grens
+Spindulys	Straal
+Krašto minkštumas	Zachte rand
+Oras ir šviesa	Weer en licht
+Magija	Magie
+Pagyvinti nuotraukos dalį	Deel van de foto laten bewegen
+Laikrodis ir muzika	Klok en muziek
+Piešti sritį	Gebied schilderen
+Keisti sritį	Gebied wijzigen
+Pažymėti, kas arti	Voorgrond markeren
+Keisti, kas arti	Voorgrond wijzigen
+Kas arti	Voorgrond
+Teptukas	Penseel
+Trintukas	Gum
+Lazdelė	Toverstaf
+Panašumas	Gelijkenis
+Minkštumas	Zachtheid
+Ieškoma	Zoeken
+Surasti	Zoeken
+Dangus	Lucht
+Priglausti prie kraštų	Aan randen aanpassen
+Baigta	Gereed
+Panašių kadrų nerasta	Geen vergelijkbare beelden gevonden
+Suderinti	Afstemmen
+Pabaigos jungtis	Overgang van de lus
+Kadras	Uitsnede
+Artinimas	Zoom
+Grąžinti į vidurį	Centreren
+Kontrastas	Contrast
+Šešėliai	Schaduwen
+Šviesios vietos	Hooglichten
+Šiluma	Warmte
+Atspalvio stiprumas	Sterkte van tint
+Grūdėtumas	Korrel
+Be spalvos	Geen tint
+Kadrai per sekundę	Beelden per seconde
+Ilsėtis, kai žaidžiama	Pauzeren tijdens gamen
+Vienas vaizdas per visus ekranus	Eén beeld over alle schermen
+Šis fonas jau pridėtas	Deze achtergrond is al toegevoegd
+Pridėti šį foną	Deze achtergrond toevoegen
+Kas kurį laiką	Met tussenpozen
+Pagal valandą	Op tijdstip
+Įjungus	Bij opstarten
+Kas	Elke
+Atsitiktine tvarka	Willekeurige volgorde
+Vis kitoks	Steeds anders
+Kitas fonas	Volgende achtergrond
+Ramybė	Rust
+Lietaus vakaras	Regenachtige avond
+Žiemos rytas	Winterochtend
+Kinas	Bioscoop
+Sapnas	Droom
+Giedra naktis	Heldere nacht
+Ruduo	Herfst
+Sena juosta	Oude film
+Švarus vaizdas	Schoon beeld
+Rašant eiti į failą	Tijdens het typen naar bestand gaan
+Dainos mygtukai peržiūroje	Muziekbediening in het voorbeeld
+Ant ikonų	Op pictogrammen
+Eiga ir ženkleliai	Voortgang en badges
+Atverti užtemptus failus	Neergezette bestanden openen
+Neseniai atverti failai meniu	Recente bestanden in het menu
+Klavišų deriniai	Sneltoetsen
+Perjungti langus	Van venster wisselen
+Visi langai	Alle vensters
+Ekrano nuotrauka	Schermafbeelding
+Ekrano įrašas	Schermopname
+Filmuojant įrašyti kompiuterio garsą	Computergeluid mee opnemen
+Filmuojant įrašyti mikrofoną	Microfoon mee opnemen
+Pažymėti viską	Alles selecteren
+Jungtis	Verbinden
+Jungiamasi…	Verbinden…
+Slaptažodis	Wachtwoord
+Neteisingas slaptažodis	Verkeerd wachtwoord
+Atsijungti nuo tinklo	Verbinding verbreken
+Prisijungti nepavyko	Verbinden is mislukt
+Įjungti vietos nustatymą	Locatie inschakelen
+Prisiminti skirtukus	Tabbladen onthouden
+Neseniai atverti failai pradžioje	Recente bestanden op Start
+Prijungta prie elektros	Aangesloten
+Pervadinti kelis failus kartu	Meerdere bestanden tegelijk hernoemen
+Už to, kas arti	Achter de voorgrond
+Apversti sritį	Gebied omkeren
+Tikras gylis	Echte diepte
+Ratu	In een cirkel
+Gilyn	De diepte in
+Į šoną	Opzij
+Iš rankų	Uit de hand
+Vertigo	Vertigo
+Pelės pėdsakas	Muisspoor
+Žvaigždžių dulkės	Sterrenstof
+Burbulai	Bellen
+Redaguoti	Bewerken
+Atidaryti aplanką	Map openen
+Laisvas	Vrij
+Originalus	Origineel
+Posvyris	Rechtzetten
+Prieš	Voor
+Sodrumas	Verzadiging
+Spausdinti	Afdrukken
+Nepavyko išspausdinti	Afdrukken mislukt
+Pakartoti veiksmą	Opnieuw
+Pakeitimai atmesti	Wijzigingen verwijderd
+Išskleisti	Uitpakken
+Išskleisti viską	Alles uitpakken
+Išskleidžiama	Uitpakken
+Išskleista	Uitgepakt
+Suspaudžiama	Inpakken
+Suspausta	Ingepakt
+Nepavyko atverti archyvo	Kan het archief niet openen
+Ctrl+C	Ctrl+C
+Archyvai atsidaro kaip aplankai	Archieven als mappen openen
+Aplankai atsidaro iškart	Mappen direct openen
+Vykdyti	Uitvoeren
+Pasirinkti paveikslą	Afbeelding kiezen
+Laikrodis, užrašai ir paveikslai	Klok, tekst en afbeeldingen
+Užrašas	Tekst
+Paveikslas	Afbeelding
+Tarpai	Tussenruimte
+Pasukimas	Draaiing
+Paprastas	Eenvoudig
+Platus	Breed
+Knyginis	Schreef
+Ranka rašytas	Handgeschreven
+Siauras	Smal
+Raštas	Lettertype
+Stovi	Staat stil
+Plūduriuoja	Zweeft
+Siūbuoja	Schommelt
+Sukasi	Draait
+Pulsuoja	Pulseert
+Praskrenda	Vliegt voorbij
+Atgaivinti	Tot leven brengen
+Grafika	Grafische kaart
+{0} MB/s	{0} MB/s
+Reikia administratoriaus	Beheerder vereist
+Be jo Windows sustos	Zonder dit stopt Windows
+Vis tiek baigti	Toch beëindigen
+Pirmenybė	Prioriteit
+Aukšta	Hoog
+Didesnė	Hoger dan normaal
+Normali	Normaal
+Mažesnė	Lager dan normaal
+Žema	Laag
+Rodyti procesus	Processen weergeven
+Slėpti procesus	Processen verbergen
+Paleisti darbalaukį iš naujo	Bureaublad opnieuw starten
+Rodyti langą	Venster weergeven
+Baigti su viskuo, ką paleido	Beëindigen met alles wat het startte
+iš {0}	van {0}
+Skaito	Lezen
+Rašo	Schrijven
+Užimtas	Bezet
+Gauna	Ontvangen
+Siunčia	Verzenden
+Neatsako	Reageert niet
+Baigti	Beëindigen
+Virš kitų langų	Altijd op voorgrond
+Windows užduočių tvarkytuvė	Taakbeheer van Windows
+Neužsidaro	Sluit niet
+Plėtinys	Extensie
+Efektyvumo režimas	Efficiëntiemodus
+Puslapis	Pagina
+Žodžiai	Songtekst
+Eilė	Wachtrij
+Lygus	Neutraal
+Bosai	Bas
+Balsas	Stem
+Ryškus	Helder
+Tyliai	Zacht
+{0} neprijungtas	{0} is niet aangesloten
+Ieškoti visur	Overal zoeken
+Pervadinta	Hernoemd
+Išjungti Onyx?	Onyx afsluiten?
+Nutraukti ir išjungti	Stoppen en afsluiten
+Išjungti, kai baigs	Afsluiten als het klaar is
+Siūlyti anuliuoti	Ongedaan maken aanbieden
+PDF failų peržiūros	PDF-voorbeelden
+Žiedai	Ringen
+Mėnulio vartai	Maanpoort
+Horizontas	Horizon
+Paukščiai	Vogels
+Planeta	Planeet
+Šviesos kryptis	Lichtrichting
+Oras priešais	Nevel ervoor
+Mėnulis	Maan
+Su žiedais	Met ringen
+Dujų milžinė	Gasreus
+Žemė	Aarde
+Ugninė	Gloeiend
+Šiaurės naktis	Noordse nacht
+Kitas pasaulis	Een andere wereld
+Mėnesiena	Maanlicht
+Gylis pagal pelę	Diepte volgt de muis
+Langų išdėstymas	Vensterindeling
+Tarpas tarp langų	Ruimte tussen vensters
+Onyx dar kopijuoja failus. Palaukite, kol baigs, ir bandykite iš naujo.	Onyx is nog bestanden aan het kopiëren. Wacht tot dit klaar is en probeer het opnieuw.
+Dar kopijuojami failai. Nutraukti kopijavimą?	Er worden nog bestanden gekopieerd. Kopiëren stoppen?
+Palikti jūsų nustatymus, paveikslėlius ir prisegtą iškarpinę?	Uw instellingen, afbeeldingen en vastgemaakte klembord behouden?
+Onyx pašalintas, bet ne viskas „Windows“ grąžinta, kaip buvo.	Onyx is verwijderd, maar niet alles in Windows is weer zoals het was.
+Įdiekite Onyx dar kartą ir vėl pašalinkite: jo užrašai palikti.	Installeer Onyx nog een keer en verwijder het opnieuw: de aantekeningen ervan zijn bewaard.
+Rasta tekste	Gevonden in tekst
+Ieškoti ir failų tekste	Ook in bestanden zoeken
+Orbita	Baan om de aarde
+Debesų aplankai šone	Cloudmappen in de zijbalk
+Telefonai ir fotoaparatai šone	Telefoons en camera's in de zijbalk
+Atrakinkite įrenginį ir leiskite prieigą jo ekrane	Ontgrendel het apparaat en sta toegang toe op het scherm
+Kopijuoti į „{0}“	Kopiëren naar “{0}”
+{0} neatsako	{0} reageert niet
+Dangaus salos	Hemeleilanden
+Diskas apsaugotas nuo įrašymo	De schijf is tegen schrijven beveiligd
+Nepavyko sukurti	Maken is mislukt
+Saugiai atjungti	Veilig uitwerpen
+Diskas užrakintas	Het station is vergrendeld
+Atrakinti	Ontgrendelen
+Įjungti	Inschakelen
+Pradžios juosta	Taakbalk
+Visuose ekranuose	Op alle beeldschermen
+Tik pagrindiniame	Alleen op het hoofdscherm
+Failo duomenys prie pelės	Bestandsdetails bij de muisaanwijzer
+Dydis virš langų	Grootte boven vensters
+Sumažėjimo delsa	Vertraging voor verkleinen

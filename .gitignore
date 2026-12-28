@@ -1,0 +1,18 @@
+# made by the build
+bin/
+obj/
+out/
+pack/build/
+pack/files.zip
+*.exe
+*.pdb
+*.map
+__pycache__/
+
+# of the editor and the system
+.vs/
+.vscode/
+.idea/
+*.user
+Thumbs.db
+desktop.ini

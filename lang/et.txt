@@ -1,0 +1,1490 @@
+30 kadrų	30 kaadrit/s
+Agatas	Ahhaat
+Atspalvis	Värvitoon
+Audra	Torm
+Automatiškai	Automaatne
+Be perėjimo	Üleminekuta
+Bokeh	Bokeh
+Debesys	Pilved
+Dulkės	Tolm
+Efektai	Efektid
+Fonas	Taust
+Galaktika	Galaktika
+Garsas	Heli
+Gelmė	Sügavik
+Greitis	Kiirus
+Gylis	Sügavus
+Ieškoma panašiausių kadrų	Sarnaseimate kaadrite otsimine
+Išjungti	Lülita välja
+Jonvabaliai	Jaaniussid
+Judesys	Liikumine
+Juodoji skylė	Must auk
+Kiekis	Hulk
+Kopos	Luited
+Kraštų tamsa	Vinjett
+Kristalas	Kristall
+Lapai	Lehed
+Lašai	Piisad
+Lietus	Vihm
+Lietus už lango	Vihm akna taga
+Migla	Vine
+Monolitas	Monoliit
+Muzikos ritmas	Muusika rütm
+Nakties kopos	Öised luited
+Naudojant bateriją	Aku toitel
+Nepavyko nustatyti fono	Tausta ei saanud määrata
+Nustatyta	Määratud
+Nustatyti	Määra
+Nėra	Pole saadaval
+Oniksas	Oonüks
+Pabaiga	Lõpp
+Paros šviesa	Päevaaja valgus
+Pašvaistė	Virmalised
+Perėjimas	Sujuv üleminek
+Pilnai	Muutusteta
+Pradžia	Algus
+Rūkas	Udu
+Slinkimas	Triiv
+Sniegas	Lumi
+Sotis	Küllastus
+Spalva	Värv
+Spinduliai	Valguskiired
+Stabdyti	Peata
+Stiklas	Klaas
+Stiprumas	Tugevus
+Suderinti pradžią ir pabaigą	Sobita algus ja lõpp
+Suliejimas	Hägusus
+Trukmė	Kestus
+Tušas	Tušš
+Vaizdo įrašai ir nuotraukos	Videod ja fotod
+Vaizdo įrašas	Video
+Vandenynas	Ookean
+Vanduo	Vesi
+Visas	Täielik
+Visi ekranai	Kõik ekraanid
+{0} %	{0}%
+{0} s	{0} s
+Šilkas	Siid
+Šviesa	Valgus
+Šviesumas	Heledus
+Žarijos	Hõõguvad söed
+Žiedlapiai	Õielehed
+Žvaigždės	Tähed
+(be temos)	(teema puudub)
+Administratorius	Administraator
+Adresatai	Kontaktid
+Albumai	Albumid
+Albumas	Album
+Alt+Enter	Alt+Enter
+Ametistas	Ametüst
+Ankstesnė	Eelmine
+Antra Kalėdų diena	Teine jõulupüha
+Antra Velykų diena	Teine ülestõusmispüha
+Anuliuoti	Võta tagasi
+Aplankai	Kaustad
+Aplankas	Kaust
+Aplankas:	Kaust:
+Aplankus atidaryti Onyx naršyklėje	Ava kaustad Onyxis
+Aplankų spalva	Kaustade värv
+Apversti	Peegelda
+Archyvai	Arhiivid
+Archyvas	Arhiiv
+Archyvas sugadintas arba apsaugotas slaptažodžiu	Arhiiv on rikutud või parooliga kaitstud
+Atgal	Tagasi
+Atidaro	Avab
+Atidaryti	Ava
+Atidaryti Onyx	Ava Onyx
+Atidaryti Onyx Grotuve	Ava Onyxi pleieris
+Atidaryti failą…	Ava fail…
+Atidaryti naujame lange	Ava uues aknas
+Atidaryti su	Ava rakendusega
+Atidaryti su…	Ava rakendusega…
+Atidaryti terminale	Ava terminalis
+Atidaryti šalinimo langą	Ava desinstallimise aken
+Atidaryti „Onyx“ lange	Ava Onyxi aknas
+Atkarpa nebekartojama	Lõigu kordamine väljas
+Atkarpa nuo {0}	Lõik alates {0}
+Atkurti	Taasta
+Atlikėjai	Esitajad
+Atlikėjas	Esitaja
+Atmintis	Mälu
+Atnaujinimo dažnis	Värskendussagedus
+Atnaujinti	Värskenda
+Atsarginės kopijos	Varundamine
+Atsegti	Vabasta
+Atsegti nuo juostos	Eemalda tegumiribalt
+Atsijungti	Logi välja
+Atsisiuntimai	Allalaadimised
+Atstatyti	Lähtesta
+Atverti aplanką	Ava kaust
+Atverti failą	Ava fail
+Atverti kita programa	Ava muus rakenduses
+Atverti paštą	Ava e-post
+Atvirkščiai	Kahanevalt
+Atšaukti	Loobu
+Aukštis	Kõrgus
+Autorius	Autor
+Baigti užduotį	Lõpeta toiming
+Balta šviesa	Valge valgus
+Baterija	Aku
+Baterijos naudojimas	Akukasutus
+Be judesio	Liikumiseta
+Belaidis ekranas	Juhtmeta kuvar
+Bendrinti internetą telefonui	Mobiilne pääsupunkt
+Bluetooth ir įrenginiai	Bluetooth ja seadmed
+Bluetooth nerasta	Bluetoothi ei leitud
+Būgnai kairėje, balsas dešinėje	Trummid vasakul, hääl paremal
+Būklė	Seisund
+Ctrl	Ctrl
+Ctrl+Shift+N	Ctrl+Shift+N
+Ctrl+V	Ctrl+V
+DNS ir adapteriai	DNS ja adapterid
+Dabar	Praegu esitatakse
+Dabar neužmigti	Hoia praegu ärkvel
+Dainos	Laulud
+Dangtis ir maitinimo mygtukas	Kaas ja toitenupp
+Dar	Veel
+Darbalaukio fonas	Töölaua taust
+Darbalaukio fonas pakeistas	Töölaua taust on muudetud
+Darbalaukis	Töölaud
+Darbo diena	Töörahvapüha
+Data	Kuupäev
+Daugiau	Rohkem
+Dažnis	Diskreetimissagedus
+Del	Del
+Demonstracija	Slaidiseanss
+Dešinio klavišo meniu	Paremklõpsumenüü
+Dešinysis	Parem
+Dešinysis mygtukas dviem pirštais	Paremklõps kahe sõrmega
+Didelės	Suured
+Didelės nuotraukos	Suured fotod
+Didelės piktogramos	Suured ikoonid
+Didinti	Suurenda
+Didinti dviem pirštais	Suumimine kahe sõrmega
+Didėjimas po žymekliu	Suurendus kursori all
+Dirbti taupiai	Tõhususrežiim
+Diskai	Kettad
+Diskai ir skirsniai	Kettad ja draivid
+Diskas	Ketas
+Diskas {0}	Ketas {0}
+Diske per mažai vietos	Kettal pole piisavalt ruumi
+Dokumentai	Dokumendid
+Dokumentas	Dokument
+Duomenų naudojimas	Andmekasutus
+Dvi greta	Kõrvuti
+Dvigubas spustelėjimas	Topeltklõps
+Dydis	Suurus
+Ekranas	Ekraan
+Ekranas užgęsta po	Ekraani väljalülitamine
+Ekrano padėtis	Ekraani paigutus
+Ekspozicija	Säri
+Ekvalaizeris	Ekvalaiser
+El. paštas ir paskyros	E-post ja kontod
+Enter	Enter
+Failas	Fail
+Failas tuščias	Fail on tühi
+Failas {0}	{0}-fail
+Failo atverti nepavyko	Faili ei saanud avada
+Failo nebėra	Faili pole enam olemas
+Failo „{0}“ Windows atverti nemoka	Windows ei saa faili „{0}“ avada
+Failą naudoja kita programa	Faili kasutab mõni muu rakendus
+Filmai	Filmid
+Filmus atidaro	Videod avab
+Fono spalvingumas	Tausta küllastus
+Fotoaparatas	Kaamera
+Fotografuota	Pildistatud
+Galia	Toiterežiim
+Gamintojas	Tootja
+Garsas išjungtas	Heli väljas
+Garsas {0}	Helitugevus {0}
+Garsas įjungtas	Heli sees
+Garso įrenginio nėra	Heliseadet pole
+Garsui trūksta „{0}“ kodeko	Heli jaoks puudub kodek „{0}“
+Garsumas	Helitugevus
+Gauta / išsiųsta	Vastu võetud / saadetud
+Gauti kodeką	Hangi kodek
+Geltona	Kollane
+Grafitas	Grafiit
+Greitas	Kiire
+Greiti jungikliai	Kiirsätted
+Groja čia	Heli esitatakse siin
+Groti	Esita
+Groti kitą	Esita järgmisena
+Grotuvas	Pleier
+Grotuvas juostoje	Pleier tegumiribal
+Grotuvo plotis	Pleieri laius
+Grotuvo šviesa	Pleieri valgus
+Grąžinta	Taastatud
+Grąžinti	Too tagasi
+Grąžinti Windows juostą	Too Windowsi tegumiriba tagasi
+Gulsčias	Horisontaalpaigutus
+Gulsčias apverstas	Horisontaalpaigutus (pööratud)
+IP adresas	IP-aadress
+Ieškoma dainų	Laulude otsimine
+Ieškoti	Otsi
+Ieškoti internete	Otsi veebist
+Ieškoti internete „{0}“	Otsi veebist „{0}“
+Ieškoti naujinimų	Otsi värskendusi
+Ieškoti programų, failų, nustatymų	Otsi rakendusi, faile, sätteid
+Ieškoti tarp {0} programos|Ieškoti tarp {0} programų|Ieškoti tarp {0} programų	Otsi {0} rakenduse seast|Otsi {0} rakenduse seast
+Ikonos	Ikoonid
+Ikonų dydis	Ikoonide suurus
+Ilgo pavadinimo greitis	Pealkirjade kerimiskiirus
+Informacija	Teave
+Iš baterijos	Aku toitel
+Iš fono	Taustapildist
+Iš viso	Kokku
+Išeiti iš viso ekrano	Välju täisekraanvaatest
+Išjungta	Väljas
+Iškirpti	Lõika
+Išklotinės	Paanid
+Išsamiai	Üksikasjad
+Išsaugoti kadrą	Salvesta kaader
+Išsaugoti kopiją	Salvesta koopia
+Išsaugoti tinklai	Teadaolevad võrgud
+Išskleisti čia	Paki siia lahti
+Ištrinta	Kustutatud
+Ištrinti	Kustuta
+Ištrinti visam laikui	Kustuta jäädavalt
+Išvaizda	Ilme
+Išvaizda ir spalvos	Ilme ja värvid
+Išvalyti	Tühjenda
+Išvalyti visas	Tühjenda kõik
+Išvalyti šiukšlinę	Tühjenda prügikast
+Jautrumas garsui	Helitundlikkus
+Joninės	Jaanipäev
+Judėjimas	Animatsioon
+Juosta	Riba
+Juosta ir muzika	Tegumiriba ja muusika
+Juosta ir muzikos šviesa	Tegumiriba ja muusika valgus
+Jutiklinis kilimėlis	Puuteplaat
+Jūsų duomenys ir nuotrauka	Teie teave ja foto
+Kadrai	Kaadrid
+Kadrai per s	Kaadrit sekundis
+Kadras išsaugotas	Kaader on salvestatud
+Kadras nukopijuotas	Kaader on kopeeritud
+Kadras įrašytas	Kaader on salvestatud
+Kadro įrašyti nepavyko	Kaadrit ei saanud salvestada
+Kadrų dažnis	Kaadrisagedus
+Kaip Windows	Nagu Windowsis
+Kaip tema	Nagu kujundusel
+Kairysis	Vasak
+Kalba	Keel
+Kalbos	Keeled
+Kalbos ir klaviatūros	Keeled ja klaviatuurid
+Kalbėjimas	Kõne
+Kalendorius	Kalender
+Kalėdos	Esimene jõulupüha
+Kamera	Kaamera
+Kampų apvalumas	Nurkade ümardus
+Kartojama	Kordamine sees
+Kartoti	Korda
+Kartoti dainą	Korda laulu
+Kartoti iki čia	Korda siiani
+Kartoti nuo čia	Korda siit alates
+Kartoti pradeda po	Korduse viivitus
+Kas prieinama programoms	Rakenduste õigused
+Kas rodoma juostoje	Mida tegumiribal kuvatakse
+Kas užima vietą	Mis võtab ruumi
+Keisti	Muuda
+Keli ekranai	Mitu ekraani
+Kelias nukopijuotas	Tee on kopeeritud
+Kilimėlio greitis	Puuteplaadi kiirus
+Kintanti	Muutuv
+Kita	Järgmine
+Kiti	Muud
+Kiti naudotojai	Muud kasutajad
+Kitų programų ženklai	Muude rakenduste ikoonid
+Klaviatūra	Klaviatuur
+Klaviatūros kalba	Klaviatuuri keel
+Kodas	Kood
+Kodekas	Kodek
+Kokybė	Kvaliteet
+Kompiuterio apkrova	Arvuti koormus
+Kompiuteris	Arvuti
+Kompiuteris užmiega po	Arvuti unerežiimi lülitamine
+Kopija išsaugota	Koopia on salvestatud
+Kopijuojama…	Kopeerimine…
+Kopijuoti	Kopeeri
+Kopijuoti adresą	Kopeeri aadress
+Kopijuoti kadrą	Kopeeri kaader
+Kopijuoti kelią	Kopeeri tee
+Kopijuoti nuotrauką	Kopeeri foto
+Kraunama	Laadimine
+Krašto linija	Servajoon
+Kur groja	Väljundseade
+Kūrinys	Pealkiri
+Kūrėjo režimas	Arendaja režiim
+Kūčios	Jõululaupäev
+Labai didelės	Eriti suured
+Laidinis	Ethernet
+Laidinis tinklas	Ethernet
+Laikas ir kalba	Aeg ja keel
+Laikas ir laiko juosta	Kellaaeg ja ajavöönd
+Laikas nustatomas automatiškai	Kellaaeg määratakse automaatselt
+Laikas nustatomas ranka	Kellaaeg on määratud käsitsi
+Laikinieji failai	Ajutised failid
+Laikmena	Irdketas
+Laikrodis	Kell
+Laisva	Vaba
+Laisva diske	Kettal vaba
+Laisva iš {0}	Vaba, kokku {0}
+Laisva {0} iš {1}	Vaba {0}, kokku {1}
+Langai	Aknad
+Langai per visą ekraną, juosta iškirpta	Täisekraanaknad väljalõikega tegumiriba jaoks
+Langai virš ikonos	Akende pisipildid ikooni kohal
+Lango peržiūra užvedus	Näita akent osutamisel
+Langų pagrindas	Akende taust
+Langų peržiūra	Akende eelvaade
+Langų stilius	Akende laad
+Laukia	Ootel
+Laukia {0} naujinimas|Laukia {0} naujinimai|Laukia {0} naujinimų	{0} värskendus ootel|{0} värskendust ootel
+Ledas	Jää
+Leidžiama	Lubatud
+Leisti	Esita
+Lentelė	Arvutustabel
+Lentelės	Arvutustabelid
+Liko {0} min.	Jäänud {0} min
+Liko {0} val. {1} min.	Jäänud {0} h {1} min
+Linijos storis	Joone paksus
+Lėktuvo režimas	Lennukirežiim
+Lėtas	Aeglane
+Maitinimas	Toide
+Maitinimas ir baterija	Toide ja aku
+Maišyti	Esita juhuslikult
+Mastelis	Skaala
+Matmenys	Mõõtmed
+Mažinti	Vähenda
+Mažos	Väikesed
+Mažos nuotraukos	Väikesed fotod
+Mažos piktogramos	Väikesed ikoonid
+Metai	Aasta
+Mikrofonas	Mikrofon
+Mikrofono jautrumas	Mikrofoni tundlikkus
+Mindaugo karūnavimas	Kuningas Mindaugase kroonimise päev
+Miniatiūra	Pisipilt
+Miškas	Mets
+Muzika	Muusika
+Muzika ir vaizdo įrašai	Muusika ja videod
+Muzikos aplankas tuščias	Kaust Muusika on tühi
+Muzikos šviesa	Muusika valgus
+Muziką atidaro	Muusika avab
+Mėlyna	Sinine
+Naktinė šviesa	Öövalgus
+Naktinės šviesos stiprumas	Öövalguse tugevus
+Naktis	Öö
+Namai	Avaleht
+Naršyklė	Failihaldur
+Naršyklėje neprisijungta prie „Gmail“	Brauseris pole Gmaili sisse logitud
+Naudojama	Kasutusel
+Naujas	Uus
+Naujas aplankas	Uus kaust
+Naujas laiškas	Uus kiri
+Naujas langas	Uus aken
+Naujas skirtukas	Uus vaheleht
+Naujas tekstas	Uus tekst
+Nauji pranešimai	Uued teatised
+Naujieji metai	Uusaasta
+Naujinimai	Värskendused
+Naujinimai pristabdyti	Värskendused on peatatud
+Naujų pranešimų nėra	Uusi teatisi pole
+Nebekartojama	Kordamine väljas
+Nebekartoti atkarpos	Ära enam lõiku korda
+Nekeičiama	Muutumatu
+Nepasirinkta	Valimata
+Nepavyko	Nurjus
+Nepavyko atidaryti	Avamine nurjus
+Nepavyko atverti šio aplanko	Seda kausta ei saanud avada
+Nepavyko grąžinti	Taastamine nurjus
+Nepavyko išsaugoti	Salvestamine nurjus
+Nepavyko išskleisti	Lahtipakkimine nurjus
+Nepavyko ištrinti	Kustutamine nurjus
+Nepavyko nukopijuoti	Kopeerimine nurjus
+Nepavyko pakeisti fono	Tausta ei saanud muuta
+Nepavyko paleisti	Esitamine nurjus
+Nepavyko pervadinti	Ümbernimetamine nurjus
+Nepavyko suspausti	Tihendamine nurjus
+Nepriklausomybės atkūrimo diena	Leedu iseseisvuse taastamise päev
+Neprisijungta	Ühendus puudub
+Nerasta	Ei leitud
+Nerodyti juostoje	Peida tegumiribalt
+Nerodyti sąraše	Peida loendist
+Neseniai atidaryti	Viimati avatud
+Neseniai atverta	Viimati avatud
+Neseniai atverti	Viimati avatud
+Neskaitytų laiškų nėra	Lugemata kirju pole
+Netrukdyti	Mitte segada
+Netrukdyti pagal laiką	Režiimi „Mitte segada“ ajakava
+Neturite teisės atverti šio aplanko	Teil pole õigust seda kausta avada
+Neužmigti	Hoia ärkvel
+Nežinomas atlikėjas	Tundmatu esitaja
+Niekada	Mitte kunagi
+Niekas neprijungta	Midagi pole ühendatud
+Nieko nerasta	Midagi ei leitud
+Nukopijuota	Kopeeritud
+Nuotrauka	Foto
+Nuotrauka nukopijuota	Foto on kopeeritud
+Nuotraukas atidaro	Fotod avab
+Nuotraukos	Fotod
+Nuotraukos ir vaizdo įrašai	Fotod ja videod
+Nuotraukų juosta	Fotoriba
+Nuotraukų nėra	Fotosid pole
+Nustatymai	Sätted
+Nustatyti fonu	Määra taustaks
+Nutildyta	Vaigistatud
+Nutildyti	Vaigista
+Nėra teisės rašyti į šį aplanką	Sellesse kausta kirjutamiseks puudub õigus
+Nėra tinklo	Võrku pole
+Objektyvas	Objektiiv
+Onyx Grotuvas	Onyx Pleier
+Onyx Nuotraukos	Onyx Fotod
+Onyx aplankų ikonos	Onyxi kaustaikoonid
+Onyx darbalaukis	Onyxi töölaud
+Onyx nustatymai	Onyxi sätted
+Oranžinė	Oranž
+Pagal rūšį	Tüübi järgi
+Pagrindinis mygtukas	Põhinupp
+Pagrindinė spalva	Rõhuvärv
+Pagrindo spalva	Tausta värv
+Paieška	Otsing
+Pakeista	Muutmiskuupäev
+Paleidžiant	Käivitumine
+Paleisti iš naujo	Taaskäivita
+Paleisti kartu su Windows	Käivita koos Windowsiga
+Paleisti su Windows	Käivita koos Windowsiga
+Palikti	Jäta alles
+Palikti šį vaizdą?	Kas jätta need kuvasätted alles?
+Palyginti	Võrdle
+Pamiršti	Unusta
+Pamiršti šį tinklą	Unusta see võrk
+Papildomos parinktys	Lisasuvandid
+Paprastas naudotojas	Tavakasutaja
+Pasirinkta {0}	Valitud: {0}
+Pasirinkti aplanką	Vali kaust
+Pasiūlymai nustatymuose	Soovitused sätetes
+Paskutinis kartas	Viimati kasutatud
+Paskyra	Konto
+Paslėptas	Peidetud
+Paspauskite šiuos du mygtukus	Klõpsake neid kaht nuppu
+Pasukti	Pööra
+Pasukti dešinėn	Pööra paremale
+Pasukti kairėn	Pööra vasakule
+Pauzė	Peata
+Pavadinimas	Nimi
+Paveikslėliai	Pildid
+Pašalinti	Eemalda
+Pašalinti iš eilės	Eemalda järjekorrast
+Paštas	E-post
+Paštas juostoje	E-post tegumiribal
+Pelė	Hiir
+Pelė ir klaviatūra	Hiir ja klaviatuur
+Pelės žymeklio dydis ir spalva	Hiirekursori suurus ja värv
+Pervadinti	Nimeta ümber
+Perėjimas į juodą	Üleminek mustaks
+Peržiūros delsa	Eelvaate viivitus
+Peržiūrėti	Vaata
+Photoshop nerasta	Photoshopi ei leitud
+Pikseliai	Pikslid
+Piktogramų dydis	Ikoonide suurus
+Pilka	Hall
+Plotis nuo vidurio	Laius keskelt
+Plėtiniai	Laiendused
+Pradžioje rodyti neseniai atvertus failus	Kuva viimati avatud failid menüüs Start
+Pradžioje rodyti paskutines paieškas	Kuva viimatised otsingud menüüs Start
+Pranešimai	Teatised
+Pranešimų garsai	Teatiste helid
+Pranešimų skaitymas	Juurdepääs teatistele
+Pridėti arba pašalinti įrenginį	Lisa või eemalda seade
+Pridėti į eilę	Lisa järjekorda
+Prijungta	Ühendatud
+Prijungtas {0} įrenginys|Prijungti {0} įrenginiai|Prijungta {0} įrenginių	{0} seade ühendatud|{0} seadet ühendatud
+Prijungti	Ühenda
+Prisegti	Kinnita
+Prisegti prie juostos	Kinnita tegumiribale
+Prisegti čia	Kinnita siia
+Prisegtos	Kinnitatud
+Prisijungimo būdai	Sisselogimissuvandid
+Prisijungta	Ühendatud
+Prisijungti	Logi sisse
+Pristabdyti naujinimus	Peata värskendused
+Pritaikymas neįgaliesiems	Hõlbustus
+Privatumas	Privaatsus
+Procesorius	Protsessor
+Profilis	Profiil
+Programa	Rakendus
+Programos	Rakendused
+Programos paleidžiant	Käivitusrakendused
+Puslapiai	Leheküljed
+Puslapį	Lehekülg
+Raidės kartojimo greitis	Kordamise kiirus
+Raiška	Eraldusvõime
+Ramus	Rahulik
+Ratukas slenka po	Hiirerattaga kerimine
+Raudona	Punane
+Rašymas	Tippimine
+Redaguoti su Photoshop	Redigeeri Photoshopis
+Redaguoti su „Photoshop“	Redigeeri Photoshopis
+Regionas ir formatai	Piirkond ja vormingud
+Reikia paleisti iš naujo	Vaja on taaskäivitada
+Reklama pagal pomėgius	Isikupärastatud reklaamid
+Rikiuoti	Sordi
+Ritmo bangos	Muusikarütmi lained
+Rodinys	Vaade
+Rodo į	Sihtkoht
+Rodoma	Elemendid
+Rodyklės greitis	Kursori kiirus
+Rodyti Wi-Fi tinklus	Kuva Wi-Fi-võrgud
+Rodyti aplanke	Kuva kaustas
+Rodyti darbalaukį	Kuva töölaud
+Rodyti piktogramas	Kuva ikoonid
+Rodyti pranešimus	Kuva teatised
+Rodyti užrakto ekrane	Kuva lukustuskuval
+Rožinė	Roosa
+Ruda	Pruun
+Ryšio greitis	Ühenduse kiirus
+Ryškumas	Heledus
+Ryškūs dainų viršeliai iš „YouTube“	Teravad laulude kaanepildid YouTube’ist
+Sauga ir kita	Turve ja muu
+Sauga ir kiti	Turve ja muu
+Saugoma…	Salvestamine…
+Saugykla	Salvestusruum
+Sava	Kohandatud
+Sava aplankų spalva	Kohandatud kaustavärv
+Sava nuotrauka	Kohandatud foto
+Sava spalva	Kohandatud värv
+Sava šviesos spalva	Kohandatud valguse värv
+Sekundės	Sekundid
+Seniau	Vanemad
+Shift	Shift
+Sistema	Failisüsteem
+Sistemos garsai ir įrenginių ypatybės	Süsteemihelid ja seadmete atribuudid
+Slinkti į priešingą pusę	Keri vastassuunas
+Slėpti iš juostos	Peida tegumiribalt
+Spalva pagrinde	Tausta toon
+Spalva stikle	Klaasi toon
+Spalvos	Värvid
+Spalvų profilis	Värviprofiil
+Spausdintuvai	Printerid
+Spauskite „{0}“	Klõpsake „{0}“
+Spustelėti bakstelėjus	Puudutus klõpsuna
+Srautas	Bitikiirus
+Stačias	Vertikaalpaigutus
+Stačias apverstas	Vertikaalpaigutus (pööratud)
+Stiklo skaidrumas	Klaasi läbipaistvus
+Stilius	Laad
+Subalansuotai	Tasakaalustatud
+Subtitrai	Subtiitrid
+Sukurta	Loodud
+Susieta	Seotud
+Suspausti į ZIP	Tihenda ZIP-failiks
+Svetainėms rodyti mano kalbas	Näita veebisaitidele minu keeli
+Sąrašas	Loend
+Takelis {0}	Rada {0}
+Talpa	Mahutavus
+Tamsumas	Tumedus
+Tamsus režimas	Tume režiim
+Tarpai tarp ikonų	Ikoonide vahed
+Tarpas nuo krašto	Kaugus servast
+Tas pats abiejuose	Dubleeri
+Taupiai	Säästlik
+Taupyti fono programas	Piira taustarakendusi
+Taškai	Megapikslid
+Teksto dokumentas	Tekstidokument
+Telefonas	Telefon
+Tema	Kujundus
+Temos spalva	Kujunduse värv
+Terminalas	Terminal
+Tik kitas	Ainult teine ekraan
+Tik skaityti	Kirjutuskaitstud
+Tik šis	Ainult arvutiekraan
+Tik žadintuvai	Ainult äratused
+Tikrinama	Kontrollimine
+Tikrinta: {0}	Kontrollitud: {0}
+Tikslesnis judėjimas	Täiustatud kursori täpsus
+Tinklas	Võrk
+Tinklas ir internetas	Võrk ja Internet
+Tinklas, garsas ir baterija	Võrk, heli ja aku
+Tinklelis	Ruudustik
+Tipas	Tüüp
+Toliau	Edasi
+Tonai	Toonid
+Trūksta „{0}“ kodeko	Kodek „{0}“ puudub
+Tuščia	Tühi
+Tuščias aplankas	Tühi kaust
+Tęsiama nuo {0}	Jätkub kohast {0}
+Uždaryta	Blokeeritud
+Uždaryta visam kompiuteriui	Blokeeritud kogu arvutis
+Uždaryti	Sulge
+Uždaryti visus langus	Sulge kõik aknad
+Užduočių tvarkytuvė	Tegumihaldur
+Užimta	Kasutatud
+Užimta iš {0} GB	Kasutatud, kokku {0} GB
+Užmigdyti	Unerežiim
+Užrakinti	Lukusta
+Užrakto ekranas	Lukustuskuva
+Vaizdas	Pilt
+Vaizdo plokštė	Graafikakaart
+Vaizdo įrašai	Videod
+Vakar	Eile
+Vakar {0}	Eile {0}
+Valstybės atkūrimo diena	Leedu riigi taastamise päev
+Varis	Vask
+Veikti ir prijungus pelę	Tööta ka ühendatud hiirega
+Velykos	Ülestõusmispüha
+Versija	Versioon
+Viduje	Sisaldab
+Vidutinės	Keskmised
+Vidutinės nuotraukos	Keskmised fotod
+Vidutinės piktogramos	Keskmised ikoonid
+Vienas platus	Laienda
+Vieta	Asukoht
+Vietinė paskyra	Kohalik konto
+Vietos	Asukohad
+Violetinė	Lilla
+Virš langų	Akende kohal
+Viršelio dydis	Kaanepildi suurus
+Viršelis	Kaanepilt
+Visa galia	Täisvõimsus
+Visa istorija	Kogu ajalugu
+Visa kita	Kõik muu
+Visa nuotrauka	Kogu foto
+Visada rodyti juostoje	Kuva alati tegumiribal
+Visada viršuje	Alati pealpool
+Visas aplankas	Kogu kaust
+Visas ekranas	Täisekraan
+Visi	Kõik
+Visi failai	Kõik failid
+Visi privatumo nustatymai	Kõik privaatsussätted
+Visiems naudotojams	Kõigile kasutajatele
+Viskas įdiegta	Kõik on ajakohane
+Visos paleidimo programos	Kõik käivitusrakendused
+Visos programos	Kõik rakendused
+Visų šventųjų diena	Kõigi pühakute päev
+Vykdyti administratoriaus teisėmis	Käivita administraatorina
+Vynas	Vein
+Vėlinės	Hingedepäev
+Win + E atidaro Onyx	Win + E avab Onyxi
+Windows klavišas atidaro Onyx pradžią	Windowsi klahv avab Onyxi menüü Start
+Windows langai	Windowsi aknad
+Windows naujinimai	Windows Update
+Windows nustatymai	Windowsi sätted
+Windows pradžios meniu	Windowsi menüü Start
+Windows temos	Windowsi kujundused
+Windows užduočių juosta	Windowsi tegumiriba
+Windows įrankiai	Windowsi tööriistad
+Ypatybės	Atribuudid
+ir dar {0} naujas laiškas|ir dar {0} nauji laiškai|ir dar {0} naujų laiškų	ja veel {0} uus kiri|ja veel {0} uut kirja
+ką tik	äsja
+laisva {0}	vaba {0}
+po {0} d.	{0} päeva pärast
+prieš {0} d.	{0} päeva tagasi
+prieš {0} min.	{0} min tagasi
+prieš {0} val.	{0} h tagasi
+rekomenduojama	soovitatav
+rytoj	homme
+tada	seejärel
+vakar	eile
+{0} B	{0} B
+{0} GB	{0} GB
+{0} Gb/s	{0} Gbit/s
+{0} Hz	{0} Hz
+{0} KB	{0} KB
+{0} MB	{0} MB
+{0} MP	{0} MP
+{0} Mb/s	{0} Mbit/s
+{0} TB	{0} TB
+{0} Wh	{0} Wh
+{0} aplankas|{0} aplankai|{0} aplankų	{0} kaust|{0} kausta
+{0} bitas|{0} bitai|{0} bitų	{0} bitt|{0} bitti
+{0} daina|{0} dainos|{0} dainų	{0} laul|{0} laulu
+{0} eil.	{0}
+{0} elementas, {1}|{0} elementai, {1}|{0} elementų, {1}	{0} üksus, {1}|{0} üksust, {1}
+{0} elementas|{0} elementai|{0} elementų	{0} üksus|{0} üksust
+{0} failas|{0} failai|{0} failų	{0} fail|{0} faili
+{0} iš {1} GB	{0} / {1} GB
+{0} min	{0} min
+{0} min.	{0} min
+{0} mm	{0} mm
+{0} val.	{0} h
+{0} – kopija	{0} – koopia
+{0}, pagrindinis	{0}, põhiekraan
+Į dešinę	Paremale
+Į kairę	Vasakule
+Įdiegta	Installitud
+Įdiegti	Installi
+Įdiegtos programos	Installitud rakendused
+Įgaliotasis serveris	Puhverserver
+Įjungta	Sees
+Įjungti garsą	Tühista vaigistus
+Įkelti neišpakuotą	Laadi lahti pakkimata
+Įklijuokite adresą į lauką „{0}“	Kleepige aadress väljale „{0}“
+Įklijuokite adresą „{0}“ viršuje	Kleepige aadress {0} akna ülaossa
+Įklijuoti	Kleebi
+Įkrauta	Täis laetud
+Įkrovimo ciklai	Laadimistsüklid
+Įprasta	Vaikimisi
+Įprastas	Tavaline
+Įrašyti kadrą	Salvesta kaader
+Įrenginiai	Seadmed
+Įsiminti paleistas programas	Jäta avatud rakendused meelde
+Šalinti	Kustuta
+Šalinti programą	Desinstalli
+Šiais metais	Sel aastal
+Šiandien	Täna
+Šiandien {0}	Täna {0}
+Šio aplanko nebėra	Seda kausta pole enam olemas
+Šio kompiuterio ekranas	Selle arvuti ekraan
+Šis ekranas nepalaiko	See ekraan ei toeta seda
+Šis kompiuteris	See arvuti
+Šiukšlinė	Prügikast
+Šią savaitę	Sel nädalal
+Šriftai	Fondid
+Šriftas	Font
+Šviesa iš viršaus	Valgus ülalt
+Šviesa sustabdžius	Valgus pausi ajal
+Šviesos dydis	Valguse suurus
+Šviesos ryškumas	Valguse heledus
+Šviesos spalva	Valguse värv
+Šviesos spalvingumas	Valguse küllastus
+Švytintis aktyvaus lango kraštas	Aktiivse akna helendav serv
+Švytėjimas juostoje	Kuma tegumiribal
+Švytėjimas už juostos	Kuma tegumiriba taga
+Šį mėnesį	Sel kuul
+šiandien	täna
+Žalia	Roheline
+Žolinė	Neitsi Maarja taevaminemise püha
+Žydra	Türkiis
+„Microsoft“ paskyra	Microsofti konto
+„Windows“ sauga	Windowsi turve
+Judantis fonas	Liikuv taust
+Pradėti	Alusta
+Grąžinti viską, kaip buvo	Taasta kõik endisel kujul
+Programų langai	Rakenduste aknad
+Drugeliai	Liblikad
+Fejerverkai	Ilutulestik
+Burtai	Maagia
+Magiškas ratas	Maagiline ring
+Portalas	Portaal
+Aura	Aura
+Sakura	Sakura
+Greičio linijos	Kiirusjooned
+Energija	Energia
+Holograma	Hologramm
+Skystas metalas	Vedel metall
+Laužas	Lõke
+Fono spalva	Tausta värv
+Šalinama…	Eemaldamine…
+Onyx pašalintas	Onyx on eemaldatud
+Reikia „Windows 11“	Vajalik on Windows 11
+Trūksta failų: išskleiskite visą aplanką	Faile on puudu: pakkige lahti kogu kaust
+Diegiama…	Installimine…
+Onyx Naršyklė	Onyx Failihaldur
+Onyx Fonas	Onyx Taust
+Paruošta	Valmis
+Nepavyko įdiegti	Installimine nurjus
+{0} eilutė|{0} eilutės|{0} eilučių	{0} rida|{0} rida
+Išjungti PC	Sule arvuti
+Ištuštinti	Tühjenda
+Failų sistema	Failisüsteem
+Plėtiniai (Edge)	Laiendused
+Kūrėjo režimas (Edge)	Arendusrežiim
+Įkelti neišpakuotą (Edge)	Laadi pakkimata kujul
+Naujas skirtukas (Edge)	Uus vahekaart
+Be efekto	Ilma efektita
+Prisegta	Kinnitatud
+Interneto naršyklė	Veebibrauser
+Išdiegti	Desinstalli
+Pašalinti programą	Desinstalli
+Reaktorius	Reaktor
+Magijos bokštas	Maagi torn
+Anime dangus	Anime-taevas
+Anime naktis	Anime-öö
+Naujas miestas	Neolinn
+Medūzos	Meduusid
+Trūksta „Windows Media Feature Pack“	Windows Media Feature Pack puudub
+Iš tinklo	Vooluvõrgus
+Nepavyko pašalinti	Eemaldamine ebaõnnestus
+Paprastų aplankų ikonos	Tavaliste kaustade ikoonid
+Paprastų aplankų ikonos liko Onyx: Windows neleido jų pakeisti.	Tavaliste kaustade ikoonid jäid Onyxi omadeks: Windows ei lubanud neid taastada.
+Valdymo skydas	Juhtpaneel
+Pakeitus galūnę failas gali nebeatsidaryti	Laiendi muutmisel ei pruugi fail enam avaneda
+Archyvas apsaugotas slaptažodžiu	Arhiiv on parooliga kaitstud
+Šio aplanko perkelti ar ištrinti negalima	Seda kausta ei saa teisaldada ega kustutada
+Į šiukšlinę perkelti nepavyko	Prügikasti teisaldamine ebaõnnestus
+Kopija išsaugota be fotografavimo duomenų	Koopia on salvestatud ilma võtteandmeteta
+Mikrofonas išjungtas	Mikrofon väljas
+Mikrofonas įjungtas	Mikrofon sees
+Darbalaukis {0}	Töölaud {0}
+Dabar niekas negroja	Praegu ei mängi midagi
+Išbandyti mikrofoną	Proovi mikrofoni
+{0} W	{0} W
+Nieko	Mitte midagi
+Išjungti ir įsiminti	Talveunerežiim
+Uždarius dangtį	Kaane sulgemisel
+Maitinimo mygtukas	Toitenupp
+Kuo atidaroma	Avatakse rakendusega
+Interneto puslapiai	Veebilehed
+Failų galūnės	Faililaiendid
+Paslėpti failai	Peidetud failid
+Sisteminiai failai	Süsteemifailid
+Visas kelias lango viršuje	Täielik tee tiitliribal
+Kopijavimo langas	Kopeerimisaken
+Numatytosios programos	Vaikerakendused
+Skaičiuojama	Arvutamine
+Vieta diske	Kettaruum
+Disko žemėlapis	Ketta kaart
+Kas tai daro	Kes seda teeb
+Garso ir ryškumo ženklas	Helitugevuse ja heleduse näidik
+Ekrano nuotraukos	Ekraanipildid
+Aplankų ikonos	Kaustaikoonid
+Ekrano nuotraukos ir iškarpinė	Ekraanipildid ja lõikelaud
+Paruošta vos atleidus pelę	Jäädvusta kohe hiire vabastamisel
+Išsaugoti ir aplanke	Salvesta ka kausta
+Pamiršti iškarpinę užrakinus	Tühjenda lõikelaud lukustamisel
+Juosta ir pradžia	Tegumiriba ja Start
+Caps Lock ir Num Lock ženklas	Caps Locki ja Num Locki näidik
+Dar Windows nustatymuose	Veel Windowsi sätetes
+Skaidrūs Windows langai	Läbipaistvus Windowsis
+Windows langų judesiai	Windowsi animatsioonid
+Pasirinkti	Vali
+Langas per visą ekraną	Maksimeeritud aken
+Baigiasi virš juostos	Lõpeb riba kohal
+Eina po juosta	Ulatub riba alla
+Laikas	Aeg
+Kiti miestai	Teised linnad
+Pridėti	Lisa
+24 valandos	24-tunnine kell
+Savaitė prasideda	Nädal algab
+Dabar naudojama	Praegu kasutusel
+dabar	praegu
+Dabar dirba	Praegu töötab
+Pagrindinis ekranas	Põhiekraan
+Tinklai aplinkui	Võrgud läheduses
+Rodyti	Kuva
+Ryšys	Ühendus
+Ratukas slenka langą po rodykle	Keri kursori all olevat akent
+Num Lock įjungtas nuo pradžių	Num Lock käivitusel sees
+Shift penkis kartus	Shift viis korda
+Lipnūs klavišai	Kleepklahvid
+Rodyklė	Kursor
+Rodyklės dydis	Kursori suurus
+Slėpti rašant	Peida tippimise ajal
+Rasti paspaudus Ctrl	Leia Ctrl-klahviga
+Kaip buvo	Nagu enne
+Failai	Failid
+Failų parinkimo langas	Failivalija
+Iškarpinė	Lõikelaud
+Nėra teisės	Õigus puudub
+Naudoja {0}	Kasutab {0}
+Jo čia nebėra	Pole enam siin
+Per ilgas pavadinimas	Nimi on liiga pikk
+Failas šiam diskui per didelis	Fail on selle draivi jaoks liiga suur
+Nutrūko ryšys	Ühendus katkes
+Aplanko negalima įdėti į jį patį	Kausta ei saa paigutada iseendasse
+Perkelta	Teisaldatud
+Pristabdyta	Peatatud
+Kopijuojama	Kopeerimine
+Perkeliama	Teisaldamine
+Grąžinama	Tagasivõtmine
+Trinama	Kustutamine
+Liko {0} s	Jäänud {0} s
+į {0}	asukohta {0}
+Tęsti	Jätka
+Pristabdyti	Peata
+{0} iš {1}	{0} / {1}
+{0}/s	{0}/s
+Laukia atsakymo	Ootab vastust
+Jau yra aplanke {0}	On juba kaustas {0}
+Atkeliaujantis	Uus
+Esamas	Praegune
+Visiems likusiems ({0})	Kõigile ülejäänutele ({0})
+Palikti abu	Jäta mõlemad alles
+Palikti naujesnius	Jäta uuemad alles
+Praleisti	Jäta vahele
+Pakeisti	Asenda
+Reikia	Vaja
+Vis tiek tęsti	Jätka siiski
+Ištrinti visam laikui?	Kas kustutada jäädavalt?
+Išvalyti šiukšlinę?	Kas tühjendada prügikast?
+Nenukopijuota: {0}	Kopeerimata: {0}
+Neperkelta: {0}	Teisaldamata: {0}
+Neištrinta: {0}	Kustutamata: {0}
+Bandyti dar kartą	Proovi uuesti
+Naujausi	Hiljutised
+Nukopijuotas {0}	Kopeeritud {0}
+Programa ima failus tik iš vieno aplanko	See rakendus võtab faile ainult ühest kaustast
+„{0}“ jau yra	„{0}“ on juba olemas
+Įrašyti	Salvesta
+Įrašyti kaip	Salvesta nimega
+Rodyklė pelei	Kursor
+Strėlė	Nool
+Linija	Joon
+Rėmelis	Raam
+Pieštukas	Pliiats
+Žymeklis	Marker
+Tekstas	Tekst
+Numeris	Number
+Kvadratėliai	Pikslid
+Atšaukti veiksmą	Võta tagasi
+Grąžinti veiksmą	Tee uuesti
+Tekstas iš nuotraukos	Tekst pildilt
+Įrašyti vaizdą	Salvesta video
+Prisegti virš visko	Hoia pealpool
+Išsaugoti	Salvesta
+Ekrano nuotrauka {0}	Ekraanipilt {0}
+Neseniai naudoti	Hiljuti kasutatud
+Įklijuoti be formatavimo	Kleebi vorminguta
+Jaustukai	Emotikonid
+Ženklai	Märgid
+Veidukai	Näod
+Žmonės	Inimesed
+Gyvūnai ir gamta	Loomad ja loodus
+Maistas ir gėrimai	Söök ja jook
+Laisvalaikis	Vaba aeg
+Kelionės ir vietos	Reisimine ja kohad
+Daiktai	Esemed
+Simboliai	Sümbolid
+Skyryba	Kirjavahemärgid
+Valiutos	Valuutad
+Matematika	Matemaatika
+Rodyklės	Osutid
+Raidės	Tähed
+šypsena, džiaugsmas	naeratus, rõõm, õnnelik
+juokas, juokinga	naer, naljakas
+meilė, širdis	armastus, süda
+bučinys	suudlus, musi
+liūdesys, ašaros, verkti	kurbus, pisarad, nutma
+pyktis	viha, vihane
+baimė	hirm, ehmunud
+nuostaba	üllatus
+miegas, pavargęs	uni, magama, väsinud
+liga, serga	haige, haigus
+karšta	kuum, palav
+šalta	külm
+galvoti, mintis	mõtlema, mõte
+mirktelėti	silma pilgutama
+liežuvis	keel
+tyla, paslaptis	vaikus, saladus
+apkabinti	kallistus
+šventė, vakarėlis	pidu, tähtpäev
+gimtadienis	sünnipäev
+mirtis, kaukolė	surm, kolju
+velnias	kurat
+vaiduoklis	kummitus, tont
+robotas, ateivis	robot, tulnukas
+klounas	kloun
+kakutis	kaka
+ranka	käsi
+gerai, patinka, nykštys	hästi, meeldib, pöial
+blogai, nepatinka	halb, ei meeldi
+ploti, bravo	aplaus, braavo
+ačiū, prašau, malda	aitäh, palun, palve
+jėga, raumuo	jõud, lihas
+pirštas	sõrm
+labas, sveikas, iki	tere, tsau, head aega
+susitarta	kokku lepitud, kokkulepe
+pergalė, taika	võit, rahu
+akis, žiūrėti	silm, vaatama
+burna, lūpos	suu, huuled
+ausis	kõrv
+nosis	nina
+kūdikis, vaikas	beebi, laps
+šeima, tėvai	perekond, vanemad
+vyras	mees
+moteris	naine
+darbas, biuras	töö, kontor
+gydytojas, vaistai, ligoninė	arst, ravim, haigla
+policija	politsei
+gaisrininkas	tuletõrjuja
+karalius, karūna	kuningas, kroon
+virėjas, gaminti	kokk, küpsetama
+mokytojas, mokykla	õpetaja, kool
+nežinau	ei tea
+bėgti	jooksma, jooks
+šokti	tantsima, tants
+šuo	koer
+katė	kass
+pelė	hiir
+triušis, kiškis	jänes, küülik
+lapė, vilkas	rebane, hunt
+meška	karu
+arklys, vienaragis	hobune, ükssarvik
+karvė	lehm
+kiaulė	siga
+beždžionė	ahv
+liūtas, tigras	lõvi, tiiger
+paukštis, višta	lind, kana
+žuvis, banginis	kala, vaal
+gyvatė, drakonas	madu, draakon
+vabzdys, bitė, voras	putukas, mesilane, ämblik
+gėlė, rožė	lill, roos
+medis, augalas, lapas	puu, taim, leht
+grybas	seen
+saulė	päike
+mėnulis, naktis	kuu, öö
+žvaigždė	täht
+debesis, lietus, orai	pilv, vihm, ilm
+sniegas, žiema	lumi, talv
+ugnis	tuli, leek
+vanduo, lašas, jūra	vesi, tilk, meri
+vaivorykštė	vikerkaar
+žaibas, elektra	välk, elekter
+žemė, pasaulis	maa, maailm
+vaisius, obuolys, uogos	puuvili, õun, marjad
+daržovė	köögivili
+duona	leib, sai
+sūris	juust
+mėsa	liha
+pica, mėsainis	pitsa, burger
+kiaušinis	muna
+maistas, valgyti	toit, sööma
+ryžiai, sušiai	riis, sushi
+ledai	jäätis
+tortas, saldumynai, šokoladas	tort, maiustused, šokolaad
+kava, arbata	kohv, tee
+alus	õlu
+vynas, šampanas	vein, šampanja
+gėrimas	jook
+kamuolys, futbolas, krepšinis	pall, jalgpall, korvpall
+sportas	sport, trenn
+laimėti, taurė, medalis	võitma, karikas, medal
+žaidimas	mäng
+muzika, daina	muusika, laul
+filmas, kinas	film, kino
+nuotrauka, fotoaparatas	foto, kaamera
+menas, dažai	kunst, värvid
+magija	maagia, võlu
+automobilis	auto
+autobusas, traukinys, metro	buss, rong, metroo
+sunkvežimis, traktorius	veoauto, traktor
+lėktuvas, skrydis	lennuk, lend
+laivas	laev, paat
+dviratis, motociklas	jalgratas, mootorratas
+raketa, kosmosas	rakett, kosmos
+namas, namai	maja, kodu
+miestas, pastatas	linn, hoone
+kelionė, atostogos, paplūdimys	reis, puhkus, rand
+kalnas, stovykla	mägi, telkimine
+bažnyčia	kirik
+laikas, laikrodis	aeg, kell
+kalendorius, data	kalender, kuupäev
+telefonas, skambinti	telefon, helistama
+kompiuteris	arvuti
+lemputė, šviesa, idėja	pirn, valgus, idee
+pinigai, mokėti	raha, maksma
+pirkti, parduotuvė	ostma, pood
+dovana	kingitus
+laiškas, paštas, siunta	kiri, post, pakk
+knyga, skaityti	raamat, lugema
+rašyti, pieštukas	kirjutama, pliiats
+žirklės, kirpti	käärid, lõikama
+failas, aplankas, dokumentas	fail, kaust, dokument
+diagrama, augimas	diagramm, kasv
+vieta, prisegti	koht, nööpnõel
+spyna, raktas, saugu	lukk, võti, turvaline
+įrankiai, taisyti	tööriistad, parandama
+bomba, sprogimas	pomm, plahvatus
+šiukšlės, rūšiuoti	prügi, taaskasutus
+ieškoti	otsima
+skambutis, pranešimas, garsas	kell, teavitus, heli
+mokslas	teadus
+valyti, plauti	koristama, pesema
+dėmesio, pavojus	tähelepanu, oht
+taip, varnelė, padaryta	jah, linnuke, tehtud
+ne, kryžiukas	ei, rist, vale
+klausimas	küsimus
+šauktukas, svarbu	hüüumärk, tähtis
+rodyklė	nool
+skaičius	number, arv
+vėliava	lipp
+apskritimas	ring
+kvadratas	ruut
+Helovinas	Halloween
+vestuvės	pulm
+drabužiai, suknelė	riided, kleit
+batai	kingad
+kepurė, skrybėlė	müts, kübar
+makiažas, grožis, nagai	meik, ilu, küüned
+krepšys, rankinė	kott, käekott
+akiniai	prillid
+žiedas, deimantas	sõrmus, teemant
+euras	euro
+doleris	dollar
+svaras sterlingų	naelsterling
+laipsnis, temperatūra	kraad, temperatuur
+brūkšnys	mõttekriips, sidekriips
+kabutės	jutumärgid
+begalybė	lõpmatus
+autorių teisės, prekės ženklas	autoriõigus, kaubamärk
+pliusas, minusas, daugyba	pluss, miinus, korrutamine
+lygu, nelygu	võrdub, ei võrdu
+raudona	punane
+oranžinė	oranž
+geltona	kollane
+žalia	roheline
+mėlyna	sinine
+violetinė	lilla
+rožinė	roosa
+juoda	must
+balta	valge
+ruda	pruun
+Ekrano įrašas {0}	Ekraanisalvestis {0}
+Atidaryti su %1	Ava programmiga %1
+Aplankų dydžiai	Kaustade suurused
+Atidaryti kitoje pusėje	Ava teisel poolel
+Atsisiųsta	Alla laaditud
+Ctrl+Shift+T	Ctrl+Shift+T
+Ctrl+T	Ctrl+T
+Ctrl+W	Ctrl+W
+Ctrl+H	Ctrl+H
+DIDŽIOSIOS RAIDĖS	SUURTÄHED
+Dažni aplankai	Sagedased kaustad
+Dubliuoti	Dubleeri
+Dvi pusės	Kaks poolt
+Grupuoti	Rühmita
+Grąžinti uždarytą	Ava suletud uuesti
+Keisti dalį	Asenda osa
+Keisti į	Asenda
+Kiekvienas Žodis	Iga Sõna
+Kopijuoti į kitą pusę	Kopeeri teisele poolele
+Nauja kortelė	Uus vaheleht
+Naujas vardas	Uus nimi
+Nerodyti pradžioje	Ära näita avalehel
+Perkelti į kitą pusę	Teisalda teisele poolele
+Perkelti į naują langą	Teisalda uude aknasse
+Pirma raidė	Esimene täht
+Senas vardas	Vana nimi
+Skirti didžiąsias raides	Erista suurtähti
+Stulpeliai	Veerud
+Uždaryti kitas	Sulge teised
+data	kuupäev
+mažosios raidės	väiketähed
+vardas	nimi
+{0} nepavyko	{0} ebaõnnestus
+{0} vardas netinka|{0} vardai netinka|{0} vardų netinka	{0} nimi ei sobi|{0} nime ei sobi
+Visur	Kõikjal
+Viršuje	Üleval
+Apačioje	All
+Apskritime	Ringis
+Tik arti	Ainult lähedal
+Tik toli	Ainult kaugel
+Kur nupiešta	Kus on maalitud
+Įprastai	Tavaline
+Švelniai	Pehme
+Šešėlis	Vari
+Ištirpimas	Sulandumine
+Šviesos banga	Valguslaine
+Kino juosta	Filmilint
+Auksinė valanda	Kuldne tund
+Šaltas rytas	Külm hommik
+Vakaro mėlis	Sinine tund
+Matinė	Matt
+Sidabras	Hõbe
+Sodri	Küllastunud
+Nespalvota	Mustvalge
+Kryptis	Suund
+Spalvos stiprumas	Värvi tugevus
+Žaibai	Välgud
+Tėkmė	Voog
+Siūbavimas	Õõtsumine
+Bangos ilgis	Lainepikkus
+Gūsiai	Puhangud
+Iš apačios	Alt
+Iš viršaus	Ülalt
+Iš kairės	Vasakult
+Iš dešinės	Paremalt
+Laikosi	Kinnitus
+Bangos	Lained
+Blizgesys	Sädelus
+Atspindys	Peegeldus
+Gyva šviesa	Elav valgus
+Švytėjimas	Kuma
+Kvėpavimas	Hingamine
+Žvakė	Küünal
+Neonas	Neoon
+Pobūdis	Laad
+Karštis	Kuumavirvendus
+Garai	Aur
+Storis	Paksus
+Didelis	Suur
+Viena eilutė	Üks rida
+Dvi eilutės	Kaks rida
+Diena	Päev
+Jautrumas	Tundlikkus
+Žiedas	Rõngas
+Banga	Laine
+Čia įrašyti negalima	Siia ei saa salvestada
+Paties fono failo nebėra	Taustapildi faili enam pole
+Fonas per didelis	Taustapilt on liiga suur
+Šis failas sugadintas	See fail on rikutud
+Šiam fonui reikia naujesnio Onyx	See taustapilt vajab uuemat Onyxit
+Šiame faile nėra paties fono	Selles failis pole taustapilti
+Raibuliai	Veeringid
+Perspektyva	Perspektiiv
+Biblioteka	Kogu
+Studija	Stuudio
+Viskas	Kõik
+Scenos	Stseenid
+Mano	Minu omad
+Mėgstami	Lemmikud
+Mėgstamas	Lisa lemmikutesse
+Nebemėgstamas	Eemalda lemmikutest
+Mėgstamų dar nėra	Lemmikuid veel pole
+Grojaraštis	Esitusloend
+Grojaraščiai	Esitusloendid
+Naujas grojaraštis	Uus esitusloend
+Grojaraštis tuščias	Esitusloend on tühi
+Į grojaraštį	Lisa esitusloendisse
+Išimti iš grojaraščio	Eemalda esitusloendist
+Pašalinti grojaraštį	Kustuta esitusloend
+Nustatyti grojaraštį	Määra esitusloend
+Čia dar nieko nėra	Siin pole veel midagi
+Pridėti failus	Lisa faile
+Pridėti aplanką	Lisa kaust
+Atverti studijoje	Ava stuudios
+Atverti	Ava
+Per visą ekraną	Täisekraan
+Dar kartą su kitais nustatymais	Koopia teiste sätetega
+Pašalinti iš sąrašo	Eemalda loendist
+Grąžinti pašalintus	Taasta eemaldatud
+Fonas išjungtas	Taust on välja lülitatud
+{0} ekranas	Ekraan {0}
+Onyx šablonas	Onyxi mall
+Šablonas	Mall
+Šablonai	Mallid
+Naujas šablonas	Uus mall
+Įrašyti kaip šabloną	Salvesta mallina
+Įrašyti į failą	Salvesta faili
+Įrašyta	Salvestatud
+Nepavyko įrašyti	Salvestamine ebaõnnestus
+Failo nepavyko perskaityti	Faili ei õnnestunud lugeda
+Šio failo nepavyksta parodyti	Seda faili ei saa kuvada
+Gerai	OK
+Kopijuoti nustatymus	Kopeeri sätted
+Įklijuoti nustatymus	Kleebi sätted
+Atkurti pradinius	Lähtesta
+Sluoksniai	Kihid
+Derinimas	Segamine
+Kur	Kus
+Riba	Piir
+Spindulys	Raadius
+Krašto minkštumas	Serva pehmus
+Oras ir šviesa	Ilm ja valgus
+Magija	Maagia
+Pagyvinti nuotraukos dalį	Elusta osa fotost
+Laikrodis ir muzika	Kell ja muusika
+Piešti sritį	Maali ala
+Keisti sritį	Muuda ala
+Pažymėti, kas arti	Märgi lähedased asjad
+Keisti, kas arti	Muuda lähedasi asju
+Kas arti	Lähedal
+Teptukas	Pintsel
+Trintukas	Kustutuskumm
+Lazdelė	Võlukepp
+Panašumas	Sarnasus
+Minkštumas	Pehmus
+Ieškoma	Otsimine
+Surasti	Leia
+Dangus	Taevas
+Priglausti prie kraštų	Joonda servadega
+Baigta	Valmis
+Panašių kadrų nerasta	Sarnaseid kaadreid ei leitud
+Suderinti	Sobita
+Pabaigos jungtis	Korduse ühendus
+Kadras	Kaader
+Artinimas	Suum
+Grąžinti į vidurį	Keskele
+Kontrastas	Kontrast
+Šešėliai	Varjud
+Šviesios vietos	Heledad alad
+Šiluma	Soojus
+Atspalvio stiprumas	Tooni tugevus
+Grūdėtumas	Tera
+Be spalvos	Toonita
+Kadrai per sekundę	Kaadrit sekundis
+Ilsėtis, kai žaidžiama	Peata mängimise ajal
+Vienas vaizdas per visus ekranus	Üks pilt üle kõigi ekraanide
+Šis fonas jau pridėtas	See taust on juba lisatud
+Pridėti šį foną	Lisa see taust
+Kas kurį laiką	Kindla aja tagant
+Pagal valandą	Kellaaja järgi
+Įjungus	Käivitamisel
+Kas	Iga
+Atsitiktine tvarka	Juhuslikus järjekorras
+Vis kitoks	Iga kord erinev
+Kitas fonas	Järgmine taust
+Ramybė	Rahu
+Lietaus vakaras	Vihmane õhtu
+Žiemos rytas	Talvehommik
+Kinas	Kino
+Sapnas	Unenägu
+Giedra naktis	Selge öö
+Ruduo	Sügis
+Sena juosta	Vana film
+Švarus vaizdas	Puhas pilt
+Rašant eiti į failą	Liigu tippides failini
+Dainos mygtukai peržiūroje	Muusika juhtnupud eelvaates
+Ant ikonų	Ikoonidel
+Eiga ir ženkleliai	Edenemine ja märgid
+Atverti užtemptus failus	Ava lohistatud failid
+Neseniai atverti failai meniu	Hiljutised failid menüüs
+Klavišų deriniai	Kiirklahvid
+Perjungti langus	Vaheta akent
+Visi langai	Kõik aknad
+Ekrano nuotrauka	Ekraanipilt
+Ekrano įrašas	Ekraanisalvestus
+Filmuojant įrašyti kompiuterio garsą	Salvesta arvuti heli
+Filmuojant įrašyti mikrofoną	Salvesta mikrofon
+Pažymėti viską	Vali kõik
+Jungtis	Ühenda
+Jungiamasi…	Ühendamine…
+Slaptažodis	Parool
+Neteisingas slaptažodis	Vale parool
+Atsijungti nuo tinklo	Katkesta ühendus
+Prisijungti nepavyko	Ühendamine nurjus
+Įjungti vietos nustatymą	Lülita asukoht sisse
+Prisiminti skirtukus	Jäta vahekaardid meelde
+Neseniai atverti failai pradžioje	Hiljutised failid avalehel
+Prijungta prie elektros	Vooluvõrgus
+Pervadinti kelis failus kartu	Mitme faili korraga ümbernimetamine
+Už to, kas arti	Esiplaani taga
+Apversti sritį	Pööra ala ümber
+Tikras gylis	Tõeline sügavus
+Ratu	Ringis
+Gilyn	Sügavusse
+Į šoną	Külje suunas
+Iš rankų	Käest
+Vertigo	Vertiigo
+Pelės pėdsakas	Hiire jälg
+Žvaigždžių dulkės	Tähetolm
+Burbulai	Mullid
+Redaguoti	Redigeeri
+Atidaryti aplanką	Ava kaust
+Laisvas	Vaba
+Originalus	Algne
+Posvyris	Kalle
+Prieš	Enne
+Sodrumas	Küllastus
+Spausdinti	Prindi
+Nepavyko išspausdinti	Printimine ebaõnnestus
+Pakartoti veiksmą	Tee uuesti
+Pakeitimai atmesti	Muudatused tühistati
+Išskleisti	Paki lahti
+Išskleisti viską	Paki kõik lahti
+Išskleidžiama	Lahtipakkimine
+Išskleista	Lahti pakitud
+Suspaudžiama	Pakkimine
+Suspausta	Pakitud
+Nepavyko atverti archyvo	Arhiivi ei õnnestunud avada
+Ctrl+C	Ctrl+C
+Archyvai atsidaro kaip aplankai	Ava arhiivid kaustadena
+Aplankai atsidaro iškart	Ava kaustad kohe
+Vykdyti	Käivita
+Pasirinkti paveikslą	Vali pilt
+Laikrodis, užrašai ir paveikslai	Kell, tekst ja pildid
+Užrašas	Tekst
+Paveikslas	Pilt
+Tarpai	Vahed
+Pasukimas	Pööre
+Paprastas	Lihtne
+Platus	Lai
+Knyginis	Seriifidega
+Ranka rašytas	Käsitsi kirjutatud
+Siauras	Kitsas
+Raštas	Kiri
+Stovi	Seisab
+Plūduriuoja	Hõljub
+Siūbuoja	Õõtsub
+Sukasi	Pöörleb
+Pulsuoja	Pulseerib
+Praskrenda	Lendab mööda
+Atgaivinti	Ärata ellu
+Grafika	Graafika
+{0} MB/s	{0} MB/s
+Reikia administratoriaus	Vaja on administraatorit
+Be jo Windows sustos	Ilma selleta Windows seiskub
+Vis tiek baigti	Lõpeta ikkagi
+Pirmenybė	Prioriteet
+Aukšta	Kõrge
+Didesnė	Tavalisest kõrgem
+Normali	Tavaline
+Mažesnė	Tavalisest madalam
+Žema	Madal
+Rodyti procesus	Kuva protsessid
+Slėpti procesus	Peida protsessid
+Paleisti darbalaukį iš naujo	Taaskäivita töölaud
+Rodyti langą	Kuva aken
+Baigti su viskuo, ką paleido	Lõpeta koos kõigega, mille see käivitas
+iš {0}	kokku {0}
+Skaito	Lugemine
+Rašo	Kirjutamine
+Užimtas	Hõivatud
+Gauna	Vastuvõtt
+Siunčia	Saatmine
+Neatsako	Ei reageeri
+Baigti	Lõpeta
+Virš kitų langų	Alati pealpool
+Windows užduočių tvarkytuvė	Windowsi tegumihaldur
+Neužsidaro	Ei sulgu
+Plėtinys	Laiendus
+Efektyvumo režimas	Tõhususrežiim
+Puslapis	Leht
+Žodžiai	Sõnad
+Eilė	Järjekord
+Lygus	Neutraalne
+Bosai	Bass
+Balsas	Hääl
+Ryškus	Hele
+Tyliai	Vaikne
+{0} neprijungtas	{0} pole ühendatud
+Ieškoti visur	Otsi kõikjalt
+Pervadinta	Ümber nimetatud
+Išjungti Onyx?	Kas sulgeda Onyx?
+Nutraukti ir išjungti	Katkesta ja sulge
+Išjungti, kai baigs	Sulge, kui valmis
+Siūlyti anuliuoti	Paku tagasivõtmist
+PDF failų peržiūros	PDF-i eelvaated
+Žiedai	Rõngad
+Mėnulio vartai	Kuuvärav
+Horizontas	Silmapiir
+Paukščiai	Linnud
+Planeta	Planeet
+Šviesos kryptis	Valguse suund
+Oras priešais	Udu ees
+Mėnulis	Kuu
+Su žiedais	Rõngastega
+Dujų milžinė	Gaasihiid
+Žemė	Maa
+Ugninė	Tuline
+Šiaurės naktis	Põhjamaa öö
+Kitas pasaulis	Teine maailm
+Mėnesiena	Kuuvalgus
+Gylis pagal pelę	Sügavus järgib hiirt
+Langų išdėstymas	Akende paigutus
+Tarpas tarp langų	Akende vahe
+Onyx dar kopijuoja failus. Palaukite, kol baigs, ir bandykite iš naujo.	Onyx kopeerib veel faile. Oota, kuni see lõpetab, ja proovi uuesti.
+Dar kopijuojami failai. Nutraukti kopijavimą?	Faile kopeeritakse veel. Kas katkestada kopeerimine?
+Palikti jūsų nustatymus, paveikslėlius ir prisegtą iškarpinę?	Kas jätta alles sinu sätted, pildid ja kinnitatud lõikelaud?
+Onyx pašalintas, bet ne viskas „Windows“ grąžinta, kaip buvo.	Onyx on eemaldatud, kuid kõik Windowsis ei ole endine.
+Įdiekite Onyx dar kartą ir vėl pašalinkite: jo užrašai palikti.	Paigalda Onyx veel kord ja eemalda uuesti: selle märkmed on alles.
+Rasta tekste	Leitud tekstist
+Ieškoti ir failų tekste	Otsi ka failide seest
+Orbita	Orbiit
+Debesų aplankai šone	Pilvekaustad külgribal
+Telefonai ir fotoaparatai šone	Telefonid ja kaamerad külgribal
+Atrakinkite įrenginį ir leiskite prieigą jo ekrane	Avage seadme lukk ja lubage juurdepääs selle ekraanil
+Kopijuoti į „{0}“	Kopeeri kausta „{0}“
+{0} neatsako	{0} ei vasta
+Dangaus salos	Taevasaared
+Diskas apsaugotas nuo įrašymo	Ketas on kirjutuskaitstud
+Nepavyko sukurti	Loomine ebaõnnestus
+Saugiai atjungti	Eemalda turvaliselt
+Diskas užrakintas	Ketas on lukustatud
+Atrakinti	Ava lukustus
+Įjungti	Lülita sisse
+Pradžios juosta	Tegumiriba
+Visuose ekranuose	Kõigil ekraanidel
+Tik pagrindiniame	Ainult põhiekraanil
+Failo duomenys prie pelės	Faili andmed kursori juures
+Dydis virš langų	Suurus akende kohal
+Sumažėjimo delsa	Viivitus enne vähenemist

@@ -1,0 +1,15 @@
+# How to translate Onyx
+
+One file per language: `lang/<code>.txt`, UTF-8, LF, one text a line: `Lithuanian key<TAB>translation`. The key is copied exactly (it is found by equality). `lang/keys.txt` lists every key and the parts that use it (bar, wall, view, play, cs = explorer); `lang/en.txt` is the reference for meaning. `python lang/collect.py` tells what a file lacks or has wrong.
+
+- The words Windows 11 itself uses in that language win: names of settings, "Pin to taskbar", "Recycle Bin", "Quick settings", "Do not disturb", "Night light", "This PC", power modes, projection modes (PC screen only, Duplicate, Extend, Second screen only), Explorer commands and views. Not a word-for-word translation.
+- Labels of buttons and rows: short, no full stop, the usual form of commands in that language's Windows (infinitive, imperative or noun). Sentence case.
+- `{0}`, `{1}` stay (their place may move). A text with `|` is a counted thing: as many forms as the language needs, in this order: ru, uk, pl, cs: one|few|many; ro: one|few|other; lv: other|one|zero; ja, ko, zh: a single form, no `|`; all others: one|other (fr, pt: 0 and 1 take the first).
+- Units with the spacing and letters usual in the language: `{0}%` or `{0} %`, `{0} Go` in French, `{0} ГБ` in Russian; hours and days as the usual short signs.
+- Exactly as Chrome and Edge show them in that language (they are looked up on the screen): „Plėtiniai“ (Extensions), „Kūrėjo režimas“ (Developer mode), „Įkelti neišpakuotą“ (Load unpacked), „Naujas skirtukas“ (New tab). Exactly as Windows' folder picker: „Pasirinkti aplanką“ (Select Folder), „Aplankas:“ (Folder:), „Atšaukti“ (Cancel).
+- „Kadrai“ is the name of a folder for film stills and „{0} – kopija“ of a copied file: none of \ / : * ? " < > |.
+- Ctrl, Shift, Del, Enter: as printed on keyboards of that language (German Strg, Umschalt, Entf).
+- Names stay: Onyx, Windows, Photoshop, YouTube, Gmail, Microsoft, Wi-Fi, Bluetooth, ZIP. Onyx Grotuvas = Onyx Player, Onyx Nuotraukos = Onyx Photos: translate the second word.
+- Meanings that are easy to miss: „Dabar“ = tab "Now playing"; „Atkarpa“ = a part of a film that loops; „Dvi greta“ = two photos side by side; „Tonai“ = shows the photo in grey tones; „Pagal rūšį“ = colour by the kind of folder; „Kintanti“ = a light whose colour keeps shifting; „Perėjimas į juodą“ = the edge fades to black; „Judėjimas“ = motion of the interface; „Ramus“ = calm motion; „Slinkimas“ (wallpaper) = slow drift of the picture; „Gylis“ = parallax depth; „Paros šviesa“ = light follows the time of day; „Ledas, Miškas, Varis, Vynas, Ametistas, Grafitas, Naktis“ = names of colour themes; „tada“ = "then" between two keys; „Fonas“ = wallpaper; „Leisti“ = play a video (not "allow"); „Leidžiama / Uždaryta“ = access allowed / blocked; „Kitų programų ženklai“ = icons of the notification area; „Grąžinti“ = bring back.
+- Lithuanian public holidays: the usual name in the language, or a plain translation.
+- Quotation marks as in the language: „…“, “…”, «…», 「…」.

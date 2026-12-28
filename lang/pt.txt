@@ -1,0 +1,1489 @@
+30 kadrų	30 fps
+Agatas	Ágata
+Atspalvis	Matiz
+Audra	Tempestade
+Automatiškai	Automático
+Be perėjimo	Sem transição
+Bokeh	Bokeh
+Debesys	Nuvens
+Dulkės	Poeira
+Efektai	Efeitos
+Fonas	Plano de fundo
+Galaktika	Galáxia
+Garsas	Som
+Gelmė	Profundezas
+Greitis	Velocidade
+Gylis	Profundidade
+Ieškoma panašiausių kadrų	Procurando os quadros mais parecidos
+Išjungti	Desativar
+Jonvabaliai	Vaga-lumes
+Judesys	Movimento
+Juodoji skylė	Buraco negro
+Kiekis	Quantidade
+Kopos	Dunas
+Kraštų tamsa	Vinheta
+Kristalas	Cristal
+Lapai	Folhas
+Lašai	Gotas
+Lietus	Chuva
+Lietus už lango	Chuva na janela
+Migla	Névoa
+Monolitas	Monólito
+Muzikos ritmas	Ritmo da música
+Nakties kopos	Dunas à noite
+Naudojant bateriją	Na bateria
+Nepavyko nustatyti fono	Não foi possível definir o plano de fundo
+Nustatyta	Aplicado
+Nustatyti	Aplicar
+Nėra	Indisponível
+Oniksas	Ônix
+Pabaiga	Fim
+Paros šviesa	Luz do dia
+Pašvaistė	Aurora boreal
+Perėjimas	Fusão
+Pilnai	Completo
+Pradžia	Início
+Rūkas	Neblina
+Slinkimas	Deriva
+Sniegas	Neve
+Sotis	Saturação
+Spalva	Cor
+Spinduliai	Raios de luz
+Stabdyti	Pausar
+Stiklas	Vidro
+Stiprumas	Intensidade
+Suderinti pradžią ir pabaigą	Igualar início e fim
+Suliejimas	Desfoque
+Trukmė	Duração
+Tušas	Tinta
+Vaizdo įrašai ir nuotraukos	Vídeos e fotos
+Vaizdo įrašas	Vídeo
+Vandenynas	Oceano
+Vanduo	Água
+Visas	Completo
+Visi ekranai	Todas as telas
+{0} %	{0}%
+{0} s	{0} s
+Šilkas	Seda
+Šviesa	Luz
+Šviesumas	Brilho
+Žarijos	Brasas
+Žiedlapiai	Pétalas
+Žvaigždės	Estrelas
+(be temos)	(sem assunto)
+Administratorius	Administrador
+Adresatai	Contatos
+Albumai	Álbuns
+Albumas	Álbum
+Alt+Enter	Alt+Enter
+Ametistas	Ametista
+Ankstesnė	Anterior
+Antra Kalėdų diena	Segundo dia de Natal
+Antra Velykų diena	Segunda-feira de Páscoa
+Anuliuoti	Desfazer
+Aplankai	Pastas
+Aplankas	Pasta
+Aplankas:	Pasta:
+Aplankus atidaryti Onyx naršyklėje	Abrir pastas no Onyx
+Aplankų spalva	Cor das pastas
+Apversti	Inverter
+Archyvai	Arquivos compactados
+Archyvas	Arquivo compactado
+Archyvas sugadintas arba apsaugotas slaptažodžiu	O arquivo compactado está danificado ou protegido por senha
+Atgal	Voltar
+Atidaro	Abre com
+Atidaryti	Abrir
+Atidaryti Onyx	Abrir Onyx
+Atidaryti Onyx Grotuve	Abrir no Onyx Reprodutor
+Atidaryti failą…	Abrir arquivo…
+Atidaryti naujame lange	Abrir em uma nova janela
+Atidaryti su	Abrir com
+Atidaryti su…	Abrir com…
+Atidaryti terminale	Abrir no Terminal
+Atidaryti šalinimo langą	Abrir a janela de desinstalação
+Atidaryti „Onyx“ lange	Abrir no Onyx
+Atkarpa nebekartojama	Repetição do trecho desativada
+Atkarpa nuo {0}	Repetir a partir de {0}
+Atkurti	Restaurar
+Atlikėjai	Artistas
+Atlikėjas	Artista
+Atmintis	Memória
+Atnaujinimo dažnis	Taxa de atualização
+Atnaujinti	Atualizar
+Atsarginės kopijos	Backup
+Atsegti	Desafixar
+Atsegti nuo juostos	Desafixar da barra de tarefas
+Atsijungti	Sair
+Atsisiuntimai	Downloads
+Atstatyti	Redefinir
+Atverti aplanką	Abrir pasta
+Atverti failą	Abrir arquivo
+Atverti kita programa	Abrir em outro aplicativo
+Atverti paštą	Abrir email
+Atvirkščiai	Decrescente
+Atšaukti	Cancelar
+Aukštis	Altura
+Autorius	Autor
+Baigti užduotį	Finalizar tarefa
+Balta šviesa	Luz branca
+Baterija	Bateria
+Baterijos naudojimas	Uso da bateria
+Be judesio	Sem movimento
+Belaidis ekranas	Tela sem fio
+Bendrinti internetą telefonui	Hotspot móvel
+Bluetooth ir įrenginiai	Bluetooth e dispositivos
+Bluetooth nerasta	Bluetooth não encontrado
+Būgnai kairėje, balsas dešinėje	Bateria à esquerda, voz à direita
+Būklė	Integridade
+Ctrl	Ctrl
+Ctrl+Shift+N	Ctrl+Shift+N
+Ctrl+V	Ctrl+V
+DNS ir adapteriai	DNS e adaptadores
+Dabar	Tocando agora
+Dabar neužmigti	Manter ativo agora
+Dainos	Músicas
+Dangtis ir maitinimo mygtukas	Tampa e botão de energia
+Dar	Mais
+Darbalaukio fonas	Plano de fundo da área de trabalho
+Darbalaukio fonas pakeistas	Plano de fundo da área de trabalho alterado
+Darbalaukis	Área de trabalho
+Darbo diena	Dia do Trabalhador
+Data	Data
+Daugiau	Mais
+Dažnis	Taxa de amostragem
+Del	Del
+Demonstracija	Apresentação de slides
+Dešinio klavišo meniu	Menu do botão direito
+Dešinysis	Direito
+Dešinysis mygtukas dviem pirštais	Clique com o botão direito usando dois dedos
+Didelės	Grandes
+Didelės nuotraukos	Fotos grandes
+Didelės piktogramos	Ícones grandes
+Didinti	Ampliar
+Didinti dviem pirštais	Pinçar para ampliar
+Didėjimas po žymekliu	Ampliar ao passar o mouse
+Dirbti taupiai	Modo de eficiência
+Diskai	Unidades
+Diskai ir skirsniai	Discos e volumes
+Diskas	Unidade
+Diskas {0}	Unidade {0}
+Diske per mažai vietos	Espaço em disco insuficiente
+Dokumentai	Documentos
+Dokumentas	Documento
+Duomenų naudojimas	Uso de dados
+Dvi greta	Lado a lado
+Dvigubas spustelėjimas	Clique duplo
+Dydis	Tamanho
+Ekranas	Tela
+Ekranas užgęsta po	Desligar a tela após
+Ekrano padėtis	Orientação da tela
+Ekspozicija	Exposição
+Ekvalaizeris	Equalizador
+El. paštas ir paskyros	Email e contas
+Enter	Enter
+Failas	Arquivo
+Failas tuščias	O arquivo está vazio
+Failas {0}	Arquivo {0}
+Failo atverti nepavyko	Não foi possível abrir o arquivo
+Failo nebėra	O arquivo não existe mais
+Failo „{0}“ Windows atverti nemoka	O Windows não consegue abrir “{0}”
+Failą naudoja kita programa	O arquivo está sendo usado por outro aplicativo
+Filmai	Filmes
+Filmus atidaro	Abrir vídeos com
+Fono spalvingumas	Saturação do plano de fundo
+Fotoaparatas	Câmera
+Fotografuota	Data da captura
+Galia	Modo de energia
+Gamintojas	Fabricante
+Garsas išjungtas	Som desativado
+Garsas {0}	Volume {0}
+Garsas įjungtas	Som ativado
+Garso įrenginio nėra	Nenhum dispositivo de áudio
+Garsui trūksta „{0}“ kodeko	Falta o codec de áudio “{0}”
+Garsumas	Volume
+Gauta / išsiųsta	Recebidos / enviados
+Gauti kodeką	Obter codec
+Geltona	Amarelo
+Grafitas	Grafite
+Greitas	Rápido
+Greiti jungikliai	Configurações rápidas
+Groja čia	Tocando aqui
+Groti	Reproduzir
+Groti kitą	Reproduzir em seguida
+Grotuvas	Reprodutor
+Grotuvas juostoje	Reprodutor na barra de tarefas
+Grotuvo plotis	Largura do reprodutor
+Grotuvo šviesa	Luz do reprodutor
+Grąžinta	Restaurado
+Grąžinti	Restaurar
+Grąžinti Windows juostą	Restaurar a barra de tarefas do Windows
+Gulsčias	Paisagem
+Gulsčias apverstas	Paisagem (invertido)
+IP adresas	Endereço IP
+Ieškoma dainų	Procurando músicas
+Ieškoti	Pesquisar
+Ieškoti internete	Pesquisar na Web
+Ieškoti internete „{0}“	Pesquisar “{0}” na Web
+Ieškoti naujinimų	Verificar se há atualizações
+Ieškoti programų, failų, nustatymų	Pesquisar aplicativos, arquivos e configurações
+Ieškoti tarp {0} programos|Ieškoti tarp {0} programų|Ieškoti tarp {0} programų	Pesquisar em {0} aplicativo|Pesquisar em {0} aplicativos
+Ikonos	Ícones
+Ikonų dydis	Tamanho dos ícones
+Ilgo pavadinimo greitis	Velocidade dos títulos longos
+Informacija	Informações
+Iš baterijos	Na bateria
+Iš fono	Do plano de fundo
+Iš viso	Total
+Išeiti iš viso ekrano	Sair da tela inteira
+Išjungta	Desativado
+Iškirpti	Recortar
+Išklotinės	Blocos
+Išsamiai	Detalhes
+Išsaugoti kadrą	Salvar quadro
+Išsaugoti kopiją	Salvar uma cópia
+Išsaugoti tinklai	Redes conhecidas
+Išskleisti čia	Extrair aqui
+Ištrinta	Excluído
+Ištrinti	Excluir
+Ištrinti visam laikui	Excluir permanentemente
+Išvaizda	Aparência
+Išvaizda ir spalvos	Aparência e cores
+Išvalyti	Limpar
+Išvalyti visas	Limpar tudo
+Išvalyti šiukšlinę	Esvaziar Lixeira
+Jautrumas garsui	Sensibilidade ao som
+Joninės	São João
+Judėjimas	Movimento
+Juosta	Barra de tarefas
+Juosta ir muzika	Barra de tarefas e música
+Juosta ir muzikos šviesa	Barra de tarefas e luz da música
+Jutiklinis kilimėlis	Touchpad
+Jūsų duomenys ir nuotrauka	Suas informações e sua foto
+Kadrai	Quadros de vídeo
+Kadrai per s	Quadros por segundo
+Kadras išsaugotas	Quadro salvo
+Kadras nukopijuotas	Quadro copiado
+Kadras įrašytas	Quadro salvo
+Kadro įrašyti nepavyko	Não foi possível salvar o quadro
+Kadrų dažnis	Taxa de quadros
+Kaip Windows	Igual ao Windows
+Kaip tema	Igual ao tema
+Kairysis	Esquerdo
+Kalba	Idioma
+Kalbos	Idiomas
+Kalbos ir klaviatūros	Idiomas e teclados
+Kalbėjimas	Fala
+Kalendorius	Calendário
+Kalėdos	Natal
+Kamera	Câmara
+Kampų apvalumas	Arredondamento dos cantos
+Kartojama	Repetindo
+Kartoti	Repetir
+Kartoti dainą	Repetir música
+Kartoti iki čia	Repetir até aqui
+Kartoti nuo čia	Repetir a partir daqui
+Kartoti pradeda po	Atraso da repetição
+Kas prieinama programoms	Permissões do aplicativo
+Kas rodoma juostoje	Visível na barra de tarefas
+Kas užima vietą	O que ocupa espaço
+Keisti	Alterar
+Keli ekranai	Várias telas
+Kelias nukopijuotas	Caminho copiado
+Kilimėlio greitis	Velocidade do touchpad
+Kintanti	Variável
+Kita	Próxima
+Kiti	Outros
+Kiti naudotojai	Outros usuários
+Kitų programų ženklai	Ícones da bandeja do sistema
+Klaviatūra	Teclado
+Klaviatūros kalba	Idioma do teclado
+Kodas	Código
+Kodekas	Codec
+Kokybė	Qualidade
+Kompiuterio apkrova	Carga do sistema
+Kompiuteris	Computador
+Kompiuteris užmiega po	Suspender o computador após
+Kopija išsaugota	Cópia salva
+Kopijuojama…	Copiando…
+Kopijuoti	Copiar
+Kopijuoti adresą	Copiar endereço
+Kopijuoti kadrą	Copiar quadro
+Kopijuoti kelią	Copiar caminho
+Kopijuoti nuotrauką	Copiar foto
+Kraunama	Carregando
+Krašto linija	Linha da borda
+Kur groja	Dispositivo de saída
+Kūrinys	Título
+Kūrėjo režimas	Modo do desenvolvedor
+Kūčios	Véspera de Natal
+Labai didelės	Extra grandes
+Laidinis	Ethernet
+Laidinis tinklas	Ethernet
+Laikas ir kalba	Hora e idioma
+Laikas ir laiko juosta	Hora e fuso horário
+Laikas nustatomas automatiškai	A hora é definida automaticamente
+Laikas nustatomas ranka	A hora é definida manualmente
+Laikinieji failai	Arquivos temporários
+Laikmena	Unidade removível
+Laikrodis	Relógio
+Laisva	Livre
+Laisva diske	Livre na unidade
+Laisva iš {0}	Livres de {0}
+Laisva {0} iš {1}	{0} livres de {1}
+Langai	Janelas
+Langai per visą ekraną, juosta iškirpta	Janelas em tela inteira com recorte para a barra de tarefas
+Langai virš ikonos	Visualizações acima dos ícones
+Lango peržiūra užvedus	Visualizar a janela ao passar o mouse
+Langų pagrindas	Fundo das janelas
+Langų peržiūra	Visualização de janelas
+Langų stilius	Estilo das janelas
+Laukia	Pendentes
+Laukia {0} naujinimas|Laukia {0} naujinimai|Laukia {0} naujinimų	{0} atualização pendente|{0} atualizações pendentes
+Ledas	Gelo
+Leidžiama	Permitido
+Leisti	Reproduzir
+Lentelė	Planilha
+Lentelės	Planilhas
+Liko {0} min.	{0} min restantes
+Liko {0} val. {1} min.	{0} h {1} min restantes
+Linijos storis	Espessura da linha
+Lėktuvo režimas	Modo avião
+Lėtas	Lento
+Maitinimas	Energia
+Maitinimas ir baterija	Energia e bateria
+Maišyti	Aleatório
+Mastelis	Escala
+Matmenys	Dimensões
+Mažinti	Reduzir
+Mažos	Pequenos
+Mažos nuotraukos	Fotos pequenas
+Mažos piktogramos	Ícones pequenos
+Metai	Ano
+Mikrofonas	Microfone
+Mikrofono jautrumas	Nível do microfone
+Mindaugo karūnavimas	Coroação do rei Mindaugas
+Miniatiūra	Miniatura
+Miškas	Floresta
+Muzika	Música
+Muzika ir vaizdo įrašai	Música e vídeos
+Muzikos aplankas tuščias	A pasta Músicas está vazia
+Muzikos šviesa	Luz da música
+Muziką atidaro	Abrir músicas com
+Mėlyna	Azul
+Naktinė šviesa	Luz noturna
+Naktinės šviesos stiprumas	Intensidade da luz noturna
+Naktis	Noite
+Namai	Início
+Naršyklė	Explorador
+Naršyklėje neprisijungta prie „Gmail“	Você não entrou no Gmail no navegador
+Naudojama	Em uso
+Naujas	Novo
+Naujas aplankas	Nova pasta
+Naujas laiškas	Nova mensagem
+Naujas langas	Nova janela
+Naujas skirtukas	Nova guia
+Naujas tekstas	Novo texto
+Nauji pranešimai	Novas notificações
+Naujieji metai	Ano-Novo
+Naujinimai	Atualizações
+Naujinimai pristabdyti	Atualizações pausadas
+Naujų pranešimų nėra	Nenhuma nova notificação
+Nebekartojama	Repetição desativada
+Nebekartoti atkarpos	Parar de repetir o trecho
+Nekeičiama	Não modificável
+Nepasirinkta	Não escolhido
+Nepavyko	Falha
+Nepavyko atidaryti	Não foi possível abrir
+Nepavyko atverti šio aplanko	Não foi possível abrir esta pasta
+Nepavyko grąžinti	Não foi possível restaurar
+Nepavyko išsaugoti	Não foi possível salvar
+Nepavyko išskleisti	Não foi possível extrair
+Nepavyko ištrinti	Não foi possível excluir
+Nepavyko nukopijuoti	Não foi possível copiar
+Nepavyko pakeisti fono	Não foi possível alterar o plano de fundo
+Nepavyko paleisti	Não foi possível reproduzir
+Nepavyko pervadinti	Não foi possível renomear
+Nepavyko suspausti	Não foi possível compactar
+Nepriklausomybės atkūrimo diena	Dia da Restauração da Independência
+Neprisijungta	Não conectado
+Nerasta	Não encontrado
+Nerodyti juostoje	Ocultar da barra de tarefas
+Nerodyti sąraše	Ocultar da lista
+Neseniai atidaryti	Abertos recentemente
+Neseniai atverta	Abertos recentemente
+Neseniai atverti	Abertos recentemente
+Neskaitytų laiškų nėra	Nenhum email não lido
+Netrukdyti	Não incomodar
+Netrukdyti pagal laiką	Horário do Não incomodar
+Neturite teisės atverti šio aplanko	Você não tem permissão para abrir esta pasta
+Neužmigti	Manter ativo
+Nežinomas atlikėjas	Artista desconhecido
+Niekada	Nunca
+Niekas neprijungta	Nada conectado
+Nieko nerasta	Nada encontrado
+Nukopijuota	Copiado
+Nuotrauka	Foto
+Nuotrauka nukopijuota	Foto copiada
+Nuotraukas atidaro	Abrir fotos com
+Nuotraukos	Fotos
+Nuotraukos ir vaizdo įrašai	Fotos e vídeos
+Nuotraukų juosta	Tira de fotos
+Nuotraukų nėra	Nenhuma foto
+Nustatymai	Configurações
+Nustatyti fonu	Definir como plano de fundo da área de trabalho
+Nutildyta	Sem som
+Nutildyti	Desativar som
+Nėra teisės rašyti į šį aplanką	Você não tem permissão para gravar nesta pasta
+Nėra tinklo	Sem rede
+Objektyvas	Lente
+Onyx Grotuvas	Onyx Reprodutor
+Onyx Nuotraukos	Onyx Fotos
+Onyx aplankų ikonos	Ícones de pasta do Onyx
+Onyx darbalaukis	Área de trabalho do Onyx
+Onyx nustatymai	Configurações do Onyx
+Oranžinė	Laranja
+Pagal rūšį	Por tipo
+Pagrindinis mygtukas	Botão principal
+Pagrindinė spalva	Cor de destaque
+Pagrindo spalva	Cor do plano de fundo
+Paieška	Pesquisar
+Pakeista	Modificado
+Paleidžiant	Inicialização
+Paleisti iš naujo	Reiniciar
+Paleisti kartu su Windows	Iniciar com o Windows
+Paleisti su Windows	Iniciar com o Windows
+Palikti	Manter
+Palikti šį vaizdą?	Manter estas configurações de tela?
+Palyginti	Comparar
+Pamiršti	Esquecer
+Pamiršti šį tinklą	Esquecer esta rede
+Papildomos parinktys	Opções adicionais
+Paprastas naudotojas	Usuário padrão
+Pasirinkta {0}	Selecionados: {0}
+Pasirinkti aplanką	Selecionar pasta
+Pasiūlymai nustatymuose	Sugestões nas Configurações
+Paskutinis kartas	Último uso
+Paskyra	Conta
+Paslėptas	Oculto
+Paspauskite šiuos du mygtukus	Clique nestes dois botões
+Pasukti	Girar
+Pasukti dešinėn	Girar para a direita
+Pasukti kairėn	Girar para a esquerda
+Pauzė	Pausar
+Pavadinimas	Nome
+Paveikslėliai	Imagens
+Pašalinti	Remover
+Pašalinti iš eilės	Remover da fila
+Paštas	Email
+Paštas juostoje	Email na barra de tarefas
+Pelė	Mouse
+Pelė ir klaviatūra	Mouse e teclado
+Pelės žymeklio dydis ir spalva	Tamanho e cor do ponteiro
+Pervadinti	Renomear
+Perėjimas į juodą	Esmaecer para preto
+Peržiūros delsa	Atraso da visualização
+Peržiūrėti	Visualizar
+Photoshop nerasta	Photoshop não encontrado
+Pikseliai	Pixels
+Piktogramų dydis	Tamanho dos ícones
+Pilka	Cinza
+Plotis nuo vidurio	Largura a partir do centro
+Plėtiniai	Extensões
+Pradžioje rodyti neseniai atvertus failus	Mostrar arquivos recentes no Iniciar
+Pradžioje rodyti paskutines paieškas	Mostrar pesquisas recentes no Iniciar
+Pranešimai	Notificações
+Pranešimų garsai	Sons de notificação
+Pranešimų skaitymas	Acesso às notificações
+Pridėti arba pašalinti įrenginį	Adicionar ou remover um dispositivo
+Pridėti į eilę	Adicionar à fila
+Prijungta	Conectado
+Prijungtas {0} įrenginys|Prijungti {0} įrenginiai|Prijungta {0} įrenginių	{0} dispositivo conectado|{0} dispositivos conectados
+Prijungti	Conectar
+Prisegti	Fixar
+Prisegti prie juostos	Fixar na barra de tarefas
+Prisegti čia	Fixar aqui
+Prisegtos	Fixados
+Prisijungimo būdai	Opções de entrada
+Prisijungta	Conectado
+Prisijungti	Entrar
+Pristabdyti naujinimus	Pausar atualizações
+Pritaikymas neįgaliesiems	Acessibilidade
+Privatumas	Privacidade
+Procesorius	Processador
+Profilis	Perfil
+Programa	Aplicativo
+Programos	Aplicativos
+Programos paleidžiant	Aplicativos de inicialização
+Puslapiai	Páginas
+Puslapį	Uma página
+Raidės kartojimo greitis	Taxa de repetição
+Raiška	Resolução
+Ramus	Suave
+Ratukas slenka po	Rolagem da roda do mouse
+Raudona	Vermelho
+Rašymas	Digitação
+Redaguoti su Photoshop	Editar no Photoshop
+Redaguoti su „Photoshop“	Editar no Photoshop
+Regionas ir formatai	Região e formatos
+Reikia paleisti iš naujo	É necessário reiniciar
+Reklama pagal pomėgius	Anúncios personalizados
+Rikiuoti	Classificar
+Ritmo bangos	Ondas no ritmo
+Rodinys	Exibir
+Rodo į	Destino
+Rodoma	Itens
+Rodyklės greitis	Velocidade do ponteiro
+Rodyti Wi-Fi tinklus	Mostrar redes Wi-Fi
+Rodyti aplanke	Mostrar na pasta
+Rodyti darbalaukį	Mostrar área de trabalho
+Rodyti piktogramas	Mostrar ícones
+Rodyti pranešimus	Mostrar notificações
+Rodyti užrakto ekrane	Mostrar na tela de bloqueio
+Rožinė	Rosa
+Ruda	Marrom
+Ryšio greitis	Velocidade do link
+Ryškumas	Brilho
+Ryškūs dainų viršeliai iš „YouTube“	Capas nítidas do YouTube
+Sauga ir kita	Segurança e mais
+Sauga ir kiti	Segurança e mais
+Saugoma…	Salvando…
+Saugykla	Armazenamento
+Sava	Personalizada
+Sava aplankų spalva	Cor de pasta personalizada
+Sava nuotrauka	Foto personalizada
+Sava spalva	Cor personalizada
+Sava šviesos spalva	Cor de luz personalizada
+Sekundės	Segundos
+Seniau	Mais antigos
+Shift	Shift
+Sistema	Sistema de arquivos
+Sistemos garsai ir įrenginių ypatybės	Sons do sistema e propriedades dos dispositivos
+Slinkti į priešingą pusę	Inverter a direção de rolagem
+Slėpti iš juostos	Ocultar da barra de tarefas
+Spalva pagrinde	Tonalidade do plano de fundo
+Spalva stikle	Tonalidade do vidro
+Spalvos	Cores
+Spalvų profilis	Perfil de cores
+Spausdintuvai	Impressoras
+Spauskite „{0}“	Pressione “{0}”
+Spustelėti bakstelėjus	Tocar para clicar
+Srautas	Taxa de bits
+Stačias	Retrato
+Stačias apverstas	Retrato (invertido)
+Stiklo skaidrumas	Transparência do vidro
+Stilius	Estilo
+Subalansuotai	Equilibrado
+Subtitrai	Legendas
+Sukurta	Criado
+Susieta	Emparelhado
+Suspausti į ZIP	Compactar em arquivo ZIP
+Svetainėms rodyti mano kalbas	Mostrar meus idiomas aos sites
+Sąrašas	Lista
+Takelis {0}	Faixa {0}
+Talpa	Capacidade
+Tamsumas	Escuridão
+Tamsus režimas	Modo escuro
+Tarpai tarp ikonų	Espaço entre os ícones
+Tarpas nuo krašto	Distância da borda
+Tas pats abiejuose	Duplicar
+Taupiai	Eficiente
+Taupyti fono programas	Limitar aplicativos em segundo plano
+Taškai	Megapixels
+Teksto dokumentas	Documento de texto
+Telefonas	Telefone
+Tema	Tema
+Temos spalva	Cor do tema
+Terminalas	Terminal
+Tik kitas	Somente segunda tela
+Tik skaityti	Somente leitura
+Tik šis	Somente tela do PC
+Tik žadintuvai	Somente alarmes
+Tikrinama	Verificando
+Tikrinta: {0}	Verificado: {0}
+Tikslesnis judėjimas	Aumentar a precisão do ponteiro
+Tinklas	Rede
+Tinklas ir internetas	Rede e Internet
+Tinklas, garsas ir baterija	Rede, som e bateria
+Tinklelis	Grade
+Tipas	Tipo
+Toliau	Avançar
+Tonai	Escala de cinza
+Trūksta „{0}“ kodeko	Falta o codec “{0}”
+Tuščia	Vazio
+Tuščias aplankas	Pasta vazia
+Tęsiama nuo {0}	Continuando de {0}
+Uždaryta	Bloqueado
+Uždaryta visam kompiuteriui	Bloqueado para todo o PC
+Uždaryti	Fechar
+Uždaryti visus langus	Fechar todas as janelas
+Užduočių tvarkytuvė	Gerenciador de Tarefas
+Užimta	Usado
+Užimta iš {0} GB	Usados de {0} GB
+Užmigdyti	Suspender
+Užrakinti	Bloquear
+Užrakto ekranas	Tela de bloqueio
+Vaizdas	Imagem
+Vaizdo plokštė	Placa de vídeo
+Vaizdo įrašai	Vídeos
+Vakar	Ontem
+Vakar {0}	Ontem, {0}
+Valstybės atkūrimo diena	Dia da Restauração do Estado
+Varis	Cobre
+Veikti ir prijungus pelę	Manter ativo com um mouse conectado
+Velykos	Páscoa
+Versija	Versão
+Viduje	Contém
+Vidutinės	Médios
+Vidutinės nuotraukos	Fotos médias
+Vidutinės piktogramos	Ícones médios
+Vienas platus	Estender
+Vieta	Localização
+Vietinė paskyra	Conta local
+Vietos	Locais
+Violetinė	Roxo
+Virš langų	Acima das janelas
+Viršelio dydis	Tamanho da capa
+Viršelis	Capa
+Visa galia	Máximo
+Visa istorija	Histórico completo
+Visa kita	Todo o resto
+Visa nuotrauka	Foto inteira
+Visada rodyti juostoje	Sempre mostrar na barra de tarefas
+Visada viršuje	Sempre visível
+Visas aplankas	Pasta inteira
+Visas ekranas	Tela inteira
+Visi	Todos
+Visi failai	Todos os arquivos
+Visi privatumo nustatymai	Todas as configurações de privacidade
+Visiems naudotojams	Todos os usuários
+Viskas įdiegta	Você está atualizado
+Visos paleidimo programos	Todos os aplicativos de inicialização
+Visos programos	Todos os aplicativos
+Visų šventųjų diena	Dia de Todos os Santos
+Vykdyti administratoriaus teisėmis	Executar como administrador
+Vynas	Vinho
+Vėlinės	Finados
+Win + E atidaro Onyx	Win + E abre o Onyx
+Windows klavišas atidaro Onyx pradžią	A tecla Windows abre o menu Iniciar do Onyx
+Windows langai	Janelas do Windows
+Windows naujinimai	Windows Update
+Windows nustatymai	Configurações do Windows
+Windows pradžios meniu	Menu Iniciar do Windows
+Windows temos	Temas do Windows
+Windows užduočių juosta	Barra de tarefas do Windows
+Windows įrankiai	Ferramentas do Windows
+Ypatybės	Propriedades
+ir dar {0} naujas laiškas|ir dar {0} nauji laiškai|ir dar {0} naujų laiškų	e mais {0} nova mensagem|e mais {0} novas mensagens
+ką tik	agora mesmo
+laisva {0}	{0} livres
+po {0} d.	em {0} dias
+prieš {0} d.	há {0} dias
+prieš {0} min.	há {0} min
+prieš {0} val.	há {0} h
+rekomenduojama	recomendado
+rytoj	amanhã
+tada	depois
+vakar	ontem
+{0} B	{0} B
+{0} GB	{0} GB
+{0} Gb/s	{0} Gbps
+{0} Hz	{0} Hz
+{0} KB	{0} KB
+{0} MB	{0} MB
+{0} MP	{0} MP
+{0} Mb/s	{0} Mbps
+{0} TB	{0} TB
+{0} Wh	{0} Wh
+{0} aplankas|{0} aplankai|{0} aplankų	{0} pasta|{0} pastas
+{0} bitas|{0} bitai|{0} bitų	{0} bit|{0} bits
+{0} daina|{0} dainos|{0} dainų	{0} música|{0} músicas
+{0} elementas, {1}|{0} elementai, {1}|{0} elementų, {1}	{0} item, {1}|{0} itens, {1}
+{0} elementas|{0} elementai|{0} elementų	{0} item|{0} itens
+{0} failas|{0} failai|{0} failų	{0} arquivo|{0} arquivos
+{0} iš {1} GB	{0} de {1} GB
+{0} min	{0} min
+{0} min.	{0} min
+{0} mm	{0} mm
+{0} val.	{0} h
+{0} – kopija	{0} – Cópia
+{0}, pagrindinis	{0}, principal
+Į dešinę	À direita
+Į kairę	À esquerda
+Įdiegta	Instaladas
+Įdiegti	Instalar
+Įdiegtos programos	Aplicativos instalados
+Įgaliotasis serveris	Proxy
+Įjungta	Ativado
+Įjungti garsą	Ativar som
+Įkelti neišpakuotą	Carregar sem compactação
+Įklijuokite adresą į lauką „{0}“	Cole o endereço no campo “{0}”
+Įklijuokite adresą „{0}“ viršuje	Cole o endereço na parte superior do {0}
+Įklijuoti	Colar
+Įkrauta	Carga completa
+Įkrovimo ciklai	Ciclos de carga
+Įprasta	Padrão
+Įprastas	Normal
+Įrašyti kadrą	Salvar quadro
+Įrenginiai	Dispositivos
+Įsiminti paleistas programas	Lembrar aplicativos abertos
+Šalinti	Excluir
+Šalinti programą	Desinstalar
+Šiais metais	Este ano
+Šiandien	Hoje
+Šiandien {0}	Hoje, {0}
+Šio aplanko nebėra	Esta pasta não existe mais
+Šio kompiuterio ekranas	Tela deste PC
+Šis ekranas nepalaiko	Não compatível com esta tela
+Šis kompiuteris	Este Computador
+Šiukšlinė	Lixeira
+Šią savaitę	Esta semana
+Šriftai	Fontes
+Šriftas	Fonte
+Šviesa iš viršaus	Luz de cima
+Šviesa sustabdžius	Luz em pausa
+Šviesos dydis	Tamanho da luz
+Šviesos ryškumas	Brilho da luz
+Šviesos spalva	Cor da luz
+Šviesos spalvingumas	Saturação da luz
+Švytintis aktyvaus lango kraštas	Borda luminosa na janela ativa
+Švytėjimas juostoje	Brilho na barra de tarefas
+Švytėjimas už juostos	Brilho atrás da barra de tarefas
+Šį mėnesį	Este mês
+šiandien	hoje
+Žalia	Verde
+Žolinė	Assunção de Nossa Senhora
+Žydra	Ciano
+„Microsoft“ paskyra	Conta da Microsoft
+„Windows“ sauga	Segurança do Windows
+Diegiama…	Instalando…
+Nepavyko įdiegti	Não foi possível instalar
+Onyx Fonas	Onyx Plano de Fundo
+Onyx Naršyklė	Onyx Explorador
+Onyx pašalintas	O Onyx foi removido
+Paruošta	Pronto
+Reikia „Windows 11“	É necessário o Windows 11
+Trūksta failų: išskleiskite visą aplanką	Faltam arquivos: extraia a pasta inteira
+Šalinama…	Removendo…
+Aura	Aura
+Burtai	Magia
+Drugeliai	Borboletas
+Energija	Energia
+Fejerverkai	Fogos de artifício
+Greičio linijos	Linhas de velocidade
+Holograma	Holograma
+Laužas	Fogueira
+Magiškas ratas	Círculo mágico
+Portalas	Portal
+Sakura	Sakura
+Skystas metalas	Metal líquido
+Fono spalva	Cor do plano de fundo
+Judantis fonas	Plano de fundo animado
+Pradėti	Começar
+Grąžinti viską, kaip buvo	Restaurar tudo
+Programų langai	Janelas dos aplicativos
+{0} eilutė|{0} eilutės|{0} eilučių	{0} linha|{0} linhas
+Išjungti PC	Desligar
+Ištuštinti	Esvaziar
+Failų sistema	Sistema de arquivos
+Plėtiniai (Edge)	Extensões
+Kūrėjo režimas (Edge)	Modo do desenvolvedor
+Įkelti neišpakuotą (Edge)	Carregar sem pacote
+Naujas skirtukas (Edge)	Nova guia
+Be efekto	Nenhum
+Prisegta	Fixados
+Interneto naršyklė	Navegador da Web
+Išdiegti	Desinstalar
+Pašalinti programą	Desinstalar
+Reaktorius	Reator
+Magijos bokštas	Torre do mago
+Anime dangus	Céu de anime
+Anime naktis	Noite de anime
+Naujas miestas	Neocidade
+Medūzos	Águas-vivas
+Trūksta „Windows Media Feature Pack“	O Windows Media Feature Pack está ausente
+Iš tinklo	Na tomada
+Nepavyko pašalinti	Não foi possível remover
+Paprastų aplankų ikonos	Ícones de pastas comuns
+Paprastų aplankų ikonos liko Onyx: Windows neleido jų pakeisti.	Os ícones de pastas comuns continuam sendo os do Onyx: o Windows não permitiu restaurá-los.
+Valdymo skydas	Painel de Controle
+Pakeitus galūnę failas gali nebeatsidaryti	Se você alterar a extensão, o arquivo pode não abrir mais
+Archyvas apsaugotas slaptažodžiu	O arquivo compactado está protegido por senha
+Šio aplanko perkelti ar ištrinti negalima	Esta pasta não pode ser movida nem excluída
+Į šiukšlinę perkelti nepavyko	Não foi possível mover para a Lixeira
+Kopija išsaugota be fotografavimo duomenų	Cópia salva sem os dados da câmera
+Mikrofonas išjungtas	Microfone desativado
+Mikrofonas įjungtas	Microfone ativado
+Darbalaukis {0}	Área de trabalho {0}
+Dabar niekas negroja	Nada está tocando
+Išbandyti mikrofoną	Testar microfone
+{0} W	{0} W
+Nieko	Nada
+Išjungti ir įsiminti	Hibernar
+Uždarius dangtį	Ao fechar a tampa
+Maitinimo mygtukas	Botão liga/desliga
+Kuo atidaroma	Abrir com
+Interneto puslapiai	Páginas da web
+Failų galūnės	Extensões de arquivo
+Paslėpti failai	Arquivos ocultos
+Sisteminiai failai	Arquivos do sistema
+Visas kelias lango viršuje	Caminho completo na barra de título
+Kopijavimo langas	Janela de cópia
+Numatytosios programos	Aplicativos padrão
+Skaičiuojama	Calculando
+Vieta diske	Espaço em disco
+Disko žemėlapis	Mapa do disco
+Kas tai daro	Gerenciado por
+Garso ir ryškumo ženklas	Indicador de volume e brilho
+Ekrano nuotraukos	Capturas de tela
+Aplankų ikonos	Ícones de pastas
+Ekrano nuotraukos ir iškarpinė	Capturas de tela e área de transferência
+Paruošta vos atleidus pelę	Capturar ao soltar o mouse
+Išsaugoti ir aplanke	Salvar também em uma pasta
+Pamiršti iškarpinę užrakinus	Limpar a área de transferência ao bloquear
+Juosta ir pradžia	Barra de tarefas e Iniciar
+Caps Lock ir Num Lock ženklas	Indicador de Caps Lock e Num Lock
+Dar Windows nustatymuose	Mais nas configurações do Windows
+Skaidrūs Windows langai	Transparência no Windows
+Windows langų judesiai	Animações do Windows
+Pasirinkti	Escolher
+Langas per visą ekraną	Janela maximizada
+Baigiasi virš juostos	Termina acima da barra
+Eina po juosta	Continua sob a barra
+Laikas	Hora
+Kiti miestai	Outras cidades
+Pridėti	Adicionar
+24 valandos	Formato de 24 horas
+Savaitė prasideda	A semana começa em
+Dabar naudojama	Em uso agora
+dabar	agora
+Dabar dirba	Em execução agora
+Pagrindinis ekranas	Tela principal
+Tinklai aplinkui	Redes próximas
+Rodyti	Mostrar
+Ryšys	Conexão
+Ratukas slenka langą po rodykle	Rolar a janela sob o ponteiro
+Num Lock įjungtas nuo pradžių	Num Lock ativado ao iniciar
+Shift penkis kartus	Shift cinco vezes
+Lipnūs klavišai	Teclas de aderência
+Rodyklė	Ponteiro
+Rodyklės dydis	Tamanho do ponteiro
+Slėpti rašant	Ocultar ao digitar
+Rasti paspaudus Ctrl	Localizar com Ctrl
+Kaip buvo	Como estava
+Failai	Arquivos
+Failų parinkimo langas	Seletor de arquivos
+Iškarpinė	Área de transferência
+Nėra teisės	Sem permissão
+Naudoja {0}	Em uso por {0}
+Jo čia nebėra	Não está mais aqui
+Per ilgas pavadinimas	Nome muito longo
+Failas šiam diskui per didelis	Arquivo grande demais para esta unidade
+Nutrūko ryšys	Conexão perdida
+Aplanko negalima įdėti į jį patį	Uma pasta não pode ser colocada dentro dela mesma
+Perkelta	Movido
+Pristabdyta	Em pausa
+Kopijuojama	Copiando
+Perkeliama	Movendo
+Grąžinama	Desfazendo
+Trinama	Excluindo
+Liko {0} s	{0} s restantes
+į {0}	para {0}
+Tęsti	Retomar
+Pristabdyti	Pausar
+{0} iš {1}	{0} de {1}
+{0}/s	{0}/s
+Laukia atsakymo	Aguardando sua resposta
+Jau yra aplanke {0}	Já existe em {0}
+Atkeliaujantis	Novo
+Esamas	Atual
+Visiems likusiems ({0})	Para todos os restantes ({0})
+Palikti abu	Manter ambos
+Palikti naujesnius	Manter os mais recentes
+Praleisti	Ignorar
+Pakeisti	Substituir
+Reikia	Necessário
+Vis tiek tęsti	Continuar mesmo assim
+Ištrinti visam laikui?	Excluir permanentemente?
+Išvalyti šiukšlinę?	Esvaziar Lixeira?
+Nenukopijuota: {0}	Não copiados: {0}
+Neperkelta: {0}	Não movidos: {0}
+Neištrinta: {0}	Não excluídos: {0}
+Bandyti dar kartą	Tentar novamente
+Naujausi	Recentes
+Nukopijuotas {0}	Copiado {0}
+Programa ima failus tik iš vieno aplanko	Este app aceita arquivos de apenas uma pasta
+„{0}“ jau yra	“{0}” já existe
+Įrašyti	Salvar
+Įrašyti kaip	Salvar como
+Rodyklė pelei	Ponteiro
+Strėlė	Seta
+Linija	Linha
+Rėmelis	Moldura
+Pieštukas	Caneta
+Žymeklis	Marca-texto
+Tekstas	Texto
+Numeris	Número
+Kvadratėliai	Pixelar
+Atšaukti veiksmą	Desfazer
+Grąžinti veiksmą	Refazer
+Tekstas iš nuotraukos	Texto da imagem
+Įrašyti vaizdą	Gravar vídeo
+Prisegti virš visko	Manter no topo
+Išsaugoti	Salvar
+Ekrano nuotrauka {0}	Captura de tela {0}
+Neseniai naudoti	Usados recentemente
+Įklijuoti be formatavimo	Colar sem formatação
+Jaustukai	Emojis
+Ženklai	Caracteres
+Veidukai	Carinhas
+Žmonės	Pessoas
+Gyvūnai ir gamta	Animais e natureza
+Maistas ir gėrimai	Comida e bebida
+Laisvalaikis	Lazer
+Kelionės ir vietos	Viagens e lugares
+Daiktai	Objetos
+Simboliai	Símbolos
+Skyryba	Pontuação
+Valiutos	Moedas
+Matematika	Matemática
+Rodyklės	Ponteiros
+Raidės	Letras
+šypsena, džiaugsmas	sorriso, feliz, alegria
+juokas, juokinga	risada, rir, engraçado
+meilė, širdis	amor, coração
+bučinys	beijo
+liūdesys, ašaros, verkti	triste, lágrimas, chorar
+pyktis	raiva, bravo
+baimė	medo, susto
+nuostaba	surpresa, espanto
+miegas, pavargęs	sono, dormir, cansado
+liga, serga	doente, doença
+karšta	calor, quente
+šalta	frio
+galvoti, mintis	pensar, pensamento
+mirktelėti	piscadela, piscar
+liežuvis	língua
+tyla, paslaptis	silêncio, segredo
+apkabinti	abraço
+šventė, vakarėlis	festa, comemoração
+gimtadienis	aniversário
+mirtis, kaukolė	morte, caveira
+velnias	diabo
+vaiduoklis	fantasma
+robotas, ateivis	robô, alienígena
+klounas	palhaço
+kakutis	cocô
+ranka	mão
+gerai, patinka, nykštys	bom, gostei, polegar, ok
+blogai, nepatinka	ruim, não gostei
+ploti, bravo	aplauso, bravo, palmas
+ačiū, prašau, malda	obrigado, por favor, rezar
+jėga, raumuo	força, músculo, forte
+pirštas	dedo
+labas, sveikas, iki	olá, oi, tchau
+susitarta	combinado, acordo
+pergalė, taika	vitória, paz
+akis, žiūrėti	olho, olhar
+burna, lūpos	boca, lábios
+ausis	orelha
+nosis	nariz
+kūdikis, vaikas	bebê, criança
+šeima, tėvai	família, pais
+vyras	homem
+moteris	mulher
+darbas, biuras	trabalho, escritório
+gydytojas, vaistai, ligoninė	médico, remédio, hospital
+policija	polícia
+gaisrininkas	bombeiro
+karalius, karūna	rei, coroa
+virėjas, gaminti	cozinheiro, cozinhar
+mokytojas, mokykla	professor, escola
+nežinau	não sei
+bėgti	correr, corrida
+šokti	dançar, dança
+šuo	cachorro, cão
+katė	gato
+pelė	rato, mouse
+triušis, kiškis	coelho
+lapė, vilkas	raposa, lobo
+meška	urso
+arklys, vienaragis	cavalo, unicórnio
+karvė	vaca
+kiaulė	porco
+beždžionė	macaco
+liūtas, tigras	leão, tigre
+paukštis, višta	pássaro, galinha
+žuvis, banginis	peixe, baleia
+gyvatė, drakonas	cobra, dragão
+vabzdys, bitė, voras	inseto, abelha, aranha
+gėlė, rožė	flor, rosa
+medis, augalas, lapas	árvore, planta, folha
+grybas	cogumelo
+saulė	sol
+mėnulis, naktis	lua, noite
+žvaigždė	estrela
+debesis, lietus, orai	nuvem, chuva, tempo
+sniegas, žiema	neve, inverno
+ugnis	fogo
+vanduo, lašas, jūra	água, gota, mar
+vaivorykštė	arco-íris
+žaibas, elektra	raio, eletricidade
+žemė, pasaulis	terra, mundo
+vaisius, obuolys, uogos	fruta, maçã
+daržovė	legume, verdura
+duona	pão
+sūris	queijo
+mėsa	carne
+pica, mėsainis	pizza, hambúrguer
+kiaušinis	ovo
+maistas, valgyti	comida, comer
+ryžiai, sušiai	arroz, sushi
+ledai	sorvete
+tortas, saldumynai, šokoladas	bolo, doces, chocolate
+kava, arbata	café, chá
+alus	cerveja
+vynas, šampanas	vinho, champanhe
+gėrimas	bebida, beber
+kamuolys, futbolas, krepšinis	bola, futebol, basquete
+sportas	esporte, treino
+laimėti, taurė, medalis	ganhar, troféu, medalha
+žaidimas	jogo
+muzika, daina	música, canção
+filmas, kinas	filme, cinema
+nuotrauka, fotoaparatas	foto, câmera
+menas, dažai	arte, pintura
+magija	magia, mágica
+automobilis	carro
+autobusas, traukinys, metro	ônibus, trem, metrô
+sunkvežimis, traktorius	caminhão, trator
+lėktuvas, skrydis	avião, voo
+laivas	navio, barco
+dviratis, motociklas	bicicleta, moto
+raketa, kosmosas	foguete, espaço
+namas, namai	casa, lar
+miestas, pastatas	cidade, prédio
+kelionė, atostogos, paplūdimys	viagem, férias, praia
+kalnas, stovykla	montanha, acampamento
+bažnyčia	igreja
+laikas, laikrodis	tempo, hora, relógio
+kalendorius, data	calendário, data
+telefonas, skambinti	telefone, ligar
+kompiuteris	computador
+lemputė, šviesa, idėja	lâmpada, luz, ideia
+pinigai, mokėti	dinheiro, pagar
+pirkti, parduotuvė	comprar, compras, loja
+dovana	presente
+laiškas, paštas, siunta	carta, correio, pacote
+knyga, skaityti	livro, ler
+rašyti, pieštukas	escrever, lápis
+žirklės, kirpti	tesoura, cortar
+failas, aplankas, dokumentas	arquivo, pasta, documento
+diagrama, augimas	gráfico, crescimento
+vieta, prisegti	lugar, local, alfinete
+spyna, raktas, saugu	cadeado, chave, seguro
+įrankiai, taisyti	ferramentas, consertar
+bomba, sprogimas	bomba, explosão
+šiukšlės, rūšiuoti	lixo, reciclar
+ieškoti	buscar, procurar
+skambutis, pranešimas, garsas	sino, notificação, som
+mokslas	ciência
+valyti, plauti	limpar, lavar
+dėmesio, pavojus	atenção, perigo
+taip, varnelė, padaryta	sim, visto, feito
+ne, kryžiukas	não, xis, errado
+klausimas	pergunta
+šauktukas, svarbu	exclamação, importante
+rodyklė	seta
+skaičius	número
+vėliava	bandeira
+apskritimas	círculo
+kvadratas	quadrado
+Helovinas	Halloween
+vestuvės	casamento
+drabužiai, suknelė	roupas, vestido
+batai	sapatos
+kepurė, skrybėlė	chapéu, boné
+makiažas, grožis, nagai	maquiagem, beleza, unhas
+krepšys, rankinė	bolsa
+akiniai	óculos
+žiedas, deimantas	anel, diamante
+euras	euro
+doleris	dólar
+svaras sterlingų	libra esterlina
+laipsnis, temperatūra	grau, temperatura
+brūkšnys	travessão, hífen
+kabutės	aspas
+begalybė	infinito
+autorių teisės, prekės ženklas	copyright, direitos autorais, marca
+pliusas, minusas, daugyba	mais, menos, vezes
+lygu, nelygu	igual, diferente
+raudona	vermelho
+oranžinė	laranja
+geltona	amarelo
+žalia	verde
+mėlyna	azul
+violetinė	roxo
+rožinė	rosa
+juoda	preto
+balta	branco
+ruda	marrom
+Ekrano įrašas {0}	Gravação de tela {0}
+Atidaryti su %1	Abrir com %1
+Aplankų dydžiai	Tamanho das pastas
+Atidaryti kitoje pusėje	Abrir no outro lado
+Atsisiųsta	Baixados
+Ctrl+Shift+T	Ctrl+Shift+T
+Ctrl+T	Ctrl+T
+Ctrl+W	Ctrl+W
+Ctrl+H	Ctrl+H
+DIDŽIOSIOS RAIDĖS	MAIÚSCULAS
+Dažni aplankai	Pastas frequentes
+Dubliuoti	Duplicar
+Dvi pusės	Dois lados
+Grupuoti	Agrupar
+Grąžinti uždarytą	Reabrir a fechada
+Keisti dalį	Trocar parte
+Keisti į	Trocar por
+Kiekvienas Žodis	Cada Palavra
+Kopijuoti į kitą pusę	Copiar para o outro lado
+Nauja kortelė	Nova guia
+Naujas vardas	Novo nome
+Nerodyti pradžioje	Ocultar do Início
+Perkelti į kitą pusę	Mover para o outro lado
+Perkelti į naują langą	Mover para uma nova janela
+Pirma raidė	Primeira letra
+Senas vardas	Nome antigo
+Skirti didžiąsias raides	Diferenciar maiúsculas
+Stulpeliai	Colunas
+Uždaryti kitas	Fechar as outras
+data	data
+mažosios raidės	minúsculas
+vardas	nome
+{0} nepavyko	{0} com falha
+{0} vardas netinka|{0} vardai netinka|{0} vardų netinka	{0} nome não serve|{0} nomes não servem
+Visur	Em todo lugar
+Viršuje	Em cima
+Apačioje	Embaixo
+Apskritime	Em um círculo
+Tik arti	Só em primeiro plano
+Tik toli	Só ao fundo
+Kur nupiešta	Onde foi pintado
+Įprastai	Normal
+Švelniai	Suave
+Šešėlis	Sombra
+Ištirpimas	Dissolver
+Šviesos banga	Onda de luz
+Kino juosta	Película
+Auksinė valanda	Hora dourada
+Šaltas rytas	Manhã fria
+Vakaro mėlis	Hora azul
+Matinė	Fosco
+Sidabras	Prata
+Sodri	Intenso
+Nespalvota	Preto e branco
+Kryptis	Direção
+Spalvos stiprumas	Força da cor
+Žaibai	Relâmpagos
+Tėkmė	Fluxo
+Siūbavimas	Balanço
+Bangos ilgis	Comprimento de onda
+Gūsiai	Rajadas
+Iš apačios	Por baixo
+Iš viršaus	Por cima
+Iš kairės	Pela esquerda
+Iš dešinės	Pela direita
+Laikosi	Preso
+Bangos	Ondas
+Blizgesys	Brilho
+Atspindys	Reflexo
+Gyva šviesa	Luz viva
+Švytėjimas	Brilho difuso
+Kvėpavimas	Respiração
+Žvakė	Vela
+Neonas	Neon
+Pobūdis	Caráter
+Karštis	Calor
+Garai	Vapor
+Storis	Espessura
+Didelis	Grande
+Viena eilutė	Uma linha
+Dvi eilutės	Duas linhas
+Diena	Dia
+Jautrumas	Sensibilidade
+Žiedas	Anel
+Banga	Onda
+Čia įrašyti negalima	Não é possível salvar aqui
+Paties fono failo nebėra	O arquivo do papel de parede não existe mais
+Fonas per didelis	O papel de parede é grande demais
+Šis failas sugadintas	Este arquivo está danificado
+Šiam fonui reikia naujesnio Onyx	Este papel de parede precisa de um Onyx mais novo
+Šiame faile nėra paties fono	Este arquivo não contém um papel de parede
+Raibuliai	Ondulações
+Perspektyva	Perspectiva
+Biblioteka	Biblioteca
+Studija	Estúdio
+Viskas	Tudo
+Scenos	Cenas
+Mano	Meus
+Mėgstami	Favoritos
+Mėgstamas	Adicionar aos favoritos
+Nebemėgstamas	Remover dos favoritos
+Mėgstamų dar nėra	Ainda não há favoritos
+Grojaraštis	Playlist
+Grojaraščiai	Playlists
+Naujas grojaraštis	Nova playlist
+Grojaraštis tuščias	A playlist está vazia
+Į grojaraštį	Adicionar à playlist
+Išimti iš grojaraščio	Remover da playlist
+Pašalinti grojaraštį	Excluir playlist
+Nustatyti grojaraštį	Definir playlist
+Čia dar nieko nėra	Ainda não há nada aqui
+Pridėti failus	Adicionar arquivos
+Pridėti aplanką	Adicionar pasta
+Atverti studijoje	Abrir no estúdio
+Atverti	Abrir
+Per visą ekraną	Tela cheia
+Dar kartą su kitais nustatymais	Cópia com outros ajustes
+Pašalinti iš sąrašo	Remover da lista
+Grąžinti pašalintus	Restaurar removidos
+Fonas išjungtas	Papel de parede desativado
+{0} ekranas	Tela {0}
+Onyx šablonas	Modelo do Onyx
+Šablonas	Modelo
+Šablonai	Modelos
+Naujas šablonas	Novo modelo
+Įrašyti kaip šabloną	Salvar como modelo
+Įrašyti į failą	Salvar em arquivo
+Įrašyta	Salvo
+Nepavyko įrašyti	Não foi possível salvar
+Failo nepavyko perskaityti	Não foi possível ler o arquivo
+Šio failo nepavyksta parodyti	Não é possível exibir este arquivo
+Gerai	OK
+Kopijuoti nustatymus	Copiar ajustes
+Įklijuoti nustatymus	Colar ajustes
+Atkurti pradinius	Redefinir
+Sluoksniai	Camadas
+Derinimas	Mesclagem
+Kur	Onde
+Riba	Limite
+Spindulys	Raio
+Krašto minkštumas	Suavidade da borda
+Oras ir šviesa	Clima e luz
+Magija	Magia
+Pagyvinti nuotraukos dalį	Dar vida a uma parte da foto
+Laikrodis ir muzika	Relógio e música
+Piešti sritį	Pintar área
+Keisti sritį	Editar área
+Pažymėti, kas arti	Marcar o que está perto
+Keisti, kas arti	Editar o que está perto
+Kas arti	Perto
+Teptukas	Pincel
+Trintukas	Borracha
+Lazdelė	Varinha
+Panašumas	Semelhança
+Minkštumas	Suavidade
+Ieškoma	Procurando
+Surasti	Localizar
+Dangus	Céu
+Priglausti prie kraštų	Ajustar às bordas
+Baigta	Concluído
+Panašių kadrų nerasta	Nenhum quadro semelhante encontrado
+Suderinti	Combinar
+Pabaigos jungtis	Emenda do loop
+Kadras	Enquadramento
+Artinimas	Zoom
+Grąžinti į vidurį	Centralizar
+Kontrastas	Contraste
+Šešėliai	Sombras
+Šviesios vietos	Realces
+Šiluma	Calor
+Atspalvio stiprumas	Intensidade do tom
+Grūdėtumas	Granulação
+Be spalvos	Sem tom
+Kadrai per sekundę	Quadros por segundo
+Ilsėtis, kai žaidžiama	Pausar durante jogos
+Vienas vaizdas per visus ekranus	Uma imagem em todas as telas
+Šis fonas jau pridėtas	Este papel de parede já foi adicionado
+Pridėti šį foną	Adicionar este papel de parede
+Kas kurį laiką	Em intervalos
+Pagal valandą	Pelo horário
+Įjungus	Ao iniciar
+Kas	A cada
+Atsitiktine tvarka	Ordem aleatória
+Vis kitoks	Sempre diferente
+Kitas fonas	Próximo papel de parede
+Ramybė	Calma
+Lietaus vakaras	Noite chuvosa
+Žiemos rytas	Manhã de inverno
+Kinas	Cinema
+Sapnas	Sonho
+Giedra naktis	Noite clara
+Ruduo	Outono
+Sena juosta	Filme antigo
+Švarus vaizdas	Imagem limpa
+Rašant eiti į failą	Ir para o arquivo ao digitar
+Dainos mygtukai peržiūroje	Controles de música na prévia
+Ant ikonų	Nos ícones
+Eiga ir ženkleliai	Progresso e selos
+Atverti užtemptus failus	Abrir arquivos soltos
+Neseniai atverti failai meniu	Arquivos recentes no menu
+Klavišų deriniai	Atalhos do teclado
+Perjungti langus	Alternar janelas
+Visi langai	Todas as janelas
+Ekrano nuotrauka	Captura de tela
+Ekrano įrašas	Gravação de tela
+Filmuojant įrašyti kompiuterio garsą	Gravar o som do computador
+Filmuojant įrašyti mikrofoną	Gravar o microfone
+Pažymėti viską	Selecionar tudo
+Jungtis	Conectar
+Jungiamasi…	Conectando…
+Slaptažodis	Senha
+Neteisingas slaptažodis	Senha incorreta
+Atsijungti nuo tinklo	Desconectar
+Prisijungti nepavyko	Não foi possível conectar
+Įjungti vietos nustatymą	Ativar a localização
+Prisiminti skirtukus	Lembrar guias
+Neseniai atverti failai pradžioje	Arquivos recentes no Início
+Prijungta prie elektros	Conectado à energia
+Pervadinti kelis failus kartu	Renomear vários arquivos de uma vez
+Už to, kas arti	Atrás do que está perto
+Apversti sritį	Inverter a área
+Tikras gylis	Profundidade real
+Ratu	Em círculo
+Gilyn	Para o fundo
+Į šoną	Para o lado
+Iš rankų	À mão
+Vertigo	Vertigo
+Pelės pėdsakas	Rasto do rato
+Žvaigždžių dulkės	Pó de estrelas
+Burbulai	Bolhas
+Redaguoti	Editar
+Atidaryti aplanką	Abrir pasta
+Laisvas	Livre
+Originalus	Original
+Posvyris	Endireitar
+Prieš	Antes
+Sodrumas	Saturação
+Spausdinti	Imprimir
+Nepavyko išspausdinti	Não foi possível imprimir
+Pakartoti veiksmą	Refazer
+Pakeitimai atmesti	Alterações descartadas
+Išskleisti	Extrair
+Išskleisti viską	Extrair tudo
+Išskleidžiama	Extraindo
+Išskleista	Extraído
+Suspaudžiama	Compactando
+Suspausta	Compactado
+Nepavyko atverti archyvo	Não foi possível abrir o arquivo compactado
+Ctrl+C	Ctrl+C
+Archyvai atsidaro kaip aplankai	Abrir arquivos compactados como pastas
+Aplankai atsidaro iškart	Abrir pastas instantaneamente
+Vykdyti	Executar
+Pasirinkti paveikslą	Escolher imagem
+Laikrodis, užrašai ir paveikslai	Relógio, texto e imagens
+Užrašas	Texto
+Paveikslas	Imagem
+Tarpai	Espaçamento
+Pasukimas	Rotação
+Paprastas	Simples
+Platus	Largo
+Knyginis	Com serifa
+Ranka rašytas	Manuscrito
+Siauras	Estreito
+Raštas	Tipo de letra
+Stovi	Parada
+Plūduriuoja	Flutua
+Siūbuoja	Balança
+Sukasi	Gira
+Pulsuoja	Pulsa
+Praskrenda	Passa a voar
+Atgaivinti	Dar vida
+Grafika	Gráficos
+{0} MB/s	{0} MB/s
+Reikia administratoriaus	Requer administrador
+Be jo Windows sustos	O Windows vai parar sem ele
+Vis tiek baigti	Finalizar mesmo assim
+Pirmenybė	Prioridade
+Aukšta	Alta
+Didesnė	Acima do normal
+Normali	Normal
+Mažesnė	Abaixo do normal
+Žema	Baixa
+Rodyti procesus	Mostrar processos
+Slėpti procesus	Ocultar processos
+Paleisti darbalaukį iš naujo	Reiniciar a área de trabalho
+Rodyti langą	Mostrar janela
+Baigti su viskuo, ką paleido	Finalizar com tudo o que iniciou
+iš {0}	de {0}
+Skaito	Leitura
+Rašo	Gravação
+Užimtas	Ocupado
+Gauna	Recebendo
+Siunčia	Enviando
+Neatsako	Não está respondendo
+Baigti	Finalizar
+Virš kitų langų	Sempre visível
+Windows užduočių tvarkytuvė	Gerenciador de Tarefas do Windows
+Neužsidaro	Não fecha
+Plėtinys	Extensão
+Efektyvumo režimas	Modo de eficiência
+Puslapis	Página
+Žodžiai	Letra
+Eilė	Fila
+Lygus	Neutro
+Bosai	Graves
+Balsas	Voz
+Ryškus	Brilhante
+Tyliai	Baixo
+{0} neprijungtas	{0} não está conectado
+Ieškoti visur	Pesquisar em tudo
+Pervadinta	Renomeado
+Išjungti Onyx?	Encerrar o Onyx?
+Nutraukti ir išjungti	Interromper e encerrar
+Išjungti, kai baigs	Encerrar ao terminar
+Siūlyti anuliuoti	Oferecer desfazer
+PDF failų peržiūros	Prévias de PDF
+Žiedai	Anéis
+Mėnulio vartai	Portal da lua
+Horizontas	Horizonte
+Paukščiai	Pássaros
+Planeta	Planeta
+Šviesos kryptis	Direção da luz
+Oras priešais	Névoa à frente
+Mėnulis	Lua
+Su žiedais	Com anéis
+Dujų milžinė	Gigante gasoso
+Žemė	Terra
+Ugninė	Incandescente
+Šiaurės naktis	Noite do norte
+Kitas pasaulis	Outro mundo
+Mėnesiena	Luar
+Gylis pagal pelę	A profundidade segue o rato
+Langų išdėstymas	Layout de janelas
+Tarpas tarp langų	Espaço entre janelas
+Onyx dar kopijuoja failus. Palaukite, kol baigs, ir bandykite iš naujo.	O Onyx ainda está copiando arquivos. Espere terminar e tente novamente.
+Dar kopijuojami failai. Nutraukti kopijavimą?	Ainda há arquivos sendo copiados. Interromper a cópia?
+Palikti jūsų nustatymus, paveikslėlius ir prisegtą iškarpinę?	Manter suas configurações, imagens e a área de transferência fixada?
+Onyx pašalintas, bet ne viskas „Windows“ grąžinta, kaip buvo.	O Onyx foi removido, mas nem tudo no Windows voltou a ser como antes.
+Įdiekite Onyx dar kartą ir vėl pašalinkite: jo užrašai palikti.	Instale o Onyx mais uma vez e remova-o novamente: as anotações dele foram mantidas.
+Rasta tekste	Encontrado no texto
+Ieškoti ir failų tekste	Pesquisar também dentro dos arquivos
+Orbita	Órbita
+Debesų aplankai šone	Pastas da nuvem na barra lateral
+Telefonai ir fotoaparatai šone	Celulares e câmeras na barra lateral
+Atrakinkite įrenginį ir leiskite prieigą jo ekrane	Desbloqueie o aparelho e permita o acesso na tela dele
+Kopijuoti į „{0}“	Copiar para “{0}”
+{0} neatsako	{0} não está respondendo
+Dangaus salos	Ilhas do céu
+Diskas apsaugotas nuo įrašymo	O disco está protegido contra gravação
+Nepavyko sukurti	Não foi possível criar
+Saugiai atjungti	Ejetar com segurança
+Diskas užrakintas	A unidade está bloqueada
+Atrakinti	Desbloquear
+Įjungti	Ativar
+Pradžios juosta	Barra de tarefas
+Visuose ekranuose	Em todas as telas
+Tik pagrindiniame	Somente na principal
+Failo duomenys prie pelės	Detalhes do arquivo junto ao ponteiro
+Dydis virš langų	Tamanho sobre as janelas
+Sumažėjimo delsa	Espera antes de encolher

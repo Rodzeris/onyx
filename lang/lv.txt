@@ -1,0 +1,1490 @@
+30 kadrų	30 kadri/s
+Agatas	Ahāts
+Atspalvis	Nokrāsa
+Audra	Vētra
+Automatiškai	Automātiski
+Be perėjimo	Bez pārejas
+Bokeh	Bokeh
+Debesys	Mākoņi
+Dulkės	Putekļi
+Efektai	Efekti
+Fonas	Fons
+Galaktika	Galaktika
+Garsas	Skaņa
+Gelmė	Dzelme
+Greitis	Ātrums
+Gylis	Dziļums
+Ieškoma panašiausių kadrų	Tiek meklēti līdzīgākie kadri
+Išjungti	Izslēgt
+Jonvabaliai	Jāņtārpiņi
+Judesys	Kustība
+Juodoji skylė	Melnais caurums
+Kiekis	Daudzums
+Kopos	Kāpas
+Kraštų tamsa	Vinjete
+Kristalas	Kristāls
+Lapai	Lapas
+Lašai	Lāses
+Lietus	Lietus
+Lietus už lango	Lietus aiz loga
+Migla	Dūmaka
+Monolitas	Monolīts
+Muzikos ritmas	Mūzikas ritms
+Nakties kopos	Nakts kāpas
+Naudojant bateriją	Darbojoties ar akumulatoru
+Nepavyko nustatyti fono	Neizdevās iestatīt fonu
+Nustatyta	Iestatīts
+Nustatyti	Iestatīt
+Nėra	Nav pieejams
+Oniksas	Onikss
+Pabaiga	Beigas
+Paros šviesa	Diennakts gaisma
+Pašvaistė	Ziemeļblāzma
+Perėjimas	Laidena pāreja
+Pilnai	Bez izmaiņām
+Pradžia	Sākums
+Rūkas	Migla
+Slinkimas	Dreifs
+Sniegas	Sniegs
+Sotis	Piesātinājums
+Spalva	Krāsa
+Spinduliai	Gaismas stari
+Stabdyti	Pauzēt
+Stiklas	Stikls
+Stiprumas	Stiprums
+Suderinti pradžią ir pabaigą	Saskaņot sākumu un beigas
+Suliejimas	Izplūdums
+Trukmė	Ilgums
+Tušas	Tuša
+Vaizdo įrašai ir nuotraukos	Video un fotoattēli
+Vaizdo įrašas	Video
+Vandenynas	Okeāns
+Vanduo	Ūdens
+Visas	Pilna
+Visi ekranai	Visi ekrāni
+{0} %	{0}%
+{0} s	{0} s
+Šilkas	Zīds
+Šviesa	Gaisma
+Šviesumas	Spilgtums
+Žarijos	Ogles
+Žiedlapiai	Ziedlapiņas
+Žvaigždės	Zvaigznes
+(be temos)	(bez temata)
+Administratorius	Administrators
+Adresatai	Kontaktpersonas
+Albumai	Albumi
+Albumas	Albums
+Alt+Enter	Alt+Enter
+Ametistas	Ametists
+Ankstesnė	Iepriekšējais
+Antra Kalėdų diena	Otrie Ziemassvētki
+Antra Velykų diena	Otrās Lieldienas
+Anuliuoti	Atsaukt
+Aplankai	Mapes
+Aplankas	Mape
+Aplankas:	Mape:
+Aplankus atidaryti Onyx naršyklėje	Atvērt mapes programmā Onyx
+Aplankų spalva	Mapju krāsa
+Apversti	Apmest
+Archyvai	Arhīvi
+Archyvas	Arhīvs
+Archyvas sugadintas arba apsaugotas slaptažodžiu	Arhīvs ir bojāts vai aizsargāts ar paroli
+Atgal	Atpakaļ
+Atidaro	Atver ar
+Atidaryti	Atvērt
+Atidaryti Onyx	Atvērt Onyx
+Atidaryti Onyx Grotuve	Atvērt Onyx atskaņotājā
+Atidaryti failą…	Atvērt failu…
+Atidaryti naujame lange	Atvērt jaunā logā
+Atidaryti su	Atvērt ar
+Atidaryti su…	Atvērt ar…
+Atidaryti terminale	Atvērt terminālī
+Atidaryti šalinimo langą	Atvērt atinstalēšanas logu
+Atidaryti „Onyx“ lange	Atvērt Onyx logā
+Atkarpa nebekartojama	Fragmenta atkārtošana izslēgta
+Atkarpa nuo {0}	Fragments no {0}
+Atkurti	Atjaunot
+Atlikėjai	Izpildītāji
+Atlikėjas	Izpildītājs
+Atmintis	Atmiņa
+Atnaujinimo dažnis	Atsvaidzes intensitāte
+Atnaujinti	Atsvaidzināt
+Atsarginės kopijos	Dublēšana
+Atsegti	Atspraust
+Atsegti nuo juostos	Atspraust no uzdevumjoslas
+Atsijungti	Izrakstīties
+Atsisiuntimai	Lejupielādes
+Atstatyti	Atiestatīt
+Atverti aplanką	Atvērt mapi
+Atverti failą	Atvērt failu
+Atverti kita programa	Atvērt citā programmā
+Atverti paštą	Atvērt pastu
+Atvirkščiai	Dilstošā secībā
+Atšaukti	Atcelt
+Aukštis	Augstums
+Autorius	Autors
+Baigti užduotį	Beigt uzdevumu
+Balta šviesa	Balta gaisma
+Baterija	Akumulators
+Baterijos naudojimas	Akumulatora lietojums
+Be judesio	Bez kustības
+Belaidis ekranas	Bezvadu displejs
+Bendrinti internetą telefonui	Mobilais tīklājs
+Bluetooth ir įrenginiai	Bluetooth un ierīces
+Bluetooth nerasta	Bluetooth nav atrasts
+Būgnai kairėje, balsas dešinėje	Bungas pa kreisi, balss pa labi
+Būklė	Stāvoklis
+Ctrl	Ctrl
+Ctrl+Shift+N	Ctrl+Shift+N
+Ctrl+V	Ctrl+V
+DNS ir adapteriai	DNS un adapteri
+Dabar	Tagad atskaņo
+Dabar neužmigti	Neiemigt tagad
+Dainos	Dziesmas
+Dangtis ir maitinimo mygtukas	Vāks un barošanas poga
+Dar	Vēl
+Darbalaukio fonas	Darbvirsmas fons
+Darbalaukio fonas pakeistas	Darbvirsmas fons nomainīts
+Darbalaukis	Darbvirsma
+Darbo diena	Darba svētki
+Data	Datums
+Daugiau	Vairāk
+Dažnis	Iztveršanas frekvence
+Del	Del
+Demonstracija	Slaidrāde
+Dešinio klavišo meniu	Peles labās pogas izvēlne
+Dešinysis	Labā
+Dešinysis mygtukas dviem pirštais	Labais klikšķis ar diviem pirkstiem
+Didelės	Lielas
+Didelės nuotraukos	Lieli fotoattēli
+Didelės piktogramos	Lielas ikonas
+Didinti	Tuvināt
+Didinti dviem pirštais	Tālummaiņa ar diviem pirkstiem
+Didėjimas po žymekliu	Palielināšana zem rādītāja
+Dirbti taupiai	Efektivitātes režīms
+Diskai	Diski
+Diskai ir skirsniai	Diski un sējumi
+Diskas	Disks
+Diskas {0}	Disks {0}
+Diske per mažai vietos	Diskā nepietiek vietas
+Dokumentai	Dokumenti
+Dokumentas	Dokuments
+Duomenų naudojimas	Datu lietojums
+Dvi greta	Blakus
+Dvigubas spustelėjimas	Dubultklikšķis
+Dydis	Lielums
+Ekranas	Displejs
+Ekranas užgęsta po	Izslēgt ekrānu pēc
+Ekrano padėtis	Displeja orientācija
+Ekspozicija	Ekspozīcija
+Ekvalaizeris	Ekvalaizers
+El. paštas ir paskyros	E-pasts un konti
+Enter	Enter
+Failas	Fails
+Failas tuščias	Fails ir tukšs
+Failas {0}	{0} fails
+Failo atverti nepavyko	Neizdevās atvērt failu
+Failo nebėra	Faila vairs nav
+Failo „{0}“ Windows atverti nemoka	Windows nevar atvērt failu „{0}”
+Failą naudoja kita programa	Failu izmanto cita programma
+Filmai	Filmas
+Filmus atidaro	Video atver
+Fono spalvingumas	Fona piesātinājums
+Fotoaparatas	Kamera
+Fotografuota	Uzņemšanas datums
+Galia	Barošanas režīms
+Gamintojas	Ražotājs
+Garsas išjungtas	Skaņa izslēgta
+Garsas {0}	Skaļums {0}
+Garsas įjungtas	Skaņa ieslēgta
+Garso įrenginio nėra	Nav audioierīces
+Garsui trūksta „{0}“ kodeko	Skaņai trūkst kodeka „{0}”
+Garsumas	Skaļums
+Gauta / išsiųsta	Saņemts / nosūtīts
+Gauti kodeką	Iegūt kodeku
+Geltona	Dzeltena
+Grafitas	Grafīts
+Greitas	Ātri
+Greiti jungikliai	Ātrie iestatījumi
+Groja čia	Skaņa tiek atskaņota šeit
+Groti	Atskaņot
+Groti kitą	Atskaņot kā nākamo
+Grotuvas	Atskaņotājs
+Grotuvas juostoje	Atskaņotājs uzdevumjoslā
+Grotuvo plotis	Atskaņotāja platums
+Grotuvo šviesa	Atskaņotāja gaisma
+Grąžinta	Atjaunots
+Grąžinti	Atgriezt
+Grąžinti Windows juostą	Atgriezt Windows uzdevumjoslu
+Gulsčias	Ainava
+Gulsčias apverstas	Ainava (apgriezta)
+IP adresas	IP adrese
+Ieškoma dainų	Tiek meklētas dziesmas
+Ieškoti	Meklēt
+Ieškoti internete	Meklēt tīmeklī
+Ieškoti internete „{0}“	Meklēt tīmeklī „{0}”
+Ieškoti naujinimų	Pārbaudīt, vai ir atjauninājumi
+Ieškoti programų, failų, nustatymų	Meklēt programmas, failus, iestatījumus
+Ieškoti tarp {0} programos|Ieškoti tarp {0} programų|Ieškoti tarp {0} programų	Meklēt {0} programmās|Meklēt {0} programmā|Meklēt {0} programmās
+Ikonos	Ikonas
+Ikonų dydis	Ikonu lielums
+Ilgo pavadinimo greitis	Nosaukumu ritināšanas ātrums
+Informacija	Informācija
+Iš baterijos	Darbojas ar akumulatoru
+Iš fono	No fona
+Iš viso	Kopā
+Išeiti iš viso ekrano	Iziet no pilnekrāna režīma
+Išjungta	Izslēgts
+Iškirpti	Izgriezt
+Išklotinės	Flīzes
+Išsamiai	Detalizēti
+Išsaugoti kadrą	Saglabāt kadru
+Išsaugoti kopiją	Saglabāt kopiju
+Išsaugoti tinklai	Zināmie tīkli
+Išskleisti čia	Izvilkt šeit
+Ištrinta	Izdzēsts
+Ištrinti	Dzēst
+Ištrinti visam laikui	Neatgriezeniski izdzēst
+Išvaizda	Izskats
+Išvaizda ir spalvos	Izskats un krāsas
+Išvalyti	Notīrīt
+Išvalyti visas	Notīrīt visu
+Išvalyti šiukšlinę	Iztukšot atkritni
+Jautrumas garsui	Jutība pret skaņu
+Joninės	Jāņi
+Judėjimas	Animācija
+Juosta	Josla
+Juosta ir muzika	Uzdevumjosla un mūzika
+Juosta ir muzikos šviesa	Uzdevumjosla un mūzikas gaisma
+Jutiklinis kilimėlis	Skārienpanelis
+Jūsų duomenys ir nuotrauka	Jūsu informācija un fotoattēls
+Kadrai	Kadri
+Kadrai per s	Kadri sekundē
+Kadras išsaugotas	Kadrs saglabāts
+Kadras nukopijuotas	Kadrs nokopēts
+Kadras įrašytas	Kadrs saglabāts
+Kadro įrašyti nepavyko	Neizdevās saglabāt kadru
+Kadrų dažnis	Kadru nomaiņas ātrums
+Kaip Windows	Kā sistēmā Windows
+Kaip tema	Kā dizainam
+Kairysis	Kreisā
+Kalba	Valoda
+Kalbos	Valodas
+Kalbos ir klaviatūros	Valodas un tastatūras
+Kalbėjimas	Runa
+Kalendorius	Kalendārs
+Kalėdos	Pirmie Ziemassvētki
+Kamera	Kamera
+Kampų apvalumas	Stūru noapaļojums
+Kartojama	Atkārtošana ieslēgta
+Kartoti	Atkārtot
+Kartoti dainą	Atkārtot dziesmu
+Kartoti iki čia	Atkārtot līdz šejienei
+Kartoti nuo čia	Atkārtot no šejienes
+Kartoti pradeda po	Atkārtošanas aizkave
+Kas prieinama programoms	Programmu atļaujas
+Kas rodoma juostoje	Kas redzams uzdevumjoslā
+Kas užima vietą	Kas aizņem vietu
+Keisti	Mainīt
+Keli ekranai	Vairāki displeji
+Kelias nukopijuotas	Ceļš nokopēts
+Kilimėlio greitis	Skārienpaneļa ātrums
+Kintanti	Mainīga
+Kita	Nākamais
+Kiti	Citi
+Kiti naudotojai	Citi lietotāji
+Kitų programų ženklai	Citu programmu ikonas
+Klaviatūra	Tastatūra
+Klaviatūros kalba	Tastatūras valoda
+Kodas	Kods
+Kodekas	Kodeks
+Kokybė	Kvalitāte
+Kompiuterio apkrova	Datora noslodze
+Kompiuteris	Dators
+Kompiuteris užmiega po	Datoru iemidzināt pēc
+Kopija išsaugota	Kopija saglabāta
+Kopijuojama…	Notiek kopēšana…
+Kopijuoti	Kopēt
+Kopijuoti adresą	Kopēt adresi
+Kopijuoti kadrą	Kopēt kadru
+Kopijuoti kelią	Kopēt ceļu
+Kopijuoti nuotrauką	Kopēt fotoattēlu
+Kraunama	Notiek uzlāde
+Krašto linija	Malas līnija
+Kur groja	Izvades ierīce
+Kūrinys	Nosaukums
+Kūrėjo režimas	Izstrādātāja režīms
+Kūčios	Ziemassvētku vakars
+Labai didelės	Īpaši lielas
+Laidinis	Ethernet
+Laidinis tinklas	Ethernet
+Laikas ir kalba	Laiks un valoda
+Laikas ir laiko juosta	Laiks un laika josla
+Laikas nustatomas automatiškai	Laiks tiek iestatīts automātiski
+Laikas nustatomas ranka	Laiks iestatīts manuāli
+Laikinieji failai	Pagaidu faili
+Laikmena	Noņemamais disks
+Laikrodis	Pulkstenis
+Laisva	Brīvs
+Laisva diske	Brīvs diskā
+Laisva iš {0}	Brīvs no {0}
+Laisva {0} iš {1}	Brīvs {0} no {1}
+Langai	Logi
+Langai per visą ekraną, juosta iškirpta	Pilnekrāna logi ar izgriezumu uzdevumjoslai
+Langai virš ikonos	Logu sīktēli virs ikonas
+Lango peržiūra užvedus	Rādīt logu, uzvirzot rādītāju
+Langų pagrindas	Logu fons
+Langų peržiūra	Logu priekšskatījums
+Langų stilius	Logu stils
+Laukia	Gaida
+Laukia {0} naujinimas|Laukia {0} naujinimai|Laukia {0} naujinimų	Gaida {0} atjauninājumi|Gaida {0} atjauninājums|Gaida {0} atjauninājumu
+Ledas	Ledus
+Leidžiama	Atļauts
+Leisti	Atskaņot
+Lentelė	Izklājlapa
+Lentelės	Izklājlapas
+Liko {0} min.	Atlikušas {0} min
+Liko {0} val. {1} min.	Atlikušas {0} h {1} min
+Linijos storis	Līnijas biezums
+Lėktuvo režimas	Lidmašīnas režīms
+Lėtas	Lēni
+Maitinimas	Barošana
+Maitinimas ir baterija	Barošana un akumulators
+Maišyti	Jaukt
+Mastelis	Mērogs
+Matmenys	Izmēri
+Mažinti	Tālināt
+Mažos	Mazas
+Mažos nuotraukos	Mazi fotoattēli
+Mažos piktogramos	Mazas ikonas
+Metai	Gads
+Mikrofonas	Mikrofons
+Mikrofono jautrumas	Mikrofona jutība
+Mindaugo karūnavimas	Karaļa Mindauga kronēšanas diena
+Miniatiūra	Sīktēls
+Miškas	Mežs
+Muzika	Mūzika
+Muzika ir vaizdo įrašai	Mūzika un video
+Muzikos aplankas tuščias	Mape Mūzika ir tukša
+Muzikos šviesa	Mūzikas gaisma
+Muziką atidaro	Mūziku atver
+Mėlyna	Zila
+Naktinė šviesa	Nakts gaisma
+Naktinės šviesos stiprumas	Nakts gaismas stiprums
+Naktis	Nakts
+Namai	Sākums
+Naršyklė	Failu pārlūks
+Naršyklėje neprisijungta prie „Gmail“	Pārlūkā nav veikta pierakstīšanās Gmail kontā
+Naudojama	Tiek lietots
+Naujas	Jauns
+Naujas aplankas	Jauna mape
+Naujas laiškas	Jauns ziņojums
+Naujas langas	Jauns logs
+Naujas skirtukas	Jauna cilne
+Naujas tekstas	Jauns teksts
+Nauji pranešimai	Jauni paziņojumi
+Naujieji metai	Jaunais gads
+Naujinimai	Atjauninājumi
+Naujinimai pristabdyti	Atjauninājumi ir pauzēti
+Naujų pranešimų nėra	Jaunu paziņojumu nav
+Nebekartojama	Atkārtošana izslēgta
+Nebekartoti atkarpos	Vairs neatkārtot fragmentu
+Nekeičiama	Nav maināms
+Nepasirinkta	Nav izvēlēts
+Nepavyko	Neizdevās
+Nepavyko atidaryti	Neizdevās atvērt
+Nepavyko atverti šio aplanko	Neizdevās atvērt šo mapi
+Nepavyko grąžinti	Neizdevās atjaunot
+Nepavyko išsaugoti	Neizdevās saglabāt
+Nepavyko išskleisti	Neizdevās izvilkt
+Nepavyko ištrinti	Neizdevās izdzēst
+Nepavyko nukopijuoti	Neizdevās nokopēt
+Nepavyko pakeisti fono	Neizdevās nomainīt fonu
+Nepavyko paleisti	Neizdevās atskaņot
+Nepavyko pervadinti	Neizdevās pārdēvēt
+Nepavyko suspausti	Neizdevās saspiest
+Nepriklausomybės atkūrimo diena	Lietuvas neatkarības atjaunošanas diena
+Neprisijungta	Nav savienojuma
+Nerasta	Nav atrasts
+Nerodyti juostoje	Nerādīt uzdevumjoslā
+Nerodyti sąraše	Nerādīt sarakstā
+Neseniai atidaryti	Nesen atvērtie
+Neseniai atverta	Nesen atvērtie
+Neseniai atverti	Nesen atvērtie
+Neskaitytų laiškų nėra	Nav nelasītu vēstuļu
+Netrukdyti	Netraucēt
+Netrukdyti pagal laiką	Režīma „Netraucēt” grafiks
+Neturite teisės atverti šio aplanko	Jums nav atļaujas atvērt šo mapi
+Neužmigti	Neiemigt
+Nežinomas atlikėjas	Nezināms izpildītājs
+Niekada	Nekad
+Niekas neprijungta	Nekas nav pievienots
+Nieko nerasta	Nekas nav atrasts
+Nukopijuota	Nokopēts
+Nuotrauka	Fotoattēls
+Nuotrauka nukopijuota	Fotoattēls nokopēts
+Nuotraukas atidaro	Fotoattēlus atver
+Nuotraukos	Fotoattēli
+Nuotraukos ir vaizdo įrašai	Fotoattēli un video
+Nuotraukų juosta	Fotoattēlu lente
+Nuotraukų nėra	Nav fotoattēlu
+Nustatymai	Iestatījumi
+Nustatyti fonu	Iestatīt kā fonu
+Nutildyta	Skaņa izslēgta
+Nutildyti	Izslēgt skaņu
+Nėra teisės rašyti į šį aplanką	Nav atļaujas rakstīt šajā mapē
+Nėra tinklo	Nav tīkla
+Objektyvas	Objektīvs
+Onyx Grotuvas	Onyx Atskaņotājs
+Onyx Nuotraukos	Onyx Fotoattēli
+Onyx aplankų ikonos	Onyx mapju ikonas
+Onyx darbalaukis	Onyx darbvirsma
+Onyx nustatymai	Onyx iestatījumi
+Oranžinė	Oranža
+Pagal rūšį	Pēc tipa
+Pagrindinis mygtukas	Primārā poga
+Pagrindinė spalva	Akcenta krāsa
+Pagrindo spalva	Fona krāsa
+Paieška	Meklēšana
+Pakeista	Modificēts
+Paleidžiant	Startēšana
+Paleisti iš naujo	Restartēt
+Paleisti kartu su Windows	Startēt kopā ar Windows
+Paleisti su Windows	Startēt kopā ar Windows
+Palikti	Paturēt
+Palikti šį vaizdą?	Vai paturēt šos displeja iestatījumus?
+Palyginti	Salīdzināt
+Pamiršti	Aizmirst
+Pamiršti šį tinklą	Aizmirst šo tīklu
+Papildomos parinktys	Papildu opcijas
+Paprastas naudotojas	Standarta lietotājs
+Pasirinkta {0}	Atlasīti: {0}
+Pasirinkti aplanką	Atlasīt mapi
+Pasiūlymai nustatymuose	Ieteikumi iestatījumos
+Paskutinis kartas	Pēdējoreiz lietots
+Paskyra	Konts
+Paslėptas	Paslēpts
+Paspauskite šiuos du mygtukus	Noklikšķiniet uz šīm divām pogām
+Pasukti	Pagriezt
+Pasukti dešinėn	Pagriezt pa labi
+Pasukti kairėn	Pagriezt pa kreisi
+Pauzė	Pauzēt
+Pavadinimas	Nosaukums
+Paveikslėliai	Attēli
+Pašalinti	Noņemt
+Pašalinti iš eilės	Noņemt no rindas
+Paštas	Pasts
+Paštas juostoje	Pasts uzdevumjoslā
+Pelė	Pele
+Pelė ir klaviatūra	Pele un tastatūra
+Pelės žymeklio dydis ir spalva	Peles rādītāja lielums un krāsa
+Pervadinti	Pārdēvēt
+Perėjimas į juodą	Pāreja uz melnu
+Peržiūros delsa	Priekšskatījuma aizkave
+Peržiūrėti	Skatīt
+Photoshop nerasta	Photoshop nav atrasts
+Pikseliai	Pikseļi
+Piktogramų dydis	Ikonu lielums
+Pilka	Pelēka
+Plotis nuo vidurio	Platums no vidus
+Plėtiniai	Paplašinājumi
+Pradžioje rodyti neseniai atvertus failus	Rādīt nesen atvērtos failus sākuma izvēlnē
+Pradžioje rodyti paskutines paieškas	Rādīt pēdējos meklējumus sākuma izvēlnē
+Pranešimai	Paziņojumi
+Pranešimų garsai	Paziņojumu skaņas
+Pranešimų skaitymas	Piekļuve paziņojumiem
+Pridėti arba pašalinti įrenginį	Pievienot vai noņemt ierīci
+Pridėti į eilę	Pievienot rindai
+Prijungta	Pievienots
+Prijungtas {0} įrenginys|Prijungti {0} įrenginiai|Prijungta {0} įrenginių	Pievienotās ierīces: {0}|Pievienotās ierīces: {0}|Pievienotās ierīces: {0}
+Prijungti	Savienot
+Prisegti	Piespraust
+Prisegti prie juostos	Piespraust uzdevumjoslai
+Prisegti čia	Piespraust šeit
+Prisegtos	Piespraustās
+Prisijungimo būdai	Pierakstīšanās opcijas
+Prisijungta	Savienojums izveidots
+Prisijungti	Pierakstīties
+Pristabdyti naujinimus	Pauzēt atjauninājumus
+Pritaikymas neįgaliesiems	Pieejamība
+Privatumas	Privātums
+Procesorius	Procesors
+Profilis	Profils
+Programa	Programma
+Programos	Programmas
+Programos paleidžiant	Startēšanas programmas
+Puslapiai	Lappuses
+Puslapį	Lappuse
+Raidės kartojimo greitis	Atkārtošanas ātrums
+Raiška	Izšķirtspēja
+Ramus	Mierīga
+Ratukas slenka po	Ritināšana ar ritenīti
+Raudona	Sarkana
+Rašymas	Rakstīšana
+Redaguoti su Photoshop	Rediģēt programmā Photoshop
+Redaguoti su „Photoshop“	Rediģēt programmā Photoshop
+Regionas ir formatai	Reģions un formāti
+Reikia paleisti iš naujo	Nepieciešama restartēšana
+Reklama pagal pomėgius	Personalizētas reklāmas
+Rikiuoti	Kārtot
+Ritmo bangos	Viļņi mūzikas ritmā
+Rodinys	Skats
+Rodo į	Norāda uz
+Rodoma	Elementi
+Rodyklės greitis	Rādītāja ātrums
+Rodyti Wi-Fi tinklus	Rādīt Wi-Fi tīklus
+Rodyti aplanke	Rādīt mapē
+Rodyti darbalaukį	Rādīt darbvirsmu
+Rodyti piktogramas	Rādīt ikonas
+Rodyti pranešimus	Rādīt paziņojumus
+Rodyti užrakto ekrane	Rādīt bloķēšanas ekrānā
+Rožinė	Rozā
+Ruda	Brūna
+Ryšio greitis	Savienojuma ātrums
+Ryškumas	Spilgtums
+Ryškūs dainų viršeliai iš „YouTube“	Asi dziesmu vāciņi no YouTube
+Sauga ir kita	Drošība un citi iestatījumi
+Sauga ir kiti	Drošība un citi iestatījumi
+Saugoma…	Notiek saglabāšana…
+Saugykla	Krātuve
+Sava	Pielāgota
+Sava aplankų spalva	Pielāgota mapju krāsa
+Sava nuotrauka	Pielāgots fotoattēls
+Sava spalva	Pielāgota krāsa
+Sava šviesos spalva	Pielāgota gaismas krāsa
+Sekundės	Sekundes
+Seniau	Vecāki
+Shift	Shift
+Sistema	Failu sistēma
+Sistemos garsai ir įrenginių ypatybės	Sistēmas skaņas un ierīču rekvizīti
+Slinkti į priešingą pusę	Ritināt pretējā virzienā
+Slėpti iš juostos	Paslēpt no uzdevumjoslas
+Spalva pagrinde	Fona tonējums
+Spalva stikle	Stikla tonējums
+Spalvos	Krāsas
+Spalvų profilis	Krāsu profils
+Spausdintuvai	Printeri
+Spauskite „{0}“	Noklikšķiniet uz „{0}”
+Spustelėti bakstelėjus	Pieskāriens kā klikšķis
+Srautas	Bitu ātrums
+Stačias	Portrets
+Stačias apverstas	Portrets (apgriezts)
+Stiklo skaidrumas	Stikla caurspīdīgums
+Stilius	Stils
+Subalansuotai	Sabalansēts
+Subtitrai	Subtitri
+Sukurta	Izveidots
+Susieta	Savienots pārī
+Suspausti į ZIP	Saspiest ZIP failā
+Svetainėms rodyti mano kalbas	Rādīt vietnēm manas valodas
+Sąrašas	Saraksts
+Takelis {0}	Celiņš {0}
+Talpa	Ietilpība
+Tamsumas	Tumšums
+Tamsus režimas	Tumšais režīms
+Tarpai tarp ikonų	Atstarpes starp ikonām
+Tarpas nuo krašto	Atstarpe no malas
+Tas pats abiejuose	Dublēt
+Taupiai	Taupīgs
+Taupyti fono programas	Ierobežot fona programmas
+Taškai	Megapikseļi
+Teksto dokumentas	Teksta dokuments
+Telefonas	Tālrunis
+Tema	Dizains
+Temos spalva	Dizaina krāsa
+Terminalas	Terminālis
+Tik kitas	Tikai otrais ekrāns
+Tik skaityti	Tikai lasāms
+Tik šis	Tikai datora ekrāns
+Tik žadintuvai	Tikai modinātāji
+Tikrinama	Notiek pārbaude
+Tikrinta: {0}	Pārbaudīts: {0}
+Tikslesnis judėjimas	Uzlabota rādītāja precizitāte
+Tinklas	Tīkls
+Tinklas ir internetas	Tīkls un internets
+Tinklas, garsas ir baterija	Tīkls, skaņa un akumulators
+Tinklelis	Režģis
+Tipas	Tips
+Toliau	Tālāk
+Tonai	Toņi
+Trūksta „{0}“ kodeko	Trūkst kodeka „{0}”
+Tuščia	Tukšs
+Tuščias aplankas	Tukša mape
+Tęsiama nuo {0}	Turpina no {0}
+Uždaryta	Bloķēts
+Uždaryta visam kompiuteriui	Bloķēts visā datorā
+Uždaryti	Aizvērt
+Uždaryti visus langus	Aizvērt visus logus
+Užduočių tvarkytuvė	Uzdevumu pārvaldnieks
+Užimta	Aizņemts
+Užimta iš {0} GB	Aizņemts no {0} GB
+Užmigdyti	Miega režīms
+Užrakinti	Bloķēt
+Užrakto ekranas	Bloķēšanas ekrāns
+Vaizdas	Attēls
+Vaizdo plokštė	Grafikas karte
+Vaizdo įrašai	Video
+Vakar	Vakar
+Vakar {0}	Vakar {0}
+Valstybės atkūrimo diena	Lietuvas valsts atjaunošanas diena
+Varis	Varš
+Veikti ir prijungus pelę	Darboties arī ar pievienotu peli
+Velykos	Lieldienas
+Versija	Versija
+Viduje	Satur
+Vidutinės	Vidējas
+Vidutinės nuotraukos	Vidēji fotoattēli
+Vidutinės piktogramos	Vidējas ikonas
+Vienas platus	Paplašināt
+Vieta	Atrašanās vieta
+Vietinė paskyra	Lokālais konts
+Vietos	Vietas
+Violetinė	Violeta
+Virš langų	Virs logiem
+Viršelio dydis	Vāciņa lielums
+Viršelis	Vāciņš
+Visa galia	Pilna jauda
+Visa istorija	Pilna vēsture
+Visa kita	Viss pārējais
+Visa nuotrauka	Viss fotoattēls
+Visada rodyti juostoje	Vienmēr rādīt uzdevumjoslā
+Visada viršuje	Vienmēr virspusē
+Visas aplankas	Visa mape
+Visas ekranas	Pilnekrāna režīms
+Visi	Visi
+Visi failai	Visi faili
+Visi privatumo nustatymai	Visi privātuma iestatījumi
+Visiems naudotojams	Visiem lietotājiem
+Viskas įdiegta	Viss ir atjaunināts
+Visos paleidimo programos	Visas startēšanas programmas
+Visos programos	Visas programmas
+Visų šventųjų diena	Visu svēto diena
+Vykdyti administratoriaus teisėmis	Izpildīt kā administratoram
+Vynas	Vīns
+Vėlinės	Mirušo piemiņas diena
+Win + E atidaro Onyx	Win + E atver Onyx
+Windows klavišas atidaro Onyx pradžią	Windows taustiņš atver Onyx sākumu
+Windows langai	Windows logi
+Windows naujinimai	Windows Update
+Windows nustatymai	Windows iestatījumi
+Windows pradžios meniu	Windows sākuma izvēlne
+Windows temos	Windows dizaini
+Windows užduočių juosta	Windows uzdevumjosla
+Windows įrankiai	Windows rīki
+Ypatybės	Rekvizīti
+ir dar {0} naujas laiškas|ir dar {0} nauji laiškai|ir dar {0} naujų laiškų	un vēl {0} jaunas vēstules|un vēl {0} jauna vēstule|un vēl {0} jaunu vēstuļu
+ką tik	tikko
+laisva {0}	brīvs {0}
+po {0} d.	pēc {0} d.
+prieš {0} d.	pirms {0} d.
+prieš {0} min.	pirms {0} min
+prieš {0} val.	pirms {0} h
+rekomenduojama	ieteicams
+rytoj	rīt
+tada	pēc tam
+vakar	vakar
+{0} B	{0} B
+{0} GB	{0} GB
+{0} Gb/s	{0} Gb/s
+{0} Hz	{0} Hz
+{0} KB	{0} KB
+{0} MB	{0} MB
+{0} MP	{0} MP
+{0} Mb/s	{0} Mb/s
+{0} TB	{0} TB
+{0} Wh	{0} Wh
+{0} aplankas|{0} aplankai|{0} aplankų	{0} mapes|{0} mape|{0} mapju
+{0} bitas|{0} bitai|{0} bitų	{0} biti|{0} bits|{0} bitu
+{0} daina|{0} dainos|{0} dainų	{0} dziesmas|{0} dziesma|{0} dziesmu
+{0} eil.	{0}
+{0} elementas, {1}|{0} elementai, {1}|{0} elementų, {1}	{0} vienumi, {1}|{0} vienums, {1}|{0} vienumu, {1}
+{0} elementas|{0} elementai|{0} elementų	{0} vienumi|{0} vienums|{0} vienumu
+{0} failas|{0} failai|{0} failų	{0} faili|{0} fails|{0} failu
+{0} iš {1} GB	{0} no {1} GB
+{0} min	{0} min
+{0} min.	{0} min
+{0} mm	{0} mm
+{0} val.	{0} h
+{0} – kopija	{0} – kopija
+{0}, pagrindinis	{0}, galvenais
+Į dešinę	Pa labi
+Į kairę	Pa kreisi
+Įdiegta	Instalēts
+Įdiegti	Instalēt
+Įdiegtos programos	Instalētās programmas
+Įgaliotasis serveris	Starpniekserveris
+Įjungta	Ieslēgts
+Įjungti garsą	Ieslēgt skaņu
+Įkelti neišpakuotą	Ielādēt atpakotu
+Įklijuokite adresą į lauką „{0}“	Ielīmējiet adresi laukā „{0}”
+Įklijuokite adresą „{0}“ viršuje	Ielīmējiet adresi {0} loga augšdaļā
+Įklijuoti	Ielīmēt
+Įkrauta	Pilnībā uzlādēts
+Įkrovimo ciklai	Uzlādes cikli
+Įprasta	Noklusējums
+Įprastas	Normāli
+Įrašyti kadrą	Saglabāt kadru
+Įrenginiai	Ierīces
+Įsiminti paleistas programas	Atcerēties palaistās programmas
+Šalinti	Dzēst
+Šalinti programą	Atinstalēt
+Šiais metais	Šogad
+Šiandien	Šodien
+Šiandien {0}	Šodien {0}
+Šio aplanko nebėra	Šīs mapes vairs nav
+Šio kompiuterio ekranas	Šī datora ekrāns
+Šis ekranas nepalaiko	Šis displejs to neatbalsta
+Šis kompiuteris	Šis dators
+Šiukšlinė	Atkritne
+Šią savaitę	Šonedēļ
+Šriftai	Fonti
+Šriftas	Fonts
+Šviesa iš viršaus	Gaisma no augšas
+Šviesa sustabdžius	Gaisma pauzes laikā
+Šviesos dydis	Gaismas lielums
+Šviesos ryškumas	Gaismas spilgtums
+Šviesos spalva	Gaismas krāsa
+Šviesos spalvingumas	Gaismas piesātinājums
+Švytintis aktyvaus lango kraštas	Mirdzoša aktīvā loga mala
+Švytėjimas juostoje	Mirdzums uzdevumjoslā
+Švytėjimas už juostos	Mirdzums aiz uzdevumjoslas
+Šį mėnesį	Šomēnes
+šiandien	šodien
+Žalia	Zaļa
+Žolinė	Vissvētās Jaunavas Marijas debesīs uzņemšana
+Žydra	Tirkīza
+„Microsoft“ paskyra	Microsoft konts
+„Windows“ sauga	Windows drošība
+Judantis fonas	Kustīgais fons
+Pradėti	Sākt
+Grąžinti viską, kaip buvo	Atjaunot visu, kā bija
+Programų langai	Programmu logi
+Drugeliai	Tauriņi
+Fejerverkai	Uguņošana
+Burtai	Burvestības
+Magiškas ratas	Maģiskais aplis
+Portalas	Portāls
+Aura	Aura
+Sakura	Sakura
+Greičio linijos	Ātruma līnijas
+Energija	Enerģija
+Holograma	Hologramma
+Skystas metalas	Šķidrais metāls
+Laužas	Ugunskurs
+Fono spalva	Fona krāsa
+Šalinama…	Notiek noņemšana…
+Onyx pašalintas	Onyx ir noņemts
+Reikia „Windows 11“	Nepieciešama sistēma Windows 11
+Trūksta failų: išskleiskite visą aplanką	Trūkst failu: izvelciet visu mapi
+Diegiama…	Notiek instalēšana…
+Onyx Naršyklė	Onyx Pārlūks
+Onyx Fonas	Onyx Fons
+Paruošta	Gatavs
+Nepavyko įdiegti	Neizdevās instalēt
+{0} eilutė|{0} eilutės|{0} eilučių	{0} rindas|{0} rinda|{0} rindu
+Išjungti PC	Izslēgt
+Ištuštinti	Iztukšot
+Failų sistema	Failu sistēma
+Plėtiniai (Edge)	Paplašinājumi
+Kūrėjo režimas (Edge)	Izstrādātāja režīms
+Įkelti neišpakuotą (Edge)	Ielādēt izpakotu
+Naujas skirtukas (Edge)	Jauna cilne
+Be efekto	Nav
+Prisegta	Piespraustie
+Interneto naršyklė	Tīmekļa pārlūks
+Išdiegti	Atinstalēt
+Pašalinti programą	Atinstalēt
+Reaktorius	Reaktors
+Magijos bokštas	Maga tornis
+Anime dangus	Anime debesis
+Anime naktis	Anime nakts
+Naujas miestas	Neopilsēta
+Medūzos	Medūzas
+Trūksta „Windows Media Feature Pack“	Trūkst Windows Media Feature Pack
+Iš tinklo	Pievienots strāvai
+Nepavyko pašalinti	Neizdevās noņemt
+Paprastų aplankų ikonos	Parasto mapju ikonas
+Paprastų aplankų ikonos liko Onyx: Windows neleido jų pakeisti.	Parasto mapju ikonas palika Onyx: Windows neatļāva tās atjaunot.
+Valdymo skydas	Vadības panelis
+Pakeitus galūnę failas gali nebeatsidaryti	Mainot paplašinājumu, fails var vairs neatvērties
+Archyvas apsaugotas slaptažodžiu	Arhīvs ir aizsargāts ar paroli
+Šio aplanko perkelti ar ištrinti negalima	Šo mapi nevar pārvietot vai izdzēst
+Į šiukšlinę perkelti nepavyko	Neizdevās pārvietot uz atkritni
+Kopija išsaugota be fotografavimo duomenų	Kopija saglabāta bez uzņemšanas datiem
+Mikrofonas išjungtas	Mikrofons izslēgts
+Mikrofonas įjungtas	Mikrofons ieslēgts
+Darbalaukis {0}	Darbvirsma {0}
+Dabar niekas negroja	Pašlaik nekas neskan
+Išbandyti mikrofoną	Pārbaudīt mikrofonu
+{0} W	{0} W
+Nieko	Neko
+Išjungti ir įsiminti	Hibernēt
+Uždarius dangtį	Aizverot vāku
+Maitinimo mygtukas	Barošanas poga
+Kuo atidaroma	Ar ko atver
+Interneto puslapiai	Tīmekļa lapas
+Failų galūnės	Failu paplašinājumi
+Paslėpti failai	Paslēptie faili
+Sisteminiai failai	Sistēmas faili
+Visas kelias lango viršuje	Pilns ceļš virsrakstjoslā
+Kopijavimo langas	Kopēšanas logs
+Numatytosios programos	Noklusējuma programmas
+Skaičiuojama	Notiek aprēķins
+Vieta diske	Vieta diskā
+Disko žemėlapis	Diska karte
+Kas tai daro	Kas to dara
+Garso ir ryškumo ženklas	Skaļuma un spilgtuma rādītājs
+Ekrano nuotraukos	Ekrānuzņēmumi
+Aplankų ikonos	Mapju ikonas
+Ekrano nuotraukos ir iškarpinė	Ekrānuzņēmumi un starpliktuve
+Paruošta vos atleidus pelę	Uzņemt, tiklīdz pele atlaista
+Išsaugoti ir aplanke	Saglabāt arī mapē
+Pamiršti iškarpinę užrakinus	Notīrīt starpliktuvi, bloķējot
+Juosta ir pradžia	Uzdevumjosla un Sākums
+Caps Lock ir Num Lock ženklas	Caps Lock un Num Lock rādītājs
+Dar Windows nustatymuose	Vēl Windows iestatījumos
+Skaidrūs Windows langai	Caurspīdīgums sistēmā Windows
+Windows langų judesiai	Windows animācijas
+Pasirinkti	Izvēlēties
+Langas per visą ekraną	Maksimizēts logs
+Baigiasi virš juostos	Beidzas virs joslas
+Eina po juosta	Turpinās zem joslas
+Laikas	Laiks
+Kiti miestai	Citas pilsētas
+Pridėti	Pievienot
+24 valandos	24 stundu formāts
+Savaitė prasideda	Nedēļa sākas
+Dabar naudojama	Pašlaik lieto
+dabar	tagad
+Dabar dirba	Pašlaik darbojas
+Pagrindinis ekranas	Galvenais ekrāns
+Tinklai aplinkui	Tīkli tuvumā
+Rodyti	Rādīt
+Ryšys	Savienojums
+Ratukas slenka langą po rodykle	Ritināt logu zem rādītāja
+Num Lock įjungtas nuo pradžių	Num Lock ieslēgts startējot
+Shift penkis kartus	Shift piecas reizes
+Lipnūs klavišai	Taustiņu ķēde
+Rodyklė	Rādītājs
+Rodyklės dydis	Rādītāja izmērs
+Slėpti rašant	Paslēpt rakstot
+Rasti paspaudus Ctrl	Atrast ar Ctrl
+Kaip buvo	Kā bija
+Failai	Faili
+Failų parinkimo langas	Failu atlasītājs
+Iškarpinė	Starpliktuve
+Nėra teisės	Nav atļaujas
+Naudoja {0}	Izmanto {0}
+Jo čia nebėra	Vairs nav šeit
+Per ilgas pavadinimas	Pārāk garš nosaukums
+Failas šiam diskui per didelis	Fails šim diskam ir par lielu
+Nutrūko ryšys	Savienojums pārtrūka
+Aplanko negalima įdėti į jį patį	Mapi nevar ievietot tajā pašā
+Perkelta	Pārvietots
+Pristabdyta	Pauzēts
+Kopijuojama	Kopē
+Perkeliama	Pārvieto
+Grąžinama	Atsauc
+Trinama	Dzēš
+Liko {0} s	Atlikušas {0} s
+į {0}	uz {0}
+Tęsti	Atsākt
+Pristabdyti	Pauzēt
+{0} iš {1}	{0} no {1}
+{0}/s	{0}/s
+Laukia atsakymo	Gaida atbildi
+Jau yra aplanke {0}	Jau ir mapē {0}
+Atkeliaujantis	Jaunais
+Esamas	Esošais
+Visiems likusiems ({0})	Visiem atlikušajiem ({0})
+Palikti abu	Paturēt abus
+Palikti naujesnius	Paturēt jaunākos
+Praleisti	Izlaist
+Pakeisti	Aizstāt
+Reikia	Nepieciešams
+Vis tiek tęsti	Tomēr turpināt
+Ištrinti visam laikui?	Neatgriezeniski dzēst?
+Išvalyti šiukšlinę?	Iztukšot atkritni?
+Nenukopijuota: {0}	Nav nokopēts: {0}
+Neperkelta: {0}	Nav pārvietots: {0}
+Neištrinta: {0}	Nav izdzēsts: {0}
+Bandyti dar kartą	Mēģināt vēlreiz
+Naujausi	Nesenie
+Nukopijuotas {0}	Nokopēts {0}
+Programa ima failus tik iš vieno aplanko	Šī lietotne pieņem failus tikai no vienas mapes
+„{0}“ jau yra	“{0}” jau pastāv
+Įrašyti	Saglabāt
+Įrašyti kaip	Saglabāt kā
+Rodyklė pelei	Rādītājs
+Strėlė	Bultiņa
+Linija	Līnija
+Rėmelis	Rāmis
+Pieštukas	Pildspalva
+Žymeklis	Marķieris
+Tekstas	Teksts
+Numeris	Numurs
+Kvadratėliai	Pikseļi
+Atšaukti veiksmą	Atsaukt
+Grąžinti veiksmą	Atkārtot
+Tekstas iš nuotraukos	Teksts no attēla
+Įrašyti vaizdą	Ierakstīt video
+Prisegti virš visko	Paturēt virspusē
+Išsaugoti	Saglabāt
+Ekrano nuotrauka {0}	Ekrānuzņēmums {0}
+Neseniai naudoti	Nesen lietotie
+Įklijuoti be formatavimo	Ielīmēt bez formatējuma
+Jaustukai	Emocijzīmes
+Ženklai	Zīmes
+Veidukai	Sejiņas
+Žmonės	Cilvēki
+Gyvūnai ir gamta	Dzīvnieki un daba
+Maistas ir gėrimai	Ēdieni un dzērieni
+Laisvalaikis	Brīvais laiks
+Kelionės ir vietos	Ceļojumi un vietas
+Daiktai	Priekšmeti
+Simboliai	Simboli
+Skyryba	Pieturzīmes
+Valiutos	Valūtas
+Matematika	Matemātika
+Rodyklės	Rādītāji
+Raidės	Burti
+šypsena, džiaugsmas	smaids, prieks, laimīgs
+juokas, juokinga	smiekli, jautri
+meilė, širdis	mīlestība, sirds
+bučinys	skūpsts, buča
+liūdesys, ašaros, verkti	skumjas, asaras, raudāt
+pyktis	dusmas, dusmīgs
+baimė	bailes, nobijies
+nuostaba	pārsteigums
+miegas, pavargęs	miegs, noguris
+liga, serga	slims, slimība
+karšta	karsti, karstums
+šalta	auksti, aukstums
+galvoti, mintis	domāt, doma
+mirktelėti	piemiegt aci
+liežuvis	mēle
+tyla, paslaptis	klusums, noslēpums
+apkabinti	apskāviens, apskaut
+šventė, vakarėlis	svētki, ballīte
+gimtadienis	dzimšanas diena
+mirtis, kaukolė	nāve, galvaskauss
+velnias	velns
+vaiduoklis	spoks
+robotas, ateivis	robots, citplanētietis
+klounas	klauns
+kakutis	kakas
+ranka	roka
+gerai, patinka, nykštys	labi, patīk, īkšķis
+blogai, nepatinka	slikti, nepatīk
+ploti, bravo	aplausi, bravo
+ačiū, prašau, malda	paldies, lūdzu, lūgšana
+jėga, raumuo	spēks, muskulis
+pirštas	pirksts
+labas, sveikas, iki	sveiki, čau, atā
+susitarta	sarunāts, vienošanās
+pergalė, taika	uzvara, miers
+akis, žiūrėti	acs, skatīties
+burna, lūpos	mute, lūpas
+ausis	auss
+nosis	deguns
+kūdikis, vaikas	mazulis, bērns
+šeima, tėvai	ģimene, vecāki
+vyras	vīrietis
+moteris	sieviete
+darbas, biuras	darbs, birojs
+gydytojas, vaistai, ligoninė	ārsts, zāles, slimnīca
+policija	policija
+gaisrininkas	ugunsdzēsējs
+karalius, karūna	karalis, kronis
+virėjas, gaminti	pavārs, gatavot
+mokytojas, mokykla	skolotājs, skola
+nežinau	nezinu
+bėgti	skriet
+šokti	dejot, deja
+šuo	suns
+katė	kaķis
+pelė	pele
+triušis, kiškis	trusis, zaķis
+lapė, vilkas	lapsa, vilks
+meška	lācis
+arklys, vienaragis	zirgs, vienradzis
+karvė	govs
+kiaulė	cūka
+beždžionė	pērtiķis
+liūtas, tigras	lauva, tīģeris
+paukštis, višta	putns, vista
+žuvis, banginis	zivs, valis
+gyvatė, drakonas	čūska, pūķis
+vabzdys, bitė, voras	kukainis, bite, zirneklis
+gėlė, rožė	zieds, puķe, roze
+medis, augalas, lapas	koks, augs, lapa
+grybas	sēne
+saulė	saule
+mėnulis, naktis	mēness, nakts
+žvaigždė	zvaigzne
+debesis, lietus, orai	mākonis, lietus, laiks
+sniegas, žiema	sniegs, ziema
+ugnis	uguns
+vanduo, lašas, jūra	ūdens, piliens, jūra
+vaivorykštė	varavīksne
+žaibas, elektra	zibens, elektrība
+žemė, pasaulis	zeme, pasaule
+vaisius, obuolys, uogos	auglis, ābols, ogas
+daržovė	dārzenis
+duona	maize
+sūris	siers
+mėsa	gaļa
+pica, mėsainis	pica, burgers
+kiaušinis	ola
+maistas, valgyti	ēdiens, ēst
+ryžiai, sušiai	rīsi, suši
+ledai	saldējums
+tortas, saldumynai, šokoladas	torte, saldumi, šokolāde
+kava, arbata	kafija, tēja
+alus	alus
+vynas, šampanas	vīns, šampanietis
+gėrimas	dzēriens
+kamuolys, futbolas, krepšinis	bumba, futbols, basketbols
+sportas	sports, treniņš
+laimėti, taurė, medalis	uzvarēt, kauss, medaļa
+žaidimas	spēle
+muzika, daina	mūzika, dziesma
+filmas, kinas	filma, kino
+nuotrauka, fotoaparatas	foto, fotoaparāts
+menas, dažai	māksla, krāsas
+magija	maģija
+automobilis	auto, mašīna
+autobusas, traukinys, metro	autobuss, vilciens, metro
+sunkvežimis, traktorius	kravas auto, traktors
+lėktuvas, skrydis	lidmašīna, lidojums
+laivas	kuģis, laiva
+dviratis, motociklas	velosipēds, motocikls
+raketa, kosmosas	raķete, kosmoss
+namas, namai	māja, mājas
+miestas, pastatas	pilsēta, ēka
+kelionė, atostogos, paplūdimys	ceļojums, atvaļinājums, pludmale
+kalnas, stovykla	kalns, kempings, telts
+bažnyčia	baznīca
+laikas, laikrodis	laiks, pulkstenis
+kalendorius, data	kalendārs, datums
+telefonas, skambinti	telefons, zvanīt
+kompiuteris	dators
+lemputė, šviesa, idėja	spuldze, gaisma, ideja
+pinigai, mokėti	nauda, maksāt
+pirkti, parduotuvė	pirkt, iepirkties, veikals
+dovana	dāvana
+laiškas, paštas, siunta	vēstule, pasts, sūtījums
+knyga, skaityti	grāmata, lasīt
+rašyti, pieštukas	rakstīt, zīmulis
+žirklės, kirpti	šķēres, griezt
+failas, aplankas, dokumentas	fails, mape, dokuments
+diagrama, augimas	diagramma, izaugsme
+vieta, prisegti	vieta, piespraust
+spyna, raktas, saugu	slēdzene, atslēga, drošs
+įrankiai, taisyti	instrumenti, labot
+bomba, sprogimas	bumba, sprādziens
+šiukšlės, rūšiuoti	atkritumi, šķirot
+ieškoti	meklēt
+skambutis, pranešimas, garsas	zvans, paziņojums, skaņa
+mokslas	zinātne
+valyti, plauti	tīrīt, mazgāt
+dėmesio, pavojus	uzmanību, briesmas
+taip, varnelė, padaryta	jā, ķeksītis, izdarīts
+ne, kryžiukas	nē, krustiņš
+klausimas	jautājums
+šauktukas, svarbu	izsaukuma zīme, svarīgi
+rodyklė	bultiņa
+skaičius	skaitlis, cipars
+vėliava	karogs
+apskritimas	aplis
+kvadratas	kvadrāts
+Helovinas	Helovīns
+vestuvės	kāzas
+drabužiai, suknelė	drēbes, kleita
+batai	kurpes, apavi
+kepurė, skrybėlė	cepure
+makiažas, grožis, nagai	grims, skaistums, nagi
+krepšys, rankinė	soma, somiņa
+akiniai	brilles
+žiedas, deimantas	gredzens, dimants
+euras	eiro
+doleris	dolārs
+svaras sterlingų	sterliņu mārciņa
+laipsnis, temperatūra	grāds, temperatūra
+brūkšnys	domuzīme, defise
+kabutės	pēdiņas
+begalybė	bezgalība
+autorių teisės, prekės ženklas	autortiesības, preču zīme
+pliusas, minusas, daugyba	pluss, mīnuss, reizināt
+lygu, nelygu	vienāds, nav vienāds
+raudona	sarkans
+oranžinė	oranžs
+geltona	dzeltens
+žalia	zaļš
+mėlyna	zils
+violetinė	violets
+rožinė	rozā
+juoda	melns
+balta	balts
+ruda	brūns
+Ekrano įrašas {0}	Ekrāna ieraksts {0}
+Atidaryti su %1	Atvērt ar %1
+Aplankų dydžiai	Mapju izmēri
+Atidaryti kitoje pusėje	Atvērt otrā pusē
+Atsisiųsta	Lejupielādēts
+Ctrl+Shift+T	Ctrl+Shift+T
+Ctrl+T	Ctrl+T
+Ctrl+W	Ctrl+W
+Ctrl+H	Ctrl+H
+DIDŽIOSIOS RAIDĖS	LIELIE BURTI
+Dažni aplankai	Biežās mapes
+Dubliuoti	Dublēt
+Dvi pusės	Divas puses
+Grupuoti	Grupēt
+Grąžinti uždarytą	Atvērt aizvērto
+Keisti dalį	Aizstāt daļu
+Keisti į	Aizstāt ar
+Kiekvienas Žodis	Katrs Vārds
+Kopijuoti į kitą pusę	Kopēt uz otru pusi
+Nauja kortelė	Jauna cilne
+Naujas vardas	Jauns nosaukums
+Nerodyti pradžioje	Nerādīt sākumlapā
+Perkelti į kitą pusę	Pārvietot uz otru pusi
+Perkelti į naują langą	Pārvietot uz jaunu logu
+Pirma raidė	Pirmais burts
+Senas vardas	Vecais nosaukums
+Skirti didžiąsias raides	Atšķirt lielos burtus
+Stulpeliai	Kolonnas
+Uždaryti kitas	Aizvērt pārējās
+data	datums
+mažosios raidės	mazie burti
+vardas	nosaukums
+{0} nepavyko	Neizdevās: {0}
+{0} vardas netinka|{0} vardai netinka|{0} vardų netinka	{0} nosaukumi neder|{0} nosaukums neder|{0} nosaukumu neder
+Visur	Visur
+Viršuje	Augšā
+Apačioje	Apakšā
+Apskritime	Aplī
+Tik arti	Tikai tuvumā
+Tik toli	Tikai tālumā
+Kur nupiešta	Kur uzzīmēts
+Įprastai	Parasti
+Švelniai	Maigi
+Šešėlis	Ēna
+Ištirpimas	Izkušana
+Šviesos banga	Gaismas vilnis
+Kino juosta	Kinolente
+Auksinė valanda	Zelta stunda
+Šaltas rytas	Auksts rīts
+Vakaro mėlis	Zilā stunda
+Matinė	Matēta
+Sidabras	Sudrabs
+Sodri	Piesātināta
+Nespalvota	Melnbalta
+Kryptis	Virziens
+Spalvos stiprumas	Krāsas stiprums
+Žaibai	Zibeņi
+Tėkmė	Plūsma
+Siūbavimas	Šūpošanās
+Bangos ilgis	Viļņa garums
+Gūsiai	Brāzmas
+Iš apačios	No apakšas
+Iš viršaus	No augšas
+Iš kairės	No kreisās
+Iš dešinės	No labās
+Laikosi	Turas
+Bangos	Viļņi
+Blizgesys	Mirdzums
+Atspindys	Atspulgs
+Gyva šviesa	Dzīva gaisma
+Švytėjimas	Spīdums
+Kvėpavimas	Elpošana
+Žvakė	Svece
+Neonas	Neons
+Pobūdis	Raksturs
+Karštis	Karstums
+Garai	Tvaiks
+Storis	Biezums
+Didelis	Liels
+Viena eilutė	Viena rinda
+Dvi eilutės	Divas rindas
+Diena	Diena
+Jautrumas	Jutīgums
+Žiedas	Gredzens
+Banga	Vilnis
+Čia įrašyti negalima	Šeit saglabāt nevar
+Paties fono failo nebėra	Fona faila vairs nav
+Fonas per didelis	Fons ir pārāk liels
+Šis failas sugadintas	Šis fails ir bojāts
+Šiam fonui reikia naujesnio Onyx	Šim fonam vajadzīgs jaunāks Onyx
+Šiame faile nėra paties fono	Šajā failā nav paša fona
+Raibuliai	Riņķi ūdenī
+Perspektyva	Perspektīva
+Biblioteka	Bibliotēka
+Studija	Studija
+Viskas	Viss
+Scenos	Ainas
+Mano	Manas
+Mėgstami	Izlase
+Mėgstamas	Pievienot izlasei
+Nebemėgstamas	Noņemt no izlases
+Mėgstamų dar nėra	Izlasē vēl nekā nav
+Grojaraštis	Saraksts
+Grojaraščiai	Saraksti
+Naujas grojaraštis	Jauns saraksts
+Grojaraštis tuščias	Saraksts ir tukšs
+Į grojaraštį	Pievienot sarakstam
+Išimti iš grojaraščio	Noņemt no saraksta
+Pašalinti grojaraštį	Dzēst sarakstu
+Nustatyti grojaraštį	Iestatīt sarakstu
+Čia dar nieko nėra	Šeit vēl nekā nav
+Pridėti failus	Pievienot failus
+Pridėti aplanką	Pievienot mapi
+Atverti studijoje	Atvērt studijā
+Atverti	Atvērt
+Per visą ekraną	Pilnekrāna režīms
+Dar kartą su kitais nustatymais	Kopija ar citiem iestatījumiem
+Pašalinti iš sąrašo	Noņemt no saraksta
+Grąžinti pašalintus	Atjaunot noņemtos
+Fonas išjungtas	Fons ir izslēgts
+{0} ekranas	{0}. ekrāns
+Onyx šablonas	Onyx veidne
+Šablonas	Veidne
+Šablonai	Veidnes
+Naujas šablonas	Jauna veidne
+Įrašyti kaip šabloną	Saglabāt kā veidni
+Įrašyti į failą	Saglabāt failā
+Įrašyta	Saglabāts
+Nepavyko įrašyti	Neizdevās saglabāt
+Failo nepavyko perskaityti	Neizdevās nolasīt failu
+Šio failo nepavyksta parodyti	Šo failu nevar parādīt
+Gerai	Labi
+Kopijuoti nustatymus	Kopēt iestatījumus
+Įklijuoti nustatymus	Ielīmēt iestatījumus
+Atkurti pradinius	Atiestatīt
+Sluoksniai	Slāņi
+Derinimas	Sapludināšana
+Kur	Kur
+Riba	Robeža
+Spindulys	Rādiuss
+Krašto minkštumas	Malas maigums
+Oras ir šviesa	Laikapstākļi un gaisma
+Magija	Maģija
+Pagyvinti nuotraukos dalį	Atdzīvināt daļu fotoattēla
+Laikrodis ir muzika	Pulkstenis un mūzika
+Piešti sritį	Zīmēt apgabalu
+Keisti sritį	Mainīt apgabalu
+Pažymėti, kas arti	Atzīmēt tuvāko
+Keisti, kas arti	Mainīt tuvāko
+Kas arti	Tuvu
+Teptukas	Ota
+Trintukas	Dzēšgumija
+Lazdelė	Nūjiņa
+Panašumas	Līdzība
+Minkštumas	Maigums
+Ieškoma	Meklē
+Surasti	Atrast
+Dangus	Debesis
+Priglausti prie kraštų	Pielāgot malām
+Baigta	Gatavs
+Panašių kadrų nerasta	Līdzīgi kadri nav atrasti
+Suderinti	Saskaņot
+Pabaigos jungtis	Cilpas savienojums
+Kadras	Kadrs
+Artinimas	Tuvinājums
+Grąžinti į vidurį	Centrēt
+Kontrastas	Kontrasts
+Šešėliai	Ēnas
+Šviesios vietos	Gaišās vietas
+Šiluma	Siltums
+Atspalvio stiprumas	Toņa stiprums
+Grūdėtumas	Graudainums
+Be spalvos	Bez toņa
+Kadrai per sekundę	Kadri sekundē
+Ilsėtis, kai žaidžiama	Apturēt spēļu laikā
+Vienas vaizdas per visus ekranus	Viens attēls pa visiem ekrāniem
+Šis fonas jau pridėtas	Šis fons jau ir pievienots
+Pridėti šį foną	Pievienot šo fonu
+Kas kurį laiką	Ik pēc laika
+Pagal valandą	Pēc stundas
+Įjungus	Ieslēdzot
+Kas	Ik pēc
+Atsitiktine tvarka	Nejaušā secībā
+Vis kitoks	Katrreiz cita
+Kitas fonas	Nākamais fons
+Ramybė	Miers
+Lietaus vakaras	Lietains vakars
+Žiemos rytas	Ziemas rīts
+Kinas	Kino
+Sapnas	Sapnis
+Giedra naktis	Skaidra nakts
+Ruduo	Rudens
+Sena juosta	Sena filma
+Švarus vaizdas	Tīrs attēls
+Rašant eiti į failą	Rakstot pāriet uz failu
+Dainos mygtukai peržiūroje	Mūzikas vadība priekšskatījumā
+Ant ikonų	Uz ikonām
+Eiga ir ženkleliai	Norise un nozīmītes
+Atverti užtemptus failus	Atvērt uzvilktos failus
+Neseniai atverti failai meniu	Nesenie faili izvēlnē
+Klavišų deriniai	Īsinājumtaustiņi
+Perjungti langus	Pārslēgt logus
+Visi langai	Visi logi
+Ekrano nuotrauka	Ekrānuzņēmums
+Ekrano įrašas	Ekrāna ieraksts
+Filmuojant įrašyti kompiuterio garsą	Ierakstīt datora skaņu
+Filmuojant įrašyti mikrofoną	Ierakstīt mikrofonu
+Pažymėti viską	Atlasīt visu
+Jungtis	Savienot
+Jungiamasi…	Savienojas…
+Slaptažodis	Parole
+Neteisingas slaptažodis	Nepareiza parole
+Atsijungti nuo tinklo	Atvienot
+Prisijungti nepavyko	Neizdevās savienot
+Įjungti vietos nustatymą	Ieslēgt atrašanās vietu
+Prisiminti skirtukus	Atcerēties cilnes
+Neseniai atverti failai pradžioje	Nesenie faili sākumlapā
+Prijungta prie elektros	Pievienots strāvai
+Pervadinti kelis failus kartu	Pārdēvēt vairākus failus reizē
+Už to, kas arti	Aiz tuvākā
+Apversti sritį	Apvērst apgabalu
+Tikras gylis	Īsts dziļums
+Ratu	Pa apli
+Gilyn	Dziļumā
+Į šoną	Uz sāniem
+Iš rankų	No rokas
+Vertigo	Vertigo
+Pelės pėdsakas	Peles pēdas
+Žvaigždžių dulkės	Zvaigžņu putekļi
+Burbulai	Burbuļi
+Redaguoti	Rediģēt
+Atidaryti aplanką	Atvērt mapi
+Laisvas	Brīvs
+Originalus	Oriģināls
+Posvyris	Slīpums
+Prieš	Pirms
+Sodrumas	Piesātinājums
+Spausdinti	Drukāt
+Nepavyko išspausdinti	Neizdevās izdrukāt
+Pakartoti veiksmą	Atcelt atsaukšanu
+Pakeitimai atmesti	Izmaiņas atmestas
+Išskleisti	Izvilkt
+Išskleisti viską	Izvilkt visu
+Išskleidžiama	Izvelk
+Išskleista	Izvilkts
+Suspaudžiama	Saspiež
+Suspausta	Saspiests
+Nepavyko atverti archyvo	Neizdevās atvērt arhīvu
+Ctrl+C	Ctrl+C
+Archyvai atsidaro kaip aplankai	Atvērt arhīvus kā mapes
+Aplankai atsidaro iškart	Atvērt mapes uzreiz
+Vykdyti	Palaist
+Pasirinkti paveikslą	Izvēlēties attēlu
+Laikrodis, užrašai ir paveikslai	Pulkstenis, teksts un attēli
+Užrašas	Uzraksts
+Paveikslas	Attēls
+Tarpai	Atstarpes
+Pasukimas	Pagriešana
+Paprastas	Vienkāršs
+Platus	Plats
+Knyginis	Ar serifiem
+Ranka rašytas	Rokrakstā
+Siauras	Šaurs
+Raštas	Fonts
+Stovi	Stāv
+Plūduriuoja	Peld
+Siūbuoja	Šūpojas
+Sukasi	Griežas
+Pulsuoja	Pulsē
+Praskrenda	Lido garām
+Atgaivinti	Atdzīvināt
+Grafika	Grafika
+{0} MB/s	{0} MB/s
+Reikia administratoriaus	Vajadzīgs administrators
+Be jo Windows sustos	Bez tā Windows apstāsies
+Vis tiek baigti	Tomēr beigt
+Pirmenybė	Prioritāte
+Aukšta	Augsta
+Didesnė	Virs normālās
+Normali	Normāla
+Mažesnė	Zem normālās
+Žema	Zema
+Rodyti procesus	Rādīt procesus
+Slėpti procesus	Slēpt procesus
+Paleisti darbalaukį iš naujo	Restartēt darbvirsmu
+Rodyti langą	Rādīt logu
+Baigti su viskuo, ką paleido	Beigt ar visu, ko tas palaida
+iš {0}	no {0}
+Skaito	Lasa
+Rašo	Raksta
+Užimtas	Aizņemts
+Gauna	Saņem
+Siunčia	Sūta
+Neatsako	Nereaģē
+Baigti	Beigt
+Virš kitų langų	Vienmēr virspusē
+Windows užduočių tvarkytuvė	Windows uzdevumu pārvaldnieks
+Neužsidaro	Neaizveras
+Plėtinys	Paplašinājums
+Efektyvumo režimas	Efektivitātes režīms
+Puslapis	Lapa
+Žodžiai	Vārdi
+Eilė	Rinda
+Lygus	Neitrāls
+Bosai	Basi
+Balsas	Balss
+Ryškus	Spilgts
+Tyliai	Klusi
+{0} neprijungtas	{0} nav pievienots
+Ieškoti visur	Meklēt visur
+Pervadinta	Pārdēvēts
+Išjungti Onyx?	Izslēgt Onyx?
+Nutraukti ir išjungti	Pārtraukt un izslēgt
+Išjungti, kai baigs	Izslēgt, kad pabeigts
+Siūlyti anuliuoti	Piedāvāt atsaukt
+PDF failų peržiūros	PDF priekšskatījumi
+Žiedai	Gredzeni
+Mėnulio vartai	Mēness vārti
+Horizontas	Horizonts
+Paukščiai	Putni
+Planeta	Planēta
+Šviesos kryptis	Gaismas virziens
+Oras priešais	Dūmaka priekšā
+Mėnulis	Mēness
+Su žiedais	Ar gredzeniem
+Dujų milžinė	Gāzes milzis
+Žemė	Zeme
+Ugninė	Kvēlojoša
+Šiaurės naktis	Ziemeļu nakts
+Kitas pasaulis	Cita pasaule
+Mėnesiena	Mēnessgaisma
+Gylis pagal pelę	Dziļums seko pelei
+Langų išdėstymas	Logu izkārtojums
+Tarpas tarp langų	Atstarpe starp logiem
+Onyx dar kopijuoja failus. Palaukite, kol baigs, ir bandykite iš naujo.	Onyx vēl kopē failus. Pagaidiet, līdz tas pabeigs, un mēģiniet vēlreiz.
+Dar kopijuojami failai. Nutraukti kopijavimą?	Faili vēl tiek kopēti. Pārtraukt kopēšanu?
+Palikti jūsų nustatymus, paveikslėlius ir prisegtą iškarpinę?	Paturēt jūsu iestatījumus, attēlus un piesprausto starpliktuvi?
+Onyx pašalintas, bet ne viskas „Windows“ grąžinta, kaip buvo.	Onyx ir noņemts, bet ne viss sistēmā Windows ir atjaunots, kā bija.
+Įdiekite Onyx dar kartą ir vėl pašalinkite: jo užrašai palikti.	Instalējiet Onyx vēlreiz un atkal noņemiet: tā piezīmes ir saglabātas.
+Rasta tekste	Atrasts tekstā
+Ieškoti ir failų tekste	Meklēt arī failu tekstā
+Orbita	Orbīta
+Debesų aplankai šone	Mākoņa mapes sānjoslā
+Telefonai ir fotoaparatai šone	Tālruņi un kameras sānjoslā
+Atrakinkite įrenginį ir leiskite prieigą jo ekrane	Atbloķējiet ierīci un atļaujiet piekļuvi tās ekrānā
+Kopijuoti į „{0}“	Kopēt uz “{0}”
+{0} neatsako	{0} neatbild
+Dangaus salos	Debesu salas
+Diskas apsaugotas nuo įrašymo	Disks ir aizsargāts pret rakstīšanu
+Nepavyko sukurti	Neizdevās izveidot
+Saugiai atjungti	Droši izņemt
+Diskas užrakintas	Disks ir bloķēts
+Atrakinti	Atbloķēt
+Įjungti	Ieslēgt
+Pradžios juosta	Uzdevumjosla
+Visuose ekranuose	Visos ekrānos
+Tik pagrindiniame	Tikai galvenajā
+Failo duomenys prie pelės	Faila informācija pie rādītāja
+Dydis virš langų	Izmērs virs logiem
+Sumažėjimo delsa	Aizture pirms samazināšanās

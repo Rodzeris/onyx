@@ -1,0 +1,1490 @@
+30 kadrų	30 fps
+Agatas	瑪瑙
+Atspalvis	色相
+Audra	嵐
+Automatiškai	自動
+Be perėjimo	切り替え効果なし
+Bokeh	玉ボケ
+Debesys	雲
+Dulkės	ほこり
+Efektai	エフェクト
+Fonas	壁紙
+Galaktika	銀河
+Garsas	サウンド
+Gelmė	深海
+Greitis	速度
+Gylis	奥行き
+Ieškoma panašiausių kadrų	一致するフレームを検索中
+Išjungti	オフにする
+Jonvabaliai	ホタル
+Judesys	動き
+Juodoji skylė	ブラックホール
+Kiekis	量
+Kopos	砂丘
+Kraštų tamsa	周辺減光
+Kristalas	クリスタル
+Lapai	木の葉
+Lašai	水滴
+Lietus	雨
+Lietus už lango	雨の窓辺
+Migla	もや
+Monolitas	モノリス
+Muzikos ritmas	音楽のビート
+Nakties kopos	夜の砂丘
+Naudojant bateriją	バッテリー使用時
+Nepavyko nustatyti fono	壁紙を設定できませんでした
+Nustatyta	適用済み
+Nustatyti	適用
+Nėra	利用不可
+Oniksas	オニキス
+Pabaiga	終了
+Paros šviesa	時間帯の光
+Pašvaistė	オーロラ
+Perėjimas	クロスフェード
+Pilnai	フル
+Pradžia	開始
+Rūkas	霧
+Slinkimas	ゆっくり移動
+Sniegas	雪
+Sotis	彩度
+Spalva	色
+Spinduliai	光の筋
+Stabdyti	一時停止
+Stiklas	ガラス
+Stiprumas	強さ
+Suderinti pradžią ir pabaigą	始まりと終わりを合わせる
+Suliejimas	ぼかし
+Trukmė	長さ
+Tušas	墨
+Vaizdo įrašai ir nuotraukos	ビデオと写真
+Vaizdo įrašas	ビデオ
+Vandenynas	海
+Vanduo	水
+Visas	フル
+Visi ekranai	すべてのディスプレイ
+{0} %	{0}%
+{0} s	{0} 秒
+Šilkas	シルク
+Šviesa	光
+Šviesumas	明るさ
+Žarijos	残り火
+Žiedlapiai	花びら
+Žvaigždės	星
+(be temos)	(件名なし)
+Administratorius	管理者
+Adresatai	連絡先
+Albumai	アルバム
+Albumas	アルバム
+Alt+Enter	Alt+Enter
+Ametistas	アメジスト
+Ankstesnė	前へ
+Antra Kalėdų diena	クリスマスの翌日
+Antra Velykų diena	復活祭の月曜日
+Anuliuoti	元に戻す
+Aplankai	フォルダー
+Aplankas	フォルダー
+Aplankas:	フォルダー:
+Aplankus atidaryti Onyx naršyklėje	フォルダーを Onyx で開く
+Aplankų spalva	フォルダーの色
+Apversti	反転
+Archyvai	アーカイブ
+Archyvas	アーカイブ
+Archyvas sugadintas arba apsaugotas slaptažodžiu	アーカイブが破損しているか、パスワードで保護されています
+Atgal	戻る
+Atidaro	プログラム
+Atidaryti	開く
+Atidaryti Onyx	Onyx を開く
+Atidaryti Onyx Grotuve	Onyx プレーヤーで開く
+Atidaryti failą…	ファイルを開く…
+Atidaryti naujame lange	新しいウィンドウで開く
+Atidaryti su	プログラムから開く
+Atidaryti su…	プログラムから開く…
+Atidaryti terminale	ターミナルで開く
+Atidaryti šalinimo langą	アンインストール画面を開く
+Atidaryti „Onyx“ lange	Onyx で開く
+Atkarpa nebekartojama	区間リピートをオフにしました
+Atkarpa nuo {0}	{0} から区間リピート
+Atkurti	元に戻す
+Atlikėjai	アーティスト
+Atlikėjas	アーティスト
+Atmintis	メモリ
+Atnaujinimo dažnis	リフレッシュ レート
+Atnaujinti	最新の情報に更新
+Atsarginės kopijos	バックアップ
+Atsegti	ピン留めを外す
+Atsegti nuo juostos	タスクバーからピン留めを外す
+Atsijungti	サインアウト
+Atsisiuntimai	ダウンロード
+Atstatyti	リセット
+Atverti aplanką	フォルダーを開く
+Atverti failą	ファイルを開く
+Atverti kita programa	別のアプリで開く
+Atverti paštą	メールを開く
+Atvirkščiai	降順
+Atšaukti	キャンセル
+Aukštis	高さ
+Autorius	作成者
+Baigti užduotį	タスクの終了
+Balta šviesa	白い光
+Baterija	バッテリー
+Baterijos naudojimas	バッテリーの使用状況
+Be judesio	なし
+Belaidis ekranas	ワイヤレス ディスプレイ
+Bendrinti internetą telefonui	モバイル ホットスポット
+Bluetooth ir įrenginiai	Bluetooth とデバイス
+Bluetooth nerasta	Bluetooth が見つかりません
+Būgnai kairėje, balsas dešinėje	ドラムは左、ボーカルは右
+Būklė	バッテリーの状態
+Ctrl	Ctrl
+Ctrl+Shift+N	Ctrl+Shift+N
+Ctrl+V	Ctrl+V
+DNS ir adapteriai	DNS とアダプター
+Dabar	再生中
+Dabar neužmigti	今すぐスリープを防ぐ
+Dainos	曲
+Dangtis ir maitinimo mygtukas	カバーと電源ボタン
+Dar	その他
+Darbalaukio fonas	デスクトップの背景
+Darbalaukio fonas pakeistas	デスクトップの背景を変更しました
+Darbalaukis	デスクトップ
+Darbo diena	メーデー
+Data	日付
+Daugiau	その他
+Dažnis	サンプル レート
+Del	Del
+Demonstracija	スライドショー
+Dešinio klavišo meniu	右クリック メニュー
+Dešinysis	右
+Dešinysis mygtukas dviem pirštais	2 本指で右クリック
+Didelės	大
+Didelės nuotraukos	大きい写真
+Didelės piktogramos	大アイコン
+Didinti	拡大
+Didinti dviem pirštais	ピンチ操作でズーム
+Didėjimas po žymekliu	ポイント時に拡大
+Dirbti taupiai	効率モード
+Diskai	ドライブ
+Diskai ir skirsniai	ディスクとボリューム
+Diskas	ドライブ
+Diskas {0}	ドライブ {0}
+Diske per mažai vietos	ディスクの空き容量が足りません
+Dokumentai	ドキュメント
+Dokumentas	ドキュメント
+Duomenų naudojimas	データ使用状況
+Dvi greta	並べて比較
+Dvigubas spustelėjimas	ダブルクリック
+Dydis	サイズ
+Ekranas	ディスプレイ
+Ekranas užgęsta po	画面の電源を切るまでの時間
+Ekrano padėtis	画面の向き
+Ekspozicija	露出
+Ekvalaizeris	イコライザー
+El. paštas ir paskyros	メールとアカウント
+Enter	Enter
+Failas	ファイル
+Failas tuščias	ファイルが空です
+Failas {0}	{0} ファイル
+Failo atverti nepavyko	ファイルを開けませんでした
+Failo nebėra	ファイルが見つかりません
+Failo „{0}“ Windows atverti nemoka	Windows では「{0}」を開けません
+Failą naudoja kita programa	ファイルは別のアプリで使用中です
+Filmai	映画
+Filmus atidaro	ビデオを開くアプリ
+Fono spalvingumas	背景の彩度
+Fotoaparatas	カメラ
+Fotografuota	撮影日時
+Galia	電源モード
+Gamintojas	製造元
+Garsas išjungtas	サウンド オフ
+Garsas {0}	音量 {0}
+Garsas įjungtas	サウンド オン
+Garso įrenginio nėra	オーディオ デバイスがありません
+Garsui trūksta „{0}“ kodeko	オーディオ コーデック「{0}」がありません
+Garsumas	音量
+Gauta / išsiųsta	受信 / 送信
+Gauti kodeką	コーデックを入手
+Geltona	黄
+Grafitas	グラファイト
+Greitas	速い
+Greiti jungikliai	クイック設定
+Groja čia	ここで再生中
+Groti	再生
+Groti kitą	次に再生
+Grotuvas	プレーヤー
+Grotuvas juostoje	タスクバーのプレーヤー
+Grotuvo plotis	プレーヤーの幅
+Grotuvo šviesa	プレーヤーの光
+Grąžinta	元に戻しました
+Grąžinti	元に戻す
+Grąžinti Windows juostą	Windows のタスクバーに戻す
+Gulsčias	横
+Gulsčias apverstas	横 (反対向き)
+IP adresas	IP アドレス
+Ieškoma dainų	曲を検索中
+Ieškoti	検索
+Ieškoti internete	Web を検索
+Ieškoti internete „{0}“	Web で「{0}」を検索
+Ieškoti naujinimų	更新プログラムのチェック
+Ieškoti programų, failų, nustatymų	アプリ、ファイル、設定を検索
+Ieškoti tarp {0} programos|Ieškoti tarp {0} programų|Ieškoti tarp {0} programų	{0} 個のアプリから検索
+Ikonos	アイコン
+Ikonų dydis	アイコンのサイズ
+Ilgo pavadinimo greitis	長いタイトルの速度
+Informacija	詳細
+Iš baterijos	バッテリー使用中
+Iš fono	壁紙から
+Iš viso	合計
+Išeiti iš viso ekrano	全画面表示を終了
+Išjungta	オフ
+Iškirpti	切り取り
+Išklotinės	並べて表示
+Išsamiai	詳細
+Išsaugoti kadrą	フレームを保存
+Išsaugoti kopiją	コピーを保存
+Išsaugoti tinklai	既知のネットワーク
+Išskleisti čia	ここに展開
+Ištrinta	削除しました
+Ištrinti	削除
+Ištrinti visam laikui	完全に削除
+Išvaizda	外観
+Išvaizda ir spalvos	外観と色
+Išvalyti	すべてクリア
+Išvalyti visas	すべてクリア
+Išvalyti šiukšlinę	ごみ箱を空にする
+Jautrumas garsui	音への感度
+Joninės	夏至祭
+Judėjimas	動き
+Juosta	タスクバー
+Juosta ir muzika	タスクバーと音楽
+Juosta ir muzikos šviesa	タスクバーと音楽の光
+Jutiklinis kilimėlis	タッチパッド
+Jūsų duomenys ir nuotrauka	ユーザーの情報と写真
+Kadrai	フレーム
+Kadrai per s	フレーム数/秒
+Kadras išsaugotas	フレームを保存しました
+Kadras nukopijuotas	フレームをコピーしました
+Kadras įrašytas	フレームを保存しました
+Kadro įrašyti nepavyko	フレームを保存できませんでした
+Kadrų dažnis	フレーム率
+Kaip Windows	Windows と同じ
+Kaip tema	テーマと同じ
+Kairysis	左
+Kalba	言語
+Kalbos	言語
+Kalbos ir klaviatūros	言語とキーボード
+Kalbėjimas	音声認識
+Kalendorius	カレンダー
+Kalėdos	クリスマス
+Kamera	カメラ
+Kampų apvalumas	角の丸み
+Kartojama	リピート オン
+Kartoti	リピート
+Kartoti dainą	この曲をリピート
+Kartoti iki čia	ここまでリピート
+Kartoti nuo čia	ここからリピート
+Kartoti pradeda po	表示までの待ち時間
+Kas prieinama programoms	アプリのアクセス許可
+Kas rodoma juostoje	タスクバーに表示する項目
+Kas užima vietą	使用容量の内訳
+Keisti	変更
+Keli ekranai	複数のディスプレイ
+Kelias nukopijuotas	パスをコピーしました
+Kilimėlio greitis	タッチパッドの速度
+Kintanti	移り変わる色
+Kita	次へ
+Kiti	その他
+Kiti naudotojai	他のユーザー
+Kitų programų ženklai	システム トレイ アイコン
+Klaviatūra	キーボード
+Klaviatūros kalba	キーボードの言語
+Kodas	コード
+Kodekas	コーデック
+Kokybė	品質
+Kompiuterio apkrova	システムの負荷
+Kompiuteris	コンピューター
+Kompiuteris užmiega po	スリープ状態にするまでの時間
+Kopija išsaugota	コピーを保存しました
+Kopijuojama…	コピー中…
+Kopijuoti	コピー
+Kopijuoti adresą	アドレスをコピー
+Kopijuoti kadrą	フレームをコピー
+Kopijuoti kelią	パスのコピー
+Kopijuoti nuotrauką	写真をコピー
+Kraunama	充電中
+Krašto linija	縁の線
+Kur groja	出力デバイス
+Kūrinys	タイトル
+Kūrėjo režimas	デベロッパー モード
+Kūčios	クリスマス イブ
+Labai didelės	特大
+Laidinis	イーサネット
+Laidinis tinklas	イーサネット
+Laikas ir kalba	時刻と言語
+Laikas ir laiko juosta	日時とタイム ゾーン
+Laikas nustatomas automatiškai	時刻は自動的に設定されます
+Laikas nustatomas ranka	時刻は手動で設定されます
+Laikinieji failai	一時ファイル
+Laikmena	リムーバブル ドライブ
+Laikrodis	時計
+Laisva	空き
+Laisva diske	ドライブの空き容量
+Laisva iš {0}	空き / {0}
+Laisva {0} iš {1}	空き領域 {0}/{1}
+Langai	ウィンドウ
+Langai per visą ekraną, juosta iškirpta	タスクバー部分を切り抜いた全画面ウィンドウ
+Langai virš ikonos	アイコンの上にプレビュー
+Lango peržiūra užvedus	ポイント時にウィンドウをプレビュー
+Langų pagrindas	ウィンドウの背景
+Langų peržiūra	ウィンドウのプレビュー
+Langų stilius	ウィンドウのスタイル
+Laukia	待機中
+Laukia {0} naujinimas|Laukia {0} naujinimai|Laukia {0} naujinimų	{0} 件の更新プログラムが待機中
+Ledas	氷
+Leidžiama	許可
+Leisti	再生
+Lentelė	スプレッドシート
+Lentelės	スプレッドシート
+Liko {0} min.	残り {0} 分
+Liko {0} val. {1} min.	残り {0} 時間 {1} 分
+Linijos storis	線の太さ
+Lėktuvo režimas	機内モード
+Lėtas	遅い
+Maitinimas	電源
+Maitinimas ir baterija	電源とバッテリー
+Maišyti	シャッフル
+Mastelis	拡大/縮小
+Matmenys	大きさ
+Mažinti	縮小
+Mažos	小
+Mažos nuotraukos	小さい写真
+Mažos piktogramos	小アイコン
+Metai	年
+Mikrofonas	マイク
+Mikrofono jautrumas	マイクのレベル
+Mindaugo karūnavimas	ミンダウガス王戴冠の日
+Miniatiūra	縮小版
+Miškas	森
+Muzika	ミュージック
+Muzika ir vaizdo įrašai	ミュージックとビデオ
+Muzikos aplankas tuščias	ミュージック フォルダーは空です
+Muzikos šviesa	音楽の光
+Muziką atidaro	音楽を開くアプリ
+Mėlyna	青
+Naktinė šviesa	夜間モード
+Naktinės šviesos stiprumas	夜間モードの強さ
+Naktis	夜
+Namai	ホーム
+Naršyklė	エクスプローラー
+Naršyklėje neprisijungta prie „Gmail“	ブラウザーで Gmail にログインしていません
+Naudojama	使用中
+Naujas	新規作成
+Naujas aplankas	新しいフォルダー
+Naujas laiškas	新規メール
+Naujas langas	新しいウィンドウ
+Naujas skirtukas	新しいタブ
+Naujas tekstas	新しいテキスト
+Nauji pranešimai	新しい通知
+Naujieji metai	元日
+Naujinimai	更新プログラム
+Naujinimai pristabdyti	更新は一時停止中です
+Naujų pranešimų nėra	新しい通知はありません
+Nebekartojama	リピート オフ
+Nebekartoti atkarpos	区間リピートを解除
+Nekeičiama	固定
+Nepasirinkta	未選択
+Nepavyko	失敗
+Nepavyko atidaryti	開けませんでした
+Nepavyko atverti šio aplanko	このフォルダーを開けませんでした
+Nepavyko grąžinti	元に戻せませんでした
+Nepavyko išsaugoti	保存できませんでした
+Nepavyko išskleisti	展開できませんでした
+Nepavyko ištrinti	削除できませんでした
+Nepavyko nukopijuoti	コピーできませんでした
+Nepavyko pakeisti fono	背景を変更できませんでした
+Nepavyko paleisti	再生できませんでした
+Nepavyko pervadinti	名前を変更できませんでした
+Nepavyko suspausti	圧縮できませんでした
+Nepriklausomybės atkūrimo diena	リトアニア独立回復記念日
+Neprisijungta	未接続
+Nerasta	見つかりません
+Nerodyti juostoje	タスクバーに表示しない
+Nerodyti sąraše	一覧に表示しない
+Neseniai atidaryti	最近開いた項目
+Neseniai atverta	最近開いた項目
+Neseniai atverti	最近開いた項目
+Neskaitytų laiškų nėra	未読メールはありません
+Netrukdyti	応答不可
+Netrukdyti pagal laiką	応答不可のスケジュール
+Neturite teisės atverti šio aplanko	このフォルダーを開くアクセス許可がありません
+Neužmigti	スリープを防ぐ
+Nežinomas atlikėjas	不明なアーティスト
+Niekada	なし
+Niekas neprijungta	接続中のデバイスはありません
+Nieko nerasta	見つかりませんでした
+Nukopijuota	コピーしました
+Nuotrauka	写真
+Nuotrauka nukopijuota	写真をコピーしました
+Nuotraukas atidaro	写真を開くアプリ
+Nuotraukos	写真
+Nuotraukos ir vaizdo įrašai	写真とビデオ
+Nuotraukų juosta	フィルムストリップ
+Nuotraukų nėra	写真はありません
+Nustatymai	設定
+Nustatyti fonu	背景として設定
+Nutildyta	ミュート中
+Nutildyti	ミュート
+Nėra teisės rašyti į šį aplanką	このフォルダーへの書き込み許可がありません
+Nėra tinklo	ネットワークなし
+Objektyvas	レンズ
+Onyx Grotuvas	Onyx プレーヤー
+Onyx Nuotraukos	Onyx フォト
+Onyx aplankų ikonos	Onyx のフォルダー アイコン
+Onyx darbalaukis	Onyx デスクトップ
+Onyx nustatymai	Onyx の設定
+Oranžinė	オレンジ
+Pagal rūšį	種類別
+Pagrindinis mygtukas	主に使用するボタン
+Pagrindinė spalva	アクセント カラー
+Pagrindo spalva	背景の色
+Paieška	検索
+Pakeista	更新日時
+Paleidžiant	スタートアップ
+Paleisti iš naujo	再起動
+Paleisti kartu su Windows	Windows の起動時に開始
+Paleisti su Windows	Windows の起動時に開始
+Palikti	維持
+Palikti šį vaizdą?	この表示モードを維持しますか?
+Palyginti	比較
+Pamiršti	削除
+Pamiršti šį tinklą	このネットワークを削除
+Papildomos parinktys	その他のオプション
+Paprastas naudotojas	標準ユーザー
+Pasirinkta {0}	{0} 個選択
+Pasirinkti aplanką	フォルダーの選択
+Pasiūlymai nustatymuose	設定アプリでのおすすめの表示
+Paskutinis kartas	前回の使用
+Paskyra	アカウント
+Paslėptas	隠しファイル
+Paspauskite šiuos du mygtukus	この 2 つのボタンを押してください
+Pasukti	回転
+Pasukti dešinėn	右に回転
+Pasukti kairėn	左に回転
+Pauzė	一時停止
+Pavadinimas	名前
+Paveikslėliai	ピクチャ
+Pašalinti	削除
+Pašalinti iš eilės	再生キューから削除
+Paštas	メール
+Paštas juostoje	タスクバーのメール
+Pelė	マウス
+Pelė ir klaviatūra	マウスとキーボード
+Pelės žymeklio dydis ir spalva	マウス ポインターのサイズと色
+Pervadinti	名前の変更
+Perėjimas į juodą	黒へのフェード
+Peržiūros delsa	プレビューの遅延
+Peržiūrėti	プレビュー
+Photoshop nerasta	Photoshop が見つかりません
+Pikseliai	ピクセル
+Piktogramų dydis	アイコンのサイズ
+Pilka	グレー
+Plotis nuo vidurio	中央からの幅
+Plėtiniai	拡張機能
+Pradžioje rodyti neseniai atvertus failus	最近使ったファイルをスタートに表示
+Pradžioje rodyti paskutines paieškas	最近の検索をスタートに表示
+Pranešimai	通知
+Pranešimų garsai	通知音
+Pranešimų skaitymas	通知へのアクセス
+Pridėti arba pašalinti įrenginį	デバイスの追加または削除
+Pridėti į eilę	再生キューに追加
+Prijungta	接続済み
+Prijungtas {0} įrenginys|Prijungti {0} įrenginiai|Prijungta {0} įrenginių	{0} 台のデバイスが接続済み
+Prijungti	接続
+Prisegti	ピン留め
+Prisegti prie juostos	タスクバーにピン留めする
+Prisegti čia	ここにピン留めする
+Prisegtos	ピン留め済み
+Prisijungimo būdai	サインイン オプション
+Prisijungta	接続済み
+Prisijungti	ログイン
+Pristabdyti naujinimus	更新の一時停止
+Pritaikymas neįgaliesiems	アクセシビリティ
+Privatumas	プライバシー
+Procesorius	プロセッサ
+Profilis	プロファイル
+Programa	アプリ
+Programos	アプリ
+Programos paleidžiant	スタートアップ アプリ
+Puslapiai	ページ数
+Puslapį	1 画面
+Raidės kartojimo greitis	表示の間隔
+Raiška	解像度
+Ramus	控えめ
+Ratukas slenka po	ホイールのスクロール量
+Raudona	赤
+Rašymas	入力
+Redaguoti su Photoshop	Photoshop で編集
+Redaguoti su „Photoshop“	Photoshop で編集
+Regionas ir formatai	地域と形式
+Reikia paleisti iš naujo	再起動が必要です
+Reklama pagal pomėgius	個人用に設定された広告
+Rikiuoti	並べ替え
+Ritmo bangos	ビートの波
+Rodinys	表示
+Rodo į	リンク先
+Rodoma	表示項目
+Rodyklės greitis	ポインターの速度
+Rodyti Wi-Fi tinklus	Wi-Fi ネットワークを表示
+Rodyti aplanke	フォルダーに表示
+Rodyti darbalaukį	デスクトップの表示
+Rodyti piktogramas	アイコンの表示
+Rodyti pranešimus	通知を表示
+Rodyti užrakto ekrane	ロック画面に表示
+Rožinė	ピンク
+Ruda	茶
+Ryšio greitis	リンク速度
+Ryškumas	明るさ
+Ryškūs dainų viršeliai iš „YouTube“	YouTube の鮮明な曲のカバー
+Sauga ir kita	セキュリティとその他
+Sauga ir kiti	セキュリティとその他
+Saugoma…	保存中…
+Saugykla	記憶域
+Sava	カスタム
+Sava aplankų spalva	カスタムのフォルダー色
+Sava nuotrauka	カスタム写真
+Sava spalva	カスタムの色
+Sava šviesos spalva	カスタムの光の色
+Sekundės	秒
+Seniau	それ以前
+Shift	Shift
+Sistema	ファイル システム
+Sistemos garsai ir įrenginių ypatybės	システム サウンドとデバイスのプロパティ
+Slinkti į priešingą pusę	逆方向にスクロール
+Slėpti iš juostos	タスクバーに表示しない
+Spalva pagrinde	背景の色味
+Spalva stikle	ガラスの色味
+Spalvos	色
+Spalvų profilis	カラー プロファイル
+Spausdintuvai	プリンター
+Spauskite „{0}“	「{0}」を押してください
+Spustelėti bakstelėjus	タップしてクリック
+Srautas	ビットレート
+Stačias	縦
+Stačias apverstas	縦 (反対向き)
+Stiklo skaidrumas	ガラスの透明度
+Stilius	スタイル
+Subalansuotai	バランス
+Subtitrai	字幕
+Sukurta	作成日時
+Susieta	ペアリング済み
+Suspausti į ZIP	ZIP に圧縮
+Svetainėms rodyti mano kalbas	Web サイトに自分の言語を知らせる
+Sąrašas	一覧
+Takelis {0}	トラック {0}
+Talpa	容量
+Tamsumas	暗さ
+Tamsus režimas	ダーク モード
+Tarpai tarp ikonų	アイコンの間隔
+Tarpas nuo krašto	端からの距離
+Tas pats abiejuose	複製
+Taupiai	電力効率
+Taupyti fono programas	バックグラウンド アプリを制限
+Taškai	画素数
+Teksto dokumentas	テキスト ドキュメント
+Telefonas	スマートフォン
+Tema	テーマ
+Temos spalva	テーマの色
+Terminalas	ターミナル
+Tik kitas	セカンド スクリーンのみ
+Tik skaityti	読み取り専用
+Tik šis	PC 画面のみ
+Tik žadintuvai	アラームのみ
+Tikrinama	確認しています
+Tikrinta: {0}	最終確認: {0}
+Tikslesnis judėjimas	ポインターの精度を高める
+Tinklas	ネットワーク
+Tinklas ir internetas	ネットワークとインターネット
+Tinklas, garsas ir baterija	ネットワーク、サウンド、バッテリー
+Tinklelis	グリッド
+Tipas	種類
+Toliau	次へ
+Tonai	グレー階調
+Trūksta „{0}“ kodeko	コーデック「{0}」がありません
+Tuščia	空
+Tuščias aplankas	空のフォルダー
+Tęsiama nuo {0}	{0} から再開
+Uždaryta	ブロック
+Uždaryta visam kompiuteriui	PC 全体でブロック
+Uždaryti	閉じる
+Uždaryti visus langus	すべてのウィンドウを閉じる
+Užduočių tvarkytuvė	タスク マネージャー
+Užimta	使用済み
+Užimta iš {0} GB	使用中 / {0} GB
+Užmigdyti	スリープ
+Užrakinti	ロック
+Užrakto ekranas	ロック画面
+Vaizdas	画像
+Vaizdo plokštė	グラフィックス カード
+Vaizdo įrašai	ビデオ
+Vakar	昨日
+Vakar {0}	昨日 {0}
+Valstybės atkūrimo diena	リトアニア国家再建の日
+Varis	銅
+Veikti ir prijungus pelę	マウスの接続時もオンのままにする
+Velykos	復活祭
+Versija	バージョン
+Viduje	内容
+Vidutinės	中
+Vidutinės nuotraukos	中くらいの写真
+Vidutinės piktogramos	中アイコン
+Vienas platus	拡張
+Vieta	位置情報
+Vietinė paskyra	ローカル アカウント
+Vietos	場所
+Violetinė	紫
+Virš langų	ウィンドウとの重なり
+Viršelio dydis	カバーのサイズ
+Viršelis	カバー
+Visa galia	最大
+Visa istorija	すべての履歴
+Visa kita	その他すべて
+Visa nuotrauka	写真全体
+Visada rodyti juostoje	タスクバーに常に表示
+Visada viršuje	常に手前に表示
+Visas aplankas	フォルダー全体
+Visas ekranas	全画面表示
+Visi	すべて
+Visi failai	すべてのファイル
+Visi privatumo nustatymai	すべてのプライバシー設定
+Visiems naudotojams	すべてのユーザー
+Viskas įdiegta	最新の状態です
+Visos paleidimo programos	すべてのスタートアップ アプリ
+Visos programos	すべてのアプリ
+Visų šventųjų diena	諸聖人の日
+Vykdyti administratoriaus teisėmis	管理者として実行
+Vynas	ワイン
+Vėlinės	死者の日
+Win + E atidaro Onyx	Win + E で Onyx を開く
+Windows klavišas atidaro Onyx pradžią	Windows キーで Onyx のスタートを開く
+Windows langai	Windows のウィンドウ
+Windows naujinimai	Windows Update
+Windows nustatymai	Windows の設定
+Windows pradžios meniu	Windows のスタート メニュー
+Windows temos	Windows のテーマ
+Windows užduočių juosta	Windows のタスクバー
+Windows įrankiai	Windows ツール
+Ypatybės	プロパティ
+ir dar {0} naujas laiškas|ir dar {0} nauji laiškai|ir dar {0} naujų laiškų	ほか {0} 件の新着メール
+ką tik	たった今
+laisva {0}	空き {0}
+po {0} d.	{0} 日後
+prieš {0} d.	{0} 日前
+prieš {0} min.	{0} 分前
+prieš {0} val.	{0} 時間前
+rekomenduojama	推奨
+rytoj	明日
+tada	次に
+vakar	昨日
+{0} B	{0} B
+{0} GB	{0} GB
+{0} Gb/s	{0} Gbps
+{0} Hz	{0} Hz
+{0} KB	{0} KB
+{0} MB	{0} MB
+{0} MP	{0} MP
+{0} Mb/s	{0} Mbps
+{0} TB	{0} TB
+{0} Wh	{0} Wh
+{0} aplankas|{0} aplankai|{0} aplankų	{0} 個のフォルダー
+{0} bitas|{0} bitai|{0} bitų	{0} ビット
+{0} daina|{0} dainos|{0} dainų	{0} 曲
+{0} eil.	{0} 行
+{0} elementas, {1}|{0} elementai, {1}|{0} elementų, {1}	{0} 個の項目、{1}
+{0} elementas|{0} elementai|{0} elementų	{0} 個の項目
+{0} failas|{0} failai|{0} failų	{0} 個のファイル
+{0} iš {1} GB	{0} / {1} GB
+{0} min	{0} 分
+{0} min.	{0} 分
+{0} mm	{0} mm
+{0} val.	{0} 時間
+{0} – kopija	{0} – コピー
+{0}, pagrindinis	{0} (メイン)
+Į dešinę	右に回転
+Į kairę	左に回転
+Įdiegta	インストール済み
+Įdiegti	インストール
+Įdiegtos programos	インストールされているアプリ
+Įgaliotasis serveris	プロキシ
+Įjungta	オン
+Įjungti garsą	ミュート解除
+Įkelti neišpakuotą	パッケージ化されていない拡張機能を読み込む
+Įklijuokite adresą į lauką „{0}“	「{0}」にアドレスを貼り付けてください
+Įklijuokite adresą „{0}“ viršuje	{0} の上部にアドレスを貼り付けてください
+Įklijuoti	貼り付け
+Įkrauta	充電完了
+Įkrovimo ciklai	充電サイクル
+Įprasta	既定
+Įprastas	標準
+Įrašyti kadrą	フレームを保存
+Įrenginiai	デバイス
+Įsiminti paleistas programas	開いたアプリを記憶する
+Šalinti	削除
+Šalinti programą	アンインストール
+Šiais metais	今年
+Šiandien	今日
+Šiandien {0}	今日 {0}
+Šio aplanko nebėra	このフォルダーは存在しません
+Šio kompiuterio ekranas	この PC の画面
+Šis ekranas nepalaiko	このディスプレイではサポートされていません
+Šis kompiuteris	PC
+Šiukšlinė	ごみ箱
+Šią savaitę	今週
+Šriftai	フォント
+Šriftas	フォント
+Šviesa iš viršaus	上からの光
+Šviesa sustabdžius	一時停止中の光
+Šviesos dydis	光のサイズ
+Šviesos ryškumas	光の明るさ
+Šviesos spalva	光の色
+Šviesos spalvingumas	光の彩度
+Švytintis aktyvaus lango kraštas	アクティブ ウィンドウの縁を光らせる
+Švytėjimas juostoje	タスクバーの輝き
+Švytėjimas už juostos	タスクバー背後の輝き
+Šį mėnesį	今月
+šiandien	今日
+Žalia	緑
+Žolinė	聖母被昇天祭
+Žydra	水色
+„Microsoft“ paskyra	Microsoft アカウント
+„Windows“ sauga	Windows セキュリティ
+Diegiama…	インストール中…
+Nepavyko įdiegti	インストールできませんでした
+Onyx Fonas	Onyx 壁紙
+Onyx Naršyklė	Onyx エクスプローラー
+Onyx pašalintas	Onyx を削除しました
+Paruošta	準備完了
+Reikia „Windows 11“	Windows 11 が必要です
+Trūksta failų: išskleiskite visą aplanką	ファイルが不足しています。フォルダー全体を展開してください
+Šalinama…	削除中…
+Aura	オーラ
+Burtai	魔法
+Drugeliai	蝶
+Energija	エネルギー
+Fejerverkai	花火
+Greičio linijos	スピード線
+Holograma	ホログラム
+Laužas	焚き火
+Magiškas ratas	魔法陣
+Portalas	ポータル
+Sakura	桜
+Skystas metalas	液体金属
+Fono spalva	背景の色
+Judantis fonas	動く壁紙
+Pradėti	始める
+Grąžinti viską, kaip buvo	すべてを元の状態に戻す
+Programų langai	アプリのウィンドウ
+{0} eilutė|{0} eilutės|{0} eilučių	{0} 行
+Išjungti PC	シャットダウン
+Ištuštinti	空にする
+Failų sistema	ファイル システム
+Plėtiniai (Edge)	拡張機能
+Kūrėjo režimas (Edge)	開発者モード
+Įkelti neišpakuotą (Edge)	展開して読み込み
+Naujas skirtukas (Edge)	新しいタブ
+Interneto naršyklė	Web ブラウザー
+Be efekto	エフェクトなし
+Trūksta „Windows Media Feature Pack“	Windows Media Feature Pack がありません
+Prisegta	ピン留め済み
+Išdiegti	アンインストール
+Pašalinti programą	アンインストール
+Reaktorius	リアクター
+Magijos bokštas	魔法使いの塔
+Anime dangus	アニメの空
+Anime naktis	アニメの夜
+Naujas miestas	ネオシティ
+Medūzos	クラゲ
+Iš tinklo	電源に接続
+Nepavyko pašalinti	削除できませんでした
+Paprastų aplankų ikonos	通常のフォルダーのアイコン
+Paprastų aplankų ikonos liko Onyx: Windows neleido jų pakeisti.	通常のフォルダーのアイコンは Onyx のままです。Windows が元に戻すことを許可しませんでした。
+Valdymo skydas	コントロール パネル
+Pakeitus galūnę failas gali nebeatsidaryti	拡張子を変更すると、ファイルが開けなくなる可能性があります
+Archyvas apsaugotas slaptažodžiu	アーカイブはパスワードで保護されています
+Šio aplanko perkelti ar ištrinti negalima	このフォルダーは移動または削除できません
+Į šiukšlinę perkelti nepavyko	ごみ箱に移動できませんでした
+Kopija išsaugota be fotografavimo duomenų	撮影情報なしでコピーを保存しました
+Mikrofonas išjungtas	マイク オフ
+Mikrofonas įjungtas	マイク オン
+Darbalaukis {0}	デスクトップ {0}
+Dabar niekas negroja	再生中の音はありません
+Išbandyti mikrofoną	マイクをテスト
+{0} W	{0} W
+Nieko	何もしない
+Išjungti ir įsiminti	休止状態
+Uždarius dangtį	カバーを閉じたとき
+Maitinimo mygtukas	電源ボタン
+Kuo atidaroma	開くアプリ
+Interneto puslapiai	Web ページ
+Failų galūnės	ファイルの拡張子
+Paslėpti failai	隠しファイル
+Sisteminiai failai	システム ファイル
+Visas kelias lango viršuje	タイトル バーに完全なパス
+Kopijavimo langas	コピー ウィンドウ
+Numatytosios programos	既定のアプリ
+Skaičiuojama	計算中
+Vieta diske	ディスク領域
+Disko žemėlapis	ディスク マップ
+Kas tai daro	担当
+Garso ir ryškumo ženklas	音量と明るさの表示
+Ekrano nuotraukos	スクリーンショット
+Aplankų ikonos	フォルダーのアイコン
+Ekrano nuotraukos ir iškarpinė	スクリーンショットとクリップボード
+Paruošta vos atleidus pelę	マウスを離すとすぐに撮影
+Išsaugoti ir aplanke	フォルダーにも保存
+Pamiršti iškarpinę užrakinus	ロック時にクリップボードを消去
+Juosta ir pradžia	タスク バーとスタート
+Caps Lock ir Num Lock ženklas	Caps Lock と Num Lock の表示
+Dar Windows nustatymuose	Windows の設定にあるその他の項目
+Skaidrūs Windows langai	Windows の透明効果
+Windows langų judesiai	Windows のアニメーション
+Pasirinkti	選択
+Langas per visą ekraną	最大化したウィンドウ
+Baigiasi virš juostos	タスク バーの上まで
+Eina po juosta	タスク バーの下まで
+Laikas	時刻
+Kiti miestai	ほかの都市
+Pridėti	追加
+24 valandos	24 時間表示
+Savaitė prasideda	週の始まり
+Dabar naudojama	使用中
+dabar	現在
+Dabar dirba	実行中
+Pagrindinis ekranas	メイン ディスプレイ
+Tinklai aplinkui	近くのネットワーク
+Rodyti	表示
+Ryšys	接続
+Ratukas slenka langą po rodykle	ポインターの下のウィンドウをスクロール
+Num Lock įjungtas nuo pradžių	起動時に Num Lock をオン
+Shift penkis kartus	Shift を 5 回
+Lipnūs klavišai	固定キー
+Rodyklė	ポインター
+Rodyklės dydis	ポインターのサイズ
+Slėpti rašant	入力中は隠す
+Rasti paspaudus Ctrl	Ctrl キーで位置を表示
+Kaip buvo	元に戻す
+Failai	ファイル
+Failų parinkimo langas	ファイル選択
+Iškarpinė	クリップボード
+Nėra teisės	アクセス許可がありません
+Naudoja {0}	{0} が使用中
+Jo čia nebėra	見つかりません
+Per ilgas pavadinimas	名前が長すぎます
+Failas šiam diskui per didelis	ファイルが大きすぎます
+Nutrūko ryšys	接続が切れました
+Aplanko negalima įdėti į jį patį	フォルダーをそれ自身の中には入れられません
+Perkelta	移動しました
+Pristabdyta	一時停止中
+Kopijuojama	コピー中
+Perkeliama	移動中
+Grąžinama	元に戻しています
+Trinama	削除中
+Liko {0} s	残り {0} 秒
+į {0}	{0} へ
+Tęsti	再開
+Pristabdyti	一時停止
+{0} iš {1}	{0} / {1}
+{0}/s	{0}/秒
+Laukia atsakymo	応答待ち
+Jau yra aplanke {0}	{0} に既に存在します
+Atkeliaujantis	新しい方
+Esamas	既存
+Visiems likusiems ({0})	残りすべてに適用 ({0})
+Palikti abu	両方を保持
+Palikti naujesnius	新しい方を保持
+Praleisti	スキップ
+Pakeisti	置き換える
+Reikia	必要
+Vis tiek tęsti	続行する
+Ištrinti visam laikui?	完全に削除しますか?
+Išvalyti šiukšlinę?	ごみ箱を空にしますか?
+Nenukopijuota: {0}	コピーできませんでした: {0}
+Neperkelta: {0}	移動できませんでした: {0}
+Neištrinta: {0}	削除できませんでした: {0}
+Bandyti dar kartą	再試行
+Naujausi	最近使用
+Nukopijuotas {0}	コピー {0}
+Programa ima failus tik iš vieno aplanko	このアプリは1つのフォルダーのファイルだけを受け取ります
+„{0}“ jau yra	「{0}」は既に存在します
+Įrašyti	保存
+Įrašyti kaip	名前を付けて保存
+Rodyklė pelei	ポインター
+Strėlė	矢印
+Linija	線
+Rėmelis	枠
+Pieštukas	ペン
+Žymeklis	蛍光ペン
+Tekstas	テキスト
+Numeris	番号
+Kvadratėliai	モザイク
+Atšaukti veiksmą	元に戻す
+Grąžinti veiksmą	やり直し
+Tekstas iš nuotraukos	画像からテキスト
+Įrašyti vaizdą	動画を録画
+Prisegti virš visko	最前面に固定
+Išsaugoti	保存
+Ekrano nuotrauka {0}	スクリーンショット {0}
+Neseniai naudoti	最近使った項目
+Įklijuoti be formatavimo	書式なしで貼り付け
+Jaustukai	絵文字
+Ženklai	記号
+Veidukai	顔
+Žmonės	人物
+Gyvūnai ir gamta	動物と自然
+Maistas ir gėrimai	食べ物と飲み物
+Laisvalaikis	レジャー
+Kelionės ir vietos	旅行と場所
+Daiktai	物
+Simboliai	シンボル
+Skyryba	句読点
+Valiutos	通貨
+Matematika	数学
+Rodyklės	針
+Raidės	文字
+šypsena, džiaugsmas	笑顔, えがお, 嬉しい
+juokas, juokinga	笑い, 爆笑, 面白い
+meilė, širdis	愛, ハート, 好き
+bučinys	キス
+liūdesys, ašaros, verkti	悲しい, 涙, 泣く
+pyktis	怒り, 怒る
+baimė	怖い, 恐怖
+nuostaba	驚き, びっくり
+miegas, pavargęs	眠い, 寝る, 疲れた
+liga, serga	病気, 風邪
+karšta	暑い, 熱い
+šalta	寒い, 冷たい
+galvoti, mintis	考える, 思う
+mirktelėti	ウインク
+liežuvis	舌, べー
+tyla, paslaptis	静か, 秘密
+apkabinti	ハグ, 抱きしめる
+šventė, vakarėlis	パーティー, お祝い
+gimtadienis	誕生日
+mirtis, kaukolė	死, ドクロ
+velnias	悪魔
+vaiduoklis	幽霊, おばけ
+robotas, ateivis	ロボット, 宇宙人
+klounas	ピエロ
+kakutis	うんち
+ranka	手
+gerai, patinka, nykštys	いいね, 良い, 親指
+blogai, nepatinka	よくない, 悪い
+ploti, bravo	拍手
+ačiū, prašau, malda	ありがとう, お願い, 祈る
+jėga, raumuo	力, 筋肉
+pirštas	指
+labas, sveikas, iki	こんにちは, バイバイ
+susitarta	握手, 約束
+pergalė, taika	勝利, 平和
+akis, žiūrėti	目, 見る
+burna, lūpos	口, 唇
+ausis	耳
+nosis	鼻
+kūdikis, vaikas	赤ちゃん, 子供
+šeima, tėvai	家族, 親
+vyras	男性
+moteris	女性
+darbas, biuras	仕事, オフィス
+gydytojas, vaistai, ligoninė	医者, 薬, 病院
+policija	警察
+gaisrininkas	消防士
+karalius, karūna	王様, 王冠
+virėjas, gaminti	料理, コック
+mokytojas, mokykla	先生, 学校
+nežinau	わからない, さあ
+bėgti	走る
+šokti	踊る, ダンス
+šuo	犬
+katė	猫
+pelė	ネズミ, マウス
+triušis, kiškis	うさぎ
+lapė, vilkas	キツネ, オオカミ
+meška	クマ
+arklys, vienaragis	馬, ユニコーン
+karvė	牛
+kiaulė	豚
+beždžionė	猿
+liūtas, tigras	ライオン, 虎
+paukštis, višta	鳥, 鶏
+žuvis, banginis	魚, クジラ
+gyvatė, drakonas	蛇, 竜
+vabzdys, bitė, voras	虫, 蜂, 蜘蛛
+gėlė, rožė	花, バラ
+medis, augalas, lapas	木, 植物, 葉
+grybas	きのこ
+saulė	太陽
+mėnulis, naktis	月, 夜
+žvaigždė	星
+debesis, lietus, orai	雲, 雨, 天気
+sniegas, žiema	雪, 冬
+ugnis	火, 炎
+vanduo, lašas, jūra	水, 海
+vaivorykštė	虹
+žaibas, elektra	雷, 電気
+žemė, pasaulis	地球, 世界
+vaisius, obuolys, uogos	果物, りんご
+daržovė	野菜
+duona	パン
+sūris	チーズ
+mėsa	肉
+pica, mėsainis	ピザ, ハンバーガー
+kiaušinis	卵
+maistas, valgyti	食べ物, 食べる
+ryžiai, sušiai	ご飯, 寿司
+ledai	アイス
+tortas, saldumynai, šokoladas	ケーキ, お菓子, チョコ
+kava, arbata	コーヒー, お茶
+alus	ビール
+vynas, šampanas	ワイン, シャンパン
+gėrimas	飲み物
+kamuolys, futbolas, krepšinis	ボール, サッカー, バスケ
+sportas	スポーツ, 運動
+laimėti, taurė, medalis	優勝, トロフィー, メダル
+žaidimas	ゲーム
+muzika, daina	音楽, 歌
+filmas, kinas	映画
+nuotrauka, fotoaparatas	写真, カメラ
+menas, dažai	芸術, 絵
+magija	魔法
+automobilis	車
+autobusas, traukinys, metro	バス, 電車, 地下鉄
+sunkvežimis, traktorius	トラック, トラクター
+lėktuvas, skrydis	飛行機
+laivas	船
+dviratis, motociklas	自転車, バイク
+raketa, kosmosas	ロケット, 宇宙
+namas, namai	家
+miestas, pastatas	街, 建物
+kelionė, atostogos, paplūdimys	旅行, 休暇, ビーチ
+kalnas, stovykla	山, キャンプ
+bažnyčia	教会
+laikas, laikrodis	時間, 時計
+kalendorius, data	カレンダー, 日付
+telefonas, skambinti	電話, スマホ
+kompiuteris	パソコン
+lemputė, šviesa, idėja	電球, 光, アイデア
+pinigai, mokėti	お金, 払う
+pirkti, parduotuvė	買い物, 店
+dovana	プレゼント
+laiškas, paštas, siunta	手紙, メール, 荷物
+knyga, skaityti	本, 読む
+rašyti, pieštukas	書く, 鉛筆
+žirklės, kirpti	はさみ, 切る
+failas, aplankas, dokumentas	ファイル, フォルダー, 書類
+diagrama, augimas	グラフ, 成長
+vieta, prisegti	場所, ピン
+spyna, raktas, saugu	鍵, 安全
+įrankiai, taisyti	道具, 修理
+bomba, sprogimas	爆弾, 爆発
+šiukšlės, rūšiuoti	ゴミ, リサイクル
+ieškoti	検索, 探す
+skambutis, pranešimas, garsas	ベル, 通知, 音
+mokslas	科学
+valyti, plauti	掃除, 洗う
+dėmesio, pavojus	注意, 危険
+taip, varnelė, padaryta	はい, チェック, 完了
+ne, kryžiukas	いいえ, バツ
+klausimas	質問, はてな
+šauktukas, svarbu	びっくりマーク, 重要
+rodyklė	矢印
+skaičius	数字
+vėliava	旗
+apskritimas	丸, 円
+kvadratas	四角
+Helovinas	ハロウィン
+vestuvės	結婚式
+drabužiai, suknelė	服, ドレス
+batai	靴
+kepurė, skrybėlė	帽子
+makiažas, grožis, nagai	化粧, 美容, ネイル
+krepšys, rankinė	バッグ, かばん
+akiniai	メガネ
+žiedas, deimantas	指輪, ダイヤモンド
+euras	ユーロ
+doleris	ドル
+svaras sterlingų	ポンド
+laipsnis, temperatūra	度, 温度
+brūkšnys	ダッシュ, ハイフン
+kabutės	引用符, 括弧
+begalybė	無限
+autorių teisės, prekės ženklas	著作権, 商標
+pliusas, minusas, daugyba	プラス, マイナス, 掛ける
+lygu, nelygu	等しい, 等しくない
+raudona	赤
+oranžinė	オレンジ
+geltona	黄色
+žalia	緑
+mėlyna	青
+violetinė	紫
+rožinė	ピンク
+juoda	黒
+balta	白
+ruda	茶色
+Ekrano įrašas {0}	画面録画 {0}
+Atidaryti su %1	%1 で開く
+Aplankų dydžiai	フォルダーのサイズ
+Atidaryti kitoje pusėje	反対側で開く
+Atsisiųsta	ダウンロード済み
+Ctrl+Shift+T	Ctrl+Shift+T
+Ctrl+T	Ctrl+T
+Ctrl+W	Ctrl+W
+Ctrl+H	Ctrl+H
+DIDŽIOSIOS RAIDĖS	大文字
+Dažni aplankai	よく使うフォルダー
+Dubliuoti	複製
+Dvi pusės	2画面
+Grupuoti	グループ化
+Grąžinti uždarytą	閉じたタブを開く
+Keisti dalį	一部を置換
+Keisti į	置換後
+Kiekvienas Žodis	単語の先頭
+Kopijuoti į kitą pusę	反対側へコピー
+Nauja kortelė	新しいタブ
+Naujas vardas	新しい名前
+Nerodyti pradžioje	ホームに表示しない
+Perkelti į kitą pusę	反対側へ移動
+Perkelti į naują langą	新しいウィンドウへ移動
+Pirma raidė	先頭の文字
+Senas vardas	元の名前
+Skirti didžiąsias raides	大文字と小文字を区別
+Stulpeliai	列
+Uždaryti kitas	他を閉じる
+data	日付
+mažosios raidės	小文字
+vardas	名前
+{0} nepavyko	{0} 件失敗
+{0} vardas netinka|{0} vardai netinka|{0} vardų netinka	{0} 件の名前が使えません
+Visur	全体
+Viršuje	上部
+Apačioje	下部
+Apskritime	円の中
+Tik arti	手前のみ
+Tik toli	奥のみ
+Kur nupiešta	塗った部分
+Įprastai	標準
+Švelniai	ソフト
+Šešėlis	影
+Ištirpimas	ディゾルブ
+Šviesos banga	光の波
+Kino juosta	映画フィルム
+Auksinė valanda	ゴールデンアワー
+Šaltas rytas	冷たい朝
+Vakaro mėlis	ブルーアワー
+Matinė	マット
+Sidabras	シルバー
+Sodri	鮮やか
+Nespalvota	白黒
+Kryptis	方向
+Spalvos stiprumas	色の強さ
+Žaibai	稲妻
+Tėkmė	流れ
+Siūbavimas	揺れ
+Bangos ilgis	波の長さ
+Gūsiai	突風
+Iš apačios	下から
+Iš viršaus	上から
+Iš kairės	左から
+Iš dešinės	右から
+Laikosi	固定する側
+Bangos	波
+Blizgesys	きらめき
+Atspindys	反射
+Gyva šviesa	生きた光
+Švytėjimas	輝き
+Kvėpavimas	呼吸
+Žvakė	ろうそく
+Neonas	ネオン
+Pobūdis	種類
+Karštis	陽炎
+Garai	湯気
+Storis	太さ
+Didelis	大きく
+Viena eilutė	1行
+Dvi eilutės	2行
+Diena	日付
+Jautrumas	感度
+Žiedas	リング
+Banga	波形
+Čia įrašyti negalima	ここには保存できません
+Paties fono failo nebėra	壁紙のファイルが見つかりません
+Fonas per didelis	壁紙が大きすぎます
+Šis failas sugadintas	このファイルは壊れています
+Šiam fonui reikia naujesnio Onyx	この壁紙には新しい Onyx が必要です
+Šiame faile nėra paties fono	このファイルに壁紙は入っていません
+Raibuliai	波紋
+Perspektyva	遠近感
+Biblioteka	ライブラリ
+Studija	スタジオ
+Viskas	すべて
+Scenos	シーン
+Mano	マイ壁紙
+Mėgstami	お気に入り
+Mėgstamas	お気に入りに追加
+Nebemėgstamas	お気に入りから削除
+Mėgstamų dar nėra	お気に入りはまだありません
+Grojaraštis	プレイリスト
+Grojaraščiai	プレイリスト
+Naujas grojaraštis	新しいプレイリスト
+Grojaraštis tuščias	プレイリストは空です
+Į grojaraštį	プレイリストに追加
+Išimti iš grojaraščio	プレイリストから削除
+Pašalinti grojaraštį	プレイリストを削除
+Nustatyti grojaraštį	プレイリストを設定
+Čia dar nieko nėra	まだ何もありません
+Pridėti failus	ファイルを追加
+Pridėti aplanką	フォルダーを追加
+Atverti studijoje	スタジオで開く
+Atverti	開く
+Per visą ekraną	全画面表示
+Dar kartą su kitais nustatymais	別の設定でコピー
+Pašalinti iš sąrašo	一覧から削除
+Grąžinti pašalintus	削除した項目を戻す
+Fonas išjungtas	壁紙はオフです
+{0} ekranas	ディスプレイ {0}
+Onyx šablonas	Onyx テンプレート
+Šablonas	テンプレート
+Šablonai	テンプレート
+Naujas šablonas	新しいテンプレート
+Įrašyti kaip šabloną	テンプレートとして保存
+Įrašyti į failą	ファイルに保存
+Įrašyta	保存しました
+Nepavyko įrašyti	保存できませんでした
+Failo nepavyko perskaityti	ファイルを読み取れませんでした
+Šio failo nepavyksta parodyti	このファイルは表示できません
+Gerai	OK
+Kopijuoti nustatymus	設定をコピー
+Įklijuoti nustatymus	設定を貼り付け
+Atkurti pradinius	リセット
+Sluoksniai	レイヤー
+Derinimas	合成
+Kur	範囲
+Riba	境界
+Spindulys	半径
+Krašto minkštumas	境界のぼかし
+Oras ir šviesa	天気と光
+Magija	魔法
+Pagyvinti nuotraukos dalį	写真の一部を動かす
+Laikrodis ir muzika	時計と音楽
+Piešti sritį	範囲を塗る
+Keisti sritį	範囲を編集
+Pažymėti, kas arti	手前を指定
+Keisti, kas arti	手前を編集
+Kas arti	手前
+Teptukas	ブラシ
+Trintukas	消しゴム
+Lazdelė	自動選択
+Panašumas	類似度
+Minkštumas	ぼかし
+Ieškoma	検索中
+Surasti	検出
+Dangus	空
+Priglausti prie kraštų	輪郭に合わせる
+Baigta	完了
+Panašių kadrų nerasta	似たフレームが見つかりません
+Suderinti	合わせる
+Pabaigos jungtis	ループのつなぎ目
+Kadras	構図
+Artinimas	ズーム
+Grąžinti į vidurį	中央に戻す
+Kontrastas	コントラスト
+Šešėliai	シャドウ
+Šviesios vietos	ハイライト
+Šiluma	暖かさ
+Atspalvio stiprumas	色合いの強さ
+Grūdėtumas	粒子
+Be spalvos	色なし
+Kadrai per sekundę	フレームレート
+Ilsėtis, kai žaidžiama	ゲーム中は一時停止
+Vienas vaizdas per visus ekranus	すべてのディスプレイに 1 枚を表示
+Šis fonas jau pridėtas	この壁紙は追加済みです
+Pridėti šį foną	この壁紙を追加
+Kas kurį laiką	一定間隔で
+Pagal valandą	時刻で
+Įjungus	起動時
+Kas	間隔
+Atsitiktine tvarka	シャッフル
+Vis kitoks	毎回変える
+Kitas fonas	次の壁紙
+Ramybė	静けさ
+Lietaus vakaras	雨の夜
+Žiemos rytas	冬の朝
+Kinas	シネマ
+Sapnas	夢
+Giedra naktis	澄んだ夜
+Ruduo	秋
+Sena juosta	古いフィルム
+Švarus vaizdas	そのままの画像
+Rašant eiti į failą	入力でファイルへ移動
+Dainos mygtukai peržiūroje	プレビューに再生ボタン
+Ant ikonų	アイコン上
+Eiga ir ženkleliai	進行状況とバッジ
+Atverti užtemptus failus	ドロップしたファイルを開く
+Neseniai atverti failai meniu	メニューに最近使ったファイル
+Klavišų deriniai	キーボード ショートカット
+Perjungti langus	ウィンドウの切り替え
+Visi langai	すべてのウィンドウ
+Ekrano nuotrauka	スクリーンショット
+Ekrano įrašas	画面録画
+Filmuojant įrašyti kompiuterio garsą	録画に PC の音を含める
+Filmuojant įrašyti mikrofoną	録画にマイクを含める
+Pažymėti viską	すべて選択
+Jungtis	接続
+Jungiamasi…	接続中…
+Slaptažodis	パスワード
+Neteisingas slaptažodis	パスワードが違います
+Atsijungti nuo tinklo	切断
+Prisijungti nepavyko	接続できませんでした
+Įjungti vietos nustatymą	位置情報をオンにする
+Prisiminti skirtukus	タブを記憶
+Neseniai atverti failai pradžioje	ホームに最近のファイルを表示
+Prijungta prie elektros	電源に接続
+Pervadinti kelis failus kartu	複数のファイルをまとめて名前変更
+Už to, kas arti	手前の後ろ
+Apversti sritį	範囲を反転
+Tikras gylis	本物の奥行き
+Ratu	円を描く
+Gilyn	奥へ
+Į šoną	横へ
+Iš rankų	手持ち
+Vertigo	めまい
+Pelės pėdsakas	マウスの軌跡
+Žvaigždžių dulkės	星屑
+Burbulai	泡
+Redaguoti	編集
+Atidaryti aplanką	フォルダーを開く
+Laisvas	自由
+Originalus	元の比率
+Posvyris	傾き補正
+Prieš	編集前
+Sodrumas	彩度
+Spausdinti	印刷
+Nepavyko išspausdinti	印刷できませんでした
+Pakartoti veiksmą	やり直し
+Pakeitimai atmesti	変更を破棄しました
+Išskleisti	展開
+Išskleisti viską	すべて展開
+Išskleidžiama	展開中
+Išskleista	展開しました
+Suspaudžiama	圧縮中
+Suspausta	圧縮しました
+Nepavyko atverti archyvo	アーカイブを開けませんでした
+Ctrl+C	Ctrl+C
+Archyvai atsidaro kaip aplankai	圧縮ファイルをフォルダーとして開く
+Aplankai atsidaro iškart	フォルダーをすぐに開く
+Vykdyti	ファイル名を指定して実行
+Pasirinkti paveikslą	画像を選択
+Laikrodis, užrašai ir paveikslai	時計・文字・画像
+Užrašas	文字
+Paveikslas	画像
+Tarpai	間隔
+Pasukimas	回転
+Paprastas	シンプル
+Platus	ワイド
+Knyginis	明朝体
+Ranka rašytas	手書き
+Siauras	細長い
+Raštas	書体
+Stovi	静止
+Plūduriuoja	ただよう
+Siūbuoja	ゆれる
+Sukasi	まわる
+Pulsuoja	脈打つ
+Praskrenda	飛んでいく
+Atgaivinti	命を吹き込む
+Grafika	グラフィックス
+{0} MB/s	{0} MB/秒
+Reikia administratoriaus	管理者権限が必要
+Be jo Windows sustos	終了すると Windows が停止します
+Vis tiek baigti	それでも終了
+Pirmenybė	優先度
+Aukšta	高
+Didesnė	通常以上
+Normali	通常
+Mažesnė	通常以下
+Žema	低
+Rodyti procesus	プロセスを表示
+Slėpti procesus	プロセスを非表示
+Paleisti darbalaukį iš naujo	デスクトップを再起動
+Rodyti langą	ウィンドウを表示
+Baigti su viskuo, ką paleido	起動したものもすべて終了
+iš {0}	合計 {0}
+Skaito	読み取り
+Rašo	書き込み
+Užimtas	使用率
+Gauna	受信
+Siunčia	送信
+Neatsako	応答なし
+Baigti	終了
+Virš kitų langų	常に手前に表示
+Windows užduočių tvarkytuvė	Windows タスク マネージャー
+Neužsidaro	閉じません
+Plėtinys	拡張機能
+Efektyvumo režimas	効率モード
+Puslapis	ページ
+Žodžiai	歌詞
+Eilė	再生待ち
+Lygus	フラット
+Bosai	低音
+Balsas	ボーカル
+Ryškus	高音
+Tyliai	小音量
+{0} neprijungtas	{0} は接続されていません
+Ieškoti visur	すべての場所を検索
+Pervadinta	名前を変更しました
+Išjungti Onyx?	Onyx を終了しますか?
+Nutraukti ir išjungti	中止して終了
+Išjungti, kai baigs	完了したら終了
+Siūlyti anuliuoti	元に戻すを表示
+PDF failų peržiūros	PDF のプレビュー
+Žiedai	環
+Mėnulio vartai	月の鳥居
+Horizontas	地平線
+Paukščiai	鳥
+Planeta	惑星
+Šviesos kryptis	光の向き
+Oras priešais	手前のもや
+Mėnulis	月
+Su žiedais	環つき
+Dujų milžinė	巨大ガス惑星
+Žemė	地球
+Ugninė	灼熱
+Šiaurės naktis	北の夜
+Kitas pasaulis	別世界
+Mėnesiena	月明かり
+Gylis pagal pelę	奥行きがマウスに追従
+Langų išdėstymas	ウィンドウの配置
+Tarpas tarp langų	ウィンドウの間隔
+Onyx dar kopijuoja failus. Palaukite, kol baigs, ir bandykite iš naujo.	Onyx はまだファイルをコピーしています。完了してからもう一度お試しください。
+Dar kopijuojami failai. Nutraukti kopijavimą?	ファイルをまだコピーしています。コピーを中止しますか？
+Palikti jūsų nustatymus, paveikslėlius ir prisegtą iškarpinę?	設定、画像、ピン留めしたクリップボードを残しますか？
+Onyx pašalintas, bet ne viskas „Windows“ grąžinta, kaip buvo.	Onyx は削除されましたが、Windows のすべてが元に戻ったわけではありません。
+Įdiekite Onyx dar kartą ir vėl pašalinkite: jo užrašai palikti.	Onyx をもう一度インストールしてから、再度削除してください。記録は残されています。
+Rasta tekste	本文で一致
+Ieškoti ir failų tekste	ファイルの中も検索
+Orbita	軌道
+Debesų aplankai šone	サイドバーにクラウドフォルダー
+Telefonai ir fotoaparatai šone	サイドバーにスマホとカメラ
+Atrakinkite įrenginį ir leiskite prieigą jo ekrane	デバイスのロックを解除し、画面でアクセスを許可してください
+Kopijuoti į „{0}“	「{0}」にコピー
+{0} neatsako	{0} が応答しません
+Dangaus salos	空の島々
+Diskas apsaugotas nuo įrašymo	ディスクは書き込み禁止です
+Nepavyko sukurti	作成できませんでした
+Saugiai atjungti	安全に取り出す
+Diskas užrakintas	ドライブはロックされています
+Atrakinti	ロックを解除
+Įjungti	オンにする
+Pradžios juosta	タスクバー
+Visuose ekranuose	すべてのディスプレイ
+Tik pagrindiniame	メイン ディスプレイのみ
+Failo duomenys prie pelės	ポインターの横にファイル情報を表示
+Dydis virš langų	ウィンドウ上でのサイズ
+Sumažėjimo delsa	縮小までの待ち時間

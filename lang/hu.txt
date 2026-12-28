@@ -1,0 +1,1490 @@
+30 kadrų	30 kép/mp
+Agatas	Achát
+Atspalvis	Árnyalat
+Audra	Vihar
+Automatiškai	Automatikus
+Be perėjimo	Átmenet nélkül
+Bokeh	Bokeh
+Debesys	Felhők
+Dulkės	Por
+Efektai	Effektusok
+Fonas	Háttér
+Galaktika	Galaxis
+Garsas	Hang
+Gelmė	Mélytenger
+Greitis	Sebesség
+Gylis	Mélység
+Ieškoma panašiausių kadrų	A leghasonlóbb képkockák keresése
+Išjungti	Kikapcsolás
+Jonvabaliai	Szentjánosbogarak
+Judesys	Mozgás
+Juodoji skylė	Fekete lyuk
+Kiekis	Mennyiség
+Kopos	Dűnék
+Kraštų tamsa	Vignettálás
+Kristalas	Kristály
+Lapai	Falevelek
+Lašai	Vízcseppek
+Lietus	Eső
+Lietus už lango	Eső az ablakon
+Migla	Pára
+Monolitas	Monolit
+Muzikos ritmas	Zene ritmusa
+Nakties kopos	Éjszakai dűnék
+Naudojant bateriją	Akkumulátorról
+Nepavyko nustatyti fono	Nem sikerült beállítani a hátteret
+Nustatyta	Beállítva
+Nustatyti	Beállítás
+Nėra	Nem érhető el
+Oniksas	Ónix
+Pabaiga	Vége
+Paros šviesa	Napszak fénye
+Pašvaistė	Sarki fény
+Perėjimas	Áttűnés
+Pilnai	Változatlan
+Pradžia	Eleje
+Rūkas	Köd
+Slinkimas	Sodródás
+Sniegas	Hó
+Sotis	Telítettség
+Spalva	Szín
+Spinduliai	Fénysugarak
+Stabdyti	Szünet
+Stiklas	Üveg
+Stiprumas	Erősség
+Suderinti pradžią ir pabaigą	Eleje és vége összehangolása
+Suliejimas	Elmosás
+Trukmė	Időtartam
+Tušas	Tus
+Vaizdo įrašai ir nuotraukos	Videók és fényképek
+Vaizdo įrašas	Videó
+Vandenynas	Óceán
+Vanduo	Víz
+Visas	Teljes
+Visi ekranai	Minden kijelző
+{0} %	{0}%
+{0} s	{0} mp
+Šilkas	Selyem
+Šviesa	Fény
+Šviesumas	Fényerő
+Žarijos	Parázs
+Žiedlapiai	Szirmok
+Žvaigždės	Csillagok
+(be temos)	(nincs tárgy)
+Administratorius	Rendszergazda
+Adresatai	Névjegyek
+Albumai	Albumok
+Albumas	Album
+Alt+Enter	Alt+Enter
+Ametistas	Ametiszt
+Ankstesnė	Előző
+Antra Kalėdų diena	Karácsony másnapja
+Antra Velykų diena	Húsvéthétfő
+Anuliuoti	Visszavonás
+Aplankai	Mappák
+Aplankas	Mappa
+Aplankas:	Mappa:
+Aplankus atidaryti Onyx naršyklėje	Mappák megnyitása az Onyxban
+Aplankų spalva	Mappák színe
+Apversti	Tükrözés
+Archyvai	Archívumok
+Archyvas	Archívum
+Archyvas sugadintas arba apsaugotas slaptažodžiu	Az archívum sérült vagy jelszóval védett
+Atgal	Vissza
+Atidaro	Társítás
+Atidaryti	Megnyitás
+Atidaryti Onyx	Onyx megnyitása
+Atidaryti Onyx Grotuve	Megnyitás az Onyx Lejátszóban
+Atidaryti failą…	Fájl megnyitása…
+Atidaryti naujame lange	Megnyitás új ablakban
+Atidaryti su	Társítás
+Atidaryti su…	Társítás…
+Atidaryti terminale	Megnyitás a Terminálban
+Atidaryti šalinimo langą	Eltávolítási ablak megnyitása
+Atidaryti „Onyx“ lange	Megnyitás Onyx-ablakban
+Atkarpa nebekartojama	Szakasz ismétlése kikapcsolva
+Atkarpa nuo {0}	Szakasz kezdete: {0}
+Atkurti	Visszaállítás
+Atlikėjai	Előadók
+Atlikėjas	Előadó
+Atmintis	Memória
+Atnaujinimo dažnis	Frissítési gyakoriság
+Atnaujinti	Frissítés
+Atsarginės kopijos	Biztonsági mentés
+Atsegti	Rögzítés feloldása
+Atsegti nuo juostos	Rögzítés feloldása a tálcán
+Atsijungti	Kijelentkezés
+Atsisiuntimai	Letöltések
+Atstatyti	Alaphelyzet
+Atverti aplanką	Mappa megnyitása
+Atverti failą	Fájl megnyitása
+Atverti kita programa	Megnyitás másik alkalmazásban
+Atverti paštą	Levelek megnyitása
+Atvirkščiai	Csökkenő
+Atšaukti	Mégse
+Aukštis	Magasság
+Autorius	Szerző
+Baigti užduotį	Feladat befejezése
+Balta šviesa	Fehér fény
+Baterija	Akkumulátor
+Baterijos naudojimas	Akkumulátorhasználat
+Be judesio	Nincs mozgás
+Belaidis ekranas	Vezeték nélküli kijelző
+Bendrinti internetą telefonui	Mobil elérési pont
+Bluetooth ir įrenginiai	Bluetooth és eszközök
+Bluetooth nerasta	A Bluetooth nem található
+Būgnai kairėje, balsas dešinėje	Dob balra, ének jobbra
+Būklė	Állapot
+Ctrl	Ctrl
+Ctrl+Shift+N	Ctrl+Shift+N
+Ctrl+V	Ctrl+V
+DNS ir adapteriai	DNS és adapterek
+Dabar	Most szól
+Dabar neužmigti	Ébren tartás most
+Dainos	Dalok
+Dangtis ir maitinimo mygtukas	Fedél és bekapcsológomb
+Dar	Továbbiak
+Darbalaukio fonas	Asztal háttere
+Darbalaukio fonas pakeistas	Az asztal háttere megváltozott
+Darbalaukis	Asztal
+Darbo diena	A munka ünnepe
+Data	Dátum
+Daugiau	Továbbiak
+Dažnis	Mintavételi frekvencia
+Del	Del
+Demonstracija	Diavetítés
+Dešinio klavišo meniu	Jobb gombos menü
+Dešinysis	Jobb
+Dešinysis mygtukas dviem pirštais	Jobb kattintás két ujjal
+Didelės	Nagy
+Didelės nuotraukos	Nagy fényképek
+Didelės piktogramos	Nagy ikonok
+Didinti	Nagyítás
+Didinti dviem pirštais	Nagyítás két ujjal
+Didėjimas po žymekliu	Nagyítás rámutatáskor
+Dirbti taupiai	Hatékonysági mód
+Diskai	Meghajtók
+Diskai ir skirsniai	Lemezek és kötetek
+Diskas	Meghajtó
+Diskas {0}	{0} meghajtó
+Diske per mažai vietos	Nincs elég hely a lemezen
+Dokumentai	Dokumentumok
+Dokumentas	Dokumentum
+Duomenų naudojimas	Adathasználat
+Dvi greta	Egymás mellett
+Dvigubas spustelėjimas	Dupla kattintás
+Dydis	Méret
+Ekranas	Kijelző
+Ekranas užgęsta po	Kijelző kikapcsolása
+Ekrano padėtis	Kijelző tájolása
+Ekspozicija	Expozíció
+Ekvalaizeris	Hangszínszabályzó
+El. paštas ir paskyros	E-mail és fiókok
+Enter	Enter
+Failas	Fájl
+Failas tuščias	A fájl üres
+Failas {0}	{0} fájl
+Failo atverti nepavyko	Nem sikerült megnyitni a fájlt
+Failo nebėra	A fájl már nem létezik
+Failo „{0}“ Windows atverti nemoka	A Windows nem tudja megnyitni: „{0}”
+Failą naudoja kita programa	A fájlt másik alkalmazás használja
+Filmai	Filmek
+Filmus atidaro	Videók megnyitása ezzel
+Fono spalvingumas	Háttér telítettsége
+Fotoaparatas	Fényképezőgép
+Fotografuota	Készítés dátuma
+Galia	Energiagazdálkodási mód
+Gamintojas	Gyártó
+Garsas išjungtas	Hang kikapcsolva
+Garsas {0}	Hangerő: {0}
+Garsas įjungtas	Hang bekapcsolva
+Garso įrenginio nėra	Nincs hangeszköz
+Garsui trūksta „{0}“ kodeko	A hanghoz hiányzik a(z) „{0}” kodek
+Garsumas	Hangerő
+Gauta / išsiųsta	Fogadott / küldött
+Gauti kodeką	Kodek beszerzése
+Geltona	Sárga
+Grafitas	Grafit
+Greitas	Gyors
+Greiti jungikliai	Gyorsbeállítások
+Groja čia	A hang itt szól
+Groti	Lejátszás
+Groti kitą	Lejátszás következőként
+Grotuvas	Lejátszó
+Grotuvas juostoje	Lejátszó a tálcán
+Grotuvo plotis	Lejátszó szélessége
+Grotuvo šviesa	Lejátszó fénye
+Grąžinta	Visszaállítva
+Grąžinti	Visszahozás
+Grąžinti Windows juostą	A Windows tálcájának visszahozása
+Gulsčias	Fekvő
+Gulsčias apverstas	Fekvő (fordított)
+IP adresas	IP-cím
+Ieškoma dainų	Dalok keresése folyamatban
+Ieškoti	Keresés
+Ieškoti internete	Keresés a weben
+Ieškoti internete „{0}“	Keresés a weben: „{0}”
+Ieškoti naujinimų	Frissítések keresése
+Ieškoti programų, failų, nustatymų	Alkalmazások, fájlok, beállítások keresése
+Ieškoti tarp {0} programos|Ieškoti tarp {0} programų|Ieškoti tarp {0} programų	Keresés {0} alkalmazás között|Keresés {0} alkalmazás között
+Ikonos	Ikonok
+Ikonų dydis	Ikonméret
+Ilgo pavadinimo greitis	Címek görgetési sebessége
+Informacija	Információ
+Iš baterijos	Akkumulátorról
+Iš fono	A háttérképből
+Iš viso	Összesen
+Išeiti iš viso ekrano	Kilépés a teljes képernyőből
+Išjungta	Ki
+Iškirpti	Kivágás
+Išklotinės	Mozaik
+Išsamiai	Részletek
+Išsaugoti kadrą	Képkocka mentése
+Išsaugoti kopiją	Másolat mentése
+Išsaugoti tinklai	Ismert hálózatok
+Išskleisti čia	Kibontás ide
+Ištrinta	Törölve
+Ištrinti	Törlés
+Ištrinti visam laikui	Végleges törlés
+Išvaizda	Megjelenés
+Išvaizda ir spalvos	Megjelenés és színek
+Išvalyti	Törlés
+Išvalyti visas	Az összes törlése
+Išvalyti šiukšlinę	Lomtár ürítése
+Jautrumas garsui	Hangérzékenység
+Joninės	Szent Iván napja
+Judėjimas	Animáció
+Juosta	Tálca
+Juosta ir muzika	Tálca és zene
+Juosta ir muzikos šviesa	Tálca és zenefény
+Jutiklinis kilimėlis	Érintőpad
+Jūsų duomenys ir nuotrauka	Adatok és fénykép
+Kadrai	Képkockák
+Kadrai per s	Képkocka/másodperc
+Kadras išsaugotas	Képkocka mentve
+Kadras nukopijuotas	Képkocka másolva
+Kadras įrašytas	Képkocka mentve
+Kadro įrašyti nepavyko	Nem sikerült menteni a képkockát
+Kadrų dažnis	Képkockasebesség
+Kaip Windows	Mint a Windowsban
+Kaip tema	Mint a témáé
+Kairysis	Bal
+Kalba	Nyelv
+Kalbos	Nyelvek
+Kalbos ir klaviatūros	Nyelvek és billentyűzetek
+Kalbėjimas	Beszéd
+Kalendorius	Naptár
+Kalėdos	Karácsony
+Kamera	Kamera
+Kampų apvalumas	Sarkok lekerekítése
+Kartojama	Ismétlés bekapcsolva
+Kartoti	Ismétlés
+Kartoti dainą	Dal ismétlése
+Kartoti iki čia	Ismétlés eddig
+Kartoti nuo čia	Ismétlés innentől
+Kartoti pradeda po	Ismétlés késleltetése
+Kas prieinama programoms	Alkalmazásengedélyek
+Kas rodoma juostoje	Mi látszik a tálcán
+Kas užima vietą	Mi foglalja a helyet
+Keisti	Módosítás
+Keli ekranai	Több kijelző
+Kelias nukopijuotas	Elérési út másolva
+Kilimėlio greitis	Érintőpad sebessége
+Kintanti	Változó
+Kita	Következő
+Kiti	Egyéb
+Kiti naudotojai	Más felhasználók
+Kitų programų ženklai	Más alkalmazások ikonjai
+Klaviatūra	Billentyűzet
+Klaviatūros kalba	Billentyűzet nyelve
+Kodas	Kód
+Kodekas	Kodek
+Kokybė	Minőség
+Kompiuterio apkrova	A gép terhelése
+Kompiuteris	Számítógép
+Kompiuteris užmiega po	Alvó állapotba lépés
+Kopija išsaugota	Másolat mentve
+Kopijuojama…	Másolás…
+Kopijuoti	Másolás
+Kopijuoti adresą	Cím másolása
+Kopijuoti kadrą	Képkocka másolása
+Kopijuoti kelią	Elérési út másolása
+Kopijuoti nuotrauką	Fénykép másolása
+Kraunama	Töltés
+Krašto linija	Szegélyvonal
+Kur groja	Kimeneti eszköz
+Kūrinys	Cím
+Kūrėjo režimas	Fejlesztői mód
+Kūčios	Szenteste
+Labai didelės	Extra nagy
+Laidinis	Ethernet
+Laidinis tinklas	Ethernet
+Laikas ir kalba	Idő és nyelv
+Laikas ir laiko juosta	Idő és időzóna
+Laikas nustatomas automatiškai	Az idő beállítása automatikus
+Laikas nustatomas ranka	Az idő beállítása kézi
+Laikinieji failai	Ideiglenes fájlok
+Laikmena	Cserélhető meghajtó
+Laikrodis	Óra
+Laisva	Szabad
+Laisva diske	Szabad hely a meghajtón
+Laisva iš {0}	Szabad, összesen {0}
+Laisva {0} iš {1}	Szabad: {0} / {1}
+Langai	Ablakok
+Langai per visą ekraną, juosta iškirpta	Teljes képernyős ablakok kivágással a tálcának
+Langai virš ikonos	Ablakok az ikon felett
+Lango peržiūra užvedus	Ablak megmutatása rámutatáskor
+Langų pagrindas	Ablakok háttere
+Langų peržiūra	Ablakok előnézete
+Langų stilius	Ablakok stílusa
+Laukia	Függőben
+Laukia {0} naujinimas|Laukia {0} naujinimai|Laukia {0} naujinimų	{0} frissítés függőben|{0} frissítés függőben
+Ledas	Jég
+Leidžiama	Engedélyezve
+Leisti	Lejátszás
+Lentelė	Táblázat
+Lentelės	Táblázatok
+Liko {0} min.	{0} perc van hátra
+Liko {0} val. {1} min.	{0} óra {1} perc van hátra
+Linijos storis	Vonalvastagság
+Lėktuvo režimas	Repülőgépes üzemmód
+Lėtas	Lassú
+Maitinimas	Energiaellátás
+Maitinimas ir baterija	Energiaellátás és akkumulátor
+Maišyti	Véletlen sorrend
+Mastelis	Méretezés
+Matmenys	Méretek
+Mažinti	Kicsinyítés
+Mažos	Kicsi
+Mažos nuotraukos	Kis fényképek
+Mažos piktogramos	Kis ikonok
+Metai	Év
+Mikrofonas	Mikrofon
+Mikrofono jautrumas	Mikrofon érzékenysége
+Mindaugo karūnavimas	Mindaugas király koronázásának napja
+Miniatiūra	Miniatűr
+Miškas	Erdő
+Muzika	Zene
+Muzika ir vaizdo įrašai	Zene és videók
+Muzikos aplankas tuščias	A Zene mappa üres
+Muzikos šviesa	Zenefény
+Muziką atidaro	Zene megnyitása ezzel
+Mėlyna	Kék
+Naktinė šviesa	Éjszakai fény
+Naktinės šviesos stiprumas	Éjszakai fény erőssége
+Naktis	Éjszaka
+Namai	Kezdőlap
+Naršyklė	Fájlkezelő
+Naršyklėje neprisijungta prie „Gmail“	A böngészőben nincs bejelentkezve a Gmailbe
+Naudojama	Használatban
+Naujas	Új
+Naujas aplankas	Új mappa
+Naujas laiškas	Új levél
+Naujas langas	Új ablak
+Naujas skirtukas	Új lap
+Naujas tekstas	Új szöveg
+Nauji pranešimai	Új értesítések
+Naujieji metai	Újév
+Naujinimai	Frissítések
+Naujinimai pristabdyti	Frissítések szüneteltetve
+Naujų pranešimų nėra	Nincsenek új értesítések
+Nebekartojama	Ismétlés kikapcsolva
+Nebekartoti atkarpos	Szakasz ismétlésének leállítása
+Nekeičiama	Nem módosítható
+Nepasirinkta	Nincs kiválasztva
+Nepavyko	Sikertelen
+Nepavyko atidaryti	Nem sikerült megnyitni
+Nepavyko atverti šio aplanko	Nem sikerült megnyitni ezt a mappát
+Nepavyko grąžinti	Nem sikerült visszaállítani
+Nepavyko išsaugoti	Nem sikerült menteni
+Nepavyko išskleisti	Nem sikerült kibontani
+Nepavyko ištrinti	Nem sikerült törölni
+Nepavyko nukopijuoti	Nem sikerült másolni
+Nepavyko pakeisti fono	Nem sikerült módosítani a hátteret
+Nepavyko paleisti	Nem sikerült lejátszani
+Nepavyko pervadinti	Nem sikerült átnevezni
+Nepavyko suspausti	Nem sikerült tömöríteni
+Nepriklausomybės atkūrimo diena	A litván függetlenség helyreállításának napja
+Neprisijungta	Nincs kapcsolat
+Nerasta	Nem található
+Nerodyti juostoje	Elrejtés a tálcáról
+Nerodyti sąraše	Elrejtés a listából
+Neseniai atidaryti	Legutóbb megnyitott
+Neseniai atverta	Legutóbb megnyitott
+Neseniai atverti	Legutóbb megnyitott
+Neskaitytų laiškų nėra	Nincs olvasatlan levél
+Netrukdyti	Ne zavarjanak
+Netrukdyti pagal laiką	A „Ne zavarjanak” ütemezése
+Neturite teisės atverti šio aplanko	Nincs jogosultsága megnyitni ezt a mappát
+Neužmigti	Ébren tartás
+Nežinomas atlikėjas	Ismeretlen előadó
+Niekada	Soha
+Niekas neprijungta	Nincs csatlakoztatva semmi
+Nieko nerasta	Nincs találat
+Nukopijuota	Másolva
+Nuotrauka	Fénykép
+Nuotrauka nukopijuota	Fénykép másolva
+Nuotraukas atidaro	Fényképek megnyitása ezzel
+Nuotraukos	Fényképek
+Nuotraukos ir vaizdo įrašai	Fényképek és videók
+Nuotraukų juosta	Fényképsáv
+Nuotraukų nėra	Nincsenek fényképek
+Nustatymai	Beállítások
+Nustatyti fonu	Beállítás háttérként
+Nutildyta	Némítva
+Nutildyti	Némítás
+Nėra teisės rašyti į šį aplanką	Nincs jogosultsága írni ebbe a mappába
+Nėra tinklo	Nincs hálózat
+Objektyvas	Objektív
+Onyx Grotuvas	Onyx Lejátszó
+Onyx Nuotraukos	Onyx Fényképek
+Onyx aplankų ikonos	Onyx mappaikonok
+Onyx darbalaukis	Onyx asztal
+Onyx nustatymai	Az Onyx beállításai
+Oranžinė	Narancssárga
+Pagal rūšį	Típus szerint
+Pagrindinis mygtukas	Elsődleges gomb
+Pagrindinė spalva	Kiemelőszín
+Pagrindo spalva	Háttérszín
+Paieška	Keresés
+Pakeista	Módosítás dátuma
+Paleidžiant	Automatikus indítás
+Paleisti iš naujo	Újraindítás
+Paleisti kartu su Windows	Indítás a Windowszal együtt
+Paleisti su Windows	Indítás a Windowszal együtt
+Palikti	Megtartás
+Palikti šį vaizdą?	Megtartja ezeket a kijelzőbeállításokat?
+Palyginti	Összehasonlítás
+Pamiršti	Elfelejtés
+Pamiršti šį tinklą	Hálózat elfelejtése
+Papildomos parinktys	További beállítások
+Paprastas naudotojas	Általános jogú felhasználó
+Pasirinkta {0}	{0} kijelölve
+Pasirinkti aplanką	Mappaválasztás
+Pasiūlymai nustatymuose	Javaslatok a Gépházban
+Paskutinis kartas	Utoljára használva
+Paskyra	Fiók
+Paslėptas	Rejtett
+Paspauskite šiuos du mygtukus	Kattintson erre a két gombra
+Pasukti	Forgatás
+Pasukti dešinėn	Forgatás jobbra
+Pasukti kairėn	Forgatás balra
+Pauzė	Szünet
+Pavadinimas	Név
+Paveikslėliai	Képek
+Pašalinti	Eltávolítás
+Pašalinti iš eilės	Eltávolítás a várólistáról
+Paštas	Levelek
+Paštas juostoje	Levelek a tálcán
+Pelė	Egér
+Pelė ir klaviatūra	Egér és billentyűzet
+Pelės žymeklio dydis ir spalva	Egérmutató mérete és színe
+Pervadinti	Átnevezés
+Perėjimas į juodą	Átmenet feketébe
+Peržiūros delsa	Előnézet késleltetése
+Peržiūrėti	Megtekintés
+Photoshop nerasta	A Photoshop nem található
+Pikseliai	Képpontok
+Piktogramų dydis	Ikonméret
+Pilka	Szürke
+Plotis nuo vidurio	Szélesség középről
+Plėtiniai	Bővítmények
+Pradžioje rodyti neseniai atvertus failus	Legutóbbi fájlok a Start menüben
+Pradžioje rodyti paskutines paieškas	Legutóbbi keresések a Start menüben
+Pranešimai	Értesítések
+Pranešimų garsai	Értesítések hangja
+Pranešimų skaitymas	Hozzáférés az értesítésekhez
+Pridėti arba pašalinti įrenginį	Eszköz hozzáadása vagy eltávolítása
+Pridėti į eilę	Hozzáadás a várólistához
+Prijungta	Csatlakoztatva
+Prijungtas {0} įrenginys|Prijungti {0} įrenginiai|Prijungta {0} įrenginių	{0} eszköz csatlakoztatva|{0} eszköz csatlakoztatva
+Prijungti	Csatlakozás
+Prisegti	Rögzítés
+Prisegti prie juostos	Rögzítés a tálcán
+Prisegti čia	Rögzítés ide
+Prisegtos	Rögzítve
+Prisijungimo būdai	Bejelentkezési lehetőségek
+Prisijungta	Csatlakoztatva
+Prisijungti	Bejelentkezés
+Pristabdyti naujinimus	Frissítések szüneteltetése
+Pritaikymas neįgaliesiems	Akadálymentesség
+Privatumas	Adatvédelem
+Procesorius	Processzor
+Profilis	Profil
+Programa	Alkalmazás
+Programos	Alkalmazások
+Programos paleidžiant	Automatikusan induló alkalmazások
+Puslapiai	Oldalak
+Puslapį	Oldal
+Raidės kartojimo greitis	Ismétlés sebessége
+Raiška	Felbontás
+Ramus	Nyugodt
+Ratukas slenka po	Görgő lépésköze
+Raudona	Piros
+Rašymas	Gépelés
+Redaguoti su Photoshop	Szerkesztés a Photoshopban
+Redaguoti su „Photoshop“	Szerkesztés a Photoshopban
+Regionas ir formatai	Régió és formátumok
+Reikia paleisti iš naujo	Újraindítás szükséges
+Reklama pagal pomėgius	Személyre szabott hirdetések
+Rikiuoti	Rendezés
+Ritmo bangos	Hullámok a zene ritmusára
+Rodinys	Nézet
+Rodo į	Erre mutat
+Rodoma	Elemek
+Rodyklės greitis	Mutató sebessége
+Rodyti Wi-Fi tinklus	Wi-Fi-hálózatok megjelenítése
+Rodyti aplanke	Megjelenítés mappában
+Rodyti darbalaukį	Asztal megjelenítése
+Rodyti piktogramas	Ikonok megjelenítése
+Rodyti pranešimus	Értesítések megjelenítése
+Rodyti užrakto ekrane	Megjelenítés a zárolási képernyőn
+Rožinė	Rózsaszín
+Ruda	Barna
+Ryšio greitis	Kapcsolat sebessége
+Ryškumas	Fényerő
+Ryškūs dainų viršeliai iš „YouTube“	Éles dalborítók a YouTube-ról
+Sauga ir kita	Biztonság és egyebek
+Sauga ir kiti	Biztonság és egyebek
+Saugoma…	Mentés…
+Saugykla	Tárhely
+Sava	Egyéni
+Sava aplankų spalva	Mappák egyéni színe
+Sava nuotrauka	Egyéni fénykép
+Sava spalva	Egyéni szín
+Sava šviesos spalva	Egyéni fényszín
+Sekundės	Másodpercek
+Seniau	Régebbi
+Shift	Shift
+Sistema	Fájlrendszer
+Sistemos garsai ir įrenginių ypatybės	Rendszerhangok és eszköztulajdonságok
+Slinkti į priešingą pusę	Fordított görgetés
+Slėpti iš juostos	Elrejtés a tálcáról
+Spalva pagrinde	Háttér színezése
+Spalva stikle	Üveg színezése
+Spalvos	Színek
+Spalvų profilis	Színprofil
+Spausdintuvai	Nyomtatók
+Spauskite „{0}“	Kattintson ide: „{0}”
+Spustelėti bakstelėjus	Kattintás koppintással
+Srautas	Bitsebesség
+Stačias	Álló
+Stačias apverstas	Álló (fordított)
+Stiklo skaidrumas	Üveg átlátszósága
+Stilius	Stílus
+Subalansuotai	Kiegyensúlyozott
+Subtitrai	Feliratok
+Sukurta	Létrehozva
+Susieta	Párosítva
+Suspausti į ZIP	Tömörítés ZIP-fájlba
+Svetainėms rodyti mano kalbas	Nyelveim megosztása a webhelyekkel
+Sąrašas	Lista
+Takelis {0}	{0}. sáv
+Talpa	Kapacitás
+Tamsumas	Sötétítés
+Tamsus režimas	Sötét mód
+Tarpai tarp ikonų	Ikonok távolsága
+Tarpas nuo krašto	Távolság a széltől
+Tas pats abiejuose	Kettőzés
+Taupiai	Takarékos
+Taupyti fono programas	Háttéralkalmazások korlátozása
+Taškai	Megapixel
+Teksto dokumentas	Szöveges dokumentum
+Telefonas	Telefon
+Tema	Téma
+Temos spalva	Téma színe
+Terminalas	Terminál
+Tik kitas	Csak a második képernyő
+Tik skaityti	Írásvédett
+Tik šis	Csak a számítógép képernyője
+Tik žadintuvai	Csak ébresztések
+Tikrinama	Ellenőrzés
+Tikrinta: {0}	Ellenőrizve: {0}
+Tikslesnis judėjimas	Fokozott mutatópontosság
+Tinklas	Hálózat
+Tinklas ir internetas	Hálózat és internet
+Tinklas, garsas ir baterija	Hálózat, hang és akkumulátor
+Tinklelis	Rács
+Tipas	Típus
+Toliau	Tovább
+Tonai	Tónusok
+Trūksta „{0}“ kodeko	Hiányzik a(z) „{0}” kodek
+Tuščia	Üres
+Tuščias aplankas	Üres mappa
+Tęsiama nuo {0}	Folytatás innen: {0}
+Uždaryta	Letiltva
+Uždaryta visam kompiuteriui	Letiltva az egész gépen
+Uždaryti	Bezárás
+Uždaryti visus langus	Minden ablak bezárása
+Užduočių tvarkytuvė	Feladatkezelő
+Užimta	Foglalt
+Užimta iš {0} GB	Foglalt, összesen {0} GB
+Užmigdyti	Alvó állapot
+Užrakinti	Zárolás
+Užrakto ekranas	Zárolási képernyő
+Vaizdas	Kép
+Vaizdo plokštė	Videokártya
+Vaizdo įrašai	Videók
+Vakar	Tegnap
+Vakar {0}	Tegnap {0}
+Valstybės atkūrimo diena	A litván állam helyreállításának napja
+Varis	Réz
+Veikti ir prijungus pelę	Működjön csatlakoztatott egérrel is
+Velykos	Húsvétvasárnap
+Versija	Verzió
+Viduje	Tartalom
+Vidutinės	Közepes
+Vidutinės nuotraukos	Közepes fényképek
+Vidutinės piktogramos	Közepes ikonok
+Vienas platus	Kiterjesztés
+Vieta	Tartózkodási hely
+Vietinė paskyra	Helyi fiók
+Vietos	Helyek
+Violetinė	Lila
+Virš langų	Az ablakok felett
+Viršelio dydis	Borító mérete
+Viršelis	Borító
+Visa galia	Teljes erő
+Visa istorija	Teljes előzmény
+Visa kita	Minden más
+Visa nuotrauka	Teljes fénykép
+Visada rodyti juostoje	Mindig látszik a tálcán
+Visada viršuje	Mindig felül
+Visas aplankas	Teljes mappa
+Visas ekranas	Teljes képernyő
+Visi	Mind
+Visi failai	Minden fájl
+Visi privatumo nustatymai	Minden adatvédelmi beállítás
+Visiems naudotojams	Minden felhasználónak
+Viskas įdiegta	Minden naprakész
+Visos paleidimo programos	Minden automatikusan induló alkalmazás
+Visos programos	Minden alkalmazás
+Visų šventųjų diena	Mindenszentek
+Vykdyti administratoriaus teisėmis	Futtatás rendszergazdaként
+Vynas	Bor
+Vėlinės	Halottak napja
+Win + E atidaro Onyx	A Win + E az Onyxot nyitja meg
+Windows klavišas atidaro Onyx pradžią	A Windows billentyű az Onyx Startot nyitja meg
+Windows langai	A Windows ablakai
+Windows naujinimai	Windows Update
+Windows nustatymai	Windows Gépház
+Windows pradžios meniu	Windows Start menü
+Windows temos	Windows-témák
+Windows užduočių juosta	A Windows tálcája
+Windows įrankiai	Windows-eszközök
+Ypatybės	Tulajdonságok
+ir dar {0} naujas laiškas|ir dar {0} nauji laiškai|ir dar {0} naujų laiškų	és még {0} új levél|és még {0} új levél
+ką tik	az imént
+laisva {0}	szabad: {0}
+po {0} d.	{0} nap múlva
+prieš {0} d.	{0} napja
+prieš {0} min.	{0} perce
+prieš {0} val.	{0} órája
+rekomenduojama	ajánlott
+rytoj	holnap
+tada	majd
+vakar	tegnap
+{0} B	{0} B
+{0} GB	{0} GB
+{0} Gb/s	{0} Gb/s
+{0} Hz	{0} Hz
+{0} KB	{0} KB
+{0} MB	{0} MB
+{0} MP	{0} MP
+{0} Mb/s	{0} Mb/s
+{0} TB	{0} TB
+{0} Wh	{0} Wh
+{0} aplankas|{0} aplankai|{0} aplankų	{0} mappa|{0} mappa
+{0} bitas|{0} bitai|{0} bitų	{0} bit|{0} bit
+{0} daina|{0} dainos|{0} dainų	{0} dal|{0} dal
+{0} eil.	{0}
+{0} elementas, {1}|{0} elementai, {1}|{0} elementų, {1}	{0} elem, {1}|{0} elem, {1}
+{0} elementas|{0} elementai|{0} elementų	{0} elem|{0} elem
+{0} failas|{0} failai|{0} failų	{0} fájl|{0} fájl
+{0} iš {1} GB	{0} / {1} GB
+{0} min	{0} perc
+{0} min.	{0} perc
+{0} mm	{0} mm
+{0} val.	{0} óra
+{0} – kopija	{0} – másolat
+{0}, pagrindinis	{0}, elsődleges
+Į dešinę	Jobbra
+Į kairę	Balra
+Įdiegta	Telepítve
+Įdiegti	Telepítés
+Įdiegtos programos	Telepített alkalmazások
+Įgaliotasis serveris	Proxy
+Įjungta	Be
+Įjungti garsą	Némítás feloldása
+Įkelti neišpakuotą	Kicsomagolt elemek betöltése…
+Įklijuokite adresą į lauką „{0}“	Illessze be a címet a „{0}” mezőbe
+Įklijuokite adresą „{0}“ viršuje	Illessze be a címet a {0} ablakának tetején
+Įklijuoti	Beillesztés
+Įkrauta	Teljesen feltöltve
+Įkrovimo ciklai	Töltési ciklusok
+Įprasta	Alapértelmezett
+Įprastas	Normál
+Įrašyti kadrą	Képkocka mentése
+Įrenginiai	Eszközök
+Įsiminti paleistas programas	Megnyitott alkalmazások megjegyzése
+Šalinti	Törlés
+Šalinti programą	Eltávolítás
+Šiais metais	Idén
+Šiandien	Ma
+Šiandien {0}	Ma {0}
+Šio aplanko nebėra	Ez a mappa már nem létezik
+Šio kompiuterio ekranas	A gép képernyője
+Šis ekranas nepalaiko	Ez a kijelző nem támogatja
+Šis kompiuteris	Ez a gép
+Šiukšlinė	Lomtár
+Šią savaitę	Ezen a héten
+Šriftai	Betűtípusok
+Šriftas	Betűtípus
+Šviesa iš viršaus	Fény felülről
+Šviesa sustabdžius	Fény szünet közben
+Šviesos dydis	Fény mérete
+Šviesos ryškumas	Fény ereje
+Šviesos spalva	Fény színe
+Šviesos spalvingumas	Fény telítettsége
+Švytintis aktyvaus lango kraštas	Az aktív ablak izzó szegélye
+Švytėjimas juostoje	Ragyogás a tálcán
+Švytėjimas už juostos	Ragyogás a tálca mögött
+Šį mėnesį	Ebben a hónapban
+šiandien	ma
+Žalia	Zöld
+Žolinė	Nagyboldogasszony
+Žydra	Türkiz
+„Microsoft“ paskyra	Microsoft-fiók
+„Windows“ sauga	Windows biztonság
+Judantis fonas	Élő háttér
+Pradėti	Kezdés
+Grąžinti viską, kaip buvo	Minden visszaállítása az eredeti állapotba
+Programų langai	Alkalmazásablakok
+Drugeliai	Pillangók
+Fejerverkai	Tűzijáték
+Burtai	Varázslat
+Magiškas ratas	Varázskör
+Portalas	Portál
+Aura	Aura
+Sakura	Szakura
+Greičio linijos	Sebességvonalak
+Energija	Energia
+Holograma	Hologram
+Skystas metalas	Folyékony fém
+Laužas	Tábortűz
+Fono spalva	Háttérszín
+Šalinama…	Eltávolítás…
+Onyx pašalintas	Az Onyx eltávolítva
+Reikia „Windows 11“	Windows 11 szükséges
+Trūksta failų: išskleiskite visą aplanką	Hiányzó fájlok: bontsa ki a teljes mappát
+Diegiama…	Telepítés…
+Onyx Naršyklė	Onyx Fájlkezelő
+Onyx Fonas	Onyx Háttér
+Paruošta	Kész
+Nepavyko įdiegti	Nem sikerült telepíteni
+{0} eilutė|{0} eilutės|{0} eilučių	{0} sor|{0} sor
+Išjungti PC	Leállítás
+Ištuštinti	Kiürítés
+Failų sistema	Fájlrendszer
+Plėtiniai (Edge)	Bővítmények
+Kūrėjo režimas (Edge)	Fejlesztői mód
+Įkelti neišpakuotą (Edge)	Kicsomagolt bővítmény betöltése
+Naujas skirtukas (Edge)	Új lap
+Be efekto	Nincs
+Prisegta	Rögzítve
+Interneto naršyklė	Webböngésző
+Išdiegti	Eltávolítás
+Pašalinti programą	Eltávolítás
+Reaktorius	Reaktor
+Magijos bokštas	Mágustorony
+Anime dangus	Anime égbolt
+Anime naktis	Anime éjszaka
+Naujas miestas	Neováros
+Medūzos	Medúzák
+Trūksta „Windows Media Feature Pack“	Hiányzik a Windows Media Feature Pack
+Iš tinklo	Hálózatról
+Nepavyko pašalinti	Az eltávolítás nem sikerült
+Paprastų aplankų ikonos	Egyszerű mappák ikonjai
+Paprastų aplankų ikonos liko Onyx: Windows neleido jų pakeisti.	Az egyszerű mappák ikonjai az Onyx ikonjai maradtak: a Windows nem engedte a visszaállításukat.
+Valdymo skydas	Vezérlőpult
+Pakeitus galūnę failas gali nebeatsidaryti	A kiterjesztés módosítása után a fájl esetleg nem nyílik meg
+Archyvas apsaugotas slaptažodžiu	Az archívum jelszóval védett
+Šio aplanko perkelti ar ištrinti negalima	Ez a mappa nem helyezhető át és nem törölhető
+Į šiukšlinę perkelti nepavyko	Nem sikerült áthelyezni a Lomtárba
+Kopija išsaugota be fotografavimo duomenų	Másolat mentve a felvételi adatok nélkül
+Mikrofonas išjungtas	Mikrofon kikapcsolva
+Mikrofonas įjungtas	Mikrofon bekapcsolva
+Darbalaukis {0}	Asztal {0}
+Dabar niekas negroja	Most nem szól semmi
+Išbandyti mikrofoną	Mikrofon tesztelése
+{0} W	{0} W
+Nieko	Semmi
+Išjungti ir įsiminti	Hibernálás
+Uždarius dangtį	A fedél lecsukásakor
+Maitinimo mygtukas	Bekapcsológomb
+Kuo atidaroma	Megnyitás ezzel
+Interneto puslapiai	Weblapok
+Failų galūnės	Fájlkiterjesztések
+Paslėpti failai	Rejtett fájlok
+Sisteminiai failai	Rendszerfájlok
+Visas kelias lango viršuje	Teljes elérési út a címsorban
+Kopijavimo langas	Másolási ablak
+Numatytosios programos	Alapértelmezett alkalmazások
+Skaičiuojama	Számítás
+Vieta diske	Lemezterület
+Disko žemėlapis	Lemeztérkép
+Kas tai daro	Ki kezeli
+Garso ir ryškumo ženklas	Hangerő- és fényerőjelző
+Ekrano nuotraukos	Képernyőképek
+Aplankų ikonos	Mappaikonok
+Ekrano nuotraukos ir iškarpinė	Képernyőképek és vágólap
+Paruošta vos atleidus pelę	Rögzítés az egér felengedésekor
+Išsaugoti ir aplanke	Mentés mappába is
+Pamiršti iškarpinę užrakinus	Vágólap törlése zároláskor
+Juosta ir pradžia	Tálca és Start menü
+Caps Lock ir Num Lock ženklas	Caps Lock és Num Lock jelző
+Dar Windows nustatymuose	Továbbiak a Windows beállításaiban
+Skaidrūs Windows langai	Áttetszőség a Windowsban
+Windows langų judesiai	Windows-animációk
+Pasirinkti	Kiválasztás
+Langas per visą ekraną	Teljes méretű ablak
+Baigiasi virš juostos	A tálca fölött ér véget
+Eina po juosta	A tálca alá nyúlik
+Laikas	Idő
+Kiti miestai	Más városok
+Pridėti	Hozzáadás
+24 valandos	24 órás formátum
+Savaitė prasideda	A hét kezdete
+Dabar naudojama	Most használatban
+dabar	most
+Dabar dirba	Most fut
+Pagrindinis ekranas	Fő kijelző
+Tinklai aplinkui	Közeli hálózatok
+Rodyti	Megjelenítés
+Ryšys	Kapcsolat
+Ratukas slenka langą po rodykle	A mutató alatti ablak görgetése
+Num Lock įjungtas nuo pradžių	Num Lock bekapcsolva indításkor
+Shift penkis kartus	Shift ötször
+Lipnūs klavišai	Beragadó billentyűk
+Rodyklė	Mutató
+Rodyklės dydis	Mutató mérete
+Slėpti rašant	Elrejtés gépelés közben
+Rasti paspaudus Ctrl	Keresés a Ctrl billentyűvel
+Kaip buvo	Ahogy volt
+Failai	Fájlok
+Failų parinkimo langas	Fájlválasztó
+Iškarpinė	Vágólap
+Nėra teisės	Nincs engedély
+Naudoja {0}	Használja: {0}
+Jo čia nebėra	Már nincs itt
+Per ilgas pavadinimas	Túl hosszú név
+Failas šiam diskui per didelis	A fájl túl nagy ehhez a meghajtóhoz
+Nutrūko ryšys	Megszakadt a kapcsolat
+Aplanko negalima įdėti į jį patį	A mappa nem helyezhető önmagába
+Perkelta	Áthelyezve
+Pristabdyta	Szüneteltetve
+Kopijuojama	Másolás
+Perkeliama	Áthelyezés
+Grąžinama	Visszavonás
+Trinama	Törlés
+Liko {0} s	Még {0} mp
+į {0}	ide: {0}
+Tęsti	Folytatás
+Pristabdyti	Szünet
+{0} iš {1}	{0} / {1}
+{0}/s	{0}/s
+Laukia atsakymo	Válaszra vár
+Jau yra aplanke {0}	Már létezik itt: {0}
+Atkeliaujantis	Új
+Esamas	Meglévő
+Visiems likusiems ({0})	Az összes többire ({0})
+Palikti abu	Mindkettő megtartása
+Palikti naujesnius	Újabbak megtartása
+Praleisti	Kihagyás
+Pakeisti	Csere
+Reikia	Szükséges
+Vis tiek tęsti	Folytatás mindenképp
+Ištrinti visam laikui?	Végleg törli?
+Išvalyti šiukšlinę?	Üríti a Lomtárat?
+Nenukopijuota: {0}	Nem másolva: {0}
+Neperkelta: {0}	Nem áthelyezve: {0}
+Neištrinta: {0}	Nem törölve: {0}
+Bandyti dar kartą	Újra
+Naujausi	Legutóbbiak
+Nukopijuotas {0}	Másolt {0}
+Programa ima failus tik iš vieno aplanko	Ez az alkalmazás csak egy mappából fogad fájlokat
+„{0}“ jau yra	A(z) „{0}” már létezik
+Įrašyti	Mentés
+Įrašyti kaip	Mentés másként
+Rodyklė pelei	Mutató
+Strėlė	Nyíl
+Linija	Vonal
+Rėmelis	Keret
+Pieštukas	Toll
+Žymeklis	Szövegkiemelő
+Tekstas	Szöveg
+Numeris	Szám
+Kvadratėliai	Képpontosítás
+Atšaukti veiksmą	Visszavonás
+Grąžinti veiksmą	Újra
+Tekstas iš nuotraukos	Szöveg a képről
+Įrašyti vaizdą	Videófelvétel
+Prisegti virš visko	Rögzítés felülre
+Išsaugoti	Mentés
+Ekrano nuotrauka {0}	Képernyőkép {0}
+Neseniai naudoti	Legutóbb használt
+Įklijuoti be formatavimo	Beillesztés formázás nélkül
+Jaustukai	Emodzsik
+Ženklai	Jelek
+Veidukai	Arcok
+Žmonės	Emberek
+Gyvūnai ir gamta	Állatok és természet
+Maistas ir gėrimai	Ételek és italok
+Laisvalaikis	Szabadidő
+Kelionės ir vietos	Utazás és helyek
+Daiktai	Tárgyak
+Simboliai	Szimbólumok
+Skyryba	Írásjelek
+Valiutos	Pénznemek
+Matematika	Matematika
+Rodyklės	Mutatók
+Raidės	Betűk
+šypsena, džiaugsmas	mosoly, öröm, boldog
+juokas, juokinga	nevetés, vicces
+meilė, širdis	szerelem, szív
+bučinys	puszi, csók
+liūdesys, ašaros, verkti	szomorú, könny, sír
+pyktis	düh, mérges
+baimė	félelem, ijedt
+nuostaba	meglepetés, döbbenet
+miegas, pavargęs	alvás, fáradt
+liga, serga	beteg, betegség
+karšta	meleg, forró
+šalta	hideg
+galvoti, mintis	gondolkodás, gondolat
+mirktelėti	kacsintás
+liežuvis	nyelv
+tyla, paslaptis	csend, titok
+apkabinti	ölelés
+šventė, vakarėlis	buli, ünnep
+gimtadienis	születésnap
+mirtis, kaukolė	halál, koponya
+velnias	ördög
+vaiduoklis	szellem
+robotas, ateivis	robot, űrlény
+klounas	bohóc
+kakutis	kaki
+ranka	kéz
+gerai, patinka, nykštys	jó, tetszik, hüvelykujj
+blogai, nepatinka	rossz, nem tetszik
+ploti, bravo	taps, bravó
+ačiū, prašau, malda	köszönöm, kérem, ima
+jėga, raumuo	erő, izom
+pirštas	ujj
+labas, sveikas, iki	szia, helló, viszlát
+susitarta	megegyeztünk, kézfogás
+pergalė, taika	győzelem, béke
+akis, žiūrėti	szem, nézni
+burna, lūpos	száj, ajak
+ausis	fül
+nosis	orr
+kūdikis, vaikas	baba, gyerek
+šeima, tėvai	család, szülők
+vyras	férfi
+moteris	nő
+darbas, biuras	munka, iroda
+gydytojas, vaistai, ligoninė	orvos, gyógyszer, kórház
+policija	rendőrség
+gaisrininkas	tűzoltó
+karalius, karūna	király, korona
+virėjas, gaminti	szakács, főzni
+mokytojas, mokykla	tanár, iskola
+nežinau	nem tudom
+bėgti	futás, futni
+šokti	tánc, táncolni
+šuo	kutya
+katė	macska, cica
+pelė	egér
+triušis, kiškis	nyúl
+lapė, vilkas	róka, farkas
+meška	medve
+arklys, vienaragis	ló, egyszarvú
+karvė	tehén
+kiaulė	malac, disznó
+beždžionė	majom
+liūtas, tigras	oroszlán, tigris
+paukštis, višta	madár, csirke
+žuvis, banginis	hal, bálna
+gyvatė, drakonas	kígyó, sárkány
+vabzdys, bitė, voras	rovar, méh, pók
+gėlė, rožė	virág, rózsa
+medis, augalas, lapas	fa, növény, levél
+grybas	gomba
+saulė	nap
+mėnulis, naktis	hold, éjszaka
+žvaigždė	csillag
+debesis, lietus, orai	felhő, eső, időjárás
+sniegas, žiema	hó, tél
+ugnis	tűz
+vanduo, lašas, jūra	víz, csepp, tenger
+vaivorykštė	szivárvány
+žaibas, elektra	villám, áram
+žemė, pasaulis	föld, világ
+vaisius, obuolys, uogos	gyümölcs, alma
+daržovė	zöldség
+duona	kenyér
+sūris	sajt
+mėsa	hús
+pica, mėsainis	pizza, hamburger
+kiaušinis	tojás
+maistas, valgyti	étel, enni
+ryžiai, sušiai	rizs, szusi
+ledai	fagyi
+tortas, saldumynai, šokoladas	torta, édesség, csokoládé
+kava, arbata	kávé, tea
+alus	sör
+vynas, šampanas	bor, pezsgő
+gėrimas	ital
+kamuolys, futbolas, krepšinis	labda, foci, kosárlabda
+sportas	sport, edzés
+laimėti, taurė, medalis	győzni, kupa, érem
+žaidimas	játék
+muzika, daina	zene, dal
+filmas, kinas	film, mozi
+nuotrauka, fotoaparatas	fotó, fényképező
+menas, dažai	művészet, festék
+magija	varázslat
+automobilis	autó, kocsi
+autobusas, traukinys, metro	busz, vonat, metró
+sunkvežimis, traktorius	teherautó, traktor
+lėktuvas, skrydis	repülő, repülés
+laivas	hajó
+dviratis, motociklas	bicikli, motor
+raketa, kosmosas	rakéta, űr
+namas, namai	ház, otthon
+miestas, pastatas	város, épület
+kelionė, atostogos, paplūdimys	utazás, nyaralás, strand
+kalnas, stovykla	hegy, kemping, sátor
+bažnyčia	templom
+laikas, laikrodis	idő, óra
+kalendorius, data	naptár, dátum
+telefonas, skambinti	telefon, hívás
+kompiuteris	számítógép
+lemputė, šviesa, idėja	villanykörte, fény, ötlet
+pinigai, mokėti	pénz, fizetni
+pirkti, parduotuvė	vásárlás, bolt
+dovana	ajándék
+laiškas, paštas, siunta	levél, posta, csomag
+knyga, skaityti	könyv, olvasni
+rašyti, pieštukas	írni, ceruza
+žirklės, kirpti	olló, vágni
+failas, aplankas, dokumentas	fájl, mappa, dokumentum
+diagrama, augimas	diagram, növekedés
+vieta, prisegti	hely, gombostű
+spyna, raktas, saugu	lakat, kulcs, biztonság
+įrankiai, taisyti	szerszám, javítás
+bomba, sprogimas	bomba, robbanás
+šiukšlės, rūšiuoti	szemét, újrahasznosítás
+ieškoti	keresés
+skambutis, pranešimas, garsas	csengő, értesítés, hang
+mokslas	tudomány
+valyti, plauti	takarítás, mosás
+dėmesio, pavojus	figyelem, veszély
+taip, varnelė, padaryta	igen, pipa, kész
+ne, kryžiukas	nem, kereszt, rossz
+klausimas	kérdés
+šauktukas, svarbu	felkiáltójel, fontos
+rodyklė	nyíl
+skaičius	szám, számjegy
+vėliava	zászló
+apskritimas	kör
+kvadratas	négyzet
+Helovinas	Halloween
+vestuvės	esküvő
+drabužiai, suknelė	ruha
+batai	cipő
+kepurė, skrybėlė	kalap, sapka
+makiažas, grožis, nagai	smink, szépség, köröm
+krepšys, rankinė	táska
+akiniai	szemüveg
+žiedas, deimantas	gyűrű, gyémánt
+euras	euró
+doleris	dollár
+svaras sterlingų	font sterling
+laipsnis, temperatūra	fok, hőmérséklet
+brūkšnys	gondolatjel, kötőjel
+kabutės	idézőjel
+begalybė	végtelen
+autorių teisės, prekės ženklas	szerzői jog, védjegy
+pliusas, minusas, daugyba	plusz, mínusz, szorzás
+lygu, nelygu	egyenlő, nem egyenlő
+raudona	piros
+oranžinė	narancssárga
+geltona	sárga
+žalia	zöld
+mėlyna	kék
+violetinė	lila
+rožinė	rózsaszín
+juoda	fekete
+balta	fehér
+ruda	barna
+Ekrano įrašas {0}	Képernyőfelvétel {0}
+Atidaryti su %1	Megnyitás ezzel: %1
+Aplankų dydžiai	Mappaméretek
+Atidaryti kitoje pusėje	Megnyitás a másik oldalon
+Atsisiųsta	Letöltve
+Ctrl+Shift+T	Ctrl+Shift+T
+Ctrl+T	Ctrl+T
+Ctrl+W	Ctrl+W
+Ctrl+H	Ctrl+H
+DIDŽIOSIOS RAIDĖS	NAGYBETŰK
+Dažni aplankai	Gyakori mappák
+Dubliuoti	Másolat készítése
+Dvi pusės	Két oldal
+Grupuoti	Csoportosítás
+Grąžinti uždarytą	Bezárt újranyitása
+Keisti dalį	Rész cseréje
+Keisti į	Csere erre
+Kiekvienas Žodis	Minden Szó
+Kopijuoti į kitą pusę	Másolás a másik oldalra
+Nauja kortelė	Új lap
+Naujas vardas	Új név
+Nerodyti pradžioje	Ne jelenjen meg a kezdőlapon
+Perkelti į kitą pusę	Áthelyezés a másik oldalra
+Perkelti į naują langą	Áthelyezés új ablakba
+Pirma raidė	Első betű
+Senas vardas	Régi név
+Skirti didžiąsias raides	Kis- és nagybetű
+Stulpeliai	Oszlopok
+Uždaryti kitas	Többi bezárása
+data	dátum
+mažosios raidės	kisbetűk
+vardas	név
+{0} nepavyko	{0} sikertelen
+{0} vardas netinka|{0} vardai netinka|{0} vardų netinka	{0} név nem megfelelő|{0} név nem megfelelő
+Visur	Mindenhol
+Viršuje	Felül
+Apačioje	Alul
+Apskritime	Körben
+Tik arti	Csak közel
+Tik toli	Csak távol
+Kur nupiešta	Ahol festve van
+Įprastai	Normál
+Švelniai	Lágy
+Šešėlis	Árnyék
+Ištirpimas	Áttűnés
+Šviesos banga	Fényhullám
+Kino juosta	Mozifilm
+Auksinė valanda	Aranyóra
+Šaltas rytas	Hideg reggel
+Vakaro mėlis	Kék óra
+Matinė	Matt
+Sidabras	Ezüst
+Sodri	Telt
+Nespalvota	Fekete-fehér
+Kryptis	Irány
+Spalvos stiprumas	Szín erőssége
+Žaibai	Villámok
+Tėkmė	Áramlás
+Siūbavimas	Ringás
+Bangos ilgis	Hullámhossz
+Gūsiai	Széllökések
+Iš apačios	Alulról
+Iš viršaus	Felülről
+Iš kairės	Balról
+Iš dešinės	Jobbról
+Laikosi	Rögzítés
+Bangos	Hullámok
+Blizgesys	Csillogás
+Atspindys	Tükröződés
+Gyva šviesa	Élő fény
+Švytėjimas	Ragyogás
+Kvėpavimas	Lélegzés
+Žvakė	Gyertya
+Neonas	Neon
+Pobūdis	Jelleg
+Karštis	Hőség
+Garai	Gőz
+Storis	Vastagság
+Didelis	Nagy
+Viena eilutė	Egy sor
+Dvi eilutės	Két sor
+Diena	Nap
+Jautrumas	Érzékenység
+Žiedas	Gyűrű
+Banga	Hullám
+Čia įrašyti negalima	Ide nem lehet menteni
+Paties fono failo nebėra	A háttérkép fájlja már nincs meg
+Fonas per didelis	A háttérkép túl nagy
+Šis failas sugadintas	Ez a fájl sérült
+Šiam fonui reikia naujesnio Onyx	Ehhez a háttérképhez újabb Onyx kell
+Šiame faile nėra paties fono	Ebben a fájlban nincs háttérkép
+Raibuliai	Vízgyűrűk
+Perspektyva	Perspektíva
+Biblioteka	Könyvtár
+Studija	Stúdió
+Viskas	Összes
+Scenos	Jelenetek
+Mano	Sajátok
+Mėgstami	Kedvencek
+Mėgstamas	Hozzáadás a kedvencekhez
+Nebemėgstamas	Eltávolítás a kedvencekből
+Mėgstamų dar nėra	Még nincsenek kedvencek
+Grojaraštis	Lista
+Grojaraščiai	Listák
+Naujas grojaraštis	Új lista
+Grojaraštis tuščias	A lista üres
+Į grojaraštį	Hozzáadás listához
+Išimti iš grojaraščio	Eltávolítás a listából
+Pašalinti grojaraštį	Lista törlése
+Nustatyti grojaraštį	Lista beállítása
+Čia dar nieko nėra	Itt még nincs semmi
+Pridėti failus	Fájlok hozzáadása
+Pridėti aplanką	Mappa hozzáadása
+Atverti studijoje	Megnyitás a stúdióban
+Atverti	Megnyitás
+Per visą ekraną	Teljes képernyő
+Dar kartą su kitais nustatymais	Másolat más beállításokkal
+Pašalinti iš sąrašo	Eltávolítás a listából
+Grąžinti pašalintus	Eltávolítottak visszaállítása
+Fonas išjungtas	A háttér ki van kapcsolva
+{0} ekranas	{0}. képernyő
+Onyx šablonas	Onyx-sablon
+Šablonas	Sablon
+Šablonai	Sablonok
+Naujas šablonas	Új sablon
+Įrašyti kaip šabloną	Mentés sablonként
+Įrašyti į failą	Mentés fájlba
+Įrašyta	Mentve
+Nepavyko įrašyti	Nem sikerült menteni
+Failo nepavyko perskaityti	Nem sikerült beolvasni a fájlt
+Šio failo nepavyksta parodyti	Ez a fájl nem jeleníthető meg
+Gerai	OK
+Kopijuoti nustatymus	Beállítások másolása
+Įklijuoti nustatymus	Beállítások beillesztése
+Atkurti pradinius	Alaphelyzet
+Sluoksniai	Rétegek
+Derinimas	Keverés
+Kur	Hol
+Riba	Határ
+Spindulys	Sugár
+Krašto minkštumas	Él lágysága
+Oras ir šviesa	Időjárás és fény
+Magija	Varázslat
+Pagyvinti nuotraukos dalį	A fotó egy részének életre keltése
+Laikrodis ir muzika	Óra és zene
+Piešti sritį	Terület festése
+Keisti sritį	Terület módosítása
+Pažymėti, kas arti	Közeli részek kijelölése
+Keisti, kas arti	Közeli részek módosítása
+Kas arti	Közeli részek
+Teptukas	Ecset
+Trintukas	Radír
+Lazdelė	Varázspálca
+Panašumas	Hasonlóság
+Minkštumas	Lágyság
+Ieškoma	Keresés
+Surasti	Keresés
+Dangus	Ég
+Priglausti prie kraštų	Igazítás az élekhez
+Baigta	Kész
+Panašių kadrų nerasta	Nem található hasonló képkocka
+Suderinti	Összeillesztés
+Pabaigos jungtis	Ismétlés illesztése
+Kadras	Képkivágás
+Artinimas	Nagyítás
+Grąžinti į vidurį	Középre
+Kontrastas	Kontraszt
+Šešėliai	Árnyékok
+Šviesios vietos	Csúcsfények
+Šiluma	Melegség
+Atspalvio stiprumas	Árnyalat erőssége
+Grūdėtumas	Szemcse
+Be spalvos	Árnyalat nélkül
+Kadrai per sekundę	Képkocka másodpercenként
+Ilsėtis, kai žaidžiama	Szünet játék közben
+Vienas vaizdas per visus ekranus	Egy kép az összes képernyőn
+Šis fonas jau pridėtas	Ez a háttér már hozzá van adva
+Pridėti šį foną	Háttér hozzáadása
+Kas kurį laiką	Időközönként
+Pagal valandą	Napszak szerint
+Įjungus	Bekapcsoláskor
+Kas	Ennyi időnként
+Atsitiktine tvarka	Véletlen sorrend
+Vis kitoks	Mindig más
+Kitas fonas	Következő háttér
+Ramybė	Nyugalom
+Lietaus vakaras	Esős este
+Žiemos rytas	Téli reggel
+Kinas	Mozi
+Sapnas	Álom
+Giedra naktis	Derült éjszaka
+Ruduo	Ősz
+Sena juosta	Régi film
+Švarus vaizdas	Tiszta kép
+Rašant eiti į failą	Ugrás a fájlra gépeléskor
+Dainos mygtukai peržiūroje	Zenevezérlők az előnézetben
+Ant ikonų	Az ikonokon
+Eiga ir ženkleliai	Állapot és jelvények
+Atverti užtemptus failus	Ráhúzott fájlok megnyitása
+Neseniai atverti failai meniu	Legutóbbi fájlok a menüben
+Klavišų deriniai	Billentyűparancsok
+Perjungti langus	Váltás az ablakok között
+Visi langai	Minden ablak
+Ekrano nuotrauka	Képernyőkép
+Ekrano įrašas	Képernyőfelvétel
+Filmuojant įrašyti kompiuterio garsą	A számítógép hangjának felvétele
+Filmuojant įrašyti mikrofoną	Mikrofon felvétele
+Pažymėti viską	Összes kijelölése
+Jungtis	Csatlakozás
+Jungiamasi…	Csatlakozás…
+Slaptažodis	Jelszó
+Neteisingas slaptažodis	Helytelen jelszó
+Atsijungti nuo tinklo	Kapcsolat bontása
+Prisijungti nepavyko	Nem sikerült csatlakozni
+Įjungti vietos nustatymą	Helymeghatározás bekapcsolása
+Prisiminti skirtukus	Lapok megjegyzése
+Neseniai atverti failai pradžioje	Legutóbbi fájlok a kezdőlapon
+Prijungta prie elektros	Hálózatról működik
+Pervadinti kelis failus kartu	Több fájl átnevezése egyszerre
+Už to, kas arti	Az előtér mögött
+Apversti sritį	Terület megfordítása
+Tikras gylis	Valódi mélység
+Ratu	Körben
+Gilyn	A mélybe
+Į šoną	Oldalra
+Iš rankų	Kézből
+Vertigo	Vertigo
+Pelės pėdsakas	Egércsóva
+Žvaigždžių dulkės	Csillagpor
+Burbulai	Buborékok
+Redaguoti	Szerkesztés
+Atidaryti aplanką	Mappa megnyitása
+Laisvas	Szabad
+Originalus	Eredeti
+Posvyris	Döntés
+Prieš	Előtte
+Sodrumas	Telítettség
+Spausdinti	Nyomtatás
+Nepavyko išspausdinti	A nyomtatás nem sikerült
+Pakartoti veiksmą	Ismét
+Pakeitimai atmesti	Módosítások elvetve
+Išskleisti	Kibontás
+Išskleisti viską	Összes kibontása
+Išskleidžiama	Kibontás
+Išskleista	Kibontva
+Suspaudžiama	Tömörítés
+Suspausta	Tömörítve
+Nepavyko atverti archyvo	Az archívum nem nyitható meg
+Ctrl+C	Ctrl+C
+Archyvai atsidaro kaip aplankai	Archívumok megnyitása mappaként
+Aplankai atsidaro iškart	Mappák azonnali megnyitása
+Vykdyti	Futtatás
+Pasirinkti paveikslą	Kép kiválasztása
+Laikrodis, užrašai ir paveikslai	Óra, szöveg és képek
+Užrašas	Felirat
+Paveikslas	Kép
+Tarpai	Térköz
+Pasukimas	Elforgatás
+Paprastas	Egyszerű
+Platus	Széles
+Knyginis	Talpas
+Ranka rašytas	Kézírásos
+Siauras	Keskeny
+Raštas	Betűtípus
+Stovi	Áll
+Plūduriuoja	Lebeg
+Siūbuoja	Ringatózik
+Sukasi	Forog
+Pulsuoja	Lüktet
+Praskrenda	Átrepül
+Atgaivinti	Életre kelt
+Grafika	Grafika
+{0} MB/s	{0} MB/s
+Reikia administratoriaus	Rendszergazda szükséges
+Be jo Windows sustos	Enélkül a Windows leáll
+Vis tiek baigti	Befejezés mindenképp
+Pirmenybė	Prioritás
+Aukšta	Magas
+Didesnė	Normálnál magasabb
+Normali	Normál
+Mažesnė	Normálnál alacsonyabb
+Žema	Alacsony
+Rodyti procesus	Folyamatok megjelenítése
+Slėpti procesus	Folyamatok elrejtése
+Paleisti darbalaukį iš naujo	Asztal újraindítása
+Rodyti langą	Ablak megjelenítése
+Baigti su viskuo, ką paleido	Befejezés mindennel, amit elindított
+iš {0}	összesen {0}
+Skaito	Olvasás
+Rašo	Írás
+Užimtas	Foglalt
+Gauna	Fogadás
+Siunčia	Küldés
+Neatsako	Nem válaszol
+Baigti	Befejezés
+Virš kitų langų	Mindig felül
+Windows užduočių tvarkytuvė	Windows Feladatkezelő
+Neužsidaro	Nem záródik be
+Plėtinys	Bővítmény
+Efektyvumo režimas	Hatékonysági mód
+Puslapis	Oldal
+Žodžiai	Dalszöveg
+Eilė	Lejátszási sor
+Lygus	Semleges
+Bosai	Basszus
+Balsas	Hang
+Ryškus	Fényes
+Tyliai	Halk
+{0} neprijungtas	{0} nincs csatlakoztatva
+Ieškoti visur	Keresés mindenhol
+Pervadinta	Átnevezve
+Išjungti Onyx?	Kilép az Onyxból?
+Nutraukti ir išjungti	Megszakítás és kilépés
+Išjungti, kai baigs	Kilépés, ha kész
+Siūlyti anuliuoti	Visszavonás felajánlása
+PDF failų peržiūros	PDF-előnézetek
+Žiedai	Gyűrűk
+Mėnulio vartai	Holdkapu
+Horizontas	Horizont
+Paukščiai	Madarak
+Planeta	Bolygó
+Šviesos kryptis	Fényirány
+Oras priešais	Pára előtte
+Mėnulis	Hold
+Su žiedais	Gyűrűs
+Dujų milžinė	Gázóriás
+Žemė	Föld
+Ugninė	Izzó
+Šiaurės naktis	Északi éjszaka
+Kitas pasaulis	Egy másik világ
+Mėnesiena	Holdfény
+Gylis pagal pelę	A mélység követi az egeret
+Langų išdėstymas	Ablakelrendezés
+Tarpas tarp langų	Ablakok közötti hézag
+Onyx dar kopijuoja failus. Palaukite, kol baigs, ir bandykite iš naujo.	Az Onyx még fájlokat másol. Várja meg, amíg végez, majd próbálja újra.
+Dar kopijuojami failai. Nutraukti kopijavimą?	A fájlok másolása még folyamatban van. Leállítja a másolást?
+Palikti jūsų nustatymus, paveikslėlius ir prisegtą iškarpinę?	Megtartja a beállításait, képeit és a rögzített vágólapelemeket?
+Onyx pašalintas, bet ne viskas „Windows“ grąžinta, kaip buvo.	Az Onyx el lett távolítva, de a Windowsban nem minden állt vissza a korábbi állapotba.
+Įdiekite Onyx dar kartą ir vėl pašalinkite: jo užrašai palikti.	Telepítse az Onyxot még egyszer, majd távolítsa el újra: a feljegyzései megmaradtak.
+Rasta tekste	Szövegben találva
+Ieškoti ir failų tekste	Keresés a fájlokban is
+Orbita	Föld körüli pálya
+Debesų aplankai šone	Felhőmappák az oldalsávon
+Telefonai ir fotoaparatai šone	Telefonok és kamerák az oldalsávon
+Atrakinkite įrenginį ir leiskite prieigą jo ekrane	Oldja fel az eszközt, és engedélyezze a hozzáférést a képernyőjén
+Kopijuoti į „{0}“	Másolás ide: „{0}”
+{0} neatsako	{0} nem válaszol
+Dangaus salos	Égi szigetek
+Diskas apsaugotas nuo įrašymo	A lemez írásvédett
+Nepavyko sukurti	Nem sikerült létrehozni
+Saugiai atjungti	Biztonságos kiadás
+Diskas užrakintas	A meghajtó zárolva van
+Atrakinti	Feloldás
+Įjungti	Bekapcsolás
+Pradžios juosta	Tálca
+Visuose ekranuose	Minden kijelzőn
+Tik pagrindiniame	Csak a főkijelzőn
+Failo duomenys prie pelės	Fájladatok a mutatónál
+Dydis virš langų	Méret az ablakok felett
+Sumažėjimo delsa	Késleltetés a kicsinyítés előtt
