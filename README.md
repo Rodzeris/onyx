@@ -14,9 +14,8 @@ Each part can be handed back to Windows with one switch, and all of it with one 
 
 ![The explorer and the player on a moving wallpaper of a ringed planet](docs/images/desktop.jpg)
 
-> **State: 1.0.0 is being prepared, there is no release yet.** Until there is one, the download link leads nowhere and
-> Onyx has to be [built from the source](#building-it-yourself). It has run on one computer and one build of Windows
-> so far (26300).
+> **This is the first version, 1.0.0.** It has run on one computer and one build of Windows so far (26300). If something is
+> wrong on yours, please [report it](https://github.com/Rodzeris/onyx/issues).
 
 ## What it does
 
