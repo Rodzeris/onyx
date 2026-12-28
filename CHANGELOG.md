@@ -2,7 +2,7 @@
 
 What is new in each version, newest first. The numbers follow [semantic versioning](https://semver.org).
 
-## 1.0.0, not released yet
+## 1.0.0, 28 December 2026
 
 The first version for other people. It holds:
 
