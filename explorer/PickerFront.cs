@@ -5,6 +5,7 @@ using System.Runtime.InteropServices;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows;
+using System.Windows.Threading;
 
 namespace Onyx;
 
@@ -22,17 +23,27 @@ public sealed partial class Picker
             for (int i = 0; i < 45; i++)
             {
                 if (mine != holding || asked != a || given || a.Ended || !IsVisible) return; var now = Native.GetForegroundWindow(); if (shownAt == 0 && Far.IsWindowVisible(a.Dialog)) shownAt = Environment.TickCount64;
+                if (now != me && !had && Asks.Ours(now)) { /* another window of ours has the keyboard: we may simply take it from there */ Native.SetForegroundWindow(me); if (Native.GetForegroundWindow() == me) continue; }
                 if (Asks.Ours(now)) { if (!had || tries > 0) Got(a, !had); had = true; tries = 0; if (barred && shownAt != 0 && Environment.TickCount64 - shownAt > 700) Bar(false); }
                 else if (now != IntPtr.Zero)
                 {
                     /* of the program that asked: its dialog, its window, and at the beginning whatever of it was in front */ bool its = now == a.Dialog || now == a.Ask || now == root && root != IntPtr.Zero || !had && (Of(now) == one || Of(now) == two || Shell_(now));
-                    if (!its) { /* somebody else is worked with just now: it waits behind that one, as Windows' own would */ if (!had) Native.SetWindowPos(me, now, 0, 0, 0, 0, 0x13); return; }
+                    if (!its) { /* somebody else is worked with just now: it waits behind that one, as Windows' own would */ if (!had) { Native.SetWindowPos(me, now, 0, 0, 0, 0, 0x13); Above(); } return; }
                     if (tries == 6) { lock (Grips) App.Note(new InvalidOperationException("the front was not to be had: " + string.Join(", ", Grips))); a.End("the keyboard stays with it"); return; } Bar(false); await Grip.Try(me, now, tries++);
                 }
                 await Task.Delay(tries > 0 ? 25 : i < 15 ? 40 : 80);
             }
         }
         finally { if (mine == holding) Bar(false); }
+    }
+    /// <summary>It is never behind the window that asked. Windows ties its own dialog to that window; ours is of another program, and tied to it both would wait for each other. So the order is looked after: when the one that asked comes over ours, or is above all others as in full screen, ours goes over it again. The keyboard is left where it is.</summary>
+    readonly DispatcherTimer above = new() { Interval = TimeSpan.FromMilliseconds(120) };
+    void Above()
+    {
+        if (asked is not { Trial: false } a || given || a.Ended || !IsVisible) return; var root = a.Owner == IntPtr.Zero ? IntPtr.Zero : Native.GetAncestor(a.Owner, 2); bool Stands_(IntPtr h) => h != IntPtr.Zero && Far.IsWindowVisible(h) && !IsIconic(h); static bool High(IntPtr h) => (Native.GetWindowLong(h, -20).ToInt64() & 8) != 0;
+        bool one = Stands_(root), two = Stands_(a.Dialog); if (!one && !two) return; bool all = one && High(root) || two && High(a.Dialog), mine = High(me); if (all != mine) { Native.SetWindowPos(me, all ? -1 : -2, 0, 0, 0, 0, 0x213); }
+        /* the first of the two from above */ IntPtr first = IntPtr.Zero; int n = 0; for (var h = Far.GetWindow(me, 3); h != IntPtr.Zero && n++ < 2000; h = Far.GetWindow(h, 3)) if (one && h == root || two && h == a.Dialog) first = h; if (first == IntPtr.Zero) return;
+        /* right over it, so that whatever else the user has laid over both stays there */ var over = Far.GetWindow(first, 3); Native.SetWindowPos(me, over == IntPtr.Zero || High(over) != all ? all ? -1 : 0 : over, 0, 0, 0, 0, 0x213);
     }
     void Got(Asked a, bool begin) { /* the dialog behind it is not even made to the end: until it stands nobody else may push itself to the front */ if (begin) { Bar(true); Aim_(); } a.Stray(); _ = Task.Delay(260).ContinueWith(_ => a.Stray()); }
     void Bar(bool on) { if (on == barred) return; barred = on; Grip.Bar(on); }

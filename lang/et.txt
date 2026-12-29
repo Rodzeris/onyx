@@ -212,6 +212,7 @@ Groti	Esita
 Groti kitą	Esita järgmisena
 Grotuvas	Pleier
 Grotuvas juostoje	Pleier tegumiribal
+Tik muzikos programos ir svetainės	Ainult muusikarakendused ja -saidid
 Grotuvo plotis	Pleieri laius
 Grotuvo šviesa	Pleieri valgus
 Grąžinta	Taastatud
@@ -1303,6 +1304,7 @@ Grūdėtumas	Tera
 Be spalvos	Toonita
 Kadrai per sekundę	Kaadrit sekundis
 Ilsėtis, kai žaidžiama	Peata mängimise ajal
+Sustoti, kai langai dengia didžiąją dalį	Peata, kui aknad katavad suurema osa
 Vienas vaizdas per visus ekranus	Üks pilt üle kõigi ekraanide
 Šis fonas jau pridėtas	See taust on juba lisatud
 Pridėti šį foną	Lisa see taust
@@ -1488,3 +1490,110 @@ Tik pagrindiniame	Ainult põhiekraanil
 Failo duomenys prie pelės	Faili andmed kursori juures
 Dydis virš langų	Suurus akende kohal
 Sumažėjimo delsa	Viivitus enne vähenemist
+Bendrinti	Jaga
+Šoninė juosta	Navigeerimispaan
+Ctrl+X	Ctrl+X
+Ctrl+B	Ctrl+B
+Ctrl+N	Ctrl+N
+Rodyti vaizdus	Kuva pildid
+Slėpti vaizdus	Peida pildid
+Juostos forma	Tegumiriba kuju
+Plaukianti	Hõljuv
+Per visą plotį	Täislaius
+Juostos lygiavimas	Tegumiriba joondus
+Aplink grotuvą	Pleieri ümber
+Centre	Keskel
+Kairėje	Vasakul
+Juostos pagrindas	Tegumiriba taust
+Vientisas	Ühevärviline
+Valdikliai	Vidinad
+Orai	Ilm
+Laikmatis	Taimer
+Darbai	Ülesanded
+Laikas baigėsi	Aeg on läbi
+Giedra	Selge
+Mažai debesuota	Vahelduva pilvisusega
+Debesuota	Pilves
+Toks miestas nerastas	Linna ei leitud
+Nėra interneto ryšio	Internetiühendus puudub
+Kita nuotrauka	Teine foto
+Kitas miestas	Teine linn
+Pašalinti atliktus	Eemalda lõpetatud
+Miestas siunčiamas tik į open-meteo.com	Linn saadetakse ainult saidile open-meteo.com
+Įveskite miestą	Sisestage linn
+Jaučiasi kaip {0}	Tajutav {0}
+Naujas darbas	Uus ülesanne
+Rodyti juostoje	Kuva ribal
+Rodyti darbalaukyje	Kuva töölaual
+Susiliejimas su fonu	Sulandumine taustaga
+Orų nuotaika	Ilmameeleolu
+Pagal orą	Ilma järgi
+Įveskite miestą orų valdiklyje (Win+W)	Sisestage linn ilmavidinas (Win+W)
+Židinys	Kamina ääres
+Rami naktis	Vaikne öö
+Po lietaus	Pärast vihma
+Vasaros stotelė	Suvejaam
+Viršukalnė	Mäetipp
+Ataskaitos „Microsoft“	Aruanded Microsoftile
+Dalies pakeisti Windows neleido.	Windows ei lubanud osa asju muuta.
+Dalis Windows dalių liko išjungta: Windows neleido jų pakeisti.	Mõned Windowsi osad jäid välja lülitatuks: Windows ei lubanud neid taastada.
+Dalis įsigalios kitą kartą prisijungus.	Osa muudatusi jõustub järgmisel sisselogimisel.
+Dar įjungta	Endiselt sees
+Gilesni meniu atsiveria beveik iškart, o ne po 0,4 s.	Alammenüüd avanevad peaaegu kohe, mitte alles 0,4 s pärast.
+Greitis akiai	Silmaga nähtav kiirus
+Internetas Windows paieškoje	Veebitulemused Windowsi otsingus
+Išjungus procesorius įsibėgėja greičiau, bet labiau šyla ir ūžia.	Kui see on väljas, kiireneb protsessor varem, kuid soojeneb rohkem ja teeb rohkem müra.
+Išjungė Onyx	Onyxi välja lülitatud
+Judesiai programose ir Onyx	Liikumine rakendustes ja Onyxis
+Jūsų kompiuteris nebedalys naujinimų kitiems. Pats juos gaus kaip visada.	Kui see on väljas, ei jaga arvuti enam värskendusi teistele. Ise saab ta need nagu alati.
+Jų atmintis	Nende mälu
+Kam reikia administratoriaus, liko kaip buvo.	See, mis vajab administraatorit, jäi muutmata.
+Kas dirba fone	Töötab taustal
+Keičiama	Muutmine
+Kiek lengvinti	Kui palju kergendada
+Langai atsiveria ir užsiveria iškart. Onyx juda kaip anksčiau.	Kui see on väljas, avanevad ja sulguvad aknad kohe. Onyx liigub nagu varem.
+Langų ir meniu animacija	Akende ja menüüde animatsioon
+Lieka paleista ir uždaryta. Išjungus pirmą kartą atsivers lėčiau ir rašys, kad yra valdoma.	Edge töötab pärast sulgemist edasi. Kui see on väljas, avaneb Edge esimesel korral aeglasemalt ja teatab, et seda hallatakse.
+Mažiau darbo vaizdo plokštei. Onyx stiklas lieka.	Kui see on väljas, on graafikakaardil vähem tööd. Onyxi klaas jääb alles.
+Mažiau kadrų fonui, valdikliams ir muzikos šviesai, mažesnė paveikslėlių atsarga aplankuose.	Vähem kaadreid taustale, vidinatele ja muusika valgusele ning vähem kaustade pilte mälus.
+Meniu delsa	Menüü viivitus
+Naudojimo duomenų tarnyba ir jos užduotys. Reikalinga tik „Windows Insider“.	Kasutusandmete teenus ja selle toimingud. Seda vajab ainult Windows Insideri programm.
+Naujinimų siuntimas kitiems	Värskenduste saatmine teistele arvutitele
+Nepavyko užsirašyti, kaip buvo, todėl niekas nepakeista.	Senist olekut ei õnnestunud üles märkida, seega ei muudetud midagi.
+Nereikalingos Windows dalys jau išjungtos.	Windowsi osad, mida te ei vaja, on juba välja lülitatud.
+Onyx turi savo. Windows valdikliai veikia fone, net kai jų nematyti.	Onyxil on omad. Windowsi vidinad töötavad taustal ka siis, kui te neid ei näe.
+Paleidimo delsa	Käivitusviivitus
+Paleidžiama su Windows	Käivitub koos Windowsiga
+Palengvinti	Kergenda
+Palengvinti Windows	Kergenda Windowsi
+Pasiūlymai ir reklama	Soovitused ja reklaam
+Peržiūri visas programas ir ilgai naudoja diską. Didįjį atnaujinimą Windows gali pasiūlyti vėliau.	Vaatab läbi kõik rakendused ja hoiab ketta kaua töös. Kui see on väljas, võib Windows järgmist suurt värskendust pakkuda hiljem.
+Procesai fone	Taustaprotsessid
+Sparta	Kiirus
+Stiprus	Tugev
+Suderinamumo tikrinimas	Ühilduvuse kontroll
+Sustoja ir Onyx valdikliai bei gyvas fonas. Tik silpniems kompiuteriams.	Kui see on väljas, peatuvad ka Onyxi vidinad ja liikuv taust. Ainult nõrkadele arvutitele.
+Taupymas prijungus prie tinklo	Energiasääst vooluvõrgus
+Tą patį daro ir Onyx	Sama teeb ka Onyx
+Visada	Alati
+Win + G nebeįrašys. Ekraną filmuoja Onyx.	Kui see on väljas, siis Win + G enam ei salvesta. Ekraani salvestab Onyx.
+Windows gali būti lengvesnis	Windows võib olla kergem
+Windows lengvas	Windows on kerge
+Windows paieška fone laiko naršyklę. Failų ir programų paieška lieka.	Windowsi otsing hoiab taustal brauserit. Failide ja rakenduste otsing jääb alles.
+Windows pati atsiunčia siūlomas programas, patarimus ir skelbimus.	Windows toob ise soovitatud rakendusi, näpunäiteid ja reklaami.
+Windows su programomis palaukia po prisijungimo. Lėtam diskui tai padeda.	Windows ootab pärast sisselogimist veidi, enne kui rakendused käivitab. Aeglasele kettale on sellest abi.
+Windows valdikliai	Windowsi vidinad
+be vaizdo plokštės	graafikakaardita
+lėtas diskas	aeglane ketas
+vaizdo plokštė procesoriuje	graafika protsessoris
+{0} branduolys|{0} branduoliai|{0} branduolių	{0} tuum|{0} tuuma
+{0}: pakanka švelnaus rinkinio	{0}: piisab õrnast komplektist
+{0}: silpnas, taupoma viskas, kas galima	{0}: nõrk, säästetakse kõike, mida saab
+{0}: stiprus, nieko netaupoma	{0}: võimas, midagi ei säästeta
+{0}: verta stipraus rinkinio	{0}: tugev komplekt tasub end ära
+{0}: vidutinis, taupoma šiek tiek	{0}: keskmine, veidi säästetakse
+Švelnus	Õrn
+Žaidimų įrašymas fone	Mängude salvestamine taustal
+„Edge“ fone	Edge taustal
+Pamiršti miestą	Unusta linn
+Veikia Onyx sistema	Onyx töötab

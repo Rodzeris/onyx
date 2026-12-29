@@ -212,6 +212,7 @@ Groti	Воспроизвести
 Groti kitą	Воспроизвести следующим
 Grotuvas	Плеер
 Grotuvas juostoje	Плеер на панели задач
+Tik muzikos programos ir svetainės	Только музыкальные приложения и сайты
 Grotuvo plotis	Ширина плеера
 Grotuvo šviesa	Подсветка плеера
 Grąžinta	Восстановлено
@@ -1303,6 +1304,7 @@ Grūdėtumas	Зерно
 Be spalvos	Без оттенка
 Kadrai per sekundę	Кадров в секунду
 Ilsėtis, kai žaidžiama	Пауза во время игр
+Sustoti, kai langai dengia didžiąją dalį	Останавливать, когда окна закрывают большую часть
 Vienas vaizdas per visus ekranus	Одно изображение на все экраны
 Šis fonas jau pridėtas	Эти обои уже добавлены
 Pridėti šį foną	Добавить эти обои
@@ -1488,3 +1490,110 @@ Tik pagrindiniame	Только на основном
 Failo duomenys prie pelės	Сведения о файле у указателя
 Dydis virš langų	Размер поверх окон
 Sumažėjimo delsa	Задержка уменьшения
+Bendrinti	Поделиться
+Šoninė juosta	Область навигации
+Ctrl+X	Ctrl+X
+Ctrl+B	Ctrl+B
+Ctrl+N	Ctrl+N
+Rodyti vaizdus	Показать изображения
+Slėpti vaizdus	Скрыть изображения
+Juostos forma	Форма панели задач
+Plaukianti	Плавающая
+Per visą plotį	Во всю ширину
+Juostos lygiavimas	Выравнивание панели задач
+Aplink grotuvą	Вокруг плеера
+Centre	По центру
+Kairėje	Слева
+Juostos pagrindas	Фон панели задач
+Vientisas	Сплошной
+Valdikliai	Мини-приложения
+Orai	Погода
+Laikmatis	Таймер
+Darbai	Задачи
+Laikas baigėsi	Время вышло
+Giedra	Ясно
+Mažai debesuota	Малооблачно
+Debesuota	Облачно
+Toks miestas nerastas	Город не найден
+Nėra interneto ryšio	Нет подключения к Интернету
+Kita nuotrauka	Другое фото
+Kitas miestas	Другой город
+Pašalinti atliktus	Удалить выполненные
+Miestas siunčiamas tik į open-meteo.com	Город отправляется только на open-meteo.com
+Įveskite miestą	Введите город
+Jaučiasi kaip {0}	Ощущается как {0}
+Naujas darbas	Новая задача
+Rodyti juostoje	Показать на панели
+Rodyti darbalaukyje	Показать на рабочем столе
+Susiliejimas su fonu	Слияние с фоном
+Orų nuotaika	Настроение погоды
+Pagal orą	По погоде
+Įveskite miestą orų valdiklyje (Win+W)	Введите город в виджете погоды (Win+W)
+Židinys	У камина
+Rami naktis	Тихая ночь
+Po lietaus	После дождя
+Vasaros stotelė	Летняя станция
+Viršukalnė	Вершина
+Ataskaitos „Microsoft“	Отчёты для Microsoft
+Dalies pakeisti Windows neleido.	Часть изменений Windows не разрешила.
+Dalis Windows dalių liko išjungta: Windows neleido jų pakeisti.	Некоторые части Windows всё ещё выключены: Windows не разрешила их вернуть.
+Dalis įsigalios kitą kartą prisijungus.	Часть изменений вступит в силу при следующем входе.
+Dar įjungta	Ещё включено
+Gilesni meniu atsiveria beveik iškart, o ne po 0,4 s.	Подменю открываются почти сразу, а не через 0,4 с.
+Greitis akiai	Заметная глазу скорость
+Internetas Windows paieškoje	Результаты из Интернета в поиске Windows
+Išjungus procesorius įsibėgėja greičiau, bet labiau šyla ir ūžia.	Если выключить, процессор разгоняется быстрее, но сильнее греется и шумит.
+Išjungė Onyx	Выключено Onyx
+Judesiai programose ir Onyx	Движение в приложениях и в Onyx
+Jūsų kompiuteris nebedalys naujinimų kitiems. Pats juos gaus kaip visada.	Если выключить, компьютер перестанет передавать обновления другим. Свои он получает как всегда.
+Jų atmintis	Их память
+Kam reikia administratoriaus, liko kaip buvo.	То, для чего нужны права администратора, осталось как было.
+Kas dirba fone	Работает в фоне
+Keičiama	Внесение изменений
+Kiek lengvinti	Насколько облегчить
+Langai atsiveria ir užsiveria iškart. Onyx juda kaip anksčiau.	Если выключить, окна открываются и закрываются сразу. Onyx движется как раньше.
+Langų ir meniu animacija	Анимация окон и меню
+Lieka paleista ir uždaryta. Išjungus pirmą kartą atsivers lėčiau ir rašys, kad yra valdoma.	Edge продолжает работать после закрытия. Если выключить, в первый раз он откроется медленнее и сообщит, что им управляют.
+Mažiau darbo vaizdo plokštei. Onyx stiklas lieka.	Если выключить, у видеокарты меньше работы. Стекло Onyx остаётся.
+Mažiau kadrų fonui, valdikliams ir muzikos šviesai, mažesnė paveikslėlių atsarga aplankuose.	Меньше кадров для обоев, мини-приложений и подсветки музыки, меньше изображений из папок в памяти.
+Meniu delsa	Задержка меню
+Naudojimo duomenų tarnyba ir jos užduotys. Reikalinga tik „Windows Insider“.	Служба данных об использовании и её задания. Нужна только программе Windows Insider.
+Naujinimų siuntimas kitiems	Отправка обновлений на другие компьютеры
+Nepavyko užsirašyti, kaip buvo, todėl niekas nepakeista.	Не удалось записать, как всё было, поэтому ничего не изменено.
+Nereikalingos Windows dalys jau išjungtos.	Ненужные части Windows уже выключены.
+Onyx turi savo. Windows valdikliai veikia fone, net kai jų nematyti.	У Onyx есть свои. Мини-приложения Windows работают в фоне, даже когда их не видно.
+Paleidimo delsa	Задержка автозагрузки
+Paleidžiama su Windows	Запускаются вместе с Windows
+Palengvinti	Облегчить
+Palengvinti Windows	Облегчить Windows
+Pasiūlymai ir reklama	Предложения и реклама
+Peržiūri visas programas ir ilgai naudoja diską. Didįjį atnaujinimą Windows gali pasiūlyti vėliau.	Просматривает все приложения и надолго занимает диск. Если выключить, Windows может позже предложить следующее крупное обновление.
+Procesai fone	Фоновые процессы
+Sparta	Скорость
+Stiprus	Сильный
+Suderinamumo tikrinimas	Проверка совместимости
+Sustoja ir Onyx valdikliai bei gyvas fonas. Tik silpniems kompiuteriams.	Если выключить, остановятся и мини-приложения, и живые обои Onyx. Только для слабых компьютеров.
+Taupymas prijungus prie tinklo	Экономия энергии при питании от сети
+Tą patį daro ir Onyx	Onyx тоже это делает
+Visada	Всегда
+Win + G nebeįrašys. Ekraną filmuoja Onyx.	Если выключить, Win + G больше не записывает. Экран записывает Onyx.
+Windows gali būti lengvesnis	Windows может быть легче
+Windows lengvas	Windows облегчена
+Windows paieška fone laiko naršyklę. Failų ir programų paieška lieka.	Поиск Windows держит в фоне браузер. Поиск файлов и приложений остаётся.
+Windows pati atsiunčia siūlomas programas, patarimus ir skelbimus.	Windows сама загружает предлагаемые приложения, советы и рекламу.
+Windows su programomis palaukia po prisijungimo. Lėtam diskui tai padeda.	Windows немного ждёт, прежде чем запустить приложения. Это помогает медленному диску.
+Windows valdikliai	Мини-приложения Windows
+be vaizdo plokštės	без видеокарты
+lėtas diskas	медленный диск
+vaizdo plokštė procesoriuje	графика в процессоре
+{0} branduolys|{0} branduoliai|{0} branduolių	{0} ядро|{0} ядра|{0} ядер
+{0}: pakanka švelnaus rinkinio	{0}: достаточно мягкого набора
+{0}: silpnas, taupoma viskas, kas galima	{0}: слабый, экономится всё, что можно
+{0}: stiprus, nieko netaupoma	{0}: мощный, ничего не экономится
+{0}: verta stipraus rinkinio	{0}: стоит выбрать сильный набор
+{0}: vidutinis, taupoma šiek tiek	{0}: средний, экономится немного
+Švelnus	Мягкий
+Žaidimų įrašymas fone	Запись игр в фоне
+„Edge“ fone	Edge в фоне
+Pamiršti miestą	Забыть город
+Veikia Onyx sistema	Работает Onyx

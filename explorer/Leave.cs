@@ -56,7 +56,7 @@ public static class Leave
     static AskWindow? window;
     internal static AskWindow Window(Action stop, Action after)
     {
-        var w = new AskWindow(Say.T("Išjungti Onyx?"), 480); bool said = false; void Do(Action a) { if (said) return; said = true; a(); w.Close(); } var l = new JobList(true, _ => true) { Margin = new Thickness(-22, 10, -22, -10) }; w.Body.Children.Add(l); /* when all is done meanwhile there is nothing left to ask */ void Look_() { if (!Busy) Do(after); } Jobs.Changed += Look_; w.Closed += (_, _) => { Jobs.Changed -= Look_; l.Stop(); };
+        var w = new AskWindow(Say.T("Išjungti Onyx?"), 480); bool said = false; void Do(Action a) { if (said) return; said = true; a(); w.Close(); } var l = new JobList(true) { Margin = new Thickness(-22, 10, -22, -10) }; w.Body.Children.Add(l); /* when all is done meanwhile there is nothing left to ask */ void Look_() { if (!Busy) Do(after); } Jobs.Changed += Look_; w.Closed += (_, _) => { Jobs.Changed -= Look_; l.Stop(); };
         w.Feet.Children.Add(Quiet.Button(Say.T("Nutraukti ir išjungti"), () => Do(stop), false, true)); w.Feet.Children.Add(Quiet.Button(Say.T("Išjungti, kai baigs"), () => Do(after), true)); w.Yes = () => Do(after); w.Done(); return w;
     }
 }
@@ -72,7 +72,7 @@ public static partial class Carry
     /// <summary>Asked once at the start. Only what the book names and what bears our own ending is touched.</summary>
     public static void Mend()
     {
-        if (!File.Exists(Book)) return; string[] all; lock (open_) { if (open_.Count > 0) return; try { all = File.ReadAllLines(Book); File.Delete(Book); } catch (Exception x) { App.Note(x); return; } }
+        Hands.Mend(); if (!File.Exists(Book)) return; string[] all; lock (open_) { if (open_.Count > 0) return; try { all = File.ReadAllLines(Book); File.Delete(Book); } catch (Exception x) { App.Note(x); return; } }
         foreach (var p in all.Select(l => l.Split('\t')).Where(p => p.Length == 4 && p[2].EndsWith(Mark, StringComparison.Ordinal) && There(p[2]))) try
         {
             if (p[0] == "P") { if (Directory.Exists(p[2])) Directory.Delete(p[2], true); else File.Delete(p[2]); continue; }

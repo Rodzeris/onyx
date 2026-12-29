@@ -1,4 +1,5 @@
 #include "pc.h"
+bool shotMode();
 #include "winrt.h"
 #include <winsock2.h>
 #include <ws2tcpip.h>
@@ -35,8 +36,8 @@ Facts facts() {
   { HKEY k; if (!RegOpenKeyExW(HKEY_CURRENT_USER, L"Software\\Microsoft\\IdentityCRL\\UserExtendedProperties", 0, KEY_READ, &k)) { DWORD c = 0; RegQueryInfoKeyW(k, nullptr, nullptr, nullptr, &c, nullptr, nullptr, nullptr, nullptr, nullptr, nullptr, nullptr); f.microsoft = c > 0; RegCloseKey(k); } } return f;
 }
 static Pixels fileAt(const wstring &p, int most) { Ref<IStream> s; if (p.empty() || FAILED(SHCreateStreamOnFileEx(p.c_str(), STGM_READ | STGM_SHARE_DENY_NONE, 0, FALSE, nullptr, &s))) return {}; return decode(s, most); }
-Pixels wall(int most) { Ref<IDesktopWallpaper> d; CoCreateInstance(CLSID_DesktopWallpaper, nullptr, CLSCTX_ALL, __uuidof(IDesktopWallpaper), (void **)&d); LPWSTR p = nullptr; if (d) d->GetWallpaper(nullptr, &p); wstring w = p ? p : L""; CoTaskMemFree(p); auto o = fileAt(w, most); if (!o) { wchar_t b[MAX_PATH]; ExpandEnvironmentStringsW(L"%APPDATA%\\Microsoft\\Windows\\Themes\\TranscodedWallpaper", b, MAX_PATH); o = fileAt(b, most); } return o; }
-Pixels face() { HANDLE t; Pixels p; if (!OpenProcessToken(GetCurrentProcess(), TOKEN_QUERY, &t)) return p; BYTE b[256]; DWORD l = 0; LPWSTR s = nullptr; if (GetTokenInformation(t, TokenUser, b, sizeof b, &l) && ConvertSidToStringSidW(((TOKEN_USER *)b)->User.Sid, &s)) { wstring k = wstring(L"SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\AccountPicture\\Users\\") + s; for (auto v : {L"Image448", L"Image240", L"Image96"}) if (!p) p = fileAt(str(HKEY_LOCAL_MACHINE, k.c_str(), v), 448); LocalFree(s); } CloseHandle(t); return p; }
+Pixels wall(int most) { Ref<IDesktopWallpaper> d; CoCreateInstance(CLSID_DesktopWallpaper, nullptr, CLSCTX_ALL, __uuidof(IDesktopWallpaper), (void **)&d); LPWSTR p = nullptr; if (d) d->GetWallpaper(nullptr, &p); wstring w = p ? p : L""; CoTaskMemFree(p); if (auto e = shotMode() ? _wgetenv(L"ONYX_WALL") : nullptr) w = e; auto o = fileAt(w, most); if (!o) { wchar_t b[MAX_PATH]; ExpandEnvironmentStringsW(L"%APPDATA%\\Microsoft\\Windows\\Themes\\TranscodedWallpaper", b, MAX_PATH); o = fileAt(b, most); } return o; }
+Pixels face() { HANDLE t; Pixels p; if (!OpenProcessToken(GetCurrentProcess(), TOKEN_QUERY, &t)) return p; BYTE b[256]; DWORD l = 0; LPWSTR s = nullptr; if (GetTokenInformation(t, TokenUser, b, sizeof b, &l) && ConvertSidToStringSidW(((TOKEN_USER *)b)->User.Sid, &s)) { wstring k = wstring(L"SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\AccountPicture\\Users\\") + s; for (auto v : {L"Image448", L"Image240", L"Image96"}) if (!p) p = fileAt(str(HKEY_LOCAL_MACHINE, k.c_str(), v), 448); LocalFree(s); } CloseHandle(t); /* the grey head Windows gives to everybody is no face: hardly any colour and two tones */ if (p) { int bin[16] = {}, dyed = 0, n = 0; for (size_t i = 0; i + 3 < p.px.size(); i += 4 * 7) { int b_ = p.px[i], g = p.px[i + 1], r = p.px[i + 2]; n++; dyed += max(b_, max(g, r)) - min(b_, min(g, r)) > 24; bin[(b_ + g + r) / 3 / 16]++; } std::sort(bin, bin + 16); if (n && dyed < n / 50 && bin[15] + bin[14] + bin[13] > n * .93) p = {}; } return p; }
 
 /* ---- battery ---- */
 Battery battery() {

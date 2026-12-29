@@ -4,7 +4,7 @@ static const double RATIO[7] = {0, 0, 1, 5 / 4., 4 / 3., 3 / 2., 16 / 9.};
 enum { Turn = 10, Move = 20, WestE, EastE, NorthE, SouthE, NW, NE, SW, SE };
 bool Viewer::canEdit() const { return shown && shown->ready() && !shown->failed && !shown->movie && shown->head.frames < 2 && !grid && has() && shown->path == list[cur].path; }
 void Viewer::startEdit(int tab) {
-  if (editing) { edTab = tab; toFit(true); return; } if (!canEdit()) return; play(false); endRename(false); menu.clear(); if (side) { side = false; toFit(false); } holdPair = tones = false; before.reset(); fadeA = 1; turnA.set(0); editing = true; edSaved = edPeek = false; edTab = tab; edPart = -1; ed = Edit(); ed.ori = shown->ori; edWas = edFrom = ed; edPast.clear(); edNext.clear(); edPath = shown->path; edMay = act::canReplace(edPath); edSmall.drop(); smallCopy(shown->best(), edSmall); edTone(); toFit(true); plan();
+  if (editing) { edTab = tab; toFit(true); return; } if (!grid) front(); if (!canEdit()) return; play(false); endRename(false); menu.clear(); if (side) { side = false; toFit(false); } holdPair = tones = false; before.reset(); fadeA = 1; turnA.set(0); editing = true; edSaved = edPeek = false; edTab = tab; edPart = -1; ed = Edit(); ed.ori = shown->ori; edWas = edFrom = ed; edPast.clear(); edNext.clear(); edPath = shown->path; edMay = act::canReplace(edPath); edSmall.drop(); smallCopy(shown->best(), edSmall); edTone(); toFit(true); plan();
 }
 void Viewer::leaveEdit() { editing = edPeek = edSaved = false; edPart = -1; edLut = {}; edOver = nullptr; edSmall.drop(); dirty = true; }
 /// 0: as it was, 1: a copy beside the photo, 2: in the place of the photo, which goes to the bin.

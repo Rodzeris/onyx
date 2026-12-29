@@ -11,7 +11,7 @@ public static class Look
     public static readonly FontFamily Text = new("Segoe UI Variable Text, Segoe UI"), Title = new("Segoe UI Variable Display, Segoe UI"), Icons = new("Segoe Fluent Icons, Segoe MDL2 Assets");
     public static Brush Of(string c) { var b = (SolidColorBrush)new BrushConverter().ConvertFromString(c)!; b.Freeze(); return b; }
     public static Brush Of(Color c) { var b = new SolidColorBrush(c); b.Freeze(); return b; }
-    public static readonly Brush Ink = Of("#F4F4F5"), Quiet = Of("#A3A3AA"), Faint = Of("#6B6B72"), Hover = Of("#12FFFFFF"), Chosen = Of("#18FFFFFF"), Press = Of("#24FFFFFF"), Card = Of("#0BFFFFFF"), Edge = Of("#1CFFFFFF"), Line = Of("#12FFFFFF"), Danger = Of("#FF6B7A"), Clear = Brushes.Transparent;
+    public static readonly Brush Ink = Of("#F4F4F5"), Quiet = Of("#A3A3AA"), Faint = Of("#6B6B72"), /** quiet words that are still to be read, on glass */ Faint2 = Of("#8A8A92"), Hover = Of("#12FFFFFF"), Chosen = Of("#18FFFFFF"), Press = Of("#24FFFFFF"), Card = Of("#0BFFFFFF"), Edge = Of("#1CFFFFFF"), Line = Of("#12FFFFFF"), Danger = Of("#FF6B7A"), Clear = Brushes.Transparent;
     /// <summary>What is chosen. Taken from Windows itself, so it goes with the rest of the desktop.</summary>
     public static Color Accent = SystemAccent();
     public static Color SystemAccent()
@@ -28,8 +28,8 @@ public static class Look
         var ink = Color.FromRgb(0x2A, 0x26, 0x2E); for (int i = 0; i < 6; i++) { double a = .5236 + (i + .5) * 1.0472, k = Math.Max(0, -.45 * Math.Cos(a) - .9 * Math.Sin(a)); Face(Mix(ink, Mix(Accent, Colors.White, .25 + .45 * Math.Min(1, k)), Math.Min(1, .10 + .86 * k * k)), At(11, i), At(11, i + 1), At(5.7, i + 1), At(5.7, i)); }
         Face(Mix(Color.FromRgb(0x18, 0x15, 0x1B), Accent, .10), At(5.7, 0), At(5.7, 1), At(5.7, 2), At(5.7, 3), At(5.7, 4), At(5.7, 5)); var d = new DrawingImage(g); d.Freeze(); return d;
     }
-    /// <summary>A small coloured tile with a sign on it: every place has its own colour.</summary>
-    public static Border Badge(string glyph, Color c, double size) { var fill = new LinearGradientBrush(Mix(c, Colors.White, .14), Mix(c, Colors.Black, .24), 90); fill.Freeze(); var i = Icon(glyph, size * .54, Brushes.White); return new Border { Width = size, Height = size, CornerRadius = new CornerRadius(size * .3), Background = fill, BorderBrush = Of("#26FFFFFF"), BorderThickness = new Thickness(1), Child = i, VerticalAlignment = VerticalAlignment.Center }; }
+    /// <summary>The sign of a place in its own colour, two tones of it and nothing round it.</summary>
+    public static Border Badge(string glyph, Color c, double size) => new() { Width = size, Height = size, Child = new Image { Source = Emblem.Of(glyph, c), Width = size, Height = size }, VerticalAlignment = VerticalAlignment.Center };
     public static TextBlock Icon(string glyph, double size = 16, Brush? ink = null) => new() { Text = glyph, FontFamily = Icons, FontSize = size, Foreground = ink ?? Ink, VerticalAlignment = VerticalAlignment.Center, HorizontalAlignment = HorizontalAlignment.Center };
     public static TextBlock Say(string text, double size = 13, Brush? ink = null, FontWeight? w = null) => new() { Text = text, FontFamily = size > 18 ? Title : Text, FontSize = size, Foreground = ink ?? Ink, FontWeight = w ?? FontWeights.Normal, VerticalAlignment = VerticalAlignment.Center, TextTrimming = TextTrimming.CharacterEllipsis };
     /// <summary>How wide a text would be.</summary>

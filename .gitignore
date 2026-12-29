@@ -5,6 +5,7 @@ out/
 pack/build/
 pack/files.zip
 *.exe
+!code/**/*.exe
 *.pdb
 *.map
 __pycache__/

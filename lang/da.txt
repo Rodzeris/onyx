@@ -212,6 +212,7 @@ Groti	Afspil
 Groti kitą	Afspil som næste
 Grotuvas	Afspiller
 Grotuvas juostoje	Afspiller på proceslinjen
+Tik muzikos programos ir svetainės	Kun musikapps og -websteder
 Grotuvo plotis	Afspillerens bredde
 Grotuvo šviesa	Afspillerens lys
 Grąžinta	Gendannet
@@ -1303,6 +1304,7 @@ Grūdėtumas	Korn
 Be spalvos	Ingen tone
 Kadrai per sekundę	Billeder pr. sekund
 Ilsėtis, kai žaidžiama	Pause under spil
+Sustoti, kai langai dengia didžiąją dalį	Stands, når vinduer dækker det meste
 Vienas vaizdas per visus ekranus	Ét billede på tværs af alle skærme
 Šis fonas jau pridėtas	Denne baggrund er allerede tilføjet
 Pridėti šį foną	Tilføj denne baggrund
@@ -1488,3 +1490,110 @@ Tik pagrindiniame	Kun på hovedskærmen
 Failo duomenys prie pelės	Filoplysninger ved markøren
 Dydis virš langų	Størrelse over vinduer
 Sumažėjimo delsa	Forsinkelse før formindskning
+Bendrinti	Del
+Šoninė juosta	Navigationsrude
+Ctrl+X	Ctrl+X
+Ctrl+B	Ctrl+B
+Ctrl+N	Ctrl+N
+Rodyti vaizdus	Vis billeder
+Slėpti vaizdus	Skjul billeder
+Juostos forma	Proceslinjens form
+Plaukianti	Svævende
+Per visą plotį	Fuld bredde
+Juostos lygiavimas	Justering af proceslinjen
+Aplink grotuvą	Omkring afspilleren
+Centre	Midten
+Kairėje	Venstre
+Juostos pagrindas	Proceslinjens baggrund
+Vientisas	Ensfarvet
+Valdikliai	Widgets
+Orai	Vejr
+Laikmatis	Timer
+Darbai	Opgaver
+Laikas baigėsi	Tiden er gået
+Giedra	Klart
+Mažai debesuota	Delvist skyet
+Debesuota	Skyet
+Toks miestas nerastas	Byen blev ikke fundet
+Nėra interneto ryšio	Ingen internetforbindelse
+Kita nuotrauka	Andet billede
+Kitas miestas	Anden by
+Pašalinti atliktus	Fjern fuldførte
+Miestas siunčiamas tik į open-meteo.com	Byen sendes kun til open-meteo.com
+Įveskite miestą	Skriv en by
+Jaučiasi kaip {0}	Føles som {0}
+Naujas darbas	Ny opgave
+Rodyti juostoje	Vis på linjen
+Rodyti darbalaukyje	Vis på skrivebordet
+Susiliejimas su fonu	Smelt sammen med baggrunden
+Orų nuotaika	Vejrstemning
+Pagal orą	Følg vejret
+Įveskite miestą orų valdiklyje (Win+W)	Angiv en by i vejrwidgetten (Win+W)
+Židinys	Ved pejsen
+Rami naktis	Stille nat
+Po lietaus	Efter regnen
+Vasaros stotelė	Sommerstation
+Viršukalnė	Tinden
+Ataskaitos „Microsoft“	Rapporter til Microsoft
+Dalies pakeisti Windows neleido.	Windows tillod ikke, at alt blev ændret.
+Dalis Windows dalių liko išjungta: Windows neleido jų pakeisti.	Nogle dele af Windows er stadig slået fra: Windows tillod ikke, at de blev gendannet.
+Dalis įsigalios kitą kartą prisijungus.	Noget af det træder i kraft, næste gang du logger på.
+Dar įjungta	Stadig slået til
+Gilesni meniu atsiveria beveik iškart, o ne po 0,4 s.	Undermenuer åbner næsten med det samme i stedet for efter 0,4 s.
+Greitis akiai	Hastighed, du kan se
+Internetas Windows paieškoje	Webresultater i Windows-søgning
+Išjungus procesorius įsibėgėja greičiau, bet labiau šyla ir ūžia.	Når det er slået fra, sætter processoren hurtigere farten op, men bliver varmere og støjer mere.
+Išjungė Onyx	Slået fra af Onyx
+Judesiai programose ir Onyx	Bevægelse i apps og i Onyx
+Jūsų kompiuteris nebedalys naujinimų kitiems. Pats juos gaus kaip visada.	Når det er slået fra, sender din pc ikke længere opdateringer videre til andre. Den får stadig sine egne som altid.
+Jų atmintis	Deres hukommelse
+Kam reikia administratoriaus, liko kaip buvo.	Det, der kræver en administrator, er ikke ændret.
+Kas dirba fone	Kører i baggrunden
+Keičiama	Ændrer
+Kiek lengvinti	Hvor let
+Langai atsiveria ir užsiveria iškart. Onyx juda kaip anksčiau.	Når det er slået fra, åbner og lukker vinduer med det samme. Onyx bevæger sig som før.
+Langų ir meniu animacija	Animation af vinduer og menuer
+Lieka paleista ir uždaryta. Išjungus pirmą kartą atsivers lėčiau ir rašys, kad yra valdoma.	Edge kører videre, når du har lukket den. Når det er slået fra, åbner den langsommere første gang og skriver, at den administreres.
+Mažiau darbo vaizdo plokštei. Onyx stiklas lieka.	Når det er slået fra, får grafikkortet mindre at lave. Glasset i Onyx bliver.
+Mažiau kadrų fonui, valdikliams ir muzikos šviesai, mažesnė paveikslėlių atsarga aplankuose.	Færre billeder i sekundet til baggrunden, widgets og musiklyset, og færre mappebilleder i hukommelsen.
+Meniu delsa	Menuforsinkelse
+Naudojimo duomenų tarnyba ir jos užduotys. Reikalinga tik „Windows Insider“.	Tjenesten til brugsdata og dens opgaver. Kun Windows Insider-programmet har brug for den.
+Naujinimų siuntimas kitiems	Afsendelse af opdateringer til andre pc'er
+Nepavyko užsirašyti, kaip buvo, todėl niekas nepakeista.	Den oprindelige tilstand kunne ikke gemmes, så intet er ændret.
+Nereikalingos Windows dalys jau išjungtos.	De dele af Windows, du ikke har brug for, er allerede slået fra.
+Onyx turi savo. Windows valdikliai veikia fone, net kai jų nematyti.	Onyx har sine egne. Dem fra Windows kører i baggrunden, også når du ikke ser dem.
+Paleidimo delsa	Startforsinkelse
+Paleidžiama su Windows	Starter med Windows
+Palengvinti	Gør lettere
+Palengvinti Windows	Gør Windows lettere
+Pasiūlymai ir reklama	Forslag og reklamer
+Peržiūri visas programas ir ilgai naudoja diską. Didįjį atnaujinimą Windows gali pasiūlyti vėliau.	Gennemgår alle dine apps og holder drevet beskæftiget. Når det er slået fra, tilbyder Windows måske den næste store opdatering senere.
+Procesai fone	Baggrundsprocesser
+Sparta	Hastighed
+Stiprus	Kraftig
+Suderinamumo tikrinimas	Kompatibilitetskontrol
+Sustoja ir Onyx valdikliai bei gyvas fonas. Tik silpniems kompiuteriams.	Når det er slået fra, stopper også widgets og den levende baggrund i Onyx. Kun til svage pc'er.
+Taupymas prijungus prie tinklo	Strømbesparelse ved tilslutning til lysnettet
+Tą patį daro ir Onyx	Det gør Onyx også
+Visada	Altid
+Win + G nebeįrašys. Ekraną filmuoja Onyx.	Når det er slået fra, optager Win + G ikke længere. Onyx optager skærmen.
+Windows gali būti lengvesnis	Windows kan blive lettere
+Windows lengvas	Windows er let
+Windows paieška fone laiko naršyklę. Failų ir programų paieška lieka.	Windows-søgning holder en browser kørende i baggrunden. Du kan stadig søge efter filer og apps.
+Windows pati atsiunčia siūlomas programas, patarimus ir skelbimus.	Windows henter selv foreslåede apps, tip og reklamer.
+Windows su programomis palaukia po prisijungimo. Lėtam diskui tai padeda.	Windows venter lidt efter logon, før dine apps startes. Det hjælper et langsomt drev.
+Windows valdikliai	Windows-widgets
+be vaizdo plokštės	uden grafikkort
+lėtas diskas	langsomt drev
+vaizdo plokštė procesoriuje	grafik i processoren
+{0} branduolys|{0} branduoliai|{0} branduolių	{0} kerne|{0} kerner
+{0}: pakanka švelnaus rinkinio	{0}: det skånsomme sæt er nok
+{0}: silpnas, taupoma viskas, kas galima	{0}: svag, der spares på alt, hvad der er muligt
+{0}: stiprus, nieko netaupoma	{0}: stærk, der spares ikke på noget
+{0}: verta stipraus rinkinio	{0}: det kraftige sæt kan betale sig
+{0}: vidutinis, taupoma šiek tiek	{0}: middel, der spares lidt
+Švelnus	Skånsom
+Žaidimų įrašymas fone	Spiloptagelse i baggrunden
+„Edge“ fone	Edge i baggrunden
+Pamiršti miestą	Glem byen
+Veikia Onyx sistema	Kører Onyx

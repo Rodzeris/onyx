@@ -66,7 +66,7 @@ public sealed partial class Board : F.Control
     static MonitorSpan Span(IntPtr n) { var l = Displays.All(); var at = new POINT(); ScreenToClient(n, ref at); return new() { All = l, Scale = l[0].Scale, Corner = new() { X = -at.X, Y = -at.Y } }; }
     /// <summary>A screen came, went, or is another one now: what lay on it follows.</summary>
     void Moved() { var (was, by) = (wide, bands); bands = Px; borrowed.Clear(); Room(); Lay(); if (by != Px || was != wide) All_Anew(); } double bands;
-    bool proven; static int refused;
+    bool proven; static int refused; static bool first_;
     /// <summary>Windows' icons go only when ours have been seen: a dot of four points is looked for in the desktop the way the compositor shows it.</summary>
     async Task Prove()
     {
@@ -74,7 +74,7 @@ public sealed partial class Board : F.Control
         {
             await Read(true); var dot = Glow.Comp.CreateSpriteVisual(); dot.Size = new(4, 4); /* in the corner of the main screen: the corner of all of them together may lie on none */ int dx = (int)(rooms[0].Area.X * Px) + 2, dy = (int)(rooms[0].Area.Y * Px) + 2; dot.Offset = new(dx, dy, 0); dot.Brush = Glow.Comp.CreateColorBrush(Windows.UI.Color.FromArgb(255, 37, 211, 144)); root.Children.InsertAtTop(dot); bool seen = false;
             for (int i = 0; i < 5 && !seen && !IsDisposed; i++) { await Task.Delay(260 + i * 300); if (IsDisposed) return; using var b = Probe.Seen(nest); var c = b.GetPixel(dx + 2, dy + 2); seen = Math.Abs(c.R - 37) < 9 && Math.Abs(c.G - 211) < 9 && Math.Abs(c.B - 144) < 9; } if (IsDisposed) return; root.Children.Remove(dot);
-            if (!seen) throw new InvalidOperationException("our desktop is not shown by Windows"); refused = 0; proven = true; Veil.Icons(icons, true); ShowWindowAsync(icons, 0); if (shown) Glow.Fade(all, 1, 420, 0);
+            if (!seen) throw new InvalidOperationException("our desktop is not shown by Windows"); refused = 0; proven = true; if (!first_) { first_ = true; App.Line($"desktop shown {(DateTime.Now - Process.GetCurrentProcess().StartTime).TotalSeconds:0.0} s after our start"); } Veil.Icons(icons, true); ShowWindowAsync(icons, 0); if (shown) Glow.Fade(all, 1, 420, 0);
         }
         catch (Exception x) { Note(x); /* Windows' own icons come back, and we try again: soon, later, and when the screen is unlocked */ refused++; if (now == this) End(); if (wanted) { await Task.Delay(refused < 4 ? 4000 : refused < 10 ? 30000 : 300000); if (wanted && now == null) Begin(); } }
     }
@@ -230,7 +230,7 @@ public sealed partial class Board : F.Control
     void NewFolder(Place place) { Native.GetCursorPos(out var at); if (Menus.MakeFolder(place, () => _ = Read(false)) is { } f) { fresh = f; coming[Path.GetFileName(f)] = CellAt(Here(PointToClient(new System.Drawing.Point(at.X, at.Y)))); changed.Stop(); changed.Start(); } }
     sealed class Mine(Board b) : Place
     {
-        /* "This PC" is a page of ours */ public override void Verb(string v) { if (v == "open" && Files.Count == 1 && Files[0] == Names.Clsid(Pc)) App.Browse(""); else base.Verb(v); } public override void Rename() => b.Rename(); public override void Refresh() { foreach (var t in b.files.Chosen) if (t.Folder) { t.Ink = null; t.Sort = Kind.Other; t.Asked = false; } b.files.Look_(); _ = b.Read(false); foreach (var t in b.files.Alive) t.InvalidateVisual(); }
+        public override Color? InkOf(string f) => b.files.All.FirstOrDefault(t => t.Path == f)?.Ink; /* "This PC" is a page of ours */ public override void Verb(string v) { if (v == "open" && Files.Count == 1 && Files[0] == Names.Clsid(Pc)) App.Browse(""); else base.Verb(v); } public override void Rename() => b.Rename(); public override void Refresh() { foreach (var t in b.files.Chosen) if (t.Folder) { t.Ink = null; t.Sort = Kind.Other; t.Asked = false; } b.files.Look_(); _ = b.Read(false); foreach (var t in b.files.Alive) t.InvalidateVisual(); }
         public override void Size(uint mode, int px) => b.Size_(px >= 96 ? 2 : px >= 48 ? 1 : 0); public override void Sort(string by) => b.Sort(by); public override (uint mode, int px, string by) State => (1, b.z > 1 ? 96 : b.z < .75 ? 32 : 48, "");
         public override bool? Icons { get => b.shown; set { b.shown = value == true; Kept.Set("deskicons", b.shown ? "1" : "0"); b.Over(null); Glow.Fade(b.all, b.shown ? 1 : 0, 260); } }
     }

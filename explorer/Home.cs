@@ -11,7 +11,7 @@ namespace Onyx;
 
 public static partial class Recent
 {
-    /// <summary>What was opened last, files and folders, with when. Only names and places: what is in them is never shown on the first page.</summary>
+    /// <summary>What was opened last, files and folders, with when. Only names and places: the words in them are never shown on the first page, and photos only while the person wants them there.</summary>
     public static (List<(string path, DateTime when)> files, List<string> folders) Last(int files, int folders, Func<string, bool> but)
     {
         var f = new List<(string, DateTime)>(); var d = new List<string>(); var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase); try
@@ -40,7 +40,7 @@ public sealed partial class Browser
             if (Known.FirstOrDefault(k => k.glyph == "\uE896").path is { } down) try { var had = files.Select(f => f.path).ToHashSet(StringComparer.OrdinalIgnoreCase); foreach (var i in new DirectoryInfo(down).EnumerateFileSystemInfos("*", new EnumerationOptions { IgnoreInaccessible = true, AttributesToSkip = FileAttributes.Hidden | FileAttributes.System }).Where(i => !halves.Contains(Path.GetExtension(i.Name).ToLowerInvariant()) && !Coming(i) && !Unwanted(i.FullName)).OrderByDescending(i => i.CreationTimeUtc).Take(6)) { var t = Make(i); t.Group = Say.T("Atsisiųsta"); t.Closed = true; t.Note = t.Folder ? "" : Shell.Size(t.Size); t.When = i.CreationTime; l.Add(t); } } catch { }
         }
         /* nothing yet to go on with: the places of the person */ if (l.Count < 4) l.InsertRange(0, Known.Select(k => new Thing { Path = k.path, Name = k.name, Glyph = k.glyph, Folder = true, Group = Say.T("Vietos") }));
-        foreach (var (d, name, full, free, _, _) in Discs.All) l.Add(new Thing { Path = d, Name = name, Glyph = "\uEDA2", Folder = true, Disc = true, Group = Say.T("Diskai"), Full = full, Note = full >= 0 ? Say.F("laisva {0}", Shell.Size(free)) : "" }); return l;
+        foreach (var (d, name, full, free, all, _) in Discs.All) l.Add(new Thing { Path = d, Name = name, Room = free, Whole = all, Glyph = "\uEDA2", Folder = true, Disc = true, Group = Say.T("Diskai"), Full = full, Note = full >= 0 ? Say.F("laisva {0}", Shell.Size(free)) : "" }); return l;
     }
     /// <summary>Off the first page, and not back on it. The file itself and Windows' own list are not touched.</summary>
     void Forget(IEnumerable<string> l) { var b = Kept.Book(NotHome); lock (b) { foreach (var p in l) b[p.TrimEnd('\\')] = "1"; Kept.Write(NotHome); } foreach (var p in l) Went.Drop(p); if (now.Path == "") Read(true); }
@@ -48,18 +48,43 @@ public sealed partial class Browser
 
 public sealed partial class Surface
 {
-    /** the first page: its parts have their own places */ public bool Home; List<Thing>? every;
-    /// <summary>One row of large signs, under it two quiet columns, and the discs at the end. Where there is no room, one under another.</summary>
+    /** the first page: its parts have their own places */ public bool Home; List<Thing>? every; /** photos and films show themselves on the first page */ public static bool HomePictures => Kept.Get("homepics", "1") == "1"; /* no Border: that would be a name just being written */ Grid? eye;
+    /// <summary>The eye beside the first head: hides the pictures at once, before somebody else looks at the screen, and brings them back. While they are hidden it also says so.</summary>
+    Grid Eye()
+    {
+        bool on = HomePictures; var k = Browser.Key("", () => { Kept.Set("homepics", HomePictures ? "0" : "1"); foreach (var t in every ?? All) if (t.Closed && (t.Pic == null || t.Veil == null)) t.Asked = false; Lay(); foreach (var v in alive.Values) v.InvalidateVisual(); }, on ? 34 : double.NaN, 28, 13, null, 9); var c = on ? (Color?)null : Color.FromArgb(0xB0, 0xF4, 0xF4, 0xF5); var sign = Emblem.Line(on ? "look" : "unseen", 18, c, c);
+        if (on) k.Child = sign; else { var s = new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(9, 0, 11, 0) }; s.Children.Add(sign); var t = Look.Say(Say.T("Rodyti vaizdus"), 12, Look.Quiet); t.Margin = new Thickness(7, 0, 0, 1); s.Children.Add(t); k.Child = s; } k.ToolTip = on ? Say.T("Slėpti vaizdus") : Say.T("Rodyti vaizdus"); var g = new Grid(); g.Children.Add(k); return g;
+    }
+    /** the grounds that several things lie on together */ readonly List<Rect> plates = new(); const double Between = 12;
+    protected override void OnRender(DrawingContext d) { base.OnRender(d); foreach (var r in plates) Tile.Ground(d, r, 16); }
+    /// <summary>All of it stands on one net of columns: what was open last is large and the rest beside it, under them the folders as cards, then what has come from the net and the discs, each on its own ground. Where there is no room, one under another.</summary>
     void Front(double w)
     {
-        every ??= All; double inner = w - Side * 2, y = 6; heads.Clear(); foreach (var b in Children.OfType<TextBlock>().ToArray()) Children.Remove(b); var here = new List<Thing>(); double Head(string s, double x, double at) { var t = Look.Say(s, 18, null, FontWeights.SemiBold); t.FontFamily = Look.Title; SetLeft(t, x); SetTop(t, at); Children.Add(t); return at + 42; } var parts = every.GroupBy(t => t.Group ?? "").Select(g => g.ToList()).ToList();
-        foreach (var t in every) { t.Foot = Tile.Label; t.Row = t.Closed && !t.Big; t.Small = false; } foreach (var p in parts.Where(p => p[0].Big))
+        every ??= All; double inner = w - Side * 2, y = 2; heads.Clear(); plates.Clear(); foreach (var b in Children.OfType<TextBlock>().ToArray()) Children.Remove(b); var here = new List<Thing>(); double Head(string s, double x, double at) { var t = Look.Say(s, 14.5, null, FontWeights.SemiBold); SetLeft(t, x + 2); SetTop(t, at + 4); Children.Add(t); return at + 36; }
+        var parts = every.GroupBy(t => t.Group ?? "").Select(g => g.ToList()).ToList(); int net = Math.Clamp((int)((inner + Between) / (170 + Between)), 2, 8); double col = (inner - Between * (net - 1)) / net; double Wide(int n) => col * n + Between * (n - 1); double At(int i) => Side + i * (col + Between);
+        foreach (var t in every) { t.Foot = Tile.Label; t.Row = t.Closed && !t.Big; t.Small = false; t.Plate = t.Big || t.Disc; t.Lead = t.Card = t.Slab = false; }
+        foreach (var p in parts.Where(p => p[0].Big))
         {
-            const double gap = 22; int n = Math.Max(3, (int)((inner + gap) / (112 + gap))); double cw = Math.Min(150, (inner - gap * (n - 1)) / n), high = Math.Round(cw * 1.12) + 58; y = Head(p[0].Group!, Side, y); int i = 0; foreach (var t in p.Take(n)) { t.Foot = 58; t.Box = new Rect(Side + i++ * (cw + gap), y, cw, high); here.Add(t); } y += high + 26;
+            const double foot = 48; if (eye == null && p.Any(t => t.Photo || Images.IsFilm(t.Path))) { eye = Eye(); eye.Measure(new Size(double.PositiveInfinity, double.PositiveInfinity)); SetLeft(eye, w - Side - eye.DesiredSize.Width); SetTop(eye, y); Children.Add(eye); }
+            y = Head(p[0].Group!, Side, y); double high = Math.Round(Math.Min(col * .6, 150)) + foot; int small = Math.Min(net - 2, (p.Count - 1) / 2); void Lay(Thing t, double x, double at, double wide, double tall) { t.Foot = foot; t.Box = new Rect(x, at, wide, tall); here.Add(t); }
+            if (net > 2 && small > 0 && net - small <= 3) { int big = net - small; p[0].Lead = true; Lay(p[0], Side, y, Wide(big), high * 2 + Between); p[0].Foot = 58; for (int i = 0; i < small * 2; i++) Lay(p[i + 1], At(big + i % small), y + i / small * (high + Between), col, high); y += high * 2 + Between; }
+            else { int n = p.Count >= net * 2 && net < 4 ? net * 2 : Math.Min(p.Count, net); for (int i = 0; i < n; i++) Lay(p[i], At(i % net), y + i / net * (high + Between), col, high); y += (n + net - 1) / net * (high + Between) - Between; } y += 22;
         }
-        var two = parts.Where(p => p[0].Closed && !p[0].Big).ToList(); bool beside = inner > 620 && two.Count == 2; double wide = beside ? (inner - 48) / 2 : inner, low = y; for (int k = 0; k < two.Count; k++) { double x = Side + (beside ? k * (wide + 48) : 0), at = beside ? y : low; at = Head(two[k][0].Group!, x, at) - 4; int across = !beside && two.Count == 1 && inner > 620 ? 2 : 1, i = 0; double cw = across == 2 ? (inner - 48) / 2 : wide; foreach (var t in two[k]) { t.Box = new Rect(x - 10 + i % across * (cw + 48), at + i / across * 52, cw + 20, 52); here.Add(t); i++; } low = Math.Max(low, at + (i + across - 1) / across * 52 + 28); } y = low;
-        foreach (var p in parts.Where(p => !p[0].Closed && !p[0].Disc)) { y = Head(p[0].Group!, Side, y); int n = Math.Max(2, (int)((inner + Gap) / (132 + Gap))), i = 0; double cw = (inner - Gap * (n - 1)) / n, ch = cw * .7 + Tile.Label; foreach (var t in p) { t.Box = new Rect(Side + i % n * (cw + Gap), y + i / n * (ch + Gap), cw, ch); here.Add(t); i++; } y += (i + n - 1) / n * (ch + Gap) + 14; }
-        foreach (var p in parts.Where(p => p[0].Disc)) { y = Head(p[0].Group!, Side, y); int n = Math.Clamp((int)((inner + 48) / 380), 1, 3), i = 0; double cw = (inner - 48 * (n - 1)) / n; if (p.Count < n) cw = Math.Min(cw * n / p.Count, 460); foreach (var t in p) { t.Box = new Rect(Side + i % n * (cw + 48), y + i / n * 72, cw, 60); here.Add(t); i++; } y += (i + n - 1) / n * 72; }
-        All = here; foreach (var (t, v) in alive.ToArray()) if (!here.Contains(t)) { Children.Remove(v); alive.Remove(t); } Height = y + 40; foreach (var (t, v) in alive) Set(t, v); Look_();
+        foreach (var p in parts.Where(p => p[0].Closed && !p[0].Big && p[0].Group != Say.T("Atsisiųsta")))
+        {
+            /* no row of them is left half empty where that can be helped */ y = Head(p[0].Group!, Side, y); int n = Enumerable.Range(2, Math.Max(1, Math.Min(net, p.Count) - 1)).Reverse().FirstOrDefault(k => p.Count % k == 0, Math.Min(net, p.Count)), i = 0; double cw = p.Count % n == 0 ? Math.Min((inner - Between * (n - 1)) / n, 340) : col; foreach (var t in p) { t.Plate = true; t.Box = new Rect(Side + i % n * (cw + Between), y + i / n * (60 + Between), cw, 60); here.Add(t); i++; } y += (i + n - 1) / n * (60 + Between) - Between + 22;
+        }
+        foreach (var p in parts.Where(p => !p[0].Closed && !p[0].Disc)) { y = Head(p[0].Group!, Side, y); int n = Math.Max(2, (int)((inner + Gap) / (132 + Gap))), i = 0; double cw = (inner - Gap * (n - 1)) / n, ch = cw * .7 + Tile.Label; foreach (var t in p) { t.Box = new Rect(Side + i % n * (cw + Gap), y + i / n * (ch + Gap), cw, ch); here.Add(t); i++; } y += (i + n - 1) / n * (ch + Gap) + 10; }
+        var got = parts.FirstOrDefault(p => p[0].Closed && !p[0].Big && p[0].Group == Say.T("Atsisiųsta")); var discs = parts.FirstOrDefault(p => p[0].Disc); bool beside = net > 3 && got != null && discs is { Count: <= 3 }; double low = y;
+        if (got != null)
+        {
+            double wide = beside ? Wide(net - 2) : inner, at = Head(got[0].Group!, Side, y); int n = wide > 540 ? 2 : 1, count = beside && n == 1 ? Math.Min(4, got.Count) : got.Count; double cw = (wide - 16 - 8 * (n - 1)) / n, tall = (count + n - 1) / n * 52 + 16; if (beside) tall = Math.Max(tall, 132); for (int i = 0; i < count; i++) { got[i].Box = new Rect(Side + 8 + i % n * (cw + 8), at + 8 + i / n * 52, cw, 52); here.Add(got[i]); } plates.Add(new Rect(Side, at, wide, tall)); low = at + tall + 22;
+        }
+        if (discs != null)
+        {
+            if (beside) { double x = At(net - 2), wide = Wide(2), at = Head(discs[0].Group!, x, y), tall = low - 22 - at, each = (tall - Between * (discs.Count - 1)) / discs.Count; if (each < 62) { each = 62; low = at + each * discs.Count + Between * (discs.Count - 1) + 22; } int i = 0; foreach (var t in discs) { t.Box = new Rect(x, at + i++ * (each + Between), wide, each); here.Add(t); } }
+            else { y = Head(discs[0].Group!, Side, low); int n = Math.Clamp((int)((inner + Between) / (290 + Between)), 1, 4), i = 0; double cw = (inner - Between * (n - 1)) / n; foreach (var t in discs) { t.Box = new Rect(Side + i % n * (cw + Between), y + i / n * (72 + Between), cw, 72); here.Add(t); i++; } low = y + (i + n - 1) / n * (72 + Between); }
+        }
+        y = low; All = here; foreach (var (t, v) in alive.ToArray()) if (!here.Contains(t)) { Children.Remove(v); alive.Remove(t); } Height = y + 6; InvalidateVisual(); foreach (var (t, v) in alive) { Set(t, v); v.InvalidateVisual(); } Look_();
     }
 }

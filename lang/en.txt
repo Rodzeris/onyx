@@ -212,6 +212,7 @@ Groti	Play
 Groti kitą	Play next
 Grotuvas	Player
 Grotuvas juostoje	Player in the taskbar
+Tik muzikos programos ir svetainės	Only music apps and sites
 Grotuvo plotis	Player width
 Grotuvo šviesa	Player light
 Grąžinta	Restored
@@ -1303,6 +1304,7 @@ Grūdėtumas	Grain
 Be spalvos	No tint
 Kadrai per sekundę	Frames per second
 Ilsėtis, kai žaidžiama	Pause while gaming
+Sustoti, kai langai dengia didžiąją dalį	Stop when windows cover most of it
 Vienas vaizdas per visus ekranus	One picture across all displays
 Šis fonas jau pridėtas	This wallpaper is already added
 Pridėti šį foną	Add this wallpaper
@@ -1488,3 +1490,110 @@ Tik pagrindiniame	Only on the main one
 Failo duomenys prie pelės	File details at the pointer
 Dydis virš langų	Size over windows
 Sumažėjimo delsa	Delay before shrinking
+Bendrinti	Share
+Šoninė juosta	Navigation pane
+Ctrl+X	Ctrl+X
+Ctrl+B	Ctrl+B
+Ctrl+N	Ctrl+N
+Rodyti vaizdus	Show pictures
+Slėpti vaizdus	Hide pictures
+Juostos forma	Taskbar shape
+Plaukianti	Floating
+Per visą plotį	Full width
+Juostos lygiavimas	Taskbar alignment
+Aplink grotuvą	Around player
+Centre	Center
+Kairėje	Left
+Juostos pagrindas	Taskbar background
+Vientisas	Solid
+Valdikliai	Widgets
+Orai	Weather
+Laikmatis	Timer
+Darbai	To do
+Laikas baigėsi	Time is up
+Giedra	Clear
+Mažai debesuota	Partly cloudy
+Debesuota	Cloudy
+Toks miestas nerastas	City not found
+Nėra interneto ryšio	No internet connection
+Kita nuotrauka	Another photo
+Kitas miestas	Another city
+Pašalinti atliktus	Remove completed
+Miestas siunčiamas tik į open-meteo.com	The city is sent only to open-meteo.com
+Įveskite miestą	Enter a city
+Jaučiasi kaip {0}	Feels like {0}
+Naujas darbas	New task
+Rodyti juostoje	Show on the bar
+Rodyti darbalaukyje	Show on the desktop
+Susiliejimas su fonu	Blend with the wallpaper
+Orų nuotaika	Weather mood
+Pagal orą	Follow the weather
+Įveskite miestą orų valdiklyje (Win+W)	Enter a city in the weather widget (Win+W)
+Židinys	Fireside
+Rami naktis	Quiet Night
+Po lietaus	After the Rain
+Vasaros stotelė	Summer Station
+Viršukalnė	The Summit
+Ataskaitos „Microsoft“	Reports to Microsoft
+Dalies pakeisti Windows neleido.	Windows did not allow some of it to be changed.
+Dalis Windows dalių liko išjungta: Windows neleido jų pakeisti.	Some parts of Windows are still off: Windows did not allow them to be changed back.
+Dalis įsigalios kitą kartą prisijungus.	Some of it takes effect the next time you sign in.
+Dar įjungta	Still on
+Gilesni meniu atsiveria beveik iškart, o ne po 0,4 s.	Submenus open almost at once instead of after 0.4 s.
+Greitis akiai	Speed you can see
+Internetas Windows paieškoje	Web results in Windows search
+Išjungus procesorius įsibėgėja greičiau, bet labiau šyla ir ūžia.	When off, the processor speeds up sooner but runs warmer and louder.
+Išjungė Onyx	Turned off by Onyx
+Judesiai programose ir Onyx	Motion in apps and in Onyx
+Jūsų kompiuteris nebedalys naujinimų kitiems. Pats juos gaus kaip visada.	When off, your PC stops passing updates on to others. It still gets its own as always.
+Jų atmintis	Their memory
+Kam reikia administratoriaus, liko kaip buvo.	What needs an administrator was left as it was.
+Kas dirba fone	Running in the background
+Keičiama	Changing
+Kiek lengvinti	How light
+Langai atsiveria ir užsiveria iškart. Onyx juda kaip anksčiau.	When off, windows open and close at once. Onyx moves as before.
+Langų ir meniu animacija	Window and menu animation
+Lieka paleista ir uždaryta. Išjungus pirmą kartą atsivers lėčiau ir rašys, kad yra valdoma.	Edge keeps running after you close it. When off, it opens slower the first time and says it is managed.
+Mažiau darbo vaizdo plokštei. Onyx stiklas lieka.	When off, less work for the graphics card. The glass of Onyx stays.
+Mažiau kadrų fonui, valdikliams ir muzikos šviesai, mažesnė paveikslėlių atsarga aplankuose.	Fewer frames for the wallpaper, widgets and music light, and fewer pictures kept in memory in folders.
+Meniu delsa	Menu delay
+Naudojimo duomenų tarnyba ir jos užduotys. Reikalinga tik „Windows Insider“.	The usage data service and its tasks. Only the Windows Insider Program needs it.
+Naujinimų siuntimas kitiems	Sending updates to other PCs
+Nepavyko užsirašyti, kaip buvo, todėl niekas nepakeista.	Could not write down how things were, so nothing was changed.
+Nereikalingos Windows dalys jau išjungtos.	The parts of Windows you do not need are already off.
+Onyx turi savo. Windows valdikliai veikia fone, net kai jų nematyti.	Onyx has its own. The Windows ones run in the background even when you do not see them.
+Paleidimo delsa	Startup delay
+Paleidžiama su Windows	Starts with Windows
+Palengvinti	Make lighter
+Palengvinti Windows	Make Windows lighter
+Pasiūlymai ir reklama	Suggestions and ads
+Peržiūri visas programas ir ilgai naudoja diską. Didįjį atnaujinimą Windows gali pasiūlyti vėliau.	Looks through all your apps and keeps the disk busy. When off, Windows may offer the next big update later.
+Procesai fone	Background processes
+Sparta	Speed
+Stiprus	Strong
+Suderinamumo tikrinimas	Compatibility check
+Sustoja ir Onyx valdikliai bei gyvas fonas. Tik silpniems kompiuteriams.	When off, the widgets and the living wallpaper of Onyx stop too. Only for weak PCs.
+Taupymas prijungus prie tinklo	Power saving when plugged in
+Tą patį daro ir Onyx	Onyx does this too
+Visada	Always
+Win + G nebeįrašys. Ekraną filmuoja Onyx.	When off, Win + G no longer records. Onyx records the screen.
+Windows gali būti lengvesnis	Windows can be lighter
+Windows lengvas	Windows is light
+Windows paieška fone laiko naršyklę. Failų ir programų paieška lieka.	Windows search keeps a browser in the background. Searching files and apps stays.
+Windows pati atsiunčia siūlomas programas, patarimus ir skelbimus.	Windows brings suggested apps, tips and ads by itself.
+Windows su programomis palaukia po prisijungimo. Lėtam diskui tai padeda.	Windows waits a little before it starts your apps. That helps a slow disk.
+Windows valdikliai	Windows widgets
+be vaizdo plokštės	no graphics card
+lėtas diskas	slow disk
+vaizdo plokštė procesoriuje	graphics inside the processor
+{0} branduolys|{0} branduoliai|{0} branduolių	{0} core|{0} cores
+{0}: pakanka švelnaus rinkinio	{0}: the gentle set is enough
+{0}: silpnas, taupoma viskas, kas galima	{0}: weak, everything possible is spared
+{0}: stiprus, nieko netaupoma	{0}: strong, nothing is spared
+{0}: verta stipraus rinkinio	{0}: the strong set is worth it
+{0}: vidutinis, taupoma šiek tiek	{0}: modest, a little is spared
+Švelnus	Gentle
+Žaidimų įrašymas fone	Game recording in the background
+„Edge“ fone	Edge in the background
+Pamiršti miestą	Forget the city
+Veikia Onyx sistema	Running Onyx

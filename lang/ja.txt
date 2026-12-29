@@ -212,6 +212,7 @@ Groti	再生
 Groti kitą	次に再生
 Grotuvas	プレーヤー
 Grotuvas juostoje	タスクバーのプレーヤー
+Tik muzikos programos ir svetainės	音楽アプリと音楽サイトのみ
 Grotuvo plotis	プレーヤーの幅
 Grotuvo šviesa	プレーヤーの光
 Grąžinta	元に戻しました
@@ -1303,6 +1304,7 @@ Grūdėtumas	粒子
 Be spalvos	色なし
 Kadrai per sekundę	フレームレート
 Ilsėtis, kai žaidžiama	ゲーム中は一時停止
+Sustoti, kai langai dengia didžiąją dalį	ウィンドウが大部分を覆ったら停止
 Vienas vaizdas per visus ekranus	すべてのディスプレイに 1 枚を表示
 Šis fonas jau pridėtas	この壁紙は追加済みです
 Pridėti šį foną	この壁紙を追加
@@ -1488,3 +1490,110 @@ Tik pagrindiniame	メイン ディスプレイのみ
 Failo duomenys prie pelės	ポインターの横にファイル情報を表示
 Dydis virš langų	ウィンドウ上でのサイズ
 Sumažėjimo delsa	縮小までの待ち時間
+Bendrinti	共有
+Šoninė juosta	ナビゲーション ウィンドウ
+Ctrl+X	Ctrl+X
+Ctrl+B	Ctrl+B
+Ctrl+N	Ctrl+N
+Rodyti vaizdus	画像を表示
+Slėpti vaizdus	画像を非表示
+Juostos forma	タスクバーの形
+Plaukianti	フローティング
+Per visą plotį	全幅
+Juostos lygiavimas	タスクバーの配置
+Aplink grotuvą	プレーヤーの周り
+Centre	中央揃え
+Kairėje	左揃え
+Juostos pagrindas	タスクバーの背景
+Vientisas	単色
+Valdikliai	ウィジェット
+Orai	天気
+Laikmatis	タイマー
+Darbai	To Do
+Laikas baigėsi	時間になりました
+Giedra	快晴
+Mažai debesuota	晴れ時々曇り
+Debesuota	曇り
+Toks miestas nerastas	都市が見つかりません
+Nėra interneto ryšio	インターネット接続がありません
+Kita nuotrauka	別の写真
+Kitas miestas	別の都市
+Pašalinti atliktus	完了済みを削除
+Miestas siunčiamas tik į open-meteo.com	都市名は open-meteo.com にのみ送信されます
+Įveskite miestą	都市を入力
+Jaučiasi kaip {0}	体感 {0}
+Naujas darbas	新しいタスク
+Rodyti juostoje	バーに表示
+Rodyti darbalaukyje	デスクトップに表示
+Susiliejimas su fonu	背景になじませる
+Orų nuotaika	天気のムード
+Pagal orą	天気に合わせる
+Įveskite miestą orų valdiklyje (Win+W)	天気ウィジェットで都市を入力してください (Win+W)
+Židinys	暖炉のそば
+Rami naktis	静かな夜
+Po lietaus	雨上がり
+Vasaros stotelė	夏の駅
+Viršukalnė	頂
+Ataskaitos „Microsoft“	Microsoft への報告
+Dalies pakeisti Windows neleido.	一部の変更は Windows によって許可されませんでした。
+Dalis Windows dalių liko išjungta: Windows neleido jų pakeisti.	Windows の一部の機能がオフのままです。Windows が元に戻すことを許可しませんでした。
+Dalis įsigalios kitą kartą prisijungus.	一部は次回のサインイン時に有効になります。
+Dar įjungta	まだオン
+Gilesni meniu atsiveria beveik iškart, o ne po 0,4 s.	サブメニューが 0.4 秒待たずにほぼすぐ開きます。
+Greitis akiai	目に見える速さ
+Internetas Windows paieškoje	Windows 検索の Web 検索結果
+Išjungus procesorius įsibėgėja greičiau, bet labiau šyla ir ūžia.	オフにすると、プロセッサの加速は速くなりますが、発熱と騒音が増えます。
+Išjungė Onyx	Onyx がオフにした項目
+Judesiai programose ir Onyx	アプリと Onyx の動き
+Jūsų kompiuteris nebedalys naujinimų kitiems. Pats juos gaus kaip visada.	オフにすると、この PC から他の PC に更新プログラムを渡さなくなります。この PC の更新はこれまでどおり届きます。
+Jų atmintis	使用メモリ
+Kam reikia administratoriaus, liko kaip buvo.	管理者権限が必要なものは変更していません。
+Kas dirba fone	バックグラウンドで実行中
+Keičiama	変更中
+Kiek lengvinti	軽量化の度合い
+Langai atsiveria ir užsiveria iškart. Onyx juda kaip anksčiau.	オフにすると、ウィンドウがすぐに開閉します。Onyx の動きは変わりません。
+Langų ir meniu animacija	ウィンドウとメニューのアニメーション
+Lieka paleista ir uždaryta. Išjungus pirmą kartą atsivers lėčiau ir rašys, kad yra valdoma.	Edge は閉じた後も動き続けます。オフにすると、最初の起動が遅くなり、管理されていると表示されます。
+Mažiau darbo vaizdo plokštei. Onyx stiklas lieka.	オフにすると、グラフィックス カードの負荷が減ります。Onyx のガラスはそのままです。
+Mažiau kadrų fonui, valdikliams ir muzikos šviesai, mažesnė paveikslėlių atsarga aplankuose.	壁紙、ウィジェット、音楽の光のフレーム数を減らし、フォルダーの画像をメモリに保持する量も減らします。
+Meniu delsa	メニューの遅延
+Naudojimo duomenų tarnyba ir jos užduotys. Reikalinga tik „Windows Insider“.	使用状況データのサービスとそのタスクです。必要なのは Windows Insider Program だけです。
+Naujinimų siuntimas kitiems	他の PC への更新プログラムの送信
+Nepavyko užsirašyti, kaip buvo, todėl niekas nepakeista.	元の状態を記録できなかったため、何も変更していません。
+Nereikalingos Windows dalys jau išjungtos.	不要な Windows の機能は既にオフです。
+Onyx turi savo. Windows valdikliai veikia fone, net kai jų nematyti.	Onyx には独自のウィジェットがあります。Windows のウィジェットは、表示されていなくてもバックグラウンドで動作します。
+Paleidimo delsa	スタートアップの遅延
+Paleidžiama su Windows	Windows と同時に起動
+Palengvinti	軽くする
+Palengvinti Windows	Windows を軽くする
+Pasiūlymai ir reklama	おすすめと広告
+Peržiūri visas programas ir ilgai naudoja diską. Didįjį atnaujinimą Windows gali pasiūlyti vėliau.	すべてのアプリを調べ、ディスクを長時間使用します。オフにすると、次の大型更新プログラムの提供が遅れることがあります。
+Procesai fone	バックグラウンド プロセス
+Sparta	速度
+Stiprus	強め
+Suderinamumo tikrinimas	互換性チェック
+Sustoja ir Onyx valdikliai bei gyvas fonas. Tik silpniems kompiuteriams.	オフにすると、Onyx のウィジェットと動く壁紙も止まります。性能の低い PC 専用です。
+Taupymas prijungus prie tinklo	電源接続時の省電力
+Tą patį daro ir Onyx	Onyx でも同じことを行います
+Visada	常に
+Win + G nebeįrašys. Ekraną filmuoja Onyx.	オフにすると、Win + G では録画されなくなります。画面の録画は Onyx で行えます。
+Windows gali būti lengvesnis	Windows はもっと軽くできます
+Windows lengvas	Windows は軽い状態です
+Windows paieška fone laiko naršyklę. Failų ir programų paieška lieka.	Windows 検索はバックグラウンドでブラウザーを動かし続けます。ファイルとアプリの検索はそのまま使えます。
+Windows pati atsiunčia siūlomas programas, patarimus ir skelbimus.	Windows がおすすめのアプリ、ヒント、広告を自動的にダウンロードします。
+Windows su programomis palaukia po prisijungimo. Lėtam diskui tai padeda.	Windows はサインイン後、少し待ってからアプリを起動します。低速なディスクでは効果があります。
+Windows valdikliai	Windows ウィジェット
+be vaizdo plokštės	グラフィックス カードなし
+lėtas diskas	低速なディスク
+vaizdo plokštė procesoriuje	プロセッサ内蔵グラフィックス
+{0} branduolys|{0} branduoliai|{0} branduolių	{0} コア
+{0}: pakanka švelnaus rinkinio	{0}: 控えめなセットで十分です
+{0}: silpnas, taupoma viskas, kas galima	{0}: 低性能、可能な限り節約します
+{0}: stiprus, nieko netaupoma	{0}: 高性能、節約は行いません
+{0}: verta stipraus rinkinio	{0}: 強めのセットをおすすめします
+{0}: vidutinis, taupoma šiek tiek	{0}: 中程度の性能、少し節約します
+Švelnus	控えめ
+Žaidimų įrašymas fone	バックグラウンドでのゲーム録画
+„Edge“ fone	バックグラウンドの Edge
+Pamiršti miestą	都市を消去
+Veikia Onyx sistema	Onyx 実行中

@@ -13,6 +13,15 @@ they belong to.
 |---|---|---|---|
 | Depth Anything V2 Small, the network that measures the depth of a picture (int8, ONNX, unchanged) | `wall/depth.onnx` | L. Yang, B. Kang, Z. Huang, Z. Zhao, X. Xu, J. Feng, H. Zhao, <https://github.com/DepthAnything/Depth-Anything-V2> | Apache 2.0, text in `wall/depth-licence.txt` |
 | The sum of waves in the scene "Ocean" | `wall/wall.hlsl`, functions `waveOne` and `sea` | "Very fast procedural ocean" by afl_ext, <https://www.shadertoy.com/view/MdXyzX> | MIT, text in `licences/sea-waves.txt` |
+| rcedit 2.0.0, writes name and icon into a program | `code/app/tools/rcedit-x64.exe` | GitHub Inc. and the Electron project, <https://github.com/electron/rcedit> | MIT, text beside it |
+| scrcpy server 5.2, shows the screen of an Android phone (unchanged) | `code/home/phone/scrcpy-server-v5.2` | Genymobile and Romain Vimont, <https://github.com/Genymobile/scrcpy> | Apache 2.0, text beside it |
+
+## Fetched by the installer of Onyx Code, not carried along
+
+| Part | From | Licence |
+|---|---|---|
+| VSCodium, the free build of Visual Studio Code | <https://github.com/VSCodium/vscodium> | MIT |
+| Extensions for Claude Code, Codex and the languages | <https://open-vsx.org>, each by its own maker | each its own; those of Anthropic and OpenAI are not free software |
 
 ## Only in the pack
 
@@ -48,5 +57,5 @@ program runs on.
 ## Names
 
 Windows, Microsoft, Outlook and Segoe are trademarks of Microsoft. YouTube, Gmail and Google are trademarks of Google.
-Photoshop is a trademark of Adobe. They are named only to say what Onyx works with. Onyx is an independent project, not
+Claude is a trademark of Anthropic, Codex of OpenAI, Visual Studio Code of Microsoft. Photoshop is a trademark of Adobe. They are named only to say what Onyx works with. Onyx is an independent project, not
 affiliated with or endorsed by any of them.

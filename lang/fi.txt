@@ -212,6 +212,7 @@ Groti	Toista
 Groti kitą	Toista seuraavaksi
 Grotuvas	Soitin
 Grotuvas juostoje	Soitin tehtäväpalkissa
+Tik muzikos programos ir svetainės	Vain musiikkisovellukset ja -sivustot
 Grotuvo plotis	Soittimen leveys
 Grotuvo šviesa	Soittimen valo
 Grąžinta	Palautettu
@@ -1303,6 +1304,7 @@ Grūdėtumas	Rakeisuus
 Be spalvos	Ei sävyä
 Kadrai per sekundę	Kuvaa sekunnissa
 Ilsėtis, kai žaidžiama	Tauko pelatessa
+Sustoti, kai langai dengia didžiąją dalį	Pysäytä, kun ikkunat peittävät suurimman osan
 Vienas vaizdas per visus ekranus	Yksi kuva kaikilla näytöillä
 Šis fonas jau pridėtas	Tämä tausta on jo lisätty
 Pridėti šį foną	Lisää tämä tausta
@@ -1488,3 +1490,110 @@ Tik pagrindiniame	Vain päänäytöllä
 Failo duomenys prie pelės	Tiedoston tiedot osoittimen vieressä
 Dydis virš langų	Koko ikkunoiden päällä
 Sumažėjimo delsa	Viive ennen pienenemistä
+Bendrinti	Jaa
+Šoninė juosta	Siirtymisruutu
+Ctrl+X	Ctrl+X
+Ctrl+B	Ctrl+B
+Ctrl+N	Ctrl+N
+Rodyti vaizdus	Näytä kuvat
+Slėpti vaizdus	Piilota kuvat
+Juostos forma	Tehtäväpalkin muoto
+Plaukianti	Kelluva
+Per visą plotį	Koko leveys
+Juostos lygiavimas	Tehtäväpalkin tasaus
+Aplink grotuvą	Soittimen ympärillä
+Centre	Keskellä
+Kairėje	Vasemmalla
+Juostos pagrindas	Tehtäväpalkin tausta
+Vientisas	Yksivärinen
+Valdikliai	Pienoisohjelmat
+Orai	Sää
+Laikmatis	Ajastin
+Darbai	Tehtävät
+Laikas baigėsi	Aika loppui
+Giedra	Selkeää
+Mažai debesuota	Puolipilvistä
+Debesuota	Pilvistä
+Toks miestas nerastas	Kaupunkia ei löytynyt
+Nėra interneto ryšio	Ei Internet-yhteyttä
+Kita nuotrauka	Toinen kuva
+Kitas miestas	Toinen kaupunki
+Pašalinti atliktus	Poista valmiit
+Miestas siunčiamas tik į open-meteo.com	Kaupunki lähetetään vain osoitteeseen open-meteo.com
+Įveskite miestą	Kirjoita kaupunki
+Jaučiasi kaip {0}	Tuntuu kuin {0}
+Naujas darbas	Uusi tehtävä
+Rodyti juostoje	Näytä palkissa
+Rodyti darbalaukyje	Näytä työpöydällä
+Susiliejimas su fonu	Sulautuminen taustaan
+Orų nuotaika	Säätunnelma
+Pagal orą	Sään mukaan
+Įveskite miestą orų valdiklyje (Win+W)	Anna kaupunki sää-widgetissä (Win+W)
+Židinys	Takkatulen ääressä
+Rami naktis	Hiljainen yö
+Po lietaus	Sateen jälkeen
+Vasaros stotelė	Kesäasema
+Viršukalnė	Huippu
+Ataskaitos „Microsoft“	Raportit Microsoftille
+Dalies pakeisti Windows neleido.	Windows ei sallinut kaikkia muutoksia.
+Dalis Windows dalių liko išjungta: Windows neleido jų pakeisti.	Osa Windowsin osista on yhä poissa käytöstä: Windows ei sallinut niiden palauttamista.
+Dalis įsigalios kitą kartą prisijungus.	Osa tulee voimaan, kun kirjaudut sisään seuraavan kerran.
+Dar įjungta	Yhä käytössä
+Gilesni meniu atsiveria beveik iškart, o ne po 0,4 s.	Alivalikot avautuvat lähes heti eivätkä vasta 0,4 s:n kuluttua.
+Greitis akiai	Silmin nähtävä nopeus
+Internetas Windows paieškoje	Verkkotulokset Windows-haussa
+Išjungus procesorius įsibėgėja greičiau, bet labiau šyla ir ūžia.	Kun tämä ei ole käytössä, suoritin kiihtyy nopeammin mutta käy kuumempana ja äänekkäämpänä.
+Išjungė Onyx	Onyxin poistamat käytöstä
+Judesiai programose ir Onyx	Liike sovelluksissa ja Onyxissa
+Jūsų kompiuteris nebedalys naujinimų kitiems. Pats juos gaus kaip visada.	Kun tämä ei ole käytössä, tietokone ei enää jaa päivityksiä muille. Omat päivityksensä se saa kuten aina.
+Jų atmintis	Niiden muisti
+Kam reikia administratoriaus, liko kaip buvo.	Järjestelmänvalvojaa vaativat kohdat jätettiin ennalleen.
+Kas dirba fone	Käynnissä taustalla
+Keičiama	Muutetaan
+Kiek lengvinti	Kuinka kevyeksi
+Langai atsiveria ir užsiveria iškart. Onyx juda kaip anksčiau.	Kun tämä ei ole käytössä, ikkunat avautuvat ja sulkeutuvat heti. Onyx liikkuu kuten ennenkin.
+Langų ir meniu animacija	Ikkunoiden ja valikoiden animaatio
+Lieka paleista ir uždaryta. Išjungus pirmą kartą atsivers lėčiau ir rašys, kad yra valdoma.	Edge jää käyntiin sulkemisen jälkeen. Kun tämä ei ole käytössä, se avautuu ensimmäisellä kerralla hitaammin ja ilmoittaa olevansa hallittu.
+Mažiau darbo vaizdo plokštei. Onyx stiklas lieka.	Kun tämä ei ole käytössä, näytönohjaimella on vähemmän työtä. Onyxin lasi säilyy.
+Mažiau kadrų fonui, valdikliams ir muzikos šviesai, mažesnė paveikslėlių atsarga aplankuose.	Vähemmän kuvaruutuja taustakuvalle, pienoisohjelmille ja musiikkivalolle sekä vähemmän kansioiden kuvia muistissa.
+Meniu delsa	Valikon viive
+Naudojimo duomenų tarnyba ir jos užduotys. Reikalinga tik „Windows Insider“.	Käyttötietojen palvelu ja sen tehtävät. Vain Windows Insider -ohjelma tarvitsee sitä.
+Naujinimų siuntimas kitiems	Päivitysten lähettäminen muihin tietokoneisiin
+Nepavyko užsirašyti, kaip buvo, todėl niekas nepakeista.	Aiempaa tilaa ei voitu kirjata muistiin, joten mitään ei muutettu.
+Nereikalingos Windows dalys jau išjungtos.	Tarpeettomat Windowsin osat ovat jo poissa käytöstä.
+Onyx turi savo. Windows valdikliai veikia fone, net kai jų nematyti.	Onyxilla on omansa. Windowsin pienoisohjelmat ovat käynnissä taustalla, vaikka et näe niitä.
+Paleidimo delsa	Käynnistysviive
+Paleidžiama su Windows	Käynnistyy Windowsin mukana
+Palengvinti	Kevennä
+Palengvinti Windows	Kevennä Windowsia
+Pasiūlymai ir reklama	Ehdotukset ja mainokset
+Peržiūri visas programas ir ilgai naudoja diską. Didįjį atnaujinimą Windows gali pasiūlyti vėliau.	Käy läpi kaikki sovellukset ja kuormittaa levyä pitkään. Kun tämä ei ole käytössä, Windows saattaa tarjota seuraavaa suurta päivitystä myöhemmin.
+Procesai fone	Taustaprosessit
+Sparta	Nopeus
+Stiprus	Vahva
+Suderinamumo tikrinimas	Yhteensopivuuden tarkistus
+Sustoja ir Onyx valdikliai bei gyvas fonas. Tik silpniems kompiuteriams.	Kun tämä ei ole käytössä, myös Onyxin pienoisohjelmat ja elävä taustakuva pysähtyvät. Vain heikkotehoisille tietokoneille.
+Taupymas prijungus prie tinklo	Virransäästö verkkovirralla
+Tą patį daro ir Onyx	Onyx tekee tämän myös
+Visada	Aina
+Win + G nebeįrašys. Ekraną filmuoja Onyx.	Kun tämä ei ole käytössä, Win + G ei enää tallenna. Onyx tallentaa näytön.
+Windows gali būti lengvesnis	Windows voi olla kevyempi
+Windows lengvas	Windows on kevyt
+Windows paieška fone laiko naršyklę. Failų ir programų paieška lieka.	Windows-haku pitää selainta käynnissä taustalla. Tiedostojen ja sovellusten haku säilyy.
+Windows pati atsiunčia siūlomas programas, patarimus ir skelbimus.	Windows tuo itsestään ehdotettuja sovelluksia, vinkkejä ja mainoksia.
+Windows su programomis palaukia po prisijungimo. Lėtam diskui tai padeda.	Windows odottaa hetken sisäänkirjautumisen jälkeen ennen sovellusten käynnistämistä. Siitä on apua hitaalle levylle.
+Windows valdikliai	Windowsin pienoisohjelmat
+be vaizdo plokštės	ei näytönohjainta
+lėtas diskas	hidas levy
+vaizdo plokštė procesoriuje	grafiikka suorittimessa
+{0} branduolys|{0} branduoliai|{0} branduolių	{0} ydin|{0} ydintä
+{0}: pakanka švelnaus rinkinio	{0}: hellävarainen valikoima riittää
+{0}: silpnas, taupoma viskas, kas galima	{0}: heikko, kaikessa mahdollisessa säästetään
+{0}: stiprus, nieko netaupoma	{0}: tehokas, missään ei säästetä
+{0}: verta stipraus rinkinio	{0}: vahva valikoima kannattaa
+{0}: vidutinis, taupoma šiek tiek	{0}: keskitasoa, hieman säästetään
+Švelnus	Hellävarainen
+Žaidimų įrašymas fone	Pelien tallennus taustalla
+„Edge“ fone	Edge taustalla
+Pamiršti miestą	Unohda kaupunki
+Veikia Onyx sistema	Onyx on käytössä

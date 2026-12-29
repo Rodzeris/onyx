@@ -212,6 +212,7 @@ Groti	播放
 Groti kitą	下一首播放
 Grotuvas	播放器
 Grotuvas juostoje	任务栏播放器
+Tik muzikos programos ir svetainės	仅限音乐应用和网站
 Grotuvo plotis	播放器宽度
 Grotuvo šviesa	播放器灯光
 Grąžinta	已恢复
@@ -1303,6 +1304,7 @@ Grūdėtumas	颗粒
 Be spalvos	无色调
 Kadrai per sekundę	每秒帧数
 Ilsėtis, kai žaidžiama	玩游戏时暂停
+Sustoti, kai langai dengia didžiąją dalį	窗口遮住大部分时停止
 Vienas vaizdas per visus ekranus	一张图横跨所有显示器
 Šis fonas jau pridėtas	此壁纸已添加
 Pridėti šį foną	添加此壁纸
@@ -1488,3 +1490,110 @@ Tik pagrindiniame	仅主显示器
 Failo duomenys prie pelės	在指针旁显示文件信息
 Dydis virš langų	在窗口上方的大小
 Sumažėjimo delsa	缩小前的延迟
+Bendrinti	共享
+Šoninė juosta	导航窗格
+Ctrl+X	Ctrl+X
+Ctrl+B	Ctrl+B
+Ctrl+N	Ctrl+N
+Rodyti vaizdus	显示图片
+Slėpti vaizdus	隐藏图片
+Juostos forma	任务栏形状
+Plaukianti	悬浮
+Per visą plotį	全宽
+Juostos lygiavimas	任务栏对齐方式
+Aplink grotuvą	围绕播放器
+Centre	居中
+Kairėje	靠左
+Juostos pagrindas	任务栏背景
+Vientisas	纯色
+Valdikliai	小组件
+Orai	天气
+Laikmatis	计时器
+Darbai	待办
+Laikas baigėsi	时间到
+Giedra	晴
+Mažai debesuota	少云
+Debesuota	多云
+Toks miestas nerastas	未找到城市
+Nėra interneto ryšio	无 Internet 连接
+Kita nuotrauka	换一张照片
+Kitas miestas	换个城市
+Pašalinti atliktus	移除已完成
+Miestas siunčiamas tik į open-meteo.com	城市仅发送到 open-meteo.com
+Įveskite miestą	输入城市
+Jaučiasi kaip {0}	体感 {0}
+Naujas darbas	新任务
+Rodyti juostoje	在任务栏上显示
+Rodyti darbalaukyje	在桌面上显示
+Susiliejimas su fonu	与背景融合
+Orų nuotaika	天气氛围
+Pagal orą	跟随天气
+Įveskite miestą orų valdiklyje (Win+W)	在天气小组件中输入城市 (Win+W)
+Židinys	炉火旁
+Rami naktis	静夜
+Po lietaus	雨后
+Vasaros stotelė	夏日车站
+Viršukalnė	山巅
+Ataskaitos „Microsoft“	向 Microsoft 发送报告
+Dalies pakeisti Windows neleido.	Windows 不允许更改其中一部分。
+Dalis Windows dalių liko išjungta: Windows neleido jų pakeisti.	Windows 的某些部分仍处于关闭状态：Windows 不允许将其恢复。
+Dalis įsigalios kitą kartą prisijungus.	部分更改将在下次登录时生效。
+Dar įjungta	仍开启
+Gilesni meniu atsiveria beveik iškart, o ne po 0,4 s.	子菜单几乎立即打开，无需等待 0.4 秒。
+Greitis akiai	看得见的速度
+Internetas Windows paieškoje	Windows 搜索中的网页结果
+Išjungus procesorius įsibėgėja greičiau, bet labiau šyla ir ūžia.	关闭后，处理器提速更快，但发热和噪音更大。
+Išjungė Onyx	已由 Onyx 关闭
+Judesiai programose ir Onyx	应用和 Onyx 中的动画
+Jūsų kompiuteris nebedalys naujinimų kitiems. Pats juos gaus kaip visada.	关闭后，你的电脑不再向其他电脑传送更新，自身仍照常接收更新。
+Jų atmintis	占用内存
+Kam reikia administratoriaus, liko kaip buvo.	需要管理员权限的部分保持原样。
+Kas dirba fone	后台运行
+Keičiama	正在更改
+Kiek lengvinti	精简程度
+Langai atsiveria ir užsiveria iškart. Onyx juda kaip anksčiau.	关闭后，窗口会立即打开和关闭。Onyx 的动画保持不变。
+Langų ir meniu animacija	窗口和菜单动画
+Lieka paleista ir uždaryta. Išjungus pirmą kartą atsivers lėčiau ir rašys, kad yra valdoma.	Edge 关闭后仍会继续运行。关闭此项后，首次打开会较慢，并显示浏览器受管理。
+Mažiau darbo vaizdo plokštei. Onyx stiklas lieka.	关闭后，显卡负担更小。Onyx 的玻璃效果会保留。
+Mažiau kadrų fonui, valdikliams ir muzikos šviesai, mažesnė paveikslėlių atsarga aplankuose.	降低壁纸、小组件和音乐灯光的帧数，并减少文件夹中保留在内存里的图片。
+Meniu delsa	菜单延迟
+Naudojimo duomenų tarnyba ir jos užduotys. Reikalinga tik „Windows Insider“.	使用情况数据服务及其任务。只有 Windows Insider 计划需要它。
+Naujinimų siuntimas kitiems	向其他电脑发送更新
+Nepavyko užsirašyti, kaip buvo, todėl niekas nepakeista.	无法记录原来的状态，因此未做任何更改。
+Nereikalingos Windows dalys jau išjungtos.	你不需要的 Windows 部分已经关闭。
+Onyx turi savo. Windows valdikliai veikia fone, net kai jų nematyti.	Onyx 有自己的小组件。Windows 小组件即使看不见也会在后台运行。
+Paleidimo delsa	启动延迟
+Paleidžiama su Windows	随 Windows 启动
+Palengvinti	精简
+Palengvinti Windows	让 Windows 更轻快
+Pasiūlymai ir reklama	建议和广告
+Peržiūri visas programas ir ilgai naudoja diską. Didįjį atnaujinimą Windows gali pasiūlyti vėliau.	检查你的所有应用，并长时间占用磁盘。关闭后，Windows 可能会较晚提供下一次重大更新。
+Procesai fone	后台进程
+Sparta	速度
+Stiprus	强力
+Suderinamumo tikrinimas	兼容性检查
+Sustoja ir Onyx valdikliai bei gyvas fonas. Tik silpniems kompiuteriams.	关闭后，Onyx 的小组件和动态壁纸也会停止。仅适合性能较弱的电脑。
+Taupymas prijungus prie tinklo	接通电源时节能
+Tą patį daro ir Onyx	Onyx 也会这样做
+Visada	始终
+Win + G nebeįrašys. Ekraną filmuoja Onyx.	关闭后，Win + G 不再录制。屏幕由 Onyx 录制。
+Windows gali būti lengvesnis	Windows 可以更轻快
+Windows lengvas	Windows 已很轻快
+Windows paieška fone laiko naršyklę. Failų ir programų paieška lieka.	Windows 搜索会在后台保留一个浏览器。文件和应用搜索不受影响。
+Windows pati atsiunčia siūlomas programas, patarimus ir skelbimus.	Windows 会自行带来推荐应用、提示和广告。
+Windows su programomis palaukia po prisijungimo. Lėtam diskui tai padeda.	Windows 会稍等片刻再启动你的应用。这对慢速磁盘有帮助。
+Windows valdikliai	Windows 小组件
+be vaizdo plokštės	无显卡
+lėtas diskas	慢速磁盘
+vaizdo plokštė procesoriuje	处理器集成显卡
+{0} branduolys|{0} branduoliai|{0} branduolių	{0} 核
+{0}: pakanka švelnaus rinkinio	{0}：温和方案就够了
+{0}: silpnas, taupoma viskas, kas galima	{0}：性能较弱，尽可能节省资源
+{0}: stiprus, nieko netaupoma	{0}：性能强劲，无需节省资源
+{0}: verta stipraus rinkinio	{0}：值得使用强力方案
+{0}: vidutinis, taupoma šiek tiek	{0}：性能一般，略微节省资源
+Švelnus	温和
+Žaidimų įrašymas fone	后台游戏录制
+„Edge“ fone	后台 Edge
+Pamiršti miestą	忘记城市
+Veikia Onyx sistema	正在运行 Onyx

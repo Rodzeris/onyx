@@ -13,7 +13,7 @@ Box Gallery::viewBox(float &round) {
   return {inL + b.x, inT + b.y, b.w, b.h};
 }
 void Gallery::viewSize(int &w, int &h) {
-  float bw = BW * s, bh = BH * s; if (go <= 0) { bw = to_.w * s; bh = to_.h * s; } if (gfx.soft) { while (bh > 560) bw *= .7f, bh *= .7f; } else if (live.sort == Scene && bh > 1300) bw *= 2 / 3.f, bh *= 2 / 3.f; w = max(16, (int)std::lround(bw)); h = max(16, (int)std::lround(bh));
+  float bw = BW * s, bh = BH * s; if (go <= 0) { bw = to_.w * s; bh = to_.h * s; } if (gfx.soft) { while (bh > 560) bw *= .7f, bh *= .7f; } else if (live.sort == Scene && bh > 1300 && !artScene(key_())) bw *= 2 / 3.f, bh *= 2 / 3.f; w = max(16, (int)std::lround(bw)); h = max(16, (int)std::lround(bh));
 }
 void Gallery::setView() {
   bool on = liveOn && view.filled && liveKey == key_(); if (go <= 0 && (hoverKey.empty() || liveKey != hoverKey || to_.w <= 0)) on = false; if (!on) { lay(view, false); return; }
@@ -35,7 +35,7 @@ void Gallery::paint() {
 void Gallery::pace() {
   if (!liveOn || (!shown && !shotMode()) || closing) return; double t = seconds(), dt = liveAt ? min(t - liveAt, .1) : .04, least = live.sort == Film ? 1 / 62. : 1 / 31.; if (dt < least) return;
   /* another window has the word: it waits */ if (HWND f = GetForegroundWindow(); hwnd && f && f != hwnd && f != GetShellWindow() && !shotMode() && view.filled && !live.fresh && !whole) { liveAt = t; resting = true; return; } resting = false;
-  float r; Box b = viewBox(r); if (inside && !painting) live.pointer((mx - b.cx()) / (b.w / 2), (my - b.cy()) / (b.h / 2)); bool due = live.step(dt); liveAt = t; if (live.broken) { poke(); return; } if (gfx.soft && live.sort == Film && view.filled && t - drawn < .12) due = false; if (live.ready && !gfx.soft && ((live.moving() && t - drawn > .030) || live.swaying())) due = true; if (live.hears()) listen(true);
+  float r; Box b = viewBox(r); if (inside && !painting) live.pointer((mx - b.cx()) / (b.w / 2), (my - b.cy()) / (b.h / 2)); { /* the weather is seen here only while its tool is open: whoever paints wants the bare picture */ static double lookedAt = -9; if (t - lookedAt > 1) { lookedAt = t; mood::look(); } bool m = go >= 1 && tool == ToTime && !painting && mood::wish().on; if (m != live.moody) { Hold g(gate); live.moody = m; live.anew(); } } bool due = live.step(dt); liveAt = t; if (live.broken) { poke(); return; } if (gfx.soft && live.sort == Film && view.filled && t - drawn < .12) due = false; if (live.ready && !gfx.soft && ((live.moving() && t - drawn > .030) || live.swaying())) due = true; if (live.hears()) listen(true);
   if (lateClock && live.measured() && go >= 1) { auto q = look.layer(lateClock); lateClock = 0; if (q && q->kind == LayClock && q->area == Everywhere && live.stand(*q)) change(id("add") + q->id); } if (live.ready && (!view.filled || live.fresh)) due = true; if (live.ready && due && free(view)) paint(); else if (due) live.fresh = true;
 }
 

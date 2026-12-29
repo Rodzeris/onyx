@@ -1,4 +1,5 @@
 #include "ui.h"
+#include "theme.h"
 #include <dxgi1_4.h>
 /* The displays, and a bar for each of them. Programs, music, hours and signs are there once, in their own parts; a bar holds only its display, its sizes and its own movement, and draws. bars[0] is always the one of the main display, and `bar` is that one. */
 vector<Bar *> bars; static Bar *from_ = nullptr; static bool live = false, holds = false; /* live: windows are shown; holds: Windows' own taskbar is hidden, so a place can be kept free */
@@ -41,7 +42,8 @@ void pokeBars() { for (auto b : bars) b->poke(); }
 
 /* ---- one for every display, and none too many ---- */
 /* The usual: full-size windows reach the edge of the screen, and the bar lies small over them until the hand comes (slim.cpp). join: they end above the bar, as they do with Windows' own. Either way the bar itself flows into the edge of the screen and darkens there. */
-int reserveH(Bar *b) { return keep::get(L"full") == L"join" ? (int)std::ceil((b->height + b->gap - 3) * b->s) : 0; }
+/* At full width it is as with Windows' own in any case: windows end above it. */
+int reserveH(Bar *b) { if (tune::broad) return (int)std::lround(b->height * b->s) - max(1, (int)std::lround(b->s)); /* a hair less than the bar is high: browsers leave a grey line at the lower edge of a full window, and it goes under the bar */ return keep::get(L"full") == L"join" ? (int)std::ceil((b->height + b->gap - 3) * b->s) : 0; }
 void reserveAgain() { if (holds) for (auto b : bars) taskbar::reserve(b->input, b->scr.r, reserveH(b)); SetTimer(host, 7, 300, nullptr); }
 static void stand(Bar *b) { b->takeMusic(); if (holds) taskbar::reserve(b->input, b->scr.r, reserveH(b)); b->show(true); ShowWindow(b->input, SW_SHOWNOACTIVATE); deeds::open(b, b->input, false); }
 static void drop(Bar *b) { if (from_ == b) from_ = nullptr; leaveBar(b); deeds::shut(b->input); if (holds) taskbar::release(b->input); delete b; }

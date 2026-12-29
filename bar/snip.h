@@ -3,7 +3,7 @@
 #include "theme.h"
 /* ---- the screenshot: the screen stands still, a part of it is chosen, drawn on, kept ---- */
 namespace snip {
-void start(); void flags(); /* the switches of the settings were changed */ void take(); /* as Win+Shift+S */ bool up(); bool busy(); void frame(double t); void takeFilm(); /* as Win+Shift+R: the chosen part is filmed at once; while filming it stops */ void film(RECT r); void filmAhead(); /* wakes the encoder while the part is still being chosen */ bool filmOn(); void filmStop(); void filmEnd(); bool canFilm(); int filmWalk(const wchar_t *out); int walk(const wchar_t *still, const wchar_t *out); /* only for the tests */ void pump(double t); void picture(const wstring &f);
+void start(); void flags(); /* the switches of the settings were changed */ void take(); /* as Win+Shift+S */ bool up(); bool holds(); /* it has the hand */ bool busy(); void frame(double t); void takeFilm(); /* as Win+Shift+R: the chosen part is filmed at once; while filming it stops */ void film(RECT r); void filmAhead(); /* wakes the encoder while the part is still being chosen */ bool filmOn(); void filmStop(); void filmEnd(); bool canFilm(); int filmWalk(const wchar_t *out); int walk(const wchar_t *still, const wchar_t *out); /* only for the tests */ void pump(double t); void picture(const wstring &f);
 }
 /* ---- what was copied, and signs ---- */
 namespace clip {

@@ -212,6 +212,7 @@ Groti	Lire
 Groti kitą	Lire ensuite
 Grotuvas	Lecteur
 Grotuvas juostoje	Lecteur dans la barre des tâches
+Tik muzikos programos ir svetainės	Uniquement les applis et sites de musique
 Grotuvo plotis	Largeur du lecteur
 Grotuvo šviesa	Lumière du lecteur
 Grąžinta	Restauré
@@ -1302,6 +1303,7 @@ Grūdėtumas	Grain
 Be spalvos	Sans teinte
 Kadrai per sekundę	Images par seconde
 Ilsėtis, kai žaidžiama	Pause pendant les jeux
+Sustoti, kai langai dengia didžiąją dalį	Arrêter quand les fenêtres en couvrent la majeure partie
 Vienas vaizdas per visus ekranus	Une image sur tous les écrans
 Šis fonas jau pridėtas	Ce fond est déjà ajouté
 Pridėti šį foną	Ajouter ce fond
@@ -1487,3 +1489,110 @@ Tik pagrindiniame	Uniquement sur l’écran principal
 Failo duomenys prie pelės	Détails du fichier près du pointeur
 Dydis virš langų	Taille au-dessus des fenêtres
 Sumažėjimo delsa	Délai avant réduction
+Bendrinti	Partager
+Šoninė juosta	Volet de navigation
+Ctrl+X	Ctrl+X
+Ctrl+B	Ctrl+B
+Ctrl+N	Ctrl+N
+Rodyti vaizdus	Afficher les images
+Slėpti vaizdus	Masquer les images
+Juostos forma	Forme de la barre des tâches
+Plaukianti	Flottante
+Per visą plotį	Pleine largeur
+Juostos lygiavimas	Alignement de la barre des tâches
+Aplink grotuvą	Près du lecteur
+Centre	Centre
+Kairėje	Gauche
+Juostos pagrindas	Fond de la barre des tâches
+Vientisas	Uni
+Valdikliai	Widgets
+Orai	Météo
+Laikmatis	Minuteur
+Darbai	À faire
+Laikas baigėsi	Temps écoulé
+Giedra	Dégagé
+Mažai debesuota	Peu nuageux
+Debesuota	Nuageux
+Toks miestas nerastas	Ville introuvable
+Nėra interneto ryšio	Pas de connexion Internet
+Kita nuotrauka	Autre photo
+Kitas miestas	Autre ville
+Pašalinti atliktus	Supprimer les tâches terminées
+Miestas siunčiamas tik į open-meteo.com	Ville envoyée uniquement à open-meteo.com
+Įveskite miestą	Saisir une ville
+Jaučiasi kaip {0}	Ressenti {0}
+Naujas darbas	Nouvelle tâche
+Rodyti juostoje	Afficher dans la barre
+Rodyti darbalaukyje	Afficher sur le Bureau
+Susiliejimas su fonu	Fondu avec l’arrière-plan
+Orų nuotaika	Ambiance météo
+Pagal orą	Selon la météo
+Įveskite miestą orų valdiklyje (Win+W)	Saisissez une ville dans le widget météo (Win+W)
+Židinys	Au coin du feu
+Rami naktis	Nuit calme
+Po lietaus	Après la pluie
+Vasaros stotelė	Gare d’été
+Viršukalnė	Le sommet
+Ataskaitos „Microsoft“	Rapports envoyés à Microsoft
+Dalies pakeisti Windows neleido.	Windows n’a pas autorisé certaines modifications.
+Dalis Windows dalių liko išjungta: Windows neleido jų pakeisti.	Certaines parties de Windows sont encore désactivées : Windows n’a pas autorisé leur rétablissement.
+Dalis įsigalios kitą kartą prisijungus.	Une partie prendra effet à votre prochaine connexion.
+Dar įjungta	Encore activé
+Gilesni meniu atsiveria beveik iškart, o ne po 0,4 s.	Les sous-menus s’ouvrent presque aussitôt, au lieu d’attendre 0,4 s.
+Greitis akiai	Vitesse visible à l’œil
+Internetas Windows paieškoje	Résultats web dans la recherche Windows
+Išjungus procesorius įsibėgėja greičiau, bet labiau šyla ir ūžia.	Après désactivation, le processeur accélère plus vite, mais chauffe davantage et fait plus de bruit.
+Išjungė Onyx	Désactivé par Onyx
+Judesiai programose ir Onyx	Mouvement dans les applications et dans Onyx
+Jūsų kompiuteris nebedalys naujinimų kitiems. Pats juos gaus kaip visada.	Après désactivation, votre PC ne transmet plus de mises à jour aux autres. Il reçoit toujours les siennes.
+Jų atmintis	Leur mémoire
+Kam reikia administratoriaus, liko kaip buvo.	Ce qui nécessite un administrateur est resté tel quel.
+Kas dirba fone	En arrière-plan
+Keičiama	Modification en cours
+Kiek lengvinti	Niveau d’allègement
+Langai atsiveria ir užsiveria iškart. Onyx juda kaip anksčiau.	Après désactivation, les fenêtres s’ouvrent et se ferment aussitôt. Onyx bouge comme avant.
+Langų ir meniu animacija	Animation des fenêtres et des menus
+Lieka paleista ir uždaryta. Išjungus pirmą kartą atsivers lėčiau ir rašys, kad yra valdoma.	Edge continue de fonctionner après sa fermeture. Après désactivation, il s’ouvre plus lentement la première fois et indique qu’il est géré.
+Mažiau darbo vaizdo plokštei. Onyx stiklas lieka.	Après désactivation, la carte graphique travaille moins. Le verre d’Onyx reste.
+Mažiau kadrų fonui, valdikliams ir muzikos šviesai, mažesnė paveikslėlių atsarga aplankuose.	Moins d’images par seconde pour l’arrière-plan, les widgets et la lumière musicale, et moins d’images de dossiers gardées en mémoire.
+Meniu delsa	Délai des menus
+Naudojimo duomenų tarnyba ir jos užduotys. Reikalinga tik „Windows Insider“.	Le service de données d’utilisation et ses tâches. Seul le programme Windows Insider en a besoin.
+Naujinimų siuntimas kitiems	Envoi de mises à jour à d’autres PC
+Nepavyko užsirašyti, kaip buvo, todėl niekas nepakeista.	Impossible d’enregistrer l’état d’origine : rien n’a été modifié.
+Nereikalingos Windows dalys jau išjungtos.	Les parties de Windows dont vous n’avez pas besoin sont déjà désactivées.
+Onyx turi savo. Windows valdikliai veikia fone, net kai jų nematyti.	Onyx a les siens. Ceux de Windows fonctionnent en arrière-plan, même quand vous ne les voyez pas.
+Paleidimo delsa	Délai de démarrage
+Paleidžiama su Windows	Démarre avec Windows
+Palengvinti	Alléger
+Palengvinti Windows	Alléger Windows
+Pasiūlymai ir reklama	Suggestions et publicités
+Peržiūri visas programas ir ilgai naudoja diską. Didįjį atnaujinimą Windows gali pasiūlyti vėliau.	Examine toutes vos applications et occupe longtemps le disque. Après désactivation, Windows peut proposer plus tard la prochaine grande mise à jour.
+Procesai fone	Processus en arrière-plan
+Sparta	Vitesse
+Stiprus	Fort
+Suderinamumo tikrinimas	Vérification de la compatibilité
+Sustoja ir Onyx valdikliai bei gyvas fonas. Tik silpniems kompiuteriams.	Après désactivation, les widgets et l’arrière-plan animé d’Onyx s’arrêtent aussi. Uniquement pour les PC peu puissants.
+Taupymas prijungus prie tinklo	Économie d’énergie sur secteur
+Tą patį daro ir Onyx	Onyx le fait aussi
+Visada	Toujours
+Win + G nebeįrašys. Ekraną filmuoja Onyx.	Après désactivation, Win + G n’enregistre plus. Onyx enregistre l’écran.
+Windows gali būti lengvesnis	Windows peut être plus léger
+Windows lengvas	Windows est léger
+Windows paieška fone laiko naršyklę. Failų ir programų paieška lieka.	La recherche Windows garde un navigateur en arrière-plan. La recherche de fichiers et d’applications reste.
+Windows pati atsiunčia siūlomas programas, patarimus ir skelbimus.	Windows ajoute de lui-même des applications suggérées, des conseils et des publicités.
+Windows su programomis palaukia po prisijungimo. Lėtam diskui tai padeda.	Windows attend un peu après la connexion avant de lancer vos applications. Cela aide un disque lent.
+Windows valdikliai	Widgets Windows
+be vaizdo plokštės	sans carte graphique
+lėtas diskas	disque lent
+vaizdo plokštė procesoriuje	graphismes intégrés au processeur
+{0} branduolys|{0} branduoliai|{0} branduolių	{0} cœur|{0} cœurs
+{0}: pakanka švelnaus rinkinio	{0} : l’ensemble doux suffit
+{0}: silpnas, taupoma viskas, kas galima	{0} : peu puissant, on économise partout où c’est possible
+{0}: stiprus, nieko netaupoma	{0} : puissant, on n’économise sur rien
+{0}: verta stipraus rinkinio	{0} : l’ensemble fort en vaut la peine
+{0}: vidutinis, taupoma šiek tiek	{0} : modeste, on économise un peu
+Švelnus	Doux
+Žaidimų įrašymas fone	Enregistrement des jeux en arrière-plan
+„Edge“ fone	Edge en arrière-plan
+Pamiršti miestą	Oublier la ville
+Veikia Onyx sistema	Onyx est actif

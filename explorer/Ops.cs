@@ -67,7 +67,7 @@ public static partial class Carry
     static readonly bool dry = Environment.GetEnvironmentVariable("ONYX_HOME") != null;
     /// <summary>Something was done here: whoever only looks now and then may look at once.</summary>
     public static event Action? Did; public static void Told() => System.Windows.Application.Current?.Dispatcher.BeginInvoke(() => News.Tell(Did));
-    static void Each(IReadOnlyCollection<string> files, Action<IShellItem> f) { foreach (var p in files) { IShellItem i; try { i = Shell.Item(p); } catch (Exception x) { App.Note(x); continue; } f(i); } }
+    static void Each(IReadOnlyCollection<string> files, Action<IShellItem> f) { var kin = new Shell.Kin(); foreach (var p in files) { IShellItem i; try { i = kin.Item(p); } catch (Exception x) { App.Note(x); continue; } f(i); } }
 
     /// <summary>Moves or copies into a folder; true = everything that was asked.</summary>
     public static bool Bring(IReadOnlyCollection<string> files, string to, bool move, bool beside = false)
@@ -103,7 +103,7 @@ public static partial class Carry
             {
                 var l = s.Files.Where(f => There(f.now) && f.was != "").ToList(); if (l.Count == 0) break; var job = Jobs.Begin(Job.Sort.Back, "", l.Count); try
                 {
-                    foreach (var g in l.GroupBy(f => Path.GetDirectoryName(f.was) ?? "", StringComparer.OrdinalIgnoreCase)) { /* a folder that grew into another one is gone from here: it is made again */ if (g.Key == "" || !Directory.Exists(Path.GetPathRoot(g.Key))) continue; try { Directory.CreateDirectory(g.Key); } catch (UnauthorizedAccessException) { } var dir = Shell.Item(g.Key); var w = Engine(job, null, Calm, g.Select(f => f.now), o => { foreach (var (was, now) in g) o.MoveItem(Shell.Item(now), dir, Path.GetFileName(was), IntPtr.Zero); }); if (w.Missed.Count > 0) Questions.Missed(Job.Sort.Move, w.Missed); }
+                    foreach (var g in l.GroupBy(f => Path.GetDirectoryName(f.was) ?? "", StringComparer.OrdinalIgnoreCase)) { /* a folder that grew into another one is gone from here: it is made again */ if (g.Key == "" || !Directory.Exists(Path.GetPathRoot(g.Key))) continue; try { Directory.CreateDirectory(g.Key); } catch (UnauthorizedAccessException) { } var rest = new Hands(job).Bring(g.Select(f => new Take(f.now, g.Key, Path.GetFileName(f.was), null)).ToList(), true); if (rest.Count == 0) continue; var dir = Shell.Item(g.Key); var w = Engine(job, null, Calm, rest.Select(t => t.From), o => { var kin = new Shell.Kin(); foreach (var t in rest) o.MoveItem(kin.Item(t.From), dir, t.Name, IntPtr.Zero); }); if (w.Missed.Count > 0) Questions.Missed(Job.Sort.Move, w.Missed); }
                 }
                 finally { Jobs.End(job); Told(); } break;
             }
@@ -112,7 +112,7 @@ public static partial class Carry
                 {
                     /* a stick or a server has no bin: there it would be gone for good, so it is asked first */ var bin = l.Where(HasBin).ToList(); var sure = l.Except(bin).ToList(); bool For(List<string> f) { job.Asking = true; bool yes = Questions.Forever(f, true); job.Asking = false; return yes; } if (sure.Count > 0 && !For(sure)) sure.Clear();
                     if (bin.Count > 0) { var w = Binned(job, bin, 0x40 | 0x200 | Quiet | NoErrors | Silent | Raise | Recycle | Warn, true); var much = w.Missed.Where(m => TooMuch(m.Why)).Select(m => m.Path).Where(There).ToList(); if (much.Count > 0 && !job.Stop && For(much)) sure.AddRange(much); }
-                    if (sure.Count > 0 && !job.Stop) Engine(job, null, 0x200 | Quiet | NoErrors | Silent | Raise, sure, o => { foreach (var f in sure) if (There(f)) try { o.DeleteItem(Shell.Item(f), IntPtr.Zero); } catch (Exception x) { App.Note(x); } });
+                    if (sure.Count > 0 && !job.Stop) Engine(job, null, 0x200 | Quiet | NoErrors | Silent | Raise, sure, o => { var kin = new Shell.Kin(); foreach (var f in sure) if (There(f)) try { o.DeleteItem(kin.Item(f), IntPtr.Zero); } catch (Exception x) { App.Note(x); } });
                 }
                 finally { Jobs.End(job); Told(); } break; }
             case What.Binned: Out(s.Files); break;

@@ -212,6 +212,7 @@ Groti	Redare
 Groti kitą	Redare în continuare
 Grotuvas	Player
 Grotuvas juostoje	Player în bara de activități
+Tik muzikos programos ir svetainės	Doar aplicații și site-uri de muzică
 Grotuvo plotis	Lățimea playerului
 Grotuvo šviesa	Lumina playerului
 Grąžinta	Restaurat
@@ -1302,6 +1303,7 @@ Grūdėtumas	Granulație
 Be spalvos	Fără nuanță
 Kadrai per sekundę	Cadre pe secundă
 Ilsėtis, kai žaidžiama	Pauză în timpul jocurilor
+Sustoti, kai langai dengia didžiąją dalį	Oprește când ferestrele acoperă cea mai mare parte
 Vienas vaizdas per visus ekranus	O imagine pe toate ecranele
 Šis fonas jau pridėtas	Acest fundal este deja adăugat
 Pridėti šį foną	Adăugați acest fundal
@@ -1487,3 +1489,110 @@ Tik pagrindiniame	Doar pe cel principal
 Failo duomenys prie pelės	Detaliile fișierului lângă cursor
 Dydis virš langų	Dimensiune peste ferestre
 Sumažėjimo delsa	Întârziere până la micșorare
+Bendrinti	Partajare
+Šoninė juosta	Panou de navigare
+Ctrl+X	Ctrl+X
+Ctrl+B	Ctrl+B
+Ctrl+N	Ctrl+N
+Rodyti vaizdus	Afișare imagini
+Slėpti vaizdus	Ascundere imagini
+Juostos forma	Forma barei de activități
+Plaukianti	Flotantă
+Per visą plotį	Lățime completă
+Juostos lygiavimas	Alinierea barei de activități
+Aplink grotuvą	În jurul playerului
+Centre	Centru
+Kairėje	Stânga
+Juostos pagrindas	Fundalul barei de activități
+Vientisas	Uniform
+Valdikliai	Widgeturi
+Orai	Vremea
+Laikmatis	Cronometru
+Darbai	De făcut
+Laikas baigėsi	Timpul a expirat
+Giedra	Senin
+Mažai debesuota	Parțial noros
+Debesuota	Noros
+Toks miestas nerastas	Orașul nu a fost găsit
+Nėra interneto ryšio	Fără conexiune la internet
+Kita nuotrauka	Altă fotografie
+Kitas miestas	Alt oraș
+Pašalinti atliktus	Elimină finalizatele
+Miestas siunčiamas tik į open-meteo.com	Orașul este trimis doar la open-meteo.com
+Įveskite miestą	Introduceți un oraș
+Jaučiasi kaip {0}	Se simte ca {0}
+Naujas darbas	Sarcină nouă
+Rodyti juostoje	Afișare pe bară
+Rodyti darbalaukyje	Afișare pe desktop
+Susiliejimas su fonu	Contopire cu fundalul
+Orų nuotaika	Atmosfera vremii
+Pagal orą	După vreme
+Įveskite miestą orų valdiklyje (Win+W)	Introduceți un oraș în widgetul meteo (Win+W)
+Židinys	La gura sobei
+Rami naktis	Noapte liniștită
+Po lietaus	După ploaie
+Vasaros stotelė	Gara de vară
+Viršukalnė	Vârful
+Ataskaitos „Microsoft“	Rapoarte către Microsoft
+Dalies pakeisti Windows neleido.	Windows nu a permis modificarea unei părți.
+Dalis Windows dalių liko išjungta: Windows neleido jų pakeisti.	Unele părți din Windows sunt încă dezactivate: Windows nu a permis restabilirea lor.
+Dalis įsigalios kitą kartą prisijungus.	O parte va avea efect la următoarea conectare.
+Dar įjungta	Încă activate
+Gilesni meniu atsiveria beveik iškart, o ne po 0,4 s.	Submeniurile se deschid aproape imediat, nu după 0,4 s.
+Greitis akiai	Viteză vizibilă
+Internetas Windows paieškoje	Rezultate web în căutarea Windows
+Išjungus procesorius įsibėgėja greičiau, bet labiau šyla ir ūžia.	Când este dezactivată, procesorul accelerează mai repede, dar se încălzește mai mult și face mai mult zgomot.
+Išjungė Onyx	Dezactivate de Onyx
+Judesiai programose ir Onyx	Mișcare în aplicații și în Onyx
+Jūsų kompiuteris nebedalys naujinimų kitiems. Pats juos gaus kaip visada.	Când este dezactivată, PC-ul nu mai transmite actualizări altora. Pe ale sale le primește ca întotdeauna.
+Jų atmintis	Memoria lor
+Kam reikia administratoriaus, liko kaip buvo.	Ce necesită administrator a rămas cum era.
+Kas dirba fone	Rulează în fundal
+Keičiama	Se modifică
+Kiek lengvinti	Cât de mult se ușurează
+Langai atsiveria ir užsiveria iškart. Onyx juda kaip anksčiau.	Când este dezactivată, ferestrele se deschid și se închid imediat. Onyx se mișcă la fel ca înainte.
+Langų ir meniu animacija	Animația ferestrelor și a meniurilor
+Lieka paleista ir uždaryta. Išjungus pirmą kartą atsivers lėčiau ir rašys, kad yra valdoma.	Edge continuă să ruleze după ce îl închideți. Când opțiunea este dezactivată, prima dată se deschide mai lent și anunță că este gestionat.
+Mažiau darbo vaizdo plokštei. Onyx stiklas lieka.	Când este dezactivată, placa video are mai puțin de lucru. Sticla Onyx rămâne.
+Mažiau kadrų fonui, valdikliams ir muzikos šviesai, mažesnė paveikslėlių atsarga aplankuose.	Mai puține cadre pentru fundal, widgeturi și lumina muzicii și mai puține imagini din foldere păstrate în memorie.
+Meniu delsa	Întârzierea meniurilor
+Naudojimo duomenų tarnyba ir jos užduotys. Reikalinga tik „Windows Insider“.	Serviciul pentru date de utilizare și activitățile sale. Este necesar doar pentru programul Windows Insider.
+Naujinimų siuntimas kitiems	Trimiterea actualizărilor către alte PC-uri
+Nepavyko užsirašyti, kaip buvo, todėl niekas nepakeista.	Starea inițială nu a putut fi notată, așa că nu s-a modificat nimic.
+Nereikalingos Windows dalys jau išjungtos.	Părțile din Windows de care nu aveți nevoie sunt deja dezactivate.
+Onyx turi savo. Windows valdikliai veikia fone, net kai jų nematyti.	Onyx le are pe ale sale. Cele din Windows rulează în fundal chiar și când nu le vedeți.
+Paleidimo delsa	Întârzierea la pornire
+Paleidžiama su Windows	Pornesc odată cu Windows
+Palengvinti	Ușurare
+Palengvinti Windows	Ușurarea sistemului Windows
+Pasiūlymai ir reklama	Sugestii și reclame
+Peržiūri visas programas ir ilgai naudoja diską. Didįjį atnaujinimą Windows gali pasiūlyti vėliau.	Examinează toate aplicațiile și ține discul ocupat. Când este dezactivată, Windows poate oferi mai târziu următoarea actualizare mare.
+Procesai fone	Procese în fundal
+Sparta	Viteză
+Stiprus	Puternic
+Suderinamumo tikrinimas	Verificarea compatibilității
+Sustoja ir Onyx valdikliai bei gyvas fonas. Tik silpniems kompiuteriams.	Când este dezactivată, se opresc și widgeturile, și fundalul animat Onyx. Doar pentru PC-uri slabe.
+Taupymas prijungus prie tinklo	Economisirea energiei la conectarea la priză
+Tą patį daro ir Onyx	Și Onyx face asta
+Visada	Întotdeauna
+Win + G nebeįrašys. Ekraną filmuoja Onyx.	Când este dezactivată, Win + G nu mai înregistrează. Ecranul este înregistrat de Onyx.
+Windows gali būti lengvesnis	Windows poate fi mai ușor
+Windows lengvas	Windows este ușor
+Windows paieška fone laiko naršyklę. Failų ir programų paieška lieka.	Căutarea Windows ține un browser în fundal. Căutarea fișierelor și a aplicațiilor rămâne.
+Windows pati atsiunčia siūlomas programas, patarimus ir skelbimus.	Windows aduce singur aplicații sugerate, sfaturi și reclame.
+Windows su programomis palaukia po prisijungimo. Lėtam diskui tai padeda.	Windows așteaptă puțin înainte de a porni aplicațiile. Asta ajută un disc lent.
+Windows valdikliai	Widgeturi Windows
+be vaizdo plokštės	fără placă video
+lėtas diskas	disc lent
+vaizdo plokštė procesoriuje	grafică în procesor
+{0} branduolys|{0} branduoliai|{0} branduolių	{0} nucleu|{0} nuclee|{0} de nuclee
+{0}: pakanka švelnaus rinkinio	{0}: setul blând este suficient
+{0}: silpnas, taupoma viskas, kas galima	{0}: slab, se economisește tot ce se poate
+{0}: stiprus, nieko netaupoma	{0}: puternic, nu se economisește nimic
+{0}: verta stipraus rinkinio	{0}: merită setul puternic
+{0}: vidutinis, taupoma šiek tiek	{0}: mediu, se economisește puțin
+Švelnus	Blând
+Žaidimų įrašymas fone	Înregistrarea jocurilor în fundal
+„Edge“ fone	Edge în fundal
+Pamiršti miestą	Uită orașul
+Veikia Onyx sistema	Onyx rulează

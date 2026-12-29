@@ -85,6 +85,8 @@ void walk(App &a, float d) { static float sum = 0; static double was = 0; static
 void pin(App &a, bool on) { a.pinned = on; save(); refresh(); }
 /* does any window lie where the bar is? */
 bool under(RECT q) { for (auto &a : list) for (auto &w : a->wins) { if (!IsWindow(w.h) || IsIconic(w.h) || !IsWindowVisible(w.h)) continue; int k = 0; DwmGetWindowAttribute(w.h, DWMWA_CLOAKED, &k, 4); if (k) continue; RECT r, x; if (FAILED(DwmGetWindowAttribute(w.h, DWMWA_EXTENDED_FRAME_BOUNDS, &r, sizeof r))) GetWindowRect(w.h, &r); if (IntersectRect(&x, &r, &q)) return true; } return false; }
+/* how far down the lowest window in this place reaches; none: what was given */
+long lowest(RECT q, long none) { for (auto &a : list) for (auto &w : a->wins) { if (!IsWindow(w.h) || IsIconic(w.h) || !IsWindowVisible(w.h)) continue; int k = 0; DwmGetWindowAttribute(w.h, DWMWA_CLOAKED, &k, 4); if (k) continue; RECT r, x; if (FAILED(DwmGetWindowAttribute(w.h, DWMWA_EXTENDED_FRAME_BOUNDS, &r, sizeof r))) GetWindowRect(w.h, &r); if (IntersectRect(&x, &r, &q)) none = max(none, x.bottom); } return none; }
 std::function<void()> moved; static HWINEVENTHOOK follow_ = nullptr; static HWND followed = nullptr;
 static void CALLBACK went(HWINEVENTHOOK, DWORD, HWND h, LONG o, LONG c, DWORD, DWORD) { if (o == OBJID_WINDOW && !c && h == followed && moved) moved(); }
 /* only the window in front is followed, so nothing is heard from the rest */

@@ -15,7 +15,7 @@ namespace Onyx;
 
 public sealed class Entry
 {
-    public string Text = "", Glyph = ""; public string? Keys; public ImageSource? Image; /** a quiet colour for the sign */ public Color? Tint; /** a round dot of this colour stands where the sign would */ public Color? Dot; public bool Separator, Enabled = true, Checked, Danger; public Action? Do; public Func<Task<List<Entry>>>? More;
+    public string Text = "", Glyph = ""; public string? Keys; public ImageSource? Image; /** the colour of the lit part of the sign, when it means something */ public Color? Tint; /** what is chosen now, said quietly at the end of the line */ public string? Now; /** a few things that belong together, side by side in one strip */ public List<Entry>? Side; /** a round dot of this colour stands where the sign would */ public Color? Dot; public bool Separator, Enabled = true, Checked, Danger; public Action? Do; public Func<Task<List<Entry>>>? More;
     public static Entry Gap => new() { Separator = true };
 }
 /// <summary>What one menu shows: the thing it is about, its few main actions, and the rest as lines.</summary>
@@ -24,7 +24,7 @@ public sealed class MenuModel { public string? Title, Under; public BitmapSource
 /// <summary>Our menu: a pane of glass that never takes the keyboard from the window it was opened over.</summary>
 public sealed class MenuWindow : Window
 {
-    const double Pad = 34; /** as wide as its words need, within reason */ double wide = 284; void Need(double w) => wide = Math.Clamp(Math.Ceiling(w), wide, 420); readonly double scale; readonly Border pane; readonly Image back = new() { Stretch = Stretch.Fill }; readonly StackPanel lines = new(); readonly List<(Entry e, Border box)> rows = new(); int chosen = -1; MenuWindow? child; Entry? childOf; readonly MenuWindow? parent; readonly DispatcherTimer wait = new() { Interval = TimeSpan.FromMilliseconds(170) }; POINT at; Native.MonitorInfo screen; bool gone; readonly ScaleTransform grow = new(1, 1); byte[]? behind;
+    const double Pad = 34; /** as wide as its words need, within reason */ double wide = 284; void Need(double w) => wide = Math.Clamp(Math.Ceiling(w), wide, 420); readonly double scale; readonly Border pane; readonly Image back = new() { Stretch = Stretch.Fill }; readonly StackPanel lines = new(); readonly List<(Entry e, Border box, int side)> rows = new(); int sides; int chosen = -1; MenuWindow? child; Entry? childOf; readonly MenuWindow? parent; readonly DispatcherTimer wait = new() { Interval = TimeSpan.FromMilliseconds(170) }; POINT at; Native.MonitorInfo screen; bool gone; readonly ScaleTransform grow = new(1, 1); byte[]? behind;
     public static MenuWindow? Current; static readonly List<MenuWindow> all = new(); public static bool Open => Current != null; public event Action? Gone;
     /// <summary>For pictures of the menu: this is behind it instead of the screen.</summary>
     public static Func<int, int, int, int, byte[]>? Backdrop;
@@ -47,30 +47,36 @@ public sealed class MenuWindow : Window
         }
         if (m.Main.Count > 0)
         {
-            var row = new Grid { Margin = new Thickness(0, 0, 0, 3) }; int i = 0; Need(m.Main.Max(e => Look.Wide(e.Text, 10.5)) * m.Main.Count + 18 * m.Main.Count); foreach (var e in m.Main) { row.ColumnDefinitions.Add(new()); var s = new StackPanel { VerticalAlignment = VerticalAlignment.Center }; s.Children.Add(Look.Icon(e.Glyph, 17, Inked(e))); var n = Look.Say(e.Text, 10.5, Look.Quiet); n.HorizontalAlignment = HorizontalAlignment.Center; n.Margin = new Thickness(0, 5, 0, 0); s.Children.Add(n); var b = Box(e, s, 54); b.CornerRadius = new CornerRadius(10); Grid.SetColumn(b, i++); row.Children.Add(b); } lines.Children.Add(row); lines.Children.Add(Rule());
+            var row = new Grid { Margin = new Thickness(-2.5, 0, -2.5, m.Lines.Count > 0 ? 6 : 0) }; int i = 0; sides++; Need((m.Main.Max(e => Look.Wide(e.Text, 11)) + 19) * m.Main.Count); foreach (var e in m.Main) { row.ColumnDefinitions.Add(new()); var s = new StackPanel { VerticalAlignment = VerticalAlignment.Center }; s.Children.Add(Emblem.Sign(e.Glyph, 20, Toned(e))); var n = Look.Say(e.Text, 11, Soft); n.HorizontalAlignment = HorizontalAlignment.Center; n.Margin = new Thickness(0, 6, 0, 0); s.Children.Add(n); var b = Box(e, s, 60, Look.Card, sides); b.CornerRadius = new CornerRadius(11); b.Margin = new Thickness(2.5, 0, 2.5, 0); Grid.SetColumn(b, i++); row.Children.Add(b); } lines.Children.Add(row);
         }
         Lines(m.Lines);
     }
-    static Brush? Inked(Entry e) => e.Danger ? Look.Danger : e.Tint is { } c ? Look.Of(c) : null;
+    static readonly Brush Soft = Look.Of("#C9C9CF"); static Color? Toned(Entry e) => e.Danger ? ((SolidColorBrush)Look.Danger).Color : e.Tint;
+    /// <summary>Things that belong together, in one strip with a hair between them.</summary>
+    UIElement Strip(List<Entry> list)
+    {
+        var g = new Grid(); int i = 0; sides++; Need((list.Max(e => Look.Wide(e.Text, 11.5)) + 42) * list.Count); foreach (var e in list) { g.ColumnDefinitions.Add(new()); var s = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center }; s.Children.Add(Emblem.Sign(e.Glyph, 17, Toned(e))); var n = Look.Say(e.Text, 11.5, Soft); n.Margin = new Thickness(7, 0, 0, 0); s.Children.Add(n); var b = Box(e, s, 34, null, sides); b.Margin = new Thickness(2); Grid.SetColumn(b, i); g.Children.Add(b); if (i++ > 0) { var hair = new Border { Width = 1, Background = Look.Line, HorizontalAlignment = HorizontalAlignment.Left, Margin = new Thickness(-.5, 11, 0, 11), IsHitTestVisible = false }; Grid.SetColumn(hair, i - 1); g.Children.Add(hair); } }
+        return new Border { Background = Look.Card, CornerRadius = new CornerRadius(11), Margin = new Thickness(0, 6, 0, 6), Child = g };
+    }
     static UIElement Spot(Color c, bool on) { var g = new Grid { Width = 18, Height = 18, HorizontalAlignment = HorizontalAlignment.Left, VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(-1, 0, 0, 0) }; if (on) g.Children.Add(new System.Windows.Shapes.Ellipse { Stroke = Look.Of(c), StrokeThickness = 1.5 }); g.Children.Add(new System.Windows.Shapes.Ellipse { Width = on ? 10 : 14, Height = on ? 10 : 14, Fill = Look.Of(c) }); return g; }
     static Border Rule() => new() { Height = 1, Background = Look.Line, Margin = new Thickness(10, 4, 10, 4) };
     void Lines(List<Entry> list)
     {
         foreach (var e in list)
         {
-            if (e.Separator) { lines.Children.Add(Rule()); continue; }
-            var g = new Grid { Margin = new Thickness(10, 0, 10, 0) }; g.ColumnDefinitions.Add(new() { Width = new GridLength(28) }); g.ColumnDefinitions.Add(new()); g.ColumnDefinitions.Add(new() { Width = GridLength.Auto });
-            if (e.Dot is { } dot) g.Children.Add(Spot(dot, e.Checked)); else if (e.Checked) { var i = Look.Icon("\uE73E", 13, Look.Of(Look.Accent)); i.HorizontalAlignment = HorizontalAlignment.Left; g.Children.Add(i); } else if (e.Image != null) { var i = new Image { Source = e.Image, Width = 16, Height = 16, HorizontalAlignment = HorizontalAlignment.Left }; RenderOptions.SetBitmapScalingMode(i, BitmapScalingMode.HighQuality); g.Children.Add(i); } else if (e.Glyph != "") { var i = Look.Icon(e.Glyph, 15, Inked(e)); i.HorizontalAlignment = HorizontalAlignment.Left; g.Children.Add(i); }
-            var t = Look.Say(e.Text, 13, e.Danger ? Look.Danger : null); Grid.SetColumn(t, 1); g.Children.Add(t); var r = e.More != null ? Look.Icon("\uE76C", 10, Look.Quiet) : e.Keys != null ? Look.Say(e.Keys, 11, Look.Faint) : null; if (r != null) { r.Margin = new Thickness(12, 0, 0, 0); Grid.SetColumn(r, 2); g.Children.Add(r); }
-            Need(48 + 4 + Look.Wide(e.Text, 13) + (e.More != null ? 24 : e.Keys != null ? 14 + Look.Wide(e.Keys, 11) : 0)); lines.Children.Add(Box(e, g, 34));
+            if (e.Separator) { lines.Children.Add(Rule()); continue; } if (e.Side != null) { lines.Children.Add(Strip(e.Side)); continue; }
+            var g = new Grid { Margin = new Thickness(10, 0, 10, 0) }; g.ColumnDefinitions.Add(new() { Width = new GridLength(30) }); g.ColumnDefinitions.Add(new()); g.ColumnDefinitions.Add(new() { Width = GridLength.Auto });
+            if (e.Dot is { } dot) g.Children.Add(Spot(dot, e.Checked)); else if (e.Checked) { var i = Look.Icon("\uE73E", 13, Look.Of(Look.Accent)); i.HorizontalAlignment = HorizontalAlignment.Left; g.Children.Add(i); } else if (e.Image != null) { var i = new Image { Source = e.Image, Width = 16, Height = 16, HorizontalAlignment = HorizontalAlignment.Left }; RenderOptions.SetBitmapScalingMode(i, BitmapScalingMode.HighQuality); g.Children.Add(i); } else if (e.Glyph != "") { var i = Emblem.Sign(e.Glyph, 18, Toned(e)); i.HorizontalAlignment = HorizontalAlignment.Left; g.Children.Add(i); }
+            var t = Look.Say(e.Text, 13, e.Danger ? Look.Danger : null); Grid.SetColumn(t, 1); g.Children.Add(t); var r = new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(12, 0, 0, 0) }; if ((e.Now ?? e.Keys) is { } end) r.Children.Add(Look.Say(end, 11.5, Look.Faint2)); if (e.More != null) { var more = Look.Icon("\uE76C", 9, Look.Faint2); more.Margin = new Thickness(e.Now != null ? 8 : 0, 1, 0, 0); r.Children.Add(more); } Grid.SetColumn(r, 2); g.Children.Add(r);
+            Need(50 + 4 + Look.Wide(e.Text, 13) + (e.More != null ? 24 : 0) + ((e.Now ?? e.Keys) is { } said ? 22 + Look.Wide(said, 11.5) : 0)); lines.Children.Add(Box(e, g, 34));
         }
     }
-    Border Box(Entry e, UIElement inside, double high)
+    Border Box(Entry e, UIElement inside, double high, Brush? rest = null, int side = 0)
     {
-        var b = new Border { Height = high, CornerRadius = new CornerRadius(9), Background = Look.Clear, Child = inside, Opacity = e.Enabled ? 1 : .36 }; if (!e.Enabled) return b; int n = rows.Count; rows.Add((e, b));
+        var b = new Border { Height = high, CornerRadius = new CornerRadius(9), Background = rest ?? Look.Clear, Tag = rest, Child = inside }; if (!e.Enabled) inside.Opacity = .34; if (!e.Enabled) return b; int n = rows.Count; rows.Add((e, b, side));
         b.MouseEnter += (_, _) => { Choose(n); wait.Stop(); if (e != childOf) wait.Start(); }; b.PreviewMouseLeftButtonDown += (_, _) => b.Background = Look.Press; b.PreviewMouseLeftButtonUp += (_, _) => Run(e, b); return b;
     }
-    void Choose(int n) { if (chosen >= 0 && chosen < rows.Count) rows[chosen].box.Background = Look.Clear; chosen = n; if (n >= 0) { rows[n].box.Background = Look.Hover; rows[n].box.BringIntoView(); } }
+    void Choose(int n) { if (chosen >= 0 && chosen < rows.Count) rows[chosen].box.Background = rows[chosen].box.Tag as Brush ?? Look.Clear; chosen = n; if (n >= 0) { rows[n].box.Background = Look.Chosen; rows[n].box.BringIntoView(); } }
     void Run(Entry e, Border b) { if (e.More != null) { Unfold(e, b); return; } if (e.Do == null) return; CloseAll(); Dispatcher.BeginInvoke(() => { try { e.Do(); } catch (Exception x) { App.Note(x); } }, DispatcherPriority.Background); }
 
     async void Unfold(Entry e, Border box, bool keys = false)
@@ -102,8 +108,10 @@ public sealed class MenuWindow : Window
     public static void Key(int vk)
     {
         var w = Current; if (w == null) return; while (w.child != null && w.child.chosen >= 0) w = w.child; int n = w.rows.Count; if (n == 0) return;
-        switch (vk) { case 0x1B: CloseAll(); break; case 0x28: case 0x26: if (w.child != null) { w.child.Leave(); w.child = null; w.childOf = null; } w.Choose(w.chosen < 0 ? (vk == 0x28 ? 0 : n - 1) : (w.chosen + (vk == 0x28 ? 1 : n - 1)) % n); break; case 0x27: if (w.chosen >= 0 && w.rows[w.chosen].e.More != null) w.Unfold(w.rows[w.chosen].e, w.rows[w.chosen].box, true); break; case 0x25: if (w.parent != null) { var p = w.parent; w.Leave(); p.child = null; p.childOf = null; } break; case 0x0D: if (w.chosen >= 0) { var (e, b) = w.rows[w.chosen]; if (e.More != null) w.Unfold(e, b, true); else w.Run(e, b); } break; }
+        switch (vk) { case 0x1B: CloseAll(); break; case 0x28: case 0x26: if (w.child != null) { w.child.Leave(); w.child = null; w.childOf = null; } { /* what stands side by side is one step */ int step = vk == 0x28 ? 1 : n - 1, to = w.chosen < 0 ? (vk == 0x28 ? 0 : n - 1) : (w.chosen + step) % n; if (w.chosen >= 0 && w.rows[w.chosen].side is > 0 and var s) for (int i = 0; i < n && w.rows[to].side == s; i++) to = (to + step) % n; if (vk == 0x26 && w.rows[to].side > 0) while (to > 0 && w.rows[to - 1].side == w.rows[to].side) to--; w.Choose(to); } break; case 0x27: if (w.chosen >= 0 && w.rows[w.chosen].side > 0) { if (w.chosen + 1 < n && w.rows[w.chosen + 1].side == w.rows[w.chosen].side) w.Choose(w.chosen + 1); break; } if (w.chosen >= 0 && w.rows[w.chosen].e.More != null) w.Unfold(w.rows[w.chosen].e, w.rows[w.chosen].box, true); break; case 0x25: if (w.chosen > 0 && w.rows[w.chosen].side > 0) { if (w.rows[w.chosen - 1].side == w.rows[w.chosen].side) w.Choose(w.chosen - 1); break; } if (w.parent != null) { var p = w.parent; w.Leave(); p.child = null; p.childOf = null; } break; case 0x0D: if (w.chosen >= 0) { var (e, b, _) = w.rows[w.chosen]; if (e.More != null) w.Unfold(e, b, true); else w.Run(e, b); } break; }
     }
     /// <summary>A picture of the menu as it would stand on the screen.</summary>
-    public BitmapSource Shot() { var root = (Grid)Content; Content = null; double w = Width, h = Height; root.Measure(new Size(w, h)); root.Arrange(new Rect(0, 0, w, h)); root.UpdateLayout(); var b = new RenderTargetBitmap((int)(w * scale), (int)(h * scale), 96 * scale, 96 * scale, PixelFormats.Pbgra32); b.Render(root); return b; }
+    public BitmapSource Shot() => Taken(this); /// <summary>What unfolds from one of its lines, for a picture.</summary>
+    public async Task<BitmapSource?> Shot(int line) { var l = rows.Where(r => r.e.More != null).ToList(); if (line < 0 || line >= l.Count) return null; Choose(rows.IndexOf(l[line])); Unfold(l[line].e, l[line].box); for (int i = 0; i < 100 && child == null; i++) await Task.Delay(100); return child == null ? null : Taken(child); }
+    static BitmapSource Taken(MenuWindow m) { double scale = m.scale, Width = m.Width, Height = m.Height; var root = (Grid)m.Content; m.Content = null; double w = Width, h = Height; root.Measure(new Size(w, h)); root.Arrange(new Rect(0, 0, w, h)); root.UpdateLayout(); var b = new RenderTargetBitmap((int)(w * scale), (int)(h * scale), 96 * scale, 96 * scale, PixelFormats.Pbgra32); b.Render(root); return b; }
 }

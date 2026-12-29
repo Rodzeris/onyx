@@ -5,7 +5,7 @@ using namespace tune;
 /* Over a window the bar is the same bar, only smaller, so that less of the page beneath it is covered. As soon as the hand comes to it, or something is to open over it, it has its full size again. */
 
 /* ---- when ---- */
-bool Bar::mayBeLittle() { return cut && !away && !shotMode() && keep::get(L"full") != L"join" && of(Lesser) < .995f; }
+bool Bar::mayBeLittle() { return cut && !broad && !away && !shotMode() && keep::get(L"full") != L"join" && of(Lesser) < .995f; }
 /* the hand, a thing that is dragged, what stands open over it, its own settings in front: each of them keeps it large */
 static bool settingsAt(Bar *b) { auto q = settingsPane(); return q && q->hwnd && q->shown && GetForegroundWindow() == q->hwnd && barOf(q->hwnd) == b; }
 static bool needed(Bar *b) {
@@ -26,7 +26,7 @@ void Bar::restLook() {
 /* the settings of the bar came to the front: what is changed in them is to be seen at its full size */
 void Bar::lookAtFront() { if (little && triedUntil <= 0 && settingsAt(this)) grow(0); }
 /* its small size is being chosen: it shows it for a moment */
-void Bar::tryLess() { if (!input || of(Lesser) > .995f) return; triedUntil = seconds() + 1.8; if (!little) { little = true; poke(); } SetTimer(input, 9, 120, nullptr); }
+void Bar::tryLess() { if (!input || broad || of(Lesser) > .995f) return; triedUntil = seconds() + 1.8; if (!little) { little = true; poke(); } SetTimer(input, 9, 120, nullptr); }
 
 /* The hand has come to it. It grows when the hand slows down there, and stays small for one that only passes, or that is dragging something of another program. */
 void Bar::handNear() { if (coming) return; coming = true; GetCursorPos(&cameAt); SetTimer(input, 8, 85, nullptr); }
@@ -43,13 +43,14 @@ Bar::At Bar::small_() const { float z = less(), bottom = slab.y + height + gap; 
 Bar::At Bar::at() const { auto a = small_(); return {mix(slab.x, a.x, slim), mix(slab.y, a.y, slim), mix(1.f, a.z, slim)}; }
 /* The way from one size to the other takes its time and is over then: it sets off softly, comes to rest softly and lies still. Turned round on its way it keeps its pace and swings back. */
 bool Bar::shape(float dt_) {
+  if (broad) { little = false; slim = slimTo = slimPace = 0; slimAt = 1; return false; } /* it has one size */
   if (auto e = shotMode() ? getenv("ONYX_SLIM") : nullptr) { slim = clamp((float)atof(e)); little = slim > .5f; return slim > 0 && slim < 1; } float to = little ? 1.f : 0.f; if (still || motion_ == 2) { slim = slimTo = to; slimAt = 1; slimPace = 0; return false; }
   if (to != slimTo) { slimFrom = slim; slimTo = to; slimAt = 0; slimLong = (little ? .62f : .44f) * max(.7f, std::fabs(to - slim)); slimPush = slimPace * slimLong; } if (slimAt >= 1) return false; /* a late picture slows it a little, it never jumps */ float step = min(dt_, .0215f), was = slim; slimAt = min(1.f, slimAt + step / slimLong); float u = slimAt, r = 1 - u, e = u * u * u * (10 - 15 * u + 6 * u * u) + (little ? 1.5f : 4.f) * u * u * r * r * r; slim = slimAt >= 1 ? to : clamp(mix(slimFrom, to, e) + slimPush * u * r * r * r * (1 + 3 * u)); slimPace = slimAt >= 1 || step <= 0 ? 0 : (slim - was) / step;
   if (counting) { static int n = 0; static double from = 0, worst = 0; if (!n++) { from = seconds(); worst = 0; } else worst = max(worst, (double)dt_); if (slimAt >= 1) { note("%s: %d pictures in %.0f ms, worst %.1f ms", little ? "small" : "large", n, (seconds() - from) * 1000, worst * 1000); n = 0; } } return true;
 }
 /* the invisible window that takes the pointer is exactly as large as the glass is to be; beside the small one the page is free */
 void Bar::fit() {
-  if (!input) return; RECT r; GetWindowRect(hwnd, &r); auto a = little ? small_() : At{slab.x, slab.y, 1}; RECT n{r.left + (int)(a.x * s), r.top + (int)(a.y * s), r.left + (int)((a.x + slabW * a.z) * s), r.top + (int)((slab.b() + gap) * s)};
+  if (!input) return; RECT r; GetWindowRect(hwnd, &r); auto a = little ? small_() : At{slab.x, slab.y, 1}; RECT n{r.left + (int)(a.x * s), r.top + (int)(a.y * s), r.left + (int)((a.x + slabW * a.z) * s), r.top + (int)((slab.b() + gap) * s)}; if (broad) /* up to the edge and into the corners */ n = {r.left, min(r.bottom - 1, r.top + (LONG)std::lround(slab.y * s)), r.right, r.bottom};
   ix = n.left - r.left; iy = n.top - r.top; if (memcmp(&n, &fitted, sizeof n)) { fitted = n; SetWindowPos(input, HWND_TOPMOST, n.left, n.top, n.right - n.left, n.bottom - n.top, SWP_NOACTIVATE); }
 }
 

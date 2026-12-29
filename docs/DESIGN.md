@@ -28,8 +28,8 @@ There is no service, no driver and no scheduled task.
 - **It does not inject code.** There is no `CreateRemoteThread`, no `WriteProcessMemory`, no library that Windows loads into other
   programs. Onyx learns about windows from events that Windows delivers to it (`SetWinEventHook`, out of context).
 - **It does not change system files**, nor the memory or files of other programs.
-- **It does not run as administrator.** One switch needs consent, and Windows asks for it at that moment: see
-  [below](#the-one-exception). Beside that, only what you start yourself with *Run as administrator* does.
+- **It does not run as administrator.** A few switches need consent, and Windows asks for it at that moment: see
+  [below](#what-needs-an-administrator). Beside that, only what you start yourself with *Run as administrator* does.
 - **It does not go to the internet** on its own. The [table in the README](../README.md#privacy) lists what can be switched on.
 
 ## The keyboard and the mouse
@@ -114,8 +114,15 @@ given back, a value that somebody else has changed in the meantime is left alone
 | Folders open in Onyx | with *Folders* | the same switch, *Restore everything*, or removal |
 | Start with Windows (`Run`) | with *Start with Windows* | the same switch, or removal |
 | *Open with* lists, entry under *Installed apps*, folder in Start | when Onyx is installed | removal |
+| Parts of Windows on the page *Speed* | when you press the button or a switch there | the same switch, *Restore everything*, or removal |
 
-### The one exception
+### What needs an administrator
+
+On the page *Speed* these reach beyond the current user: the widgets of Windows and the background work of Edge (policies under
+`HKEY_LOCAL_MACHINE`), sending updates to other computers (the same), usage reports (the service `DiagTrack` and tasks of the customer
+experience programme) and the compatibility check (tasks). For them a second copy of the bar is started with your consent, changes exactly the
+values it was told and ends. What was there before is noted first; if the note cannot be written, nothing is changed. The list of
+everything the page can change stands in [`bar/light-win.cpp`](../bar/light-win.cpp). Microsoft Defender and Windows Update are not in it.
 
 The plain yellow folder is one picture for all people who use the computer. *Plain folder icons* in the settings changes it, which
 takes a value under `HKEY_LOCAL_MACHINE` and a picture in `%ProgramData%\Onyx`. Windows asks for consent when you use the
@@ -139,7 +146,8 @@ bar. The source of the extension is in [`bar/mail`](../bar/mail).
 
 A window of Onyx draws only what has changed, and nothing at all while nothing moves. The compositor of Windows moves and blends
 finished pictures. The moving wallpaper lets every other program go first on the graphics card, draws fewer pictures on battery
-if you say so, and stops while a game fills the screen.
+if you say so, and stops while a program fills the screen. A picture that stands still is drawn once, on a lower sheet; only what
+moves is drawn again, on a clear sheet above it. A slow drift of the whole picture is left to the compositor.
 
 The glass is made of the wallpaper behind it, softened once and kept, not of the windows that lie there.
 

@@ -9,7 +9,7 @@ $to = if ($trial) { $env:ONYX_TO } else { Join-Path $env:LOCALAPPDATA 'Programs\
 $reg = if ($trial) { 'HKCU:\Software\OnyxTrial' } else { 'HKCU:\Software' }
 $menu = if ($trial) { "$to.menu" } else { Join-Path ([Environment]::GetFolderPath('Programs')) 'Onyx' }
 $data = if ($trial) { "$to.data" } else { Join-Path $env:LOCALAPPDATA 'Onyx' }      # settings, pictures, pinned clips, and the notes of what Windows was like before
-$version = '1.0.0'
+$version = '1.1.0'
 
 # ---- words, from the same files as the programs ----
 $words = @{}

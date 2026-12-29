@@ -24,6 +24,7 @@ Aplankus atidaryti Onyx naršyklėje	bar
 Aplankų dydžiai	bar cs
 Aplankų ikonos	bar
 Aplankų spalva	bar
+Aplink grotuvą	bar
 Apskritime	wall
 Apversti	view
 Apversti sritį	wall
@@ -33,6 +34,7 @@ Archyvas	cs
 Archyvas apsaugotas slaptažodžiu	cs
 Archyvas sugadintas arba apsaugotas slaptažodžiu	cs
 Artinimas	wall
+Ataskaitos „Microsoft“	bar
 Atgaivinti	wall
 Atgal	bar
 Atidaro	cs
@@ -52,7 +54,7 @@ Atidaryti „Onyx“ lange	cs
 Atkarpa nebekartojama	play
 Atkarpa nuo {0}	play
 Atkeliaujantis	cs
-Atkurti	cs
+Atkurti	bar cs
 Atkurti pradinius	wall
 Atlikėjai	play
 Atlikėjas	cs
@@ -83,7 +85,7 @@ Atverti užtemptus failus	bar
 Atvirkščiai	cs
 Atšaukti	bar cs view wall
 Atšaukti veiksmą	bar view
-Audra	wall
+Audra	bar wall
 Auksinė valanda	wall
 Aukšta	bar
 Aukštis	bar
@@ -108,6 +110,7 @@ Be judesio	bar
 Be perėjimo	wall
 Be spalvos	wall
 Belaidis ekranas	bar
+Bendrinti	cs
 Bendrinti internetą telefonui	bar
 Biblioteka	wall
 Blizgesys	wall
@@ -120,14 +123,18 @@ Burtai	wall
 Būgnai kairėje, balsas dešinėje	bar
 Būklė	bar
 Caps Lock ir Num Lock ženklas	bar
+Centre	bar
 Ctrl	bar play view
+Ctrl+B	cs
 Ctrl+C	cs
 Ctrl+H	cs
+Ctrl+N	cs
 Ctrl+Shift+N	cs
 Ctrl+Shift+T	cs
 Ctrl+T	cs
 Ctrl+V	cs
 Ctrl+W	cs
+Ctrl+X	cs
 DIDŽIOSIOS RAIDĖS	cs
 DNS ir adapteriai	bar
 Dabar	play
@@ -138,12 +145,17 @@ Dabar niekas negroja	bar
 Daiktai	bar
 Dainos	play
 Dainos mygtukai peržiūroje	bar
+Dalies pakeisti Windows neleido.	bar
+Dalis Windows dalių liko išjungta: Windows neleido jų pakeisti.	bar
+Dalis įsigalios kitą kartą prisijungus.	bar
 Dangaus salos	wall
 Dangtis ir maitinimo mygtukas	bar
 Dangus	wall
 Dar Windows nustatymuose	bar
 Dar kartą su kitais nustatymais	wall
 Dar kopijuojami failai. Nutraukti kopijavimą?	bar
+Dar įjungta	bar
+Darbai	bar
 Darbalaukio fonas	bar view
 Darbalaukio fonas pakeistas	view
 Darbalaukis	bar cs
@@ -153,6 +165,7 @@ Data	bar cs view
 Daugiau	cs view
 Dažni aplankai	cs
 Dažnis	cs
+Debesuota	bar wall
 Debesys	wall
 Debesų aplankai šone	bar
 Del	view
@@ -254,13 +267,16 @@ Gauti kodeką	play view
 Gelmė	wall
 Geltona	cs
 Gerai	wall
+Giedra	bar wall
 Giedra naktis	wall
+Gilesni meniu atsiveria beveik iškart, o ne po 0,4 s.	bar
 Gilyn	wall
 Grafika	bar
 Grafitas	bar
 Greitas	bar
 Greiti jungikliai	bar
 Greitis	bar play wall
+Greitis akiai	bar
 Greičio linijos	wall
 Grojaraštis	wall
 Grojaraštis tuščias	wall
@@ -308,6 +324,7 @@ Ikonų dydis	bar
 Ilgo pavadinimo greitis	bar
 Ilsėtis, kai žaidžiama	wall
 Informacija	cs view
+Internetas Windows paieškoje	bar
 Interneto naršyklė	bar
 Interneto puslapiai	bar
 Iš apačios	wall
@@ -328,6 +345,8 @@ Išjungti Onyx?	cs
 Išjungti PC	bar
 Išjungti ir įsiminti	bar
 Išjungti, kai baigs	cs
+Išjungus procesorius įsibėgėja greičiau, bet labiau šyla ir ūžia.	bar
+Išjungė Onyx	bar
 Iškarpinė	bar
 Iškirpti	bar cs
 Išklotinės	cs
@@ -358,10 +377,12 @@ Jau yra aplanke {0}	cs
 Jaustukai	bar
 Jautrumas	wall
 Jautrumas garsui	bar
+Jaučiasi kaip {0}	bar
 Jo čia nebėra	cs
 Joninės	bar
 Jonvabaliai	wall
 Judantis fonas	bar
+Judesiai programose ir Onyx	bar
 Judesys	bar wall
 Judėjimas	bar
 Jungiamasi…	bar
@@ -371,8 +392,13 @@ Juosta	bar
 Juosta ir muzika	bar
 Juosta ir muzikos šviesa	bar
 Juosta ir pradžia	bar
+Juostos forma	bar
+Juostos lygiavimas	bar
+Juostos pagrindas	bar
 Jutiklinis kilimėlis	bar
 Jūsų duomenys ir nuotrauka	bar
+Jūsų kompiuteris nebedalys naujinimų kitiems. Pats juos gaus kaip visada.	bar
+Jų atmintis	bar
 Kadrai	play
 Kadrai per s	view
 Kadrai per sekundę	wall
@@ -386,12 +412,14 @@ Kaip Windows	bar
 Kaip buvo	bar
 Kaip tema	bar
 Kairysis	bar
+Kairėje	bar
 Kalba	bar
 Kalbos	bar
 Kalbos ir klaviatūros	bar
 Kalbėjimas	bar
 Kalendorius	bar
 Kalėdos	bar
+Kam reikia administratoriaus, liko kaip buvo.	bar
 Kamera	bar wall
 Kampų apvalumas	bar
 Kartojama	play
@@ -403,6 +431,7 @@ Kartoti pradeda po	bar
 Karštis	wall
 Kas	wall
 Kas arti	wall
+Kas dirba fone	bar
 Kas kurį laiką	wall
 Kas prieinama programoms	bar
 Kas rodoma juostoje	bar
@@ -413,16 +442,20 @@ Keisti dalį	cs
 Keisti sritį	wall
 Keisti į	cs
 Keisti, kas arti	wall
+Keičiama	bar
 Keli ekranai	bar
 Kelias nukopijuotas	view
 Kelionės ir vietos	bar
+Kiek lengvinti	bar
 Kiekis	wall
 Kiekvienas Žodis	cs
 Kilimėlio greitis	bar
 Kinas	wall
 Kino juosta	wall
 Kintanti	bar
+Kita nuotrauka	bar
 Kitas fonas	wall
+Kitas miestas	bar
 Kitas pasaulis	wall
 Kiti	cs
 Kiti miestai	bar
@@ -473,23 +506,29 @@ Labai didelės	cs
 Laidinis	bar
 Laidinis tinklas	bar
 Laikas	bar wall
+Laikas baigėsi	bar
 Laikas ir kalba	bar
 Laikas ir laiko juosta	bar
 Laikas nustatomas automatiškai	bar
 Laikas nustatomas ranka	bar
 Laikinieji failai	bar
+Laikmatis	bar
 Laikmena	bar
 Laikosi	wall
 Laikrodis	bar wall
 Laikrodis, užrašai ir paveikslai	wall
 Laisva	bar cs
+Laisva diske	bar
+Laisva iš {0}	bar cs
 Laisva {0} iš {1}	bar
 Laisvalaikis	bar
 Laisvas	view
 Langai	wall
+Langai atsiveria ir užsiveria iškart. Onyx juda kaip anksčiau.	bar
 Langai virš ikonos	bar
 Langas per visą ekraną	bar
 Lango peržiūra užvedus	bar
+Langų ir meniu animacija	bar
 Langų išdėstymas	bar
 Langų pagrindas	bar
 Langų peržiūra	bar
@@ -506,8 +545,9 @@ Leidžiama	bar
 Leisti	view
 Lentelė	cs
 Lentelės	bar cs
+Lieka paleista ir uždaryta. Išjungus pirmą kartą atsivers lėčiau ir rašys, kad yra valdoma.	bar
 Lietaus vakaras	wall
-Lietus	wall
+Lietus	bar wall
 Lietus už lango	wall
 Liko {0} min.	bar cs
 Liko {0} s	cs
@@ -531,12 +571,17 @@ Mastelis	bar
 Matematika	bar
 Matinė	wall
 Matmenys	cs view
+Mažai debesuota	bar
 Mažesnė	bar
-Mažos	bar
+Mažiau darbo vaizdo plokštei. Onyx stiklas lieka.	bar
+Mažiau kadrų fonui, valdikliams ir muzikos šviesai, mažesnė paveikslėlių atsarga aplankuose.	bar
+Mažos	bar cs
 Mažos nuotraukos	cs
 Mažos piktogramos	cs
 Medūzos	wall
+Meniu delsa	bar
 Metai	cs
+Miestas siunčiamas tik į open-meteo.com	bar
 Migla	wall
 Mikrofonas	bar
 Mikrofonas išjungtas	bar
@@ -562,18 +607,20 @@ Mėnulis	wall
 Nakties kopos	wall
 Naktinė šviesa	bar
 Naktinės šviesos stiprumas	bar
-Naktis	bar
+Naktis	bar wall
 Namai	cs
 Naršyklė	bar
 Naršyklėje neprisijungta prie „Gmail“	bar
 Naudoja {0}	cs
 Naudojant bateriją	wall
+Naudojimo duomenų tarnyba ir jos užduotys. Reikalinga tik „Windows Insider“.	bar
 Nauja kortelė	cs
 Naujas	cs
 Naujas aplankas	cs
+Naujas darbas	bar
 Naujas grojaraštis	wall
 Naujas laiškas	bar
-Naujas langas	bar
+Naujas langas	bar cs
 Naujas miestas	wall
 Naujas skirtukas	bar
 Naujas skirtukas (Edge)	bar
@@ -585,6 +632,7 @@ Nauji pranešimai	bar
 Naujieji metai	bar
 Naujinimai	bar
 Naujinimai pristabdyti	bar
+Naujinimų siuntimas kitiems	bar
 Naujų pranešimų nėra	bar
 Neatsako	bar
 Nebekartojama	play
@@ -611,12 +659,14 @@ Nepavyko pašalinti	pack
 Nepavyko pervadinti	cs view
 Nepavyko sukurti	cs
 Nepavyko suspausti	cs
+Nepavyko užsirašyti, kaip buvo, todėl niekas nepakeista.	bar
 Nepavyko įdiegti	pack
 Nepavyko įrašyti	wall
 Neperkelta: {0}	cs
 Nepriklausomybės atkūrimo diena	bar
 Neprisijungta	bar
 Nerasta	bar
+Nereikalingos Windows dalys jau išjungtos.	bar
 Nerodyti juostoje	bar
 Nerodyti pradžioje	cs
 Nerodyti sąraše	bar
@@ -658,6 +708,7 @@ Nutildyti	bar view
 Nutraukti ir išjungti	cs
 Nutrūko ryšys	cs
 Nėra	bar
+Nėra interneto ryšio	bar
 Nėra teisės	cs
 Nėra teisės rašyti į šį aplanką	cs
 Objektyvas	cs view
@@ -672,15 +723,19 @@ Onyx darbalaukis	cs
 Onyx nustatymai	bar
 Onyx pašalintas	pack
 Onyx pašalintas, bet ne viskas „Windows“ grąžinta, kaip buvo.	pack
+Onyx turi savo. Windows valdikliai veikia fone, net kai jų nematyti.	bar
 Onyx šablonas	wall
+Orai	bar wall
 Oranžinė	cs
 Oras ir šviesa	wall
 Oras priešais	wall
 Orbita	wall
 Originalus	view
+Orų nuotaika	wall
 PDF failų peržiūros	bar
 Pabaiga	wall
 Pabaigos jungtis	wall
+Pagal orą	wall
 Pagal rūšį	bar
 Pagal valandą	wall
 Pagrindinis ekranas	bar
@@ -694,11 +749,15 @@ Pakeista	cs view
 Pakeisti	cs view
 Pakeitimai atmesti	view
 Pakeitus galūnę failas gali nebeatsidaryti	cs
+Paleidimo delsa	bar
+Paleidžiama su Windows	bar
 Paleidžiant	bar
 Paleisti darbalaukį iš naujo	bar
 Paleisti iš naujo	bar
 Paleisti kartu su Windows	bar
 Paleisti su Windows	cs
+Palengvinti	bar
+Palengvinti Windows	bar
 Palikti	bar pack
 Palikti abu	cs
 Palikti jūsų nustatymus, paveikslėlius ir prisegtą iškarpinę?	pack
@@ -707,6 +766,7 @@ Palikti šį vaizdą?	bar
 Palyginti	view
 Pamiršti	bar
 Pamiršti iškarpinę užrakinus	bar
+Pamiršti miestą	bar
 Pamiršti šį tinklą	bar
 Panašių kadrų nerasta	wall
 Panašumas	wall
@@ -721,7 +781,8 @@ Paruošta vos atleidus pelę	bar
 Pasirinkta {0}	cs
 Pasirinkti	bar
 Pasirinkti aplanką	bar cs
-Pasirinkti paveikslą	wall
+Pasirinkti paveikslą	view wall
+Pasiūlymai ir reklama	bar
 Pasiūlymai nustatymuose	bar
 Paskyra	bar
 Paslėptas	cs
@@ -738,6 +799,7 @@ Pavadinimas	bar cs
 Paveikslas	wall
 Paveikslėliai	bar cs
 Pašalinti	bar wall
+Pašalinti atliktus	bar
 Pašalinti grojaraštį	wall
 Pašalinti iš eilės	play
 Pašalinti iš sąrašo	bar wall
@@ -752,10 +814,10 @@ Pelės pėdsakas	wall
 Pelės žymeklio dydis ir spalva	bar
 Per ilgas pavadinimas	cs
 Per visą ekraną	wall
+Per visą plotį	bar
 Perjungti langus	bar
 Perkeliama	cs
 Perkelta	cs
-Perkelti į kitą pusę	cs
 Perkelti į naują langą	cs
 Perspektyva	wall
 Pervadinta	cs
@@ -763,6 +825,7 @@ Pervadinti	cs view wall
 Pervadinti kelis failus kartu	bar
 Perėjimas	wall
 Perėjimas į juodą	bar
+Peržiūri visas programas ir ilgai naudoja diską. Didįjį atnaujinimą Windows gali pasiūlyti vėliau.	bar
 Peržiūros delsa	bar
 Peržiūrėti	cs
 Photoshop nerasta	view
@@ -776,11 +839,13 @@ Pirma raidė	cs
 Pirmenybė	bar
 Planeta	wall
 Platus	wall
+Plaukianti	bar
 Plotis nuo vidurio	bar
 Plėtiniai	bar
 Plėtiniai (Edge)	bar
 Plėtinys	bar
 Plūduriuoja	wall
+Po lietaus	wall
 Pobūdis	wall
 Portalas	wall
 Posvyris	view
@@ -821,6 +886,7 @@ Pristabdyti	cs
 Pristabdyti naujinimus	bar
 Pritaikymas neįgaliesiems	bar
 Privatumas	bar
+Procesai fone	bar
 Procesorius	bar
 Profilis	view
 Programa	bar cs
@@ -836,6 +902,7 @@ Raibuliai	wall
 Raidės	bar cs
 Raidės kartojimo greitis	bar
 Raiška	bar wall
+Rami naktis	wall
 Ramus	bar
 Ramybė	wall
 Ranka rašytas	wall
@@ -872,12 +939,15 @@ Rodyklės dydis	bar
 Rodyklės greitis	bar
 Rodyti	bar
 Rodyti aplanke	bar play view wall
+Rodyti darbalaukyje	bar
 Rodyti darbalaukį	bar
+Rodyti juostoje	bar
 Rodyti langą	bar
 Rodyti piktogramas	bar cs
 Rodyti pranešimus	bar
 Rodyti procesus	bar
 Rodyti užrakto ekrane	bar
+Rodyti vaizdus	cs
 Rožinė	cs
 Ruda	cs
 Ruduo	wall
@@ -887,7 +957,7 @@ Ryškus	play
 Ryškūs dainų viršeliai iš „YouTube“	bar
 Ryšys	bar
 Rėmelis	bar
-Rūkas	wall
+Rūkas	bar wall
 Sakura	wall
 Sapnas	wall
 Sauga ir kita	cs
@@ -918,7 +988,7 @@ Siūbuoja	wall
 Siūlyti anuliuoti	bar
 Skaidrūs Windows langai	bar
 Skaito	bar
-Skaičiuojama	bar
+Skaičiuojama	bar cs
 Skirti didžiąsias raides	cs
 Skyryba	bar
 Skystas metalas	wall
@@ -929,7 +999,8 @@ Sluoksniai	wall
 Slėpti iš juostos	bar
 Slėpti procesus	bar
 Slėpti rašant	bar
-Sniegas	wall
+Slėpti vaizdus	cs
+Sniegas	bar wall
 Sodri	wall
 Sodrumas	view
 Sotis	wall
@@ -939,6 +1010,7 @@ Spalva stikle	bar
 Spalvos	bar
 Spalvos stiprumas	wall
 Spalvų profilis	bar
+Sparta	bar
 Spausdinti	view
 Spausdintuvai	bar
 Spauskite „{0}“	bar
@@ -953,6 +1025,7 @@ Stiklas	bar wall
 Stiklo skaidrumas	bar
 Stilius	bar
 Stiprumas	wall
+Stiprus	bar
 Storis	wall
 Stovi	wall
 Strėlė	bar
@@ -961,6 +1034,7 @@ Stulpeliai	cs wall
 Su žiedais	wall
 Subalansuotai	bar
 Subtitrai	play
+Suderinamumo tikrinimas	bar
 Suderinti	wall
 Suderinti pradžią ir pabaigą	wall
 Sukasi	wall
@@ -969,9 +1043,12 @@ Suliejimas	bar wall
 Sumažėjimo delsa	bar
 Surasti	wall
 Susieta	bar
+Susiliejimas su fonu	bar
 Suspaudžiama	cs
 Suspausta	cs
 Suspausti į ZIP	cs
+Sustoja ir Onyx valdikliai bei gyvas fonas. Tik silpniems kompiuteriams.	bar
+Sustoti, kai langai dengia didžiąją dalį	wall
 Svetainėms rodyti mano kalbas	bar
 Sąrašas	cs
 Takelis {0}	play
@@ -984,6 +1061,7 @@ Tarpas nuo krašto	bar
 Tarpas tarp langų	bar
 Tas pats abiejuose	bar
 Taupiai	bar
+Taupymas prijungus prie tinklo	bar
 Taupyti fono programas	bar
 Taškai	cs
 Tekstas	bar
@@ -996,6 +1074,7 @@ Teptukas	wall
 Terminalas	cs
 Tik arti	wall
 Tik kitas	bar
+Tik muzikos programos ir svetainės	bar
 Tik pagrindiniame	bar
 Tik skaityti	cs
 Tik toli	wall
@@ -1011,6 +1090,7 @@ Tinklas ir internetas	bar
 Tinklas, garsas ir baterija	bar
 Tinklelis	cs
 Tipas	cs
+Toks miestas nerastas	bar
 Toliau	bar
 Tonai	view
 Trinama	cs
@@ -1023,6 +1103,7 @@ Tušas	wall
 Tuščia	bar cs
 Tuščias aplankas	cs
 Tyliai	play
+Tą patį daro ir Onyx	bar
 Tėkmė	wall
 Tęsiama nuo {0}	play
 Tęsti	cs
@@ -1049,13 +1130,16 @@ Vaizdo įrašas	bar cs
 Vakar	cs
 Vakar {0}	cs
 Vakaro mėlis	wall
+Valdikliai	bar
 Valdymo skydas	cs
 Valiutos	bar
 Valstybės atkūrimo diena	bar
 Vandenynas	wall
 Vanduo	wall
 Varis	bar
+Vasaros stotelė	wall
 Veidukai	bar
+Veikia Onyx sistema	bar
 Veikti ir prijungus pelę	bar
 Velykos	bar
 Versija	cs
@@ -1067,6 +1151,7 @@ Vidutinės piktogramos	cs
 Viena eilutė	wall
 Vienas platus	bar
 Vienas vaizdas per visus ekranus	wall
+Vientisas	bar
 Vieta	bar
 Vieta diske	bar
 Vietinė paskyra	bar
@@ -1077,6 +1162,7 @@ Virš langų	bar
 Viršelio dydis	bar
 Viršelis	bar
 Viršuje	wall
+Viršukalnė	wall
 Vis kitoks	wall
 Vis tiek baigti	bar
 Vis tiek tęsti	cs
@@ -1084,6 +1170,7 @@ Visa galia	bar
 Visa istorija	bar
 Visa kita	bar
 Visa nuotrauka	view
+Visada	bar
 Visada rodyti juostoje	bar
 Visada viršuje	play
 Visas	bar wall
@@ -1109,13 +1196,20 @@ Vykdyti administratoriaus teisėmis	bar
 Vynas	bar
 Vėlinės	bar
 Win + E atidaro Onyx	cs
+Win + G nebeįrašys. Ekraną filmuoja Onyx.	bar
+Windows gali būti lengvesnis	bar
 Windows langų judesiai	bar
+Windows lengvas	bar
 Windows naujinimai	bar
 Windows nustatymai	bar
+Windows paieška fone laiko naršyklę. Failų ir programų paieška lieka.	bar
+Windows pati atsiunčia siūlomas programas, patarimus ir skelbimus.	bar
 Windows pradžios meniu	bar
+Windows su programomis palaukia po prisijungimo. Lėtam diskui tai padeda.	bar
 Windows temos	bar
 Windows užduočių juosta	bar
 Windows užduočių tvarkytuvė	bar
+Windows valdikliai	bar
 Windows įrankiai	bar
 Ypatybės	cs
 akiniai	bar
@@ -1133,6 +1227,7 @@ baimė	bar
 balta	bar
 batai	bar
 bažnyčia	bar
+be vaizdo plokštės	bar
 begalybė	bar
 beždžionė	bar
 blogai, nepatinka	bar
@@ -1210,6 +1305,7 @@ liūdesys, ašaros, verkti	bar
 liūtas, tigras	bar
 lygu, nelygu	bar
 lėktuvas, skrydis	bar
+lėtas diskas	bar
 magija	bar
 maistas, valgyti	bar
 makiažas, grožis, nagai	bar
@@ -1283,6 +1379,7 @@ vabzdys, bitė, voras	bar
 vaiduoklis	bar
 vaisius, obuolys, uogos	bar
 vaivorykštė	bar
+vaizdo plokštė procesoriuje	bar
 vakar	bar
 valyti, plauti	bar
 vanduo, lašas, jūra	bar
@@ -1310,6 +1407,7 @@ vėliava	bar
 {0} Wh	bar
 {0} aplankas|{0} aplankai|{0} aplankų	cs
 {0} bitas|{0} bitai|{0} bitų	bar
+{0} branduolys|{0} branduoliai|{0} branduolių	bar
 {0} daina|{0} dainos|{0} dainų	play
 {0} eilutė|{0} eilutės|{0} eilučių	bar
 {0} ekranas	wall
@@ -1328,6 +1426,11 @@ vėliava	bar
 {0} vardas netinka|{0} vardai netinka|{0} vardų netinka	cs
 {0} – kopija	view
 {0}/s	cs
+{0}: pakanka švelnaus rinkinio	bar
+{0}: silpnas, taupoma viskas, kas galima	bar
+{0}: stiprus, nieko netaupoma	bar
+{0}: verta stipraus rinkinio	bar
+{0}: vidutinis, taupoma šiek tiek	bar
 Čia dar nieko nėra	wall
 Čia įrašyti negalima	wall
 Į dešinę	cs
@@ -1366,6 +1469,8 @@ vėliava	bar
 Įrašyti į failą	wall
 Įrenginiai	bar
 Įsiminti paleistas programas	bar
+Įveskite miestą	bar
+Įveskite miestą orų valdiklyje (Win+W)	wall
 įrankiai, taisyti	bar
 Šablonai	wall
 Šablonas	wall
@@ -1393,10 +1498,12 @@ vėliava	bar
 Šis kompiuteris	bar cs
 Šiukšlinė	bar cs
 Šią savaitę	cs
+Šoninė juosta	cs
 Šriftai	bar cs
 Šriftas	cs
 Švarus vaizdas	wall
 Švelniai	wall
+Švelnus	bar
 Šviesa	bar view wall
 Šviesa iš viršaus	bar
 Šviesa sustabdžius	bar
@@ -1423,11 +1530,13 @@ vėliava	bar
 šventė, vakarėlis	bar
 šypsena, džiaugsmas	bar
 Žaibai	wall
+Žaidimų įrašymas fone	bar
 Žalia	cs
 Žarijos	wall
 Žema	bar
 Žemė	wall
 Ženklai	bar
+Židinys	wall
 Žiedai	wall
 Žiedas	wall
 Žiedlapiai	wall
@@ -1448,6 +1557,7 @@ vėliava	bar
 žirklės, kirpti	bar
 žuvis, banginis	bar
 žvaigždė	bar
+„Edge“ fone	bar
 „Microsoft“ paskyra	bar
 „Windows“ sauga	bar
 „{0}“ jau yra	cs

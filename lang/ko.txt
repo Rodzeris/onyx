@@ -212,6 +212,7 @@ Groti	재생
 Groti kitą	다음에 재생
 Grotuvas	플레이어
 Grotuvas juostoje	작업 표시줄에 플레이어 표시
+Tik muzikos programos ir svetainės	음악 앱과 사이트만
 Grotuvo plotis	플레이어 너비
 Grotuvo šviesa	플레이어 조명
 Grąžinta	복원됨
@@ -1303,6 +1304,7 @@ Grūdėtumas	그레인
 Be spalvos	색조 없음
 Kadrai per sekundę	초당 프레임
 Ilsėtis, kai žaidžiama	게임 중 일시 중지
+Sustoti, kai langai dengia didžiąją dalį	창이 대부분을 가리면 멈춤
 Vienas vaizdas per visus ekranus	모든 디스플레이에 한 장으로 표시
 Šis fonas jau pridėtas	이미 추가된 배경
 Pridėti šį foną	이 배경 추가
@@ -1488,3 +1490,110 @@ Tik pagrindiniame	주 디스플레이만
 Failo duomenys prie pelės	포인터 옆에 파일 정보 표시
 Dydis virš langų	창 위에서의 크기
 Sumažėjimo delsa	축소 전 지연
+Bendrinti	공유
+Šoninė juosta	탐색 창
+Ctrl+X	Ctrl+X
+Ctrl+B	Ctrl+B
+Ctrl+N	Ctrl+N
+Rodyti vaizdus	이미지 표시
+Slėpti vaizdus	이미지 숨기기
+Juostos forma	작업 표시줄 모양
+Plaukianti	떠 있는 막대
+Per visą plotį	전체 너비
+Juostos lygiavimas	작업 표시줄 맞춤
+Aplink grotuvą	플레이어 주위
+Centre	가운데
+Kairėje	왼쪽
+Juostos pagrindas	작업 표시줄 배경
+Vientisas	단색
+Valdikliai	위젯
+Orai	날씨
+Laikmatis	타이머
+Darbai	할 일
+Laikas baigėsi	시간 종료
+Giedra	맑음
+Mažai debesuota	구름 조금
+Debesuota	흐림
+Toks miestas nerastas	도시를 찾을 수 없음
+Nėra interneto ryšio	인터넷 연결 없음
+Kita nuotrauka	다른 사진
+Kitas miestas	다른 도시
+Pašalinti atliktus	완료된 항목 제거
+Miestas siunčiamas tik į open-meteo.com	도시는 open-meteo.com으로만 전송됩니다
+Įveskite miestą	도시 입력
+Jaučiasi kaip {0}	체감 {0}
+Naujas darbas	새 할 일
+Rodyti juostoje	막대에 표시
+Rodyti darbalaukyje	바탕 화면에 표시
+Susiliejimas su fonu	배경과 어우러짐
+Orų nuotaika	날씨 분위기
+Pagal orą	날씨에 맞춤
+Įveskite miestą orų valdiklyje (Win+W)	날씨 위젯에서 도시를 입력하세요 (Win+W)
+Židinys	난롯가
+Rami naktis	고요한 밤
+Po lietaus	비 갠 뒤
+Vasaros stotelė	여름 역
+Viršukalnė	정상
+Ataskaitos „Microsoft“	Microsoft에 보내는 보고
+Dalies pakeisti Windows neleido.	Windows에서 일부 항목의 변경을 허용하지 않았습니다.
+Dalis Windows dalių liko išjungta: Windows neleido jų pakeisti.	Windows의 일부 기능이 아직 꺼져 있습니다. Windows에서 되돌리는 것을 허용하지 않았습니다.
+Dalis įsigalios kitą kartą prisijungus.	일부는 다음에 로그인할 때 적용됩니다.
+Dar įjungta	아직 켜져 있음
+Gilesni meniu atsiveria beveik iškart, o ne po 0,4 s.	하위 메뉴가 0.4초 뒤가 아니라 거의 바로 열립니다.
+Greitis akiai	눈에 보이는 속도
+Internetas Windows paieškoje	Windows 검색의 웹 결과
+Išjungus procesorius įsibėgėja greičiau, bet labiau šyla ir ūžia.	끄면 프로세서 속도가 더 빨리 올라가지만 열과 소음이 늘어납니다.
+Išjungė Onyx	Onyx에서 끔
+Judesiai programose ir Onyx	앱과 Onyx의 움직임
+Jūsų kompiuteris nebedalys naujinimų kitiems. Pats juos gaus kaip visada.	끄면 이 PC가 다른 PC에 업데이트를 전달하지 않습니다. 이 PC의 업데이트는 평소처럼 받습니다.
+Jų atmintis	메모리 사용량
+Kam reikia administratoriaus, liko kaip buvo.	관리자 권한이 필요한 항목은 그대로 두었습니다.
+Kas dirba fone	백그라운드에서 실행 중
+Keičiama	변경 중
+Kiek lengvinti	가볍게 하는 정도
+Langai atsiveria ir užsiveria iškart. Onyx juda kaip anksčiau.	끄면 창이 바로 열리고 닫힙니다. Onyx는 이전처럼 움직입니다.
+Langų ir meniu animacija	창 및 메뉴 애니메이션
+Lieka paleista ir uždaryta. Išjungus pirmą kartą atsivers lėčiau ir rašys, kad yra valdoma.	Edge는 닫은 뒤에도 계속 실행됩니다. 끄면 처음에 더 느리게 열리고 관리되고 있다고 표시됩니다.
+Mažiau darbo vaizdo plokštei. Onyx stiklas lieka.	끄면 그래픽 카드의 작업이 줄어듭니다. Onyx의 유리는 그대로 유지됩니다.
+Mažiau kadrų fonui, valdikliams ir muzikos šviesai, mažesnė paveikslėlių atsarga aplankuose.	배경 화면, 위젯, 음악 조명의 프레임을 줄이고 메모리에 보관하는 폴더 사진도 줄입니다.
+Meniu delsa	메뉴 지연
+Naudojimo duomenų tarnyba ir jos užduotys. Reikalinga tik „Windows Insider“.	사용 현황 데이터 서비스와 관련 작업입니다. Windows 참가자 프로그램(Windows Insider)에만 필요합니다.
+Naujinimų siuntimas kitiems	다른 PC로 업데이트 보내기
+Nepavyko užsirašyti, kaip buvo, todėl niekas nepakeista.	원래 상태를 기록하지 못해 아무것도 변경하지 않았습니다.
+Nereikalingos Windows dalys jau išjungtos.	필요 없는 Windows 기능은 이미 꺼져 있습니다.
+Onyx turi savo. Windows valdikliai veikia fone, net kai jų nematyti.	Onyx에는 자체 위젯이 있습니다. Windows 위젯은 보이지 않아도 백그라운드에서 실행됩니다.
+Paleidimo delsa	시작 지연
+Paleidžiama su Windows	Windows와 함께 시작
+Palengvinti	가볍게 하기
+Palengvinti Windows	Windows 가볍게 하기
+Pasiūlymai ir reklama	추천 및 광고
+Peržiūri visas programas ir ilgai naudoja diską. Didįjį atnaujinimą Windows gali pasiūlyti vėliau.	모든 앱을 검사하며 디스크를 오래 사용합니다. 끄면 Windows에서 다음 대규모 업데이트를 더 늦게 제공할 수 있습니다.
+Procesai fone	백그라운드 프로세스
+Sparta	속도
+Stiprus	강하게
+Suderinamumo tikrinimas	호환성 검사
+Sustoja ir Onyx valdikliai bei gyvas fonas. Tik silpniems kompiuteriams.	끄면 Onyx의 위젯과 움직이는 배경 화면도 멈춥니다. 성능이 낮은 PC에만 권장합니다.
+Taupymas prijungus prie tinklo	전원 연결 시 절전
+Tą patį daro ir Onyx	Onyx도 같은 작업을 합니다
+Visada	항상
+Win + G nebeįrašys. Ekraną filmuoja Onyx.	끄면 Win + G로 더 이상 녹화되지 않습니다. 화면은 Onyx에서 녹화합니다.
+Windows gali būti lengvesnis	Windows를 더 가볍게 할 수 있습니다
+Windows lengvas	Windows가 가볍습니다
+Windows paieška fone laiko naršyklę. Failų ir programų paieška lieka.	Windows 검색은 백그라운드에서 브라우저를 계속 실행합니다. 파일과 앱 검색은 그대로 유지됩니다.
+Windows pati atsiunčia siūlomas programas, patarimus ir skelbimus.	Windows가 추천 앱, 팁, 광고를 자동으로 가져옵니다.
+Windows su programomis palaukia po prisijungimo. Lėtam diskui tai padeda.	Windows는 로그인 후 잠시 기다렸다가 앱을 시작합니다. 느린 디스크에 도움이 됩니다.
+Windows valdikliai	Windows 위젯
+be vaizdo plokštės	그래픽 카드 없음
+lėtas diskas	느린 디스크
+vaizdo plokštė procesoriuje	프로세서 내장 그래픽
+{0} branduolys|{0} branduoliai|{0} branduolių	코어 {0}개
+{0}: pakanka švelnaus rinkinio	{0}: 약한 세트로 충분합니다
+{0}: silpnas, taupoma viskas, kas galima	{0}: 성능이 낮아 가능한 모든 것을 절약합니다
+{0}: stiprus, nieko netaupoma	{0}: 성능이 높아 아무것도 절약하지 않습니다
+{0}: verta stipraus rinkinio	{0}: 강한 세트를 권장합니다
+{0}: vidutinis, taupoma šiek tiek	{0}: 보통 성능, 조금 절약합니다
+Švelnus	약하게
+Žaidimų įrašymas fone	백그라운드 게임 녹화
+„Edge“ fone	백그라운드의 Edge
+Pamiršti miestą	도시 지우기
+Veikia Onyx sistema	Onyx 실행 중

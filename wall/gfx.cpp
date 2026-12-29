@@ -1,5 +1,6 @@
 #include "../lang/say.h"
 #include "ox.h"
+#include "../lang/weak.h"
 #include "obj/glass.h"
 Gfx gfx; vector<Pane *> panes;
 
@@ -15,7 +16,7 @@ void Gfx::shaders() { d3d->CreateVertexShader(sh_glass_vs, sizeof sh_glass_vs, n
 static bool wakeCard(Gfx &g) {
   D3D_FEATURE_LEVEL got; UINT flags = D3D11_CREATE_DEVICE_BGRA_SUPPORT | D3D11_CREATE_DEVICE_VIDEO_SUPPORT; if (auto e = _wgetenv(L"ONYX_SOFT")) g.soft = e[0] == L'1';
   if (g.soft || FAILED(D3D11CreateDevice(nullptr, D3D_DRIVER_TYPE_HARDWARE, nullptr, flags, nullptr, 0, D3D11_SDK_VERSION, &g.d3d, &got, &g.ctx))) { g.soft = true; UINT less = flags & ~D3D11_CREATE_DEVICE_VIDEO_SUPPORT; if (FAILED(D3D11CreateDevice(nullptr, D3D_DRIVER_TYPE_WARP, nullptr, less, nullptr, 0, D3D11_SDK_VERSION, &g.d3d, &got, &g.ctx))) return false; }
-  if (g.soft) note("the processor draws");
+  if (g.soft) note("the processor draws"); { D3D11_FEATURE_DATA_D3D11_OPTIONS2 o{}; if (SUCCEEDED(g.d3d->CheckFeatureSupport(D3D11_FEATURE_D3D11_OPTIONS2, &o, sizeof o))) weak::shares() = o.UnifiedMemoryArchitecture; }
   if (auto m = g.ctx.as<ID3D10Multithread>()) m->SetMultithreadProtected(TRUE); auto dx = g.d3d.as<IDXGIDevice1>(); dx->SetMaximumFrameLatency(1); Ref<IDXGIAdapter> ad; dx->GetAdapter(&ad); ad->GetParent(__uuidof(IDXGIFactory2), (void **)&g.dxgi); return true;
 }
 bool Gfx::start() {

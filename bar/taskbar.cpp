@@ -1,5 +1,8 @@
 #include "ui.h"
 #include <shellapi.h>
+#include <atomic>
+#include <map>
+#include <mutex>
 /* The taskbar of Windows is hidden, never harmed. What it was like is kept three times: in memory, in a note, and with a second small process that waits and puts it back should this one end in any way. */
 namespace taskbar {
 static bool hidden = false; static vector<HWND> in; /* whose place is kept */ static HWINEVENTHOOK watch = nullptr; static DWORD watched = 0; static int was_ = -1;
@@ -37,12 +40,22 @@ void giveBack() { if (!hidden) return; hidden = false; if (watch) UnhookWinEvent
 
 static const UINT kCall = WM_APP + 9;
 /* The place of a bar is asked for, and then looked at: while Windows is busy with its own taskbar, or has begun anew, the asking comes to nothing without a word. */
-struct Kept { RECT q{}; int height = 0, tries = 0; }; static std::map<HWND, Kept> kept; static UINT_PTR looks = 0;
-static void askFor(HWND h, const Kept &k, bool anew) { APPBARDATA a{sizeof a, h, kCall, ABE_BOTTOM}; bool known = std::find(in.begin(), in.end(), h) != in.end(); if (anew) { SHAppBarMessage(ABM_REMOVE, &a); known = false; } if (!known) { a = {sizeof a, h, kCall, ABE_BOTTOM}; bool ok = SHAppBarMessage(ABM_NEW, &a); if (std::find(in.begin(), in.end(), h) == in.end()) in.push_back(h); if (!ok) note("taskbar: no place given yet"); } a = {sizeof a, h, kCall, ABE_BOTTOM}; a.rc = k.q; a.rc.top = a.rc.bottom - k.height; SHAppBarMessage(ABM_SETPOS, &a); }
-static bool stands(const Kept &k) { MONITORINFO i{sizeof i}; HMONITOR m = MonitorFromRect(&k.q, MONITOR_DEFAULTTONULL); if (!m || !GetMonitorInfoW(m, &i) || !EqualRect(&i.rcMonitor, &k.q)) return true; /* the displays are changing */ return k.height ? i.rcWork.bottom <= k.q.bottom - k.height + 2 : true; }
+struct Kept { RECT q{}; int height = 0, tries = 0, was = 0; /* what it had before: has it been given back? */ }; static std::map<HWND, Kept> kept; static UINT_PTR looks = 0;
+/* Our own window stands before the taskbar of Windows (tray.cpp), and what is asked from within the same program comes to nothing. Asked by another process for the same window it is given at once: so we start ourselves for a moment, only to ask. */
+struct Want { RECT r{}; int height = 0; bool anew = false; int nr = 0; }; static std::map<HWND, Want> wants; static std::mutex wantsM, one_; static std::map<HWND, bool> outside; /* whose place was asked for that way */
+/* one after the other, and each asks for what is wanted by then: a slider moves faster than Windows answers */
+static void send(HWND h, RECT r, int height, bool anew, bool wait) {
+  int nr; { std::lock_guard<std::mutex> g(wantsM); auto &w = wants[h]; nr = w.nr + 1; w = {r, height, anew || w.anew, nr}; } auto go = [h, wait, nr] {
+    std::lock_guard<std::mutex> g(one_); Want w; { std::lock_guard<std::mutex> q(wantsM); auto i = wants.find(h); if (i == wants.end() || i->second.nr != nr) return; /* a newer one comes */ w = i->second; i->second.anew = false; if (wait) wants.erase(i); }
+    wchar_t t[220]; swprintf(t, 220, L"\" --edge %llu %ld %ld %ld %ld %d %d", (unsigned long long)(uintptr_t)h, w.r.left, w.r.top, w.r.right, w.r.bottom, w.height, (int)w.anew); wstring c = L"\"" + self() + t; STARTUPINFOW s{sizeof s}; PROCESS_INFORMATION p{}; if (!CreateProcessW(nullptr, c.data(), nullptr, nullptr, FALSE, 0, nullptr, nullptr, &s, &p)) { note("taskbar: nobody could ask for the place, %lu", GetLastError()); return; } WaitForSingleObject(p.hProcess, wait ? 1500 : 4000); CloseHandle(p.hThread); CloseHandle(p.hProcess); }; if (wait) go(); else apart(go);
+}
+/* --edge <window> <the screen> <height> <anew>: that process. No height gives the place back. */
+int edge(HWND h, RECT r, int height, bool anew) { APPBARDATA a{sizeof a, h, kCall, ABE_BOTTOM}; if (anew || height <= 0) SHAppBarMessage(ABM_REMOVE, &a); if (height <= 0 || !IsWindow(h)) return 0; a = {sizeof a, h, kCall, ABE_BOTTOM}; SHAppBarMessage(ABM_NEW, &a); /* no when it is known already */ a.rc = r; a.rc.top = a.rc.bottom - height; return SHAppBarMessage(ABM_SETPOS, &a) ? 0 : 1; }
+static void askFor(HWND h, const Kept &k, bool anew) { if (!testing() && !stand() && (k.height > 0 || outside.count(h))) { if (k.height > 0) outside[h] = true; send(h, k.q, k.height, anew, false); return; } APPBARDATA a{sizeof a, h, kCall, ABE_BOTTOM}; bool known = std::find(in.begin(), in.end(), h) != in.end(); if (anew) { SHAppBarMessage(ABM_REMOVE, &a); known = false; } if (!known) { a = {sizeof a, h, kCall, ABE_BOTTOM}; bool ok = SHAppBarMessage(ABM_NEW, &a); if (std::find(in.begin(), in.end(), h) == in.end()) in.push_back(h); if (!ok) note("taskbar: no place given yet"); } a = {sizeof a, h, kCall, ABE_BOTTOM}; a.rc = k.q; a.rc.top = a.rc.bottom - k.height; SHAppBarMessage(ABM_SETPOS, &a); }
+static bool stands(const Kept &k) { MONITORINFO i{sizeof i}; HMONITOR m = MonitorFromRect(&k.q, MONITOR_DEFAULTTONULL); if (!m || !GetMonitorInfoW(m, &i) || !EqualRect(&i.rcMonitor, &k.q)) return true; /* the displays are changing */ return k.height ? i.rcWork.bottom <= k.q.bottom - k.height + 2 : !k.was || i.rcWork.bottom != k.q.bottom - k.was; }
 static void CALLBACK lookAgain(HWND, UINT, UINT_PTR t, DWORD) { KillTimer(nullptr, t); if (t == looks) looks = 0; bool more = false; for (auto &k : kept) if (!stands(k.second)) { if (k.second.tries >= 8) continue; k.second.tries++; askFor(k.first, k.second, true); more = true; } else k.second.tries = 0; if (more) { looks = SetTimer(nullptr, 0, 700, lookAgain); note("taskbar: the place of the bar is asked for again"); } }
-void reserve(HWND h, const RECT &q, int height) { auto &k = kept[h]; k.q = q; k.height = height; k.tries = 0; askFor(h, k, false); if (looks) KillTimer(nullptr, looks); looks = SetTimer(nullptr, 0, 350, lookAgain); }
-void release(HWND h) { kept.erase(h); APPBARDATA a{sizeof a, h}; SHAppBarMessage(ABM_REMOVE, &a); in.erase(std::remove(in.begin(), in.end(), h), in.end()); }
+void reserve(HWND h, const RECT &q, int height) { auto &k = kept[h]; if (height != k.height) k.was = k.height; k.q = q; k.height = height; k.tries = 0; askFor(h, k, false); if (looks) KillTimer(nullptr, looks); looks = SetTimer(nullptr, 0, 350, lookAgain); }
+void release(HWND h) { kept.erase(h); if (outside.erase(h)) send(h, {}, 0, false, true); APPBARDATA a{sizeof a, h}; SHAppBarMessage(ABM_REMOVE, &a); in.erase(std::remove(in.begin(), in.end(), h), in.end()); }
 /* a bar that ended without a word leaves its place taken until Explorer counts again: a window that comes and goes makes it count */
 static void recount() { if (stand()) return; HWND w = CreateWindowExW(WS_EX_TOOLWINDOW, L"Static", L"", WS_POPUP, 0, 0, 0, 0, nullptr, nullptr, GetModuleHandleW(nullptr), nullptr); if (!w) return; APPBARDATA a{sizeof a, w, kCall, ABE_BOTTOM}; SHAppBarMessage(ABM_NEW, &a); for (auto &q : displays()) { a.rc = q.r; a.rc.top = a.rc.bottom; SHAppBarMessage(ABM_SETPOS, &a); } SHAppBarMessage(ABM_REMOVE, &a); DestroyWindow(w); }
 

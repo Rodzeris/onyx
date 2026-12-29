@@ -52,8 +52,16 @@ void draw(Pane *p, Sign &s, float cx, float cy, float a) {
   if (s.stale) for (auto &x : signs) if (x.get() == &s) { picture(x); break; } if (!s.pic) { p->icon(0xECAA, cx, cy, 16, Ink::quiet.fade(a)); return; } float z = 18; if (!s.fine) { float n = s.px / p->s; if (n >= 13.4f && n <= 21) z = n; /* point for point, so it stays sharp */ float ox = p->now._31, oy = p->now._32, sx = p->now._11, sy = p->now._22; cx = (std::round((cx - z / 2) * sx + ox) - ox) / sx + z / 2; cy = (std::round((cy - z / 2) * sy + oy) - oy) / sy + z / 2; } p->pic(s.pic, {cx - z / 2, cy - z / 2, z, z}, 0, a, false);
 }
 void stop() { if (!own) return; PostThreadMessageW(thread_, WM_QUIT, 0, 0); WaitForSingleObject(away, 1800); }
+/* A menu whose program is not in front does not hear the click beside it: it stays for ever, and its program runs in a circle. We have just been clicked, so we may put it in front, when the program has not done so itself. */
+static DWORD menuOf = 0; static int menuLooks = 0; static UINT_PTR menuTimer = 0;
+static void menuCare(DWORD pid) {
+  menuOf = pid; menuLooks = 0; menuTimer = SetTimer(nullptr, menuTimer, 90, [](HWND, UINT, UINT_PTR, DWORD) {
+    HWND m = nullptr; DWORD p = 0, t = 0; while ((m = FindWindowExW(nullptr, m, L"#32768", nullptr))) if (t = GetWindowThreadProcessId(m, &p); p == menuOf && IsWindowVisible(m)) break; bool done = ++menuLooks > 28;
+    if (m) { GUITHREADINFO g{sizeof g}; DWORD in = 0; GetWindowThreadProcessId(GetForegroundWindow(), &in); if (in != menuOf && GetGUIThreadInfo(t, &g) && g.hwndMenuOwner) SetForegroundWindow(g.hwndMenuOwner); done = true; }
+    if (done) { KillTimer(nullptr, menuTimer); menuTimer = 0; } });
+}
 void click(Sign &s, UINT up, POINT p) {
   DWORD pid; GetWindowThreadProcessId(s.h, &pid); AllowSetForegroundWindow(pid); auto post = [&](UINT e) { if (s.version >= 4) PostMessageW(s.h, s.msg, MAKEWPARAM(p.x, p.y), MAKELPARAM(e, s.id)); else PostMessageW(s.h, s.msg, s.id, e); };
-  if (up == WM_LBUTTONUP) { post(WM_LBUTTONDOWN); post(WM_LBUTTONUP); if (s.version >= 3) post(NIN_SELECT); } else if (up == WM_LBUTTONDBLCLK) { post(WM_LBUTTONDBLCLK); post(WM_LBUTTONUP); } else { post(WM_RBUTTONDOWN); post(WM_RBUTTONUP); if (s.version >= 3) post(WM_CONTEXTMENU); }
+  if (up == WM_LBUTTONUP) { post(WM_LBUTTONDOWN); post(WM_LBUTTONUP); if (s.version >= 3) post(NIN_SELECT); } else if (up == WM_LBUTTONDBLCLK) { post(WM_LBUTTONDBLCLK); post(WM_LBUTTONUP); } else { post(WM_RBUTTONDOWN); post(WM_RBUTTONUP); if (s.version >= 3) post(WM_CONTEXTMENU); menuCare(pid); }
 }
 }

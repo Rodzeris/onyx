@@ -2,6 +2,7 @@
 #include "theme.h"
 #include "winrt.h"
 #include <appmodel.h>
+#include <wtsapi32.h>
 #include <tlhelp32.h>
 /* The programs of Onyx among each other: where each of them lies, starting with Windows, the language of all, and giving everything back. */
 wstring grown(const wchar_t *s) { wchar_t b[1024] = {}; DWORD n = ExpandEnvironmentStringsW(s, b, 1024); return n && n <= 1024 ? b : L""; }
@@ -62,7 +63,12 @@ bool byWindows() { if (!packaged()) return false; Ref<IUnknown> st, a; int k = 0
 
 /* ---- the others, as they were chosen on the first page ---- */
 bool partOn(const wchar_t *k) { return keep::get(wstring(L"part.") + k) == L"1"; }
-void wakeKin() { if (partOn(L"desk") && !deskRuns()) run_(kin(L"Onyx.exe"), L"--quiet", 0); /* also one chosen in the gallery later */ bool film = (L"\n" + say::slurp(home() + L"wall.txt")).find(L"\non\t1") != wstring::npos; if ((partOn(L"wall") || film) && !wallRuns()) run_(kin(L"onyx-wall.exe"), L"--quiet", 0); }
+/* who never saw the first page has no choice of parts written down: then the switch of the desktop in settings.txt tells */ static bool deskMeant() { return partOn(L"desk") || (keep::get(L"asked").empty() && keep::get(L"part.desk").empty() && (L"\n" + say::slurp(home() + L"settings.txt")).find(L"\ndesk=1") != wstring::npos); }
+void wakeKin() { if (deskMeant() && !deskRuns()) run_(kin(L"Onyx.exe"), L"--quiet", 0); /* also one chosen in the gallery later */ bool film = (L"\n" + say::slurp(home() + L"wall.txt")).find(L"\non\t1") != wstring::npos; if ((partOn(L"wall") || film) && !wallRuns()) run_(kin(L"onyx-wall.exe"), L"--quiet", 0); }
+/* At the sign-in everything of the computer wants the disk and the card at once, and one of us may fall over that: we look again when it is calmer, twice, and never later: who ends one of us by hand wants it so. */
+void kinAgain() { apart([] { for (int ms : {20000, 40000}) { Sleep(ms); ui([] { wakeKin(); }); } }); }
+/* seconds since the person signed in; -1 when Windows does not say */
+int sinceSignIn() { WTSINFOW *i = nullptr; DWORD n = 0; int s = -1; if (WTSQuerySessionInformationW(nullptr, WTS_CURRENT_SESSION, WTSSessionInfo, (LPWSTR *)&i, &n) && i && n >= sizeof *i && i->LogonTime.QuadPart > 0) s = (int)std::clamp<long long>((i->CurrentTime.QuadPart - i->LogonTime.QuadPart) / 10000000, 0, 1 << 30); if (i) WTSFreeMemory(i); return s; }
 void choseParts(bool bar_, bool desk, bool wall, bool boot) {
   bool hadDesk = partOn(L"desk"), hadWall = partOn(L"wall"); auto set = [](const wchar_t *k, bool v) { keep::set(wstring(L"part.") + k, v ? L"1" : L"0"); }; set(L"bar", bar_); set(L"desk", desk); set(L"wall", wall); keep::set(L"asked", L"1"); setLine(L"desk", desk ? L"1" : L"0"); startWith(boot, bar_, desk, wall);
   auto o = kin(L"Onyx.exe"), w = kin(L"onyx-wall.exe"); if (desk && !deskRuns()) run_(o, L"--quiet", 0); if (!desk && hadDesk && deskRuns() && endDesk(Plain, 6000)) { keep::set(L"desk.later", L"end"); deskLater(); } if (wall) run_(w, hadWall ? L"--quiet" : L"--set scene:onyx", 0); else if (hadWall) { run_(w, L"--off", 6000); run_(w, L"--quit", 6000); }
@@ -106,7 +112,7 @@ bool leaveOurs() {
   for (auto k : {L"part.bar", L"part.desk", L"part.wall", L"asked"}) keep::set(k, L"0"); return ok && (testing() || packaged() || lines().empty());
 }
 /* the last step, on a thread of its own: what lies in the part of the registry for all people needs consent, and is waited for */
-bool leaveLast(bool loud) { bool ok = dress::plainBack(); while (!ok && loud && MessageBoxW(nullptr, tr(L"Paprastų aplankų ikonos liko Onyx: Windows neleido jų pakeisti."), L"Onyx", MB_RETRYCANCEL | MB_ICONINFORMATION | MB_SETFOREGROUND | MB_TOPMOST) == IDRETRY) ok = dress::plainBack(); sys::saidAll(3000); return ok; }
+bool leaveLast(bool loud) { bool lit = light::back() == light::Done; while (!lit && loud && MessageBoxW(nullptr, tr(L"Dalis Windows dalių liko išjungta: Windows neleido jų pakeisti."), L"Onyx", MB_RETRYCANCEL | MB_ICONINFORMATION | MB_SETFOREGROUND | MB_TOPMOST) == IDRETRY) lit = light::back() == light::Done; bool ok = dress::plainBack(); while (!ok && loud && MessageBoxW(nullptr, tr(L"Paprastų aplankų ikonos liko Onyx: Windows neleido jų pakeisti."), L"Onyx", MB_RETRYCANCEL | MB_ICONINFORMATION | MB_SETFOREGROUND | MB_TOPMOST) == IDRETRY) ok = dress::plainBack(); sys::saidAll(3000); return ok && lit; }
 /* everyone who runs from the file of the bar or that of its guard beside it, but not we */
 static vector<HANDLE> barAndGuard(HWND h) { vector<HANDLE> v; DWORD p = 0; GetWindowThreadProcessId(h, &p); auto exe = apps::processPath(p); v.push_back(OpenProcess(SYNCHRONIZE | PROCESS_QUERY_LIMITED_INFORMATION, FALSE, p)); HANDLE s = CreateToolhelp32Snapshot(TH32CS_SNAPPROCESS, 0); if (s == INVALID_HANDLE_VALUE) return v; PROCESSENTRY32W e{sizeof e}; for (BOOL ok = Process32FirstW(s, &e); ok; ok = Process32NextW(s, &e)) if (e.th32ProcessID != GetCurrentProcessId() && e.th32ProcessID != p && !exe.empty() && ((!_wcsicmp(e.szExeFile, PathFindFileNameW(exe.c_str())) && !_wcsicmp(apps::processPath(e.th32ProcessID).c_str(), exe.c_str())) || (!_wcsicmp(e.szExeFile, L"onyx-guard.exe") && !_wcsicmp(apps::processPath(e.th32ProcessID).c_str(), (exe.substr(0, exe.rfind(L'\\') + 1) + L"onyx-guard.exe").c_str())))) if (HANDLE q = OpenProcess(SYNCHRONIZE, FALSE, e.th32ProcessID)) v.push_back(q); CloseHandle(s); return v; }
 /* 0: they have ended and all went well; else what the bar said, or 1 when it is still here */

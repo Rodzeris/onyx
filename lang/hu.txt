@@ -212,6 +212,7 @@ Groti	Lejátszás
 Groti kitą	Lejátszás következőként
 Grotuvas	Lejátszó
 Grotuvas juostoje	Lejátszó a tálcán
+Tik muzikos programos ir svetainės	Csak zenei alkalmazások és webhelyek
 Grotuvo plotis	Lejátszó szélessége
 Grotuvo šviesa	Lejátszó fénye
 Grąžinta	Visszaállítva
@@ -1303,6 +1304,7 @@ Grūdėtumas	Szemcse
 Be spalvos	Árnyalat nélkül
 Kadrai per sekundę	Képkocka másodpercenként
 Ilsėtis, kai žaidžiama	Szünet játék közben
+Sustoti, kai langai dengia didžiąją dalį	Leállítás, ha az ablakok a nagy részét eltakarják
 Vienas vaizdas per visus ekranus	Egy kép az összes képernyőn
 Šis fonas jau pridėtas	Ez a háttér már hozzá van adva
 Pridėti šį foną	Háttér hozzáadása
@@ -1488,3 +1490,110 @@ Tik pagrindiniame	Csak a főkijelzőn
 Failo duomenys prie pelės	Fájladatok a mutatónál
 Dydis virš langų	Méret az ablakok felett
 Sumažėjimo delsa	Késleltetés a kicsinyítés előtt
+Bendrinti	Megosztás
+Šoninė juosta	Navigációs ablak
+Ctrl+X	Ctrl+X
+Ctrl+B	Ctrl+B
+Ctrl+N	Ctrl+N
+Rodyti vaizdus	Képek megjelenítése
+Slėpti vaizdus	Képek elrejtése
+Juostos forma	A tálca alakja
+Plaukianti	Lebegő
+Per visą plotį	Teljes szélesség
+Juostos lygiavimas	Tálca igazítása
+Aplink grotuvą	A lejátszó körül
+Centre	Középre
+Kairėje	Balra
+Juostos pagrindas	A tálca háttere
+Vientisas	Egyszínű
+Valdikliai	Widgetek
+Orai	Időjárás
+Laikmatis	Időzítő
+Darbai	Teendők
+Laikas baigėsi	Lejárt az idő
+Giedra	Derült
+Mažai debesuota	Kissé felhős
+Debesuota	Felhős
+Toks miestas nerastas	A város nem található
+Nėra interneto ryšio	Nincs internetkapcsolat
+Kita nuotrauka	Másik fotó
+Kitas miestas	Másik város
+Pašalinti atliktus	Készek eltávolítása
+Miestas siunčiamas tik į open-meteo.com	A várost csak az open-meteo.com kapja meg
+Įveskite miestą	Írjon be egy várost
+Jaučiasi kaip {0}	Hőérzet: {0}
+Naujas darbas	Új teendő
+Rodyti juostoje	Megjelenítés a sávon
+Rodyti darbalaukyje	Megjelenítés az asztalon
+Susiliejimas su fonu	Összeolvadás a háttérrel
+Orų nuotaika	Időjárási hangulat
+Pagal orą	Az időjárás szerint
+Įveskite miestą orų valdiklyje (Win+W)	Adjon meg egy várost az időjárás widgetben (Win+W)
+Židinys	Kandallónál
+Rami naktis	Csendes éj
+Po lietaus	Eső után
+Vasaros stotelė	Nyári állomás
+Viršukalnė	A csúcs
+Ataskaitos „Microsoft“	Jelentések a Microsoftnak
+Dalies pakeisti Windows neleido.	Egyes részek módosítását a Windows nem engedte.
+Dalis Windows dalių liko išjungta: Windows neleido jų pakeisti.	A Windows egyes részei kikapcsolva maradtak: a Windows nem engedte a visszaállításukat.
+Dalis įsigalios kitą kartą prisijungus.	Egy része a következő bejelentkezéskor lép érvénybe.
+Dar įjungta	Még bekapcsolva
+Gilesni meniu atsiveria beveik iškart, o ne po 0,4 s.	Az almenük szinte azonnal megnyílnak, nem csak 0,4 mp múlva.
+Greitis akiai	Szemmel látható sebesség
+Internetas Windows paieškoje	Webes találatok a Windows keresésben
+Išjungus procesorius įsibėgėja greičiau, bet labiau šyla ir ūžia.	Ha ez ki van kapcsolva, a processzor hamarabb felgyorsul, de jobban melegszik és hangosabb.
+Išjungė Onyx	Az Onyx kapcsolta ki
+Judesiai programose ir Onyx	Mozgás az alkalmazásokban és az Onyxban
+Jūsų kompiuteris nebedalys naujinimų kitiems. Pats juos gaus kaip visada.	Ha ez ki van kapcsolva, a gép nem adja tovább másoknak a frissítéseket. A sajátjait ugyanúgy megkapja, mint eddig.
+Jų atmintis	Memóriahasználatuk
+Kam reikia administratoriaus, liko kaip buvo.	Amihez rendszergazda kell, az változatlan maradt.
+Kas dirba fone	Háttérben fut
+Keičiama	Módosítás
+Kiek lengvinti	Könnyítés mértéke
+Langai atsiveria ir užsiveria iškart. Onyx juda kaip anksčiau.	Ha ez ki van kapcsolva, az ablakok azonnal megnyílnak és bezáródnak. Az Onyx ugyanúgy mozog, mint eddig.
+Langų ir meniu animacija	Ablakok és menük animációja
+Lieka paleista ir uždaryta. Išjungus pirmą kartą atsivers lėčiau ir rašys, kad yra valdoma.	Az Edge bezárás után is fut tovább. Ha ez ki van kapcsolva, az első alkalommal lassabban nyílik meg, és azt írja, hogy felügyelt.
+Mažiau darbo vaizdo plokštei. Onyx stiklas lieka.	Ha ez ki van kapcsolva, kevesebb munkája van a videokártyának. Az Onyx üvege megmarad.
+Mažiau kadrų fonui, valdikliams ir muzikos šviesai, mažesnė paveikslėlių atsarga aplankuose.	Kevesebb képkocka a háttérnek, a widgeteknek és a zenefénynek, és kevesebb mappakép a memóriában.
+Meniu delsa	Menük késleltetése
+Naudojimo duomenų tarnyba ir jos užduotys. Reikalinga tik „Windows Insider“.	A használati adatok szolgáltatása és feladatai. Csak a Windows Insider Programhoz szükséges.
+Naujinimų siuntimas kitiems	Frissítések küldése más gépeknek
+Nepavyko užsirašyti, kaip buvo, todėl niekas nepakeista.	Nem sikerült feljegyezni az eredeti állapotot, ezért semmi sem változott.
+Nereikalingos Windows dalys jau išjungtos.	A Windows szükségtelen részei már ki vannak kapcsolva.
+Onyx turi savo. Windows valdikliai veikia fone, net kai jų nematyti.	Az Onyxnak sajátjai vannak. A Windows widgetjei a háttérben akkor is futnak, ha nem látja őket.
+Paleidimo delsa	Indítási késleltetés
+Paleidžiama su Windows	A Windowszal indul
+Palengvinti	Könnyítés
+Palengvinti Windows	Windows könnyítése
+Pasiūlymai ir reklama	Javaslatok és hirdetések
+Peržiūri visas programas ir ilgai naudoja diską. Didįjį atnaujinimą Windows gali pasiūlyti vėliau.	Átnézi az összes alkalmazást, és sokáig leköti a lemezt. Ha ez ki van kapcsolva, a Windows később kínálhatja fel a következő nagy frissítést.
+Procesai fone	Háttérfolyamatok
+Sparta	Sebesség
+Stiprus	Erős
+Suderinamumo tikrinimas	Kompatibilitás-ellenőrzés
+Sustoja ir Onyx valdikliai bei gyvas fonas. Tik silpniems kompiuteriams.	Ha ez ki van kapcsolva, az Onyx widgetjei és élő háttere is leáll. Csak gyenge gépekhez.
+Taupymas prijungus prie tinklo	Energiatakarékosság hálózati áramról
+Tą patį daro ir Onyx	Ezt az Onyx is megteszi
+Visada	Mindig
+Win + G nebeįrašys. Ekraną filmuoja Onyx.	Ha ez ki van kapcsolva, a Win + G már nem rögzít. A képernyőt az Onyx veszi fel.
+Windows gali būti lengvesnis	A Windows lehet könnyebb
+Windows lengvas	A Windows könnyű
+Windows paieška fone laiko naršyklę. Failų ir programų paieška lieka.	A Windows kereső egy böngészőt tart a háttérben. A fájlok és alkalmazások keresése megmarad.
+Windows pati atsiunčia siūlomas programas, patarimus ir skelbimus.	A Windows magától hoz javasolt alkalmazásokat, tippeket és hirdetéseket.
+Windows su programomis palaukia po prisijungimo. Lėtam diskui tai padeda.	A Windows bejelentkezés után vár egy kicsit az alkalmazások indításával. Lassú lemeznél ez segít.
+Windows valdikliai	Windows-widgetek
+be vaizdo plokštės	nincs videokártya
+lėtas diskas	lassú lemez
+vaizdo plokštė procesoriuje	grafika a processzorban
+{0} branduolys|{0} branduoliai|{0} branduolių	{0} mag|{0} mag
+{0}: pakanka švelnaus rinkinio	{0}: elég a kíméletes készlet
+{0}: silpnas, taupoma viskas, kas galima	{0}: gyenge, mindenen takarékoskodik, amin lehet
+{0}: stiprus, nieko netaupoma	{0}: erős, semmin sem takarékoskodik
+{0}: verta stipraus rinkinio	{0}: megéri az erős készlet
+{0}: vidutinis, taupoma šiek tiek	{0}: közepes, kicsit takarékoskodik
+Švelnus	Kíméletes
+Žaidimų įrašymas fone	Játékfelvétel a háttérben
+„Edge“ fone	Edge a háttérben
+Pamiršti miestą	Város elfelejtése
+Veikia Onyx sistema	Az Onyx fut

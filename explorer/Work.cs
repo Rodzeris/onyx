@@ -18,10 +18,10 @@ interface IMeter
 }
 
 /// <summary>One piece of work on files. Written by the thread that does it, read ten times a second by the windows that show it.</summary>
-public sealed class Job(Job.Sort kind, string to, int count, bool here)
+public sealed class Job(Job.Sort kind, string to, int count, IntPtr over = 0)
 {
     public enum Sort { Copy, Move, Bin, Delete, Back, Unpack, Pack }
-    public readonly Sort Kind = kind; /** the folder it goes to */ public readonly string To = to; public readonly int Count = count; /** begun in an explorer window: it is shown there */ public readonly bool Here = here; public readonly long Began = Environment.TickCount64;
+    public readonly Sort Kind = kind; /** the folder it goes to */ public readonly string To = to; public readonly int Count = count; /** the folder it comes from, when there is one to be named */ public string From = ""; /** the explorer window it was begun in: its own window opens over that one */ public readonly IntPtr Over_ = over; public readonly long Began = Environment.TickCount64;
     long bytes, allBytes, items, allItems, points, allPoints; public long Bytes => Volatile.Read(ref bytes); public long AllBytes => Volatile.Read(ref allBytes); public long Items => Volatile.Read(ref items); public long AllItems => Volatile.Read(ref allItems);
     /** the file it is at */ public volatile string Now = ""; public volatile bool Paused, Stop, Over, Asking; /** what could not be done, and was left */ public volatile int Left;
     /// <summary>Only when the size says how far it is: a move on the same disc carries no bytes.</summary>
@@ -33,11 +33,12 @@ public sealed class Job(Job.Sort kind, string to, int count, bool here)
     /* ---- what the windows show; only their thread writes here ---- */
     public double Share { get; private set; } public double Speed { get; private set; } /** seconds, or -1 while nobody can tell */ public double Rest { get; private set; } = -1; public readonly List<(double at, double speed)> Line = new(); double before; long at = -1; double even; bool seen; public long Ended;
     /// <summary>Short work is never shown: nothing flickers up for it.</summary>
-    public bool Shown { get { if (!seen && !Over && Environment.TickCount64 - Began > 500) seen = true; return seen; } }
+    public bool Shown { get { if (!seen && !Over && Environment.TickCount64 - Began > 800) seen = true; return seen; } }
+    /** a file costs time by itself, however small it is: about as much as half a million bytes */ static double Toil(long bytes, long items) => bytes + items * 524288.0; double toilWas;
     internal void Look()
     {
-        long now = Environment.TickCount64; if (at < 0) { at = now; before = Bytes; return; } double dt = (now - at) / 1000.0; if (dt < .05) return; at = now; double p = Volatile.Read(ref allPoints) is > 0 and var pa ? Volatile.Read(ref points) / (double)pa : 0, share = Heavy ? Bytes / (double)Math.Max(1, AllBytes) : doneItems > 0 || p == 0 ? AllItems > 0 ? Items / (double)AllItems : 0 : p; Share = Over && Left == 0 && !Stop ? 1 : Math.Clamp(Math.Max(Share, share), 0, 1);
-        double done = Heavy ? Bytes : Items, v = Math.Max(0, done - before) / dt; before = done; if (Paused || Asking) { Rest = -1; return; } Speed = Speed <= 0 ? v : Speed + (v - Speed) * (1 - Math.Exp(-dt / .7)); even = even <= 0 ? v : even + (v - even) * (1 - Math.Exp(-dt / 6)); double left = (Heavy ? AllBytes : AllItems) - done; Rest = now - Began > 1800 && even > 0 && left >= 0 ? left / even : -1;
+        long now = Environment.TickCount64; if (at < 0) { at = now; before = Bytes; return; } double dt = (now - at) / 1000.0; if (dt < .05) return; at = now; double p = Volatile.Read(ref allPoints) is > 0 and var pa ? Volatile.Read(ref points) / (double)pa : 0, share = Heavy ? Toil(Bytes, Items) / Math.Max(1, Toil(AllBytes, AllItems)) : doneItems > 0 || p == 0 ? AllItems > 0 ? Items / (double)AllItems : 0 : p; Share = Over && Left == 0 && !Stop ? 1 : Math.Clamp(Math.Max(Share, share), 0, 1);
+        double done = Heavy ? Bytes : Items, v = Math.Max(0, done - before) / dt; before = done; if (Paused || Asking) { Rest = -1; return; } Speed = Speed <= 0 ? v : Speed + (v - Speed) * (1 - Math.Exp(-dt / .7)); /* the time left is reckoned by the toil, not by the bytes alone */ double toil = Heavy ? Toil(Bytes, Items) : Items, u = Math.Max(0, toil - toilWas) / dt; toilWas = toil; even = even <= 0 ? u : even + (u - even) * (1 - Math.Exp(-dt / 6)); double left = (Heavy ? Toil(AllBytes, AllItems) : AllItems) - toil; Rest = now - Began > 1800 && even > 0 && left >= 0 ? left / even : -1;
         if (Line.Count == 0 || Share - Line[^1].at > .004) Line.Add((Share, Speed)); else if (Line.Count > 0 && Share >= Line[^1].at) Line[^1] = (Line[^1].at, (Line[^1].speed + Speed) / 2);
     }
 }
@@ -50,11 +51,11 @@ public static class Jobs
     /// <summary>One came, went, or has now lasted long enough to be shown.</summary>
     public static event Action? Changed; /** ten times a second while there is any */ public static event Action? Tick;
     static void Ui(Action a) { if (System.Windows.Application.Current?.Dispatcher is { } d) d.BeginInvoke(a); }
-    public static Job Begin(Job.Sort kind, string to, int count) { var j = new Job(kind, to, count, Browser.Near(Native.GetForegroundWindow(), to)); Leave.In(j); Ui(() => { all.Add(j); if (clock == null) { clock = new(DispatcherPriority.Render) { Interval = TimeSpan.FromMilliseconds(100) }; clock.Tick += (_, _) => Go(); } clock.Start(); JobWindow.Begin(); }); return j; }
+    public static Job Begin(Job.Sort kind, string to, int count) { var j = new Job(kind, to, count, Native.GetForegroundWindow() is var f && Browser.Near(f, null) ? f : IntPtr.Zero); Leave.In(j); Ui(() => { all.Add(j); if (clock == null) { clock = new(DispatcherPriority.Render) { Interval = TimeSpan.FromMilliseconds(100) }; clock.Tick += (_, _) => Go(); } clock.Start(); JobWindow.Begin(); }); return j; }
     public static void End(Job j) { j.Ended = Environment.TickCount64; j.Over = true; Leave.Out(j); }
     static void Go()
     {
-        long now = Environment.TickCount64; foreach (var j in all) j.Look(); /* its end is seen for a moment, then it goes */ all.RemoveAll(j => j.Over && (!j.Shown || j.Stop || now - j.Ended > 1600)); int n = all.Count(j => j.Shown); if (n != shown || all.Count == 0) { shown = n; News.Tell(Changed); } News.Tell(Tick); if (all.Count == 0) clock!.Stop();
+        long now = Environment.TickCount64; foreach (var j in all) j.Look(); /* its end is seen for a moment, then it goes */ all.RemoveAll(j => j.Over && (!j.Shown || j.Stop || now - j.Ended > (j.Left > 0 ? 1600 : 900))); int n = all.Count(j => j.Shown); if (n != shown || all.Count == 0) { shown = n; News.Tell(Changed); } News.Tell(Tick); if (all.Count == 0) clock!.Stop();
     }
     /// <summary>For pictures of it: a job in the middle of its way.</summary>
     internal static void Pretend(Job j) { all.Add(j); shown = all.Count; News.Tell(Changed); News.Tell(Tick); }
@@ -145,12 +146,12 @@ public static partial class Carry
     {
         var o = (IOperation)new OperationClass(); var w = new Witness(asked.ToHashSet(StringComparer.OrdinalIgnoreCase), binned, came); try { o.SetOperationFlags(flags); o.SetProgressDialog(new Meter(job, to)); o.Advise(w, out var c); what(o); var front = Native.GetForegroundWindow(); /* the question for an administrator belongs to our window */ if (Browser.Near(front, null)) o.SetOwnerWindow(front); began = true; int hr = o.PerformOperations(); o.GetAnyOperationsAborted(out var cut); o.Unadvise(c); /* a failure of one file is told by the witness; when all of it could not even begin, that is said for each */ if (hr < 0 && !cut && w.Done.Count == 0 && w.Missed.Count == 0 && !job.Stop) App.Note(new COMException("files", hr)); return w; } finally { Marshal.FinalReleaseComObject(o); }
     }
-    static void One(Plan p, string path, string dir, Action<IShellItem> f) { IShellItem i; try { i = Shell.Item(path); } catch (Exception x) { p.Missed.Add(new(path, dir, x.HResult)); return; } f(i); }
+    static void One(Plan p, Shell.Kin kin, string path, string dir, Action<IShellItem> f) { IShellItem i; try { i = kin.Item(path); } catch (Exception x) { p.Missed.Add(new(path, dir, x.HResult)); return; } f(i); }
 
     /// <summary>Copies or moves, asks what must be asked, tries again what the person wants tried again; true = everything arrived.</summary>
     static bool Carried(IReadOnlyCollection<string> files, string to, bool move, bool beside)
     {
-        var job = Jobs.Begin(move ? Job.Sort.Move : Job.Sort.Copy, to, files.Count); var done = new List<(string was, string now)>(); var olds = new List<(string was, string now)>(); bool whole = false; try
+        var job = Jobs.Begin(move ? Job.Sort.Move : Job.Sort.Copy, to, files.Count); job.From = Above(files); var done = new List<(string was, string now)>(); var olds = new List<(string was, string now)>(); bool whole = false, theirs = Hands.Theirs; try
         {
             var plan = new Plan(); foreach (var f in files) if ((to.TrimEnd('\\') + "\\").StartsWith(f.TrimEnd('\\') + "\\", StringComparison.OrdinalIgnoreCase) && Directory.Exists(f)) plan.Missed.Add(new(f, to, unchecked((int)0x8027000A))); else Lay(plan, job, f, to, move, beside); if (!Settle(plan, job)) { job.Stop = true; return false; } bool skipped = plan.Skipped > 0;
             while (true)
@@ -158,7 +159,9 @@ public static partial class Carry
                 if (plan.All.Count > 0)
                 {
                     Note(job, plan.All.Where(t => t.Place != null).Select(t => new Piece('H', t.From, Path.Combine(t.Dir, t.Name!), t.Place!)));
-                    var dirs = new Dictionary<string, IShellItem>(StringComparer.OrdinalIgnoreCase); IShellItem Dir(string d) => dirs.TryGetValue(d, out var i) ? i : dirs[d] = Shell.Item(d); var w = Engine(job, move && files.All(f => string.Equals(Path.GetPathRoot(f), Path.GetPathRoot(to), StringComparison.OrdinalIgnoreCase)) ? null : to, Calm | (plan.All.Any(t => t.Place != null) ? 0u : 0x20000000u), plan.All.Select(t => t.From), o => { foreach (var t in plan.All) One(plan, t.From, t.Dir, i => { if (move) o.MoveItem(i, Dir(t.Dir), t.Name, IntPtr.Zero); else o.CopyItem(i, Dir(t.Dir), t.Name, IntPtr.Zero); }); });
+                    var dirs = new Dictionary<string, IShellItem>(StringComparer.OrdinalIgnoreCase); IShellItem Dir(string d) => dirs.TryGetValue(d, out var i) ? i : dirs[d] = Shell.Item(d); var room = move && files.All(f => string.Equals(Path.GetPathRoot(f), Path.GetPathRoot(to), StringComparison.OrdinalIgnoreCase)) ? null : to;
+                    /* what is plain goes by our own hands, the rest by Windows'. Its own windows keep a list of their own of what can be taken back: what was begun in them is all left to it */ var hands = new Hands(job, room); var rest = theirs ? plan.All : hands.Bring(plan.All, move); if (hands.Done.Count > 0) job.Next();
+                    var w = rest.Count == 0 ? new Witness([]) : Engine(job, hands.Asked ? null : room, Calm | (plan.All.Any(t => t.Place != null) ? 0u : 0x20000000u), plan.All.Select(t => t.From), o => { var kin = new Shell.Kin(); foreach (var t in rest) One(plan, kin, t.From, t.Dir, i => { if (move) o.MoveItem(i, Dir(t.Dir), t.Name, IntPtr.Zero); else o.CopyItem(i, Dir(t.Dir), t.Name, IntPtr.Zero); }); }); w.Done.InsertRange(0, hands.Done);
                     var places = plan.All.Where(t => t.Place != null).ToDictionary(t => t.From, StringComparer.OrdinalIgnoreCase); var waits = new List<(string was, string now, string place)>(); foreach (var d in w.Done) if (places.TryGetValue(d.was, out var t)) waits.Add((d.was, d.now, t.Place!)); else done.Add(d); plan.Missed.AddRange(w.Missed); if (waits.Count > 0) { Note(job, waits.Select(t => new Piece('A', t.was, t.now, t.place))); Changeover(job, waits, move, done, olds, plan.Missed); } /* stopped on the way: no half one stays under its passing name while the first one is there */ foreach (var t in plan.All.Where(t => t.Place != null)) { var half = Path.Combine(t.Dir, t.Name!); if (File.Exists(half) && File.Exists(t.From)) try { File.Delete(half); } catch (Exception x) { App.Note(x); } } Note(job, null);
                 }
                 foreach (var h in plan.Husks) try { Directory.Delete(h, false); } catch { } var bad = Top(plan.Missed, move); if (bad.Count == 0 || job.Stop) { whole = !job.Stop && !skipped; break; }
@@ -174,9 +177,9 @@ public static partial class Carry
     /// <summary>The new files have arrived whole, under passing names. Only now the old ones go into the bin and the new ones take their places.</summary>
     static void Changeover(Job job, List<(string was, string now, string place)> waits, bool move, List<(string was, string now)> done, List<(string was, string now)> olds, List<Miss> missed)
     {
-        var gone = Binned(null, waits.Select(w => w.place).Where(There).ToList(), Calm | Recycle | (dry ? 0u : 0x20000000u)); foreach (var (was, now, place) in waits)
+        var gone = Binned(null, waits.Select(w => w.place).Where(There).ToList(), Calm | Recycle | (dry ? 0u : 0x20000000u)); var bins = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase); foreach (var d in gone.Done) bins.TryAdd(d.was, d.now); foreach (var (was, now, place) in waits)
         {
-            try { if (!There(place)) { File.Move(now, place); done.Add((was, place)); if (gone.Done.FirstOrDefault(d => string.Equals(d.was, place, StringComparison.OrdinalIgnoreCase)) is { now: { Length: > 0 } bin }) olds.Add((place, bin)); continue; } } catch (Exception x) { App.Note(x); }
+            try { if (!There(place)) { File.Move(now, place); done.Add((was, place)); if (bins.GetValueOrDefault(place) is { Length: > 0 } bin) olds.Add((place, bin)); continue; } } catch (Exception x) { App.Note(x); }
             /* the old one would not go: it stays, and so does the one that was to be brought */ int why = gone.Missed.FirstOrDefault(m => string.Equals(m.Path, place, StringComparison.OrdinalIgnoreCase))?.Why ?? unchecked((int)0x80070005); try { if (move) File.Move(now, was); else File.Delete(now); missed.Add(new(was, Path.GetDirectoryName(place)!, why) { Arrived = "" }); } catch (Exception x) { App.Note(x); /* even that does not go: both stay beside each other */ var free = Free(place); try { File.Move(now, free); done.Add((was, free)); } catch { done.Add((was, now)); } }
         }
     }
@@ -187,13 +190,13 @@ public static partial class Carry
     {
         Witness? all = null; for (int i = 0; ; i++)
         {
-            var w = Engine(job, null, flags, files, o => { foreach (var f in files) try { o.DeleteItem(Shell.Item(f), IntPtr.Zero); } catch (Exception x) { App.Note(x); } }, only); if (all == null) all = w; else { all.Done.AddRange(w.Done); all.Missed.AddRange(w.Missed); } if (!w.Refused || job.Stop) return all;
+            var w = Engine(job, null, flags, files, o => { var kin = new Shell.Kin(); foreach (var f in files) try { o.DeleteItem(kin.Item(f), IntPtr.Zero); } catch (Exception x) { App.Note(x); } }, only); if (all == null) all = w; else { all.Done.AddRange(w.Done); all.Missed.AddRange(w.Missed); } if (!w.Refused || job.Stop) return all;
             var out_ = all.Missed.Select(m => m.Path).ToHashSet(StringComparer.OrdinalIgnoreCase); files = files.Where(f => !out_.Contains(f) && There(f)).ToList(); if (files.Count == 0) return all; if (i == 5) { all.Missed.AddRange(files.Select(f => new Miss(f, "", unchecked((int)0x80270035), true))); return all; }
         }
     }
     /** `only`: into the bin or not at all */ static Witness Binned(Job? job, IReadOnlyCollection<string> files, uint flags, bool only = false)
     {
-        if (!dry) return Thrown(job ?? new Job(Job.Sort.Bin, "", files.Count, false), files, flags, only);
+        if (!dry) return Thrown(job ?? new Job(Job.Sort.Bin, "", files.Count), files, flags, only);
         var w = new Witness(new(StringComparer.OrdinalIgnoreCase)); var bin = Path.Combine(Environment.GetEnvironmentVariable("ONYX_HOME")!, "bin"); Directory.CreateDirectory(bin); foreach (var f in files) { var to = Path.Combine(bin, Guid.NewGuid().ToString("N")[..8] + "-" + Path.GetFileName(f)); try { if (Directory.Exists(f)) Directory.Move(f, to); else File.Move(f, to); w.Done.Add((f, to)); } catch (Exception x) { w.Missed.Add(new(f, "", x.HResult, true)); } } return w;
     }
 
@@ -201,15 +204,16 @@ public static partial class Carry
     /// <summary>Has the disc of this file a bin? A stick, a server and a disc without one lose at once what is thrown away there.</summary>
     static bool HasBin(string path) { try { var r = Path.GetPathRoot(path); if (string.IsNullOrEmpty(r) || r.StartsWith(@"\\")) return false; if (dry) return Environment.GetEnvironmentVariable("ONYX_NOBIN") is not { } n || !path.Contains(n); return new DriveInfo(r).DriveType == DriveType.Fixed; } catch { return true; } }
     /** the bin takes neither this name nor so much */ static bool TooMuch(int why) => why is unchecked((int)0x80270035) or unchecked((int)0x80270036) or unchecked((int)0x80270037) or unchecked((int)0x80270038) or unchecked((int)0x8027003a);
+    /** the folder all of them lie in, or nothing */ static string Above(IEnumerable<string> files) { try { var l = files.Take(200).Select(f => Path.GetDirectoryName(f.TrimEnd('\\')) ?? "").Distinct(StringComparer.OrdinalIgnoreCase).Take(2).ToList(); return l.Count == 1 ? l[0] : ""; } catch { return ""; } }
     static void Gone(IReadOnlyCollection<string> files, bool forGood)
     {
         var binned = new List<(string was, string now)>(); var way = files.GroupBy(f => !forGood && HasBin(f)).ToDictionary(g => g.Key, g => g.ToList()); var sure = way.GetValueOrDefault(false) ?? new(); var bin = way.GetValueOrDefault(true) ?? new(); if (sure.Count > 0 && !Questions.Forever(sure, !forGood)) { sure.Clear(); if (bin.Count == 0) return; }
-        var job = Jobs.Begin(bin.Count > 0 ? Job.Sort.Bin : Job.Sort.Delete, "", files.Count); try
+        var job = Jobs.Begin(bin.Count > 0 ? Job.Sort.Bin : Job.Sort.Delete, "", files.Count); job.From = Above(files); try
         {
             while (true)
             {
                 var missed = new List<Miss>(); if (bin.Count > 0) { var w = Binned(job, bin, 0x40 | 0x20000000 | 0x200 | NoErrors | Silent | Raise | Recycle | Warn, true); binned.AddRange(w.Done.Where(d => d.now != "")); var much = w.Missed.Where(m => TooMuch(m.Why)).Select(m => m.Path).Where(There).ToList(); missed.AddRange(w.Missed.Where(m => !TooMuch(m.Why))); if (much.Count > 0 && !job.Stop) { job.Asking = true; if (Questions.Forever(much, true)) sure.AddRange(much); job.Asking = false; } }
-                if (sure.Count > 0 && !job.Stop) { var w = Engine(job, null, 0x200 | Quiet | NoErrors | Silent | Raise, sure, o => { foreach (var f in sure) if (There(f)) try { o.DeleteItem(Shell.Item(f), IntPtr.Zero); } catch (Exception x) { missed.Add(new(f, "", x.HResult, true)); } }); missed.AddRange(w.Missed); }
+                if (sure.Count > 0 && !job.Stop) { var rest = new Hands(job).Drop(sure); if (rest.Count > 0 && !job.Stop) { if (rest.Count < sure.Count) job.Next(); var w = Engine(job, null, 0x200 | Quiet | NoErrors | Silent | Raise, rest, o => { var kin = new Shell.Kin(); foreach (var f in rest) if (There(f)) try { o.DeleteItem(kin.Item(f), IntPtr.Zero); } catch (Exception x) { missed.Add(new(f, "", x.HResult, true)); } }); missed.AddRange(w.Missed); } }
                 var bad = Top(missed.Where(m => There(m.Path)).ToList(), true); if (bad.Count == 0 || job.Stop) break; job.Asking = true; bool again = Questions.Missed(job.Kind, bad); job.Asking = false; if (!again) { job.Left = bad.Count; break; } job.Next(); bool Was(List<string> l, string p) => l.Any(f => string.Equals(f, p, StringComparison.OrdinalIgnoreCase) || p.StartsWith(f.TrimEnd('\\') + "\\", StringComparison.OrdinalIgnoreCase)); var a = bad.Where(m => Was(sure, m.Path)).Select(m => m.Path).ToList(); bin = bad.Select(m => m.Path).Except(a).ToList(); sure = a;
             }
         }

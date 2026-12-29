@@ -13,7 +13,7 @@
     <TieredPGO>false</TieredPGO>
     <TieredCompilationQuickJitForLoops>true</TieredCompilationQuickJitForLoops>
     <NoWarn>CA1416;CS0649;CS0169;WFO0003</NoWarn>
-    <Version>1.0.0</Version>
+    <Version>1.1.0</Version>
     <Product>Onyx</Product>
     <Company>Onyx</Company>
     <AssemblyTitle>Onyx</AssemblyTitle>

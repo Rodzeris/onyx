@@ -212,6 +212,7 @@ Groti	Çal
 Groti kitą	Sıradaki olarak çal
 Grotuvas	Oynatıcı
 Grotuvas juostoje	Görev çubuğunda oynatıcı
+Tik muzikos programos ir svetainės	Yalnızca müzik uygulamaları ve siteleri
 Grotuvo plotis	Oynatıcı genişliği
 Grotuvo šviesa	Oynatıcı ışığı
 Grąžinta	Geri getirildi
@@ -1303,6 +1304,7 @@ Grūdėtumas	Gren
 Be spalvos	Ton yok
 Kadrai per sekundę	Saniyedeki kare sayısı
 Ilsėtis, kai žaidžiama	Oyun oynarken duraklat
+Sustoti, kai langai dengia didžiąją dalį	Pencereler çoğunu kapladığında durdur
 Vienas vaizdas per visus ekranus	Tüm ekranlarda tek görüntü
 Šis fonas jau pridėtas	Bu duvar kâğıdı zaten ekli
 Pridėti šį foną	Bu duvar kâğıdını ekle
@@ -1488,3 +1490,110 @@ Tik pagrindiniame	Yalnızca ana ekranda
 Failo duomenys prie pelės	İşaretçinin yanında dosya bilgileri
 Dydis virš langų	Pencerelerin üstündeki boyut
 Sumažėjimo delsa	Küçülmeden önceki gecikme
+Bendrinti	Paylaş
+Šoninė juosta	Gezinti bölmesi
+Ctrl+X	Ctrl+X
+Ctrl+B	Ctrl+B
+Ctrl+N	Ctrl+N
+Rodyti vaizdus	Görüntüleri göster
+Slėpti vaizdus	Görüntüleri gizle
+Juostos forma	Görev çubuğu biçimi
+Plaukianti	Yüzen
+Per visą plotį	Tam genişlik
+Juostos lygiavimas	Görev çubuğu hizalaması
+Aplink grotuvą	Oynatıcının çevresinde
+Centre	Orta
+Kairėje	Sol
+Juostos pagrindas	Görev çubuğu arka planı
+Vientisas	Düz
+Valdikliai	Pencere öğeleri
+Orai	Hava durumu
+Laikmatis	Zamanlayıcı
+Darbai	Yapılacaklar
+Laikas baigėsi	Süre doldu
+Giedra	Açık
+Mažai debesuota	Parçalı bulutlu
+Debesuota	Bulutlu
+Toks miestas nerastas	Şehir bulunamadı
+Nėra interneto ryšio	İnternet bağlantısı yok
+Kita nuotrauka	Başka fotoğraf
+Kitas miestas	Başka şehir
+Pašalinti atliktus	Tamamlananları kaldır
+Miestas siunčiamas tik į open-meteo.com	Şehir yalnızca open-meteo.com'a gönderilir
+Įveskite miestą	Şehir girin
+Jaučiasi kaip {0}	Hissedilen {0}
+Naujas darbas	Yeni görev
+Rodyti juostoje	Çubukta göster
+Rodyti darbalaukyje	Masaüstünde göster
+Susiliejimas su fonu	Arka planla kaynaşma
+Orų nuotaika	Hava durumu atmosferi
+Pagal orą	Havaya göre
+Įveskite miestą orų valdiklyje (Win+W)	Hava durumu pencere öğesinde bir şehir girin (Win+W)
+Židinys	Şömine Başında
+Rami naktis	Sessiz Gece
+Po lietaus	Yağmurdan Sonra
+Vasaros stotelė	Yaz İstasyonu
+Viršukalnė	Zirve
+Ataskaitos „Microsoft“	Microsoft'a gönderilen raporlar
+Dalies pakeisti Windows neleido.	Windows bir kısmının değiştirilmesine izin vermedi.
+Dalis Windows dalių liko išjungta: Windows neleido jų pakeisti.	Windows'un bazı bölümleri hâlâ kapalı: Windows geri açılmalarına izin vermedi.
+Dalis įsigalios kitą kartą prisijungus.	Bir kısmı bir sonraki oturum açışınızda geçerli olur.
+Dar įjungta	Hâlâ açık
+Gilesni meniu atsiveria beveik iškart, o ne po 0,4 s.	Alt menüler 0,4 sn sonra değil, neredeyse anında açılır.
+Greitis akiai	Gözle görülür hız
+Internetas Windows paieškoje	Windows aramasında web sonuçları
+Išjungus procesorius įsibėgėja greičiau, bet labiau šyla ir ūžia.	Kapatıldığında işlemci daha çabuk hızlanır, ancak daha çok ısınır ve daha gürültülü çalışır.
+Išjungė Onyx	Onyx'in kapattığı
+Judesiai programose ir Onyx	Uygulamalarda ve Onyx'te hareket
+Jūsų kompiuteris nebedalys naujinimų kitiems. Pats juos gaus kaip visada.	Kapatıldığında bilgisayarınız güncelleştirmeleri başkalarına aktarmaz. Kendininkileri her zamanki gibi alır.
+Jų atmintis	Kullandıkları bellek
+Kam reikia administratoriaus, liko kaip buvo.	Yönetici gerektirenler olduğu gibi bırakıldı.
+Kas dirba fone	Arka planda çalışanlar
+Keičiama	Değiştiriliyor
+Kiek lengvinti	Ne kadar hafif
+Langai atsiveria ir užsiveria iškart. Onyx juda kaip anksčiau.	Kapatıldığında pencereler anında açılır ve kapanır. Onyx eskisi gibi hareket eder.
+Langų ir meniu animacija	Pencere ve menü animasyonu
+Lieka paleista ir uždaryta. Išjungus pirmą kartą atsivers lėčiau ir rašys, kad yra valdoma.	Edge, siz kapattıktan sonra da çalışmayı sürdürür. Bu seçenek kapalıyken ilk seferde daha yavaş açılır ve yönetildiğini belirtir.
+Mažiau darbo vaizdo plokštei. Onyx stiklas lieka.	Kapatıldığında ekran kartının işi azalır. Onyx'in camı kalır.
+Mažiau kadrų fonui, valdikliams ir muzikos šviesai, mažesnė paveikslėlių atsarga aplankuose.	Duvar kağıdı, pencere öğeleri ve müzik ışığı için daha az kare, klasörlerde bellekte tutulan daha az resim.
+Meniu delsa	Menü gecikmesi
+Naudojimo duomenų tarnyba ir jos užduotys. Reikalinga tik „Windows Insider“.	Kullanım verileri hizmeti ve görevleri. Yalnızca Windows Insider programı için gerekir.
+Naujinimų siuntimas kitiems	Güncelleştirmeleri diğer bilgisayarlara gönderme
+Nepavyko užsirašyti, kaip buvo, todėl niekas nepakeista.	Önceki durum kaydedilemedi, bu yüzden hiçbir şey değiştirilmedi.
+Nereikalingos Windows dalys jau išjungtos.	Windows'un ihtiyaç duymadığınız bölümleri zaten kapalı.
+Onyx turi savo. Windows valdikliai veikia fone, net kai jų nematyti.	Onyx'in kendi öğeleri var. Windows'unkiler siz görmeseniz de arka planda çalışır.
+Paleidimo delsa	Başlangıç gecikmesi
+Paleidžiama su Windows	Windows ile başlayanlar
+Palengvinti	Hafiflet
+Palengvinti Windows	Windows'u hafiflet
+Pasiūlymai ir reklama	Öneriler ve reklamlar
+Peržiūri visas programas ir ilgai naudoja diską. Didįjį atnaujinimą Windows gali pasiūlyti vėliau.	Tüm uygulamalarınızı inceler ve diski uzun süre meşgul eder. Kapatıldığında Windows bir sonraki büyük güncelleştirmeyi daha geç sunabilir.
+Procesai fone	Arka plan işlemleri
+Sparta	Hız
+Stiprus	Güçlü
+Suderinamumo tikrinimas	Uyumluluk denetimi
+Sustoja ir Onyx valdikliai bei gyvas fonas. Tik silpniems kompiuteriams.	Kapatıldığında Onyx'in pencere öğeleri ve canlı duvar kağıdı da durur. Yalnızca zayıf bilgisayarlar için.
+Taupymas prijungus prie tinklo	Prize takılıyken güç tasarrufu
+Tą patį daro ir Onyx	Bunu Onyx de yapıyor
+Visada	Her zaman
+Win + G nebeįrašys. Ekraną filmuoja Onyx.	Kapatıldığında Win + G artık kayıt yapmaz. Ekranı Onyx kaydeder.
+Windows gali būti lengvesnis	Windows daha hafif olabilir
+Windows lengvas	Windows hafif
+Windows paieška fone laiko naršyklę. Failų ir programų paieška lieka.	Windows araması arka planda bir tarayıcı çalıştırır. Dosya ve uygulama araması kalır.
+Windows pati atsiunčia siūlomas programas, patarimus ir skelbimus.	Windows önerilen uygulamaları, ipuçlarını ve reklamları kendiliğinden getirir.
+Windows su programomis palaukia po prisijungimo. Lėtam diskui tai padeda.	Windows, uygulamalarınızı başlatmadan önce biraz bekler. Bu, yavaş disklere yardımcı olur.
+Windows valdikliai	Windows pencere öğeleri
+be vaizdo plokštės	ekran kartı yok
+lėtas diskas	yavaş disk
+vaizdo plokštė procesoriuje	işlemcide tümleşik grafik
+{0} branduolys|{0} branduoliai|{0} branduolių	{0} çekirdek|{0} çekirdek
+{0}: pakanka švelnaus rinkinio	{0}: ılımlı set yeterli
+{0}: silpnas, taupoma viskas, kas galima	{0}: zayıf, mümkün olan her şeyden tasarruf edilir
+{0}: stiprus, nieko netaupoma	{0}: güçlü, hiçbir şeyden tasarruf edilmez
+{0}: verta stipraus rinkinio	{0}: güçlü seti seçmeye değer
+{0}: vidutinis, taupoma šiek tiek	{0}: orta, biraz tasarruf edilir
+Švelnus	Ilımlı
+Žaidimų įrašymas fone	Arka planda oyun kaydı
+„Edge“ fone	Arka planda Edge
+Pamiršti miestą	Şehri unut
+Veikia Onyx sistema	Onyx çalışıyor

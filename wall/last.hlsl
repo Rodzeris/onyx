@@ -212,6 +212,11 @@ LAST(ps_photo0, photo, movedPhoto, false, false, false, false) LAST(ps_photo0h, 
 LAST(ps_photo1, photo, movedPhoto, true, false, false, false) LAST(ps_photo1h, photo, movedPhoto, true, false, false, true)
 LAST(ps_photo2, photo, movedPhoto, false, true, false, false) LAST(ps_photo2h, photo, movedPhoto, false, true, false, true)
 LAST(ps_photo3, photo, movedPhoto, false, false, true, false)
+/* the camera moves through the picture: how far each point is shifted by its depth is smooth, so it is worked out at half the size (ps_where) and only looked up here */
+float2 ps_where(V v) : SV_Target { return place(v.uv) - (crop.xy + v.uv * crop.zw); }
+float4 rideOf(V v, uniform bool MOVES, uniform bool RICH, uniform bool HARD) { float gl = 0; float2 s = crop.xy + v.uv * crop.zw + tmpT.SampleLevel(lin, v.uv, 0).xy; float3 c = finish(MOVES ? movedPhoto(s, gl) : photo(s), v.uv, v.pos.xy, gl, MOVES, RICH, HARD); return float4(c, 1); }
+#define RIDE(name, M, R, H) float4 name(V v) : SV_Target { return rideOf(v, M, R, H); }
+RIDE(ps_ride0, false, false, false) RIDE(ps_ride1, true, false, false) RIDE(ps_ride2, false, false, true) RIDE(ps_ride3, true, false, true) RIDE(ps_ride4, false, true, false) RIDE(ps_ride5, true, true, false)
 LAST(ps_film, film, movedFilm, true, true, true, false)
 LAST(ps_film0, film, movedFilm, false, false, false, false) LAST(ps_film0h, film, movedFilm, false, false, false, true)
 /* the bare film, small, to be made soft */
@@ -265,8 +270,9 @@ void pane(float4 A, float2 uv, float much, float3 mean, inout float3 m, inout fl
   float a = win.x / win.y, cover = saturate(A.w), wet = saturate(-A.z * 3); float2 n = A.xy / max(cover, .02); float3 fog = round_(small_, crop.xy + uv * crop.zw, para.zw); float hazy = saturate(.35 + .75 * much), k = 1 - hazy * (1 - wet * .92); m = k; add = lerp(fog, fog * .86 + mean * .10 + .004, .7) * (1 - k);
   [branch] if (cover > .004) { float r = length(n); float2 look_ = saturate(uv - n * float2(.17 / a * 1.5, .21) + float2(0, -.02)); float3 in_ = small_.SampleLevel(lin, crop.xy + look_ * crop.zw, 0).rgb * 1.10; in_ *= (1 - .80 * smoothstep(.60, 1.02, r)) * (1.02 + .42 * n.y); in_ += mean * .05 * smoothstep(.2, .9, n.y); m *= 1 - cover; add = add * (1 - cover) + in_ * cover; }
 }
-Two ps_lay(V v) {
-  Two o; o.m = 1; o.a = float4(0, 0, 0, 1); float2 uv = v.uv, s = place(uv); float w = areaOf(uv, s); uint kind = (uint)(l5.x + .5); [branch] if (w < .003) return o;
+/* K: which kind, when it is known beforehand: then only that one is compiled in. 0: any */
+Two layOf(V v, uniform uint K, uniform bool REST /* as it is where nothing flies just now */) {
+  Two o; o.m = 1; o.a = float4(0, 0, 0, 1); float2 uv = v.uv, s = place(uv); float w = areaOf(uv, s); uint kind = K ? K : (uint)(l5.x + .5); [branch] if (w < .003) return o;
   float t = l4.w, a = win.x / win.y, much = l0.x; float3 mean = float3(air.zw, water.z), b = small_.SampleLevel(lin, s, 0).rgb * day.rgb; float l = lum(b); float3 m = 1, c = 0, lit = lerp(1, saturate(mean / max(max(mean.r, max(mean.g, mean.b)), .02)), .45); float up = .25 + .75 * day.w;
   [branch] if (kind == 46) { /* the side of a ring that looks at the light shines, the other one is dark */ float2 g = slopes(uv); g /= 1 + length(g) * 1.1; float q = dot(g, float2(-.42, -.90)); m = 1 + clamp(q, -.8, 1.2) * .62 * much; c = lit * (.03 + .55 * l + .10 * up) * pow(saturate(q * 1.15 - .10), 2) * much * 1.6; }
   else if (kind == 43) {
@@ -276,7 +282,7 @@ Two ps_lay(V v) {
   else if (kind == 45) {
     float4 P = prepT.SampleLevel(lin, s, 0); float k = P.a; float2 p = float2(s.x * src.x / src.y, s.y); float2x2 R = turn_(l3.w * .5); p = mul(p, R); float2 q = p * float2(8.5, 3.0) / l0.y; float w1 = noise(q * .55 + float2(3, t * .16)); float2 q2 = q + float2((w1 - .5) * 2.4, t * .40); float n = fbm(q2), n2 = fbm(q2 * float2(1.7, 1.35) + float2((n - .5) * 2.6 + 9, t * .27)); float thread = pow(saturate(1 - abs(2 * n - 1) * 1.15), 2.6); float d = saturate(thread * smoothstep(.22, .70, n2) * 1.1 + .30 * smoothstep(.42, .85, n2)) * k * (1 - .60 * P.g) * (.45 + 1.35 * much); d = saturate(d) * .85; float3 tone = lerp(mean, .34 + .5 * l, .55) * (.55 + .9 * up); m = 1 - d * .85; c = tone * d; }
   else {
-    float4 A = airT.SampleLevel(lin, uv, 0); float g2 = 0, glow = 0; [branch] if (kind == 1 && lamp.x > 0) { float wa = wallAspect(); float2 g = onWall(uv); glow = lampAt(float2(g.x * wa, g.y), wa, g2); }
+    float4 A = (REST ? 0 : airT.SampleLevel(lin, uv, 0)); float g2 = 0, glow = 0; [branch] if (kind == 1 && lamp.x > 0) { float wa = wallAspect(); float2 g = onWall(uv); glow = lampAt(float2(g.x * wa, g.y), wa, g2); }
     [branch] if (kind == 5) { pane(A, uv, much, mean, m, c); c += lit * max(A.z, 0) * (.05 + .55 * up); }
     else if (kind == 4) { float3 mc = lit * (mean * 1.5 + .035); float k = A.x * much * .85; [branch] if (l5.z > 2.5) k *= lerp(.30, 1.22, sqrt(1 - depthMap.SampleLevel(lin, s, 0))); /* it thickens with distance */ float3 veil_ = b * .55 + mc * .5; float3 z = step(mc, veil_); m = lerp(1, z * .55, k); c = lerp(mc, mc * .5, z) * k; }
     else if (kind == 48) { m *= 1 - saturate(A.a); c = A.rgb; }
@@ -301,6 +307,7 @@ Two ps_lay(V v) {
   uint bl = (uint)(l3.z + .5); float cover_ = 1 - saturate(lum(m)); [branch] if (bl == 1) m = max(m, 1); else if (bl == 2) { m = 1 - saturate(c) * .85; c *= .85; } else if (bl == 3) { m = min(m, 1) * (1 - saturate(lum(c) * 1.6 + cover_) * .75); c = 0; }
   m = lerp(1, m, w); c *= w; o.m = float4(m, 1); o.a = float4(c, lum(m)); return o;
 }
+Two ps_lay(V v) { return layOf(v, 0, false); }
 
 /* ---- things that stand in the picture: drawn last, only where they are, at the full sharpness of the screen ---- */
 struct Q { float4 pos : SV_Position; float2 uv : TEXCOORD0; float2 q : TEXCOORD1; };
@@ -335,3 +342,31 @@ float4 ps_turn(V v) : SV_Target {
   [branch] if (how == 3) { /* we go through the old one into the new one */ float2 q = uv - .5; float z0 = 1 + .34 * e, z1 = 1 + .10 * (1 - e) * (1 - e); float3 o = 0, w = 0; float j = ign_(v.pos.xy); float bl = .030 * sin(PI * k); [loop] for (int i = 0; i < 5; i++) { float r = 1 - bl * (i + j) / 5; o += pic.SampleLevel(lin, .5 + q / z0 * r, 0).rgb; w += small_.SampleLevel(lin, .5 + q / z1 * r, 0).rgb; } float d = dot(q, q); float m = smoothstep(0, 1, saturate(e * 1.5 - .25 - (d - .15) * .5)); return float4(lerp(o, w, m) / 5 + grain(v.pos.xy, seed) / 255, 1); }
   /* one melts into the other, the light places first */ float3 o = pic.SampleLevel(lin, uv, 0).rgb, w = small_.SampleLevel(lin, uv, 0).rgb; float l = dot(w, float3(.3, .59, .11)); float m = smoothstep(0, 1, saturate(e * 1.35 - .35 * (1 - l) + (.175 * (1 - l)) * 0)); m = lerp(m, e, .5); m = k >= 1 ? 1 : m; return float4(toS(lerp(toLin(o), toLin(w), m)) + grain(v.pos.xy, seed) / 255, 1);
 }
+/* ---- a soft scene, with or without drops on the glass. The scene is small and blurred, so its colours are worked out once at its own size (ps_ground); on the display only the points under a drop or a wet trail need all of it again (ps_glass), the others are one look into that small picture ---- */
+float3 seen(float4 A, float2 uv, uniform bool WET) {
+  float3 S = shadeT.SampleLevel(lin, uv, 0).rgb, c = pic.SampleLevel(lin, place(uv), 0).rgb * day.rgb; c = c * S.r + lampC.rgb * (S.g * (.4 + lum(c)));
+  [branch] if (l5.x > 4.5) { float3 mean = float3(air.zw, water.z), m = 1, a = 0; pane(A, uv, l0.x, mean, m, a); if (WET) a += lerp(1, saturate(mean / max(max(mean.r, max(mean.g, mean.b)), .02)), .45) * max(A.z, 0) * (.05 + .55 * (.25 + .75 * day.w)); c = c * m + a; }
+  c = max(float3(dot(m0.xyz, c), dot(m1.xyz, c), dot(m2.xyz, c)), 0) * S.b; float h = max(c.r, max(c.g, c.b)); [branch] if (h > 1) { float r = 1 / h; c = lerp(c * r, 1, saturate((h - 1) * .18)); }
+  float3 o = toS(c); [branch] if (on.z > 0) o = lut.SampleLevel(lin, saturate(o) * (31 / 32.0) + .5 / 32, 0).rgb; return o;
+}
+float4 ps_ground(V v) : SV_Target { return float4(seen(0, v.uv, false), 1); }
+float4 ps_glass(V v) : SV_Target { float4 A = airT.SampleLevel(lin, v.uv, 0); float3 o; [branch] if (max(A.w, abs(A.z)) < .001) o = tmpT.SampleLevel(lin, v.uv, 0).rgb; else o = seen(A, v.uv, true); return float4(o + grain(v.pos.xy, win.w) / 255, 1); }
+/* ---- two sheets: the picture stands on one, drawn once and as fine as the display; what moves over it stands on this one, clear everywhere else. The compositor lays them together as they are written for the screen (it knows nothing of light), so for every point it is worked out what the picture there says now (B) and what it shall say (T): B * (1 - a) + c = T ---- */
+Texture2D<float4> shade0T : register(t25); /* lamp and corners as they are on the lower sheet */
+float3 told(float3 c, float3 S, float glint, float3 m, float3 a) {
+  c *= day.rgb; float l = lum(c); c = c * S.r + lampC.rgb * (S.g * (.4 + l)); c += glint * (float3(air.zw, water.z) * 1.4 + .05) * (.3 + 2.2 * l); c = c * m + a; c = max(float3(dot(m0.xyz, c), dot(m1.xyz, c), dot(m2.xyz, c)), 0) * S.b;
+  float h = max(c.r, max(c.g, c.b)); [branch] if (h > 1) { float r = 1 / h; c = lerp(c * r, 1, saturate((h - 1) * .18)); } float3 o = toS(c); [branch] if (on.z > 0) o = lut.SampleLevel(lin, saturate(o) * (31 / 32.0) + .5 / 32, 0).rgb; return saturate(o);
+}
+float4 liveOf(V v, uniform int K /* a single layer is worked out right here, K as above; -1: they are in two surfaces already, or there is none */) {
+  float2 uv = v.uv, s = crop.xy + uv * crop.zw; float3 S = shadeT.SampleLevel(lin, uv, 0).rgb, S0 = shade0T.SampleLevel(lin, uv, 0).rgb, m = 1, a = 0, n = 1, b = 0; if (K >= 0) { /* what of it stands still is on the lower sheet: where nothing flies there is nothing to do */ const bool still = K == 1 || K == 2 || K == 3 || K == 5 || K == 7 || K == 9 || K == 10 || K == 12 || K == 13; [branch] if (still && on.x < .5) { float4 A = abs(airT.SampleLevel(lin, uv, 0)); float3 g = abs(S - S0); if (max(max(max(A.r, A.g), max(A.b, A.a)), max(g.r, max(g.g, g.b)) * .5) < .0008) return 0; } Two z = layOf(v, (uint)K, false); m = z.m.rgb; a = z.a.rgb; if (still) { Two y = layOf(v, (uint)K, true); n = y.m.rgb; b = y.a.rgb; } } else [branch] if (on.y > 0) { m = mulT.SampleLevel(lin, uv, 0).rgb; a = addT.SampleLevel(lin, uv, 0).rgb; }
+  float w = 0, glint = 0; [branch] if (on.x > .5) { float4 F = fieldT.SampleLevel(lin, uv, 0), G = turnT.SampleLevel(lin, uv, 0); w = saturate(max(length(F.xy * win.xy) * 1.5, max(max(F.z, G.y), G.z) * 24)); }
+  float3 d = max(abs(n - m), abs(a - b)), e = abs(S - S0); [branch] if (max(max(d.r, max(d.g, d.b)), max(e.r, max(e.g, e.b))) < .0012 && w < .002) return 0;
+  float3 P = pic.SampleLevel(lin, s, log2(max(1, src.y * crop.w / win.y))).rgb, C = P; [branch] if (w >= .002) { float3 q = movedPhoto(s, glint); C = lerp(P, q, saturate(w * 4)); }
+  float3 T = told(C, S, glint, m, a), B = told(P, S0, 0, n, b); float3 r = (T + .004) / (B + .004); float k = saturate(lum(m) * S.r / max(lum(n) * S0.r, .05)) * pow(max(lum(T) + .01, 1e-4) / (lum(B) + .01), -1.4); k = saturate(min(k, min(r.r, min(r.g, r.b)))) * (1 - w);
+  float3 c = T - B * k; return float4(max(c + grain(v.pos.xy, win.w) / 255 * saturate((1 - k) * 60 + lum(c) * 200), 0), 1 - k);
+}
+float4 ps_live(V v) : SV_Target { return liveOf(v, -1); }
+#define OVER(name, K) float4 name(V v) : SV_Target { return liveOf(v, K); }
+OVER(ps_over0, 0) OVER(ps_over1, 1) OVER(ps_over2, 2) OVER(ps_over3, 3) OVER(ps_over4, 4) OVER(ps_over5, 5) OVER(ps_over6, 6) OVER(ps_over7, 7) OVER(ps_over8, 8) OVER(ps_over9, 9) OVER(ps_over10, 10) OVER(ps_over11, 11) OVER(ps_over12, 12) OVER(ps_over13, 13)
+#define LAY(name, K) Two name(V v) { return layOf(v, K, false); }
+/* the same for what goes into two surfaces */ LAY(ps_lay1, 1) LAY(ps_lay2, 2) LAY(ps_lay3, 3) LAY(ps_lay4, 4) LAY(ps_lay5, 5) LAY(ps_lay7, 7) LAY(ps_lay8, 8) LAY(ps_lay9, 9) LAY(ps_lay10, 10) LAY(ps_lay12, 12) LAY(ps_lay13, 13) LAY(ps_lay43, 43) LAY(ps_lay45, 45) LAY(ps_lay46, 46)

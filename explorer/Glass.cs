@@ -24,23 +24,23 @@ public static unsafe class Glass
         var soft = small; int rad = Math.Max(2, (int)(7 * s)); for (int i = 0; i < 3; i++) { soft = Row(soft, sw, sh, rad); soft = Turn(Row(Turn(soft, sw, sh), sh, sw, rad), sh, sw); }
         var bent = small; for (int i = 0; i < 2; i++) { bent = Row(bent, sw, sh, 1); bent = Turn(Row(Turn(bent, sw, sh), sh, sw, 1), sh, sw); }
         double pw = w - pad * 2, ph = h - pad * 2, cx = w / 2.0, cy = h / 2.0, rim = 11 * s, t0 = tone?.B ?? 16, t1 = tone?.G ?? 13, t2 = tone?.R ?? 14; var o2 = new byte[w * h * 4]; radius *= s;
-        double[] ink = tone == null ? [Theme.Shade(0).B * .9, Theme.Shade(0).G * .9, Theme.Shade(0).R * .9] : [12 + t0 * .1, 11 + t1 * .1, 12 + t2 * .1];
+        double[] ink = tone == null ? [Theme.Shade(.035).B, Theme.Shade(.035).G, Theme.Shade(.035).R] : [12 + t0 * .1, 11 + t1 * .1, 12 + t2 * .1];
         Parallel.For(0, h, y =>
         {
             Span<double> c = stackalloc double[3], f = stackalloc double[3];
             for (int x = 0; x < w; x++)
             {
                 double px = x + .5 - cx, py = y + .5 - cy, qx = Math.Abs(px) - pw / 2 + radius, qy = Math.Abs(py) - ph / 2 + radius, mx = Math.Max(qx, 0), my = Math.Max(qy, 0), len = Math.Sqrt(mx * mx + my * my), d = len + Math.Min(Math.Max(qx, qy), 0) - radius; int o = (y * w + x) * 4;
-                double inside = Math.Clamp(.5 - d, 0, 1), sd = Shadow(px, py - 9 * s, pw, ph, radius), shade = .42 * Math.Exp(-Math.Pow(Math.Max(sd + 6 * s, 0) / (15 * s), 2)) + .2 * Math.Exp(-Math.Pow(Math.Max(d, 0) / (3 * s), 2)); if (shade < .003 && inside <= 0) continue;
+                double inside = Math.Clamp(.5 - d, 0, 1), sd = Shadow(px, py - 9 * s, pw, ph, radius), shade = .36 * Math.Exp(-Math.Pow(Math.Max(sd + 6 * s, 0) / (17 * s), 2)) + .12 * Math.Exp(-Math.Pow(Math.Max(d, 0) / (2.5 * s), 2)); if (shade < .003 && inside <= 0) continue;
                 double nx, ny; if (len > 0) { nx = mx / len * Math.Sign(px); ny = my / len * Math.Sign(py); } else if (qx > qy) { nx = Math.Sign(px); ny = 0; } else { nx = 0; ny = Math.Sign(py); }
                 double b = 0, g = 0, r = 0;
                 if (inside > 0)
                 {
                     double e = Math.Clamp(1 + d / rim, 0, 1), lens = e * e * e, push = -lens * 26 * s; Sample(soft, sw, sh, x / (double)K, y / (double)K, c); Sample(bent, sw, sh, (x + nx * push) / K, (y + ny * push) / K, f);
-                    double k = Math.Min(1, e * 1.5) * .75; for (int i = 0; i < 3; i++) c[i] += (f[i] - c[i]) * k; double l = c[0] * .11 + c[1] * .59 + c[2] * .3; for (int i = 0; i < 3; i++) c[i] = Math.Max(0, l + (c[i] - l) * 1.45);
-                    double dark = .66 - .36 * lens; for (int i = 0; i < 3; i++) c[i] = Math.Min(c[i], 210) * (1 - dark) + ink[i] * dark;
+                    double k = Math.Min(1, e * 1.5) * .75; for (int i = 0; i < 3; i++) c[i] += (f[i] - c[i]) * k; double l = c[0] * .11 + c[1] * .59 + c[2] * .3; for (int i = 0; i < 3; i++) c[i] = Math.Max(0, l + (c[i] - l) * 1.2);
+                    /* what lies behind only breathes through: the words come first */ double dark = .84 - .14 * lens, high = Math.Clamp(1 - (py + ph / 2) / (190 * s), 0, 1), lift = 11 * high * high; for (int i = 0; i < 3; i++) c[i] = Math.Min(c[i], 210) * (1 - dark) + ink[i] * dark;
                     /* light from above lands on the upper edge and comes out, weaker, at the lower one */
-                    double line = Math.Clamp(1 - Math.Abs(d + .75 * s) / (.8 * s), 0, 1), lit = .12 + .42 * Math.Pow(Math.Max(0, -ny * .85 - nx * .4), 1.4) + .16 * Math.Pow(Math.Max(0, ny * .8 + nx * .5), 2), add = line * lit * 255 + lens * 9; b = c[0] + add; g = c[1] + add; r = c[2] + add;
+                    double line = Math.Clamp(1 - Math.Abs(d + .75 * s) / (.8 * s), 0, 1), lit = .075 + .15 * Math.Pow(Math.Max(0, -ny * .85 - nx * .4), 1.4) + .03 * Math.Pow(Math.Max(0, ny * .8 + nx * .5), 2), add = line * lit * 255 + lens * 3 + lift; b = c[0] + add; g = c[1] + add; r = c[2] + add;
                 }
                 double grain = ((x * 73856093 ^ y * 19349663) & 255) / 255.0 - .5; double a = inside + (1 - inside) * shade;
                 o2[o] = Byte(b * inside + grain * inside); o2[o + 1] = Byte(g * inside + grain * inside); o2[o + 2] = Byte(r * inside + grain * inside); o2[o + 3] = Byte(a * 255); if (o2[o] > o2[o + 3]) o2[o] = o2[o + 3]; if (o2[o + 1] > o2[o + 3]) o2[o + 1] = o2[o + 3]; if (o2[o + 2] > o2[o + 3]) o2[o + 2] = o2[o + 3];

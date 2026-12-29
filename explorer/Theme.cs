@@ -19,7 +19,7 @@ public static class Theme
     public static void Read()
     {
         try { var f = Path.Combine(Home, "theme.txt"); kept = File.Exists(f) ? File.ReadAllLines(f).Select(l => l.Split('=', 2)).Where(p => p.Length == 2).GroupBy(p => p[0].Trim()).ToDictionary(g => g.Key, g => g.Last()[1].Trim()) : new(); } catch (Exception x) { App.Note(x); return; }
-        Look.Accent = Colour(kept.GetValueOrDefault("accent")) ?? Look.SystemAccent(); Ground = Colour(kept.GetValueOrDefault("ground")) ?? Kind.Hex(0x141416); Tint = Part("tint", 0); Light = Part("light", .4); See = Part("glass", .4); Style = kept.GetValueOrDefault("style", "graphite"); Folders = kept.GetValueOrDefault("folders", "kind"); Motion = kept.GetValueOrDefault("motion", "full");
+        /* as it comes: the theme Graphite */ Look.Accent = Colour(kept.GetValueOrDefault("accent", "C9CCD3")) ?? Look.SystemAccent(); Ground = Colour(kept.GetValueOrDefault("ground")) ?? Kind.Hex(0x141416); Tint = Part("tint", 0); Light = Part("light", .4); See = Part("glass", .4); Style = kept.GetValueOrDefault("style", "graphite"); Folders = kept.GetValueOrDefault("folders", "kind"); Motion = kept.GetValueOrDefault("motion", "full");
     }
     /// <summary>The file is looked at whenever it is written; the accent of Windows is followed too.</summary>
     public static void Watch(System.Windows.Threading.Dispatcher d)
@@ -33,6 +33,12 @@ public static class Theme
     static Color Mix(Color a, Color b, double k) => Color.FromRgb((byte)(a.R + (b.R - a.R) * k), (byte)(a.G + (b.G - a.G) * k), (byte)(a.B + (b.B - a.B) * k));
     /// <summary>The ground with the chosen amount of accent in it, lighter or darker by `k`.</summary>
     public static Color Shade(double k) { var c = Mix(Ground, Mix(Ground, Look.Accent, .45), Tint); return k >= 0 ? Mix(c, Colors.White, k) : Mix(c, Colors.Black, -k); }
+
+    /// <summary>What stands behind a window: Windows' own dark glass only while the look lets it through. Behind solid stone nobody sees it, and it would be reckoned anew for every step the window is carried.</summary>
+    public static void Behind(IntPtr h)
+    {
+        if (h == IntPtr.Zero || System.Windows.Interop.HwndSource.FromHwnd(h) is not { CompositionTarget: { } to }) return; bool glass = Style == "glass"; to.BackgroundColor = glass ? Colors.Transparent : Shade(0); int kind = glass ? 3 : 1; Native.DwmSetWindowAttribute(h, 38, ref kind, 4);
+    }
 
     /* ---- the ground of a window ---- */
     static readonly Dictionary<string, BitmapSource> grounds = new();

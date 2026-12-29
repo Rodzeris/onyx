@@ -14,20 +14,20 @@ namespace Onyx;
 /// <summary>A name written where it stands: as wide as its own tile, the letters where they were, one more line when it needs one.</summary>
 public sealed class NameField : Border
 {
-    static readonly Brush Well = Look.Of("#FF1F1E23"); const double In = 3, Side = 6; readonly TextBlock wrong; readonly bool row; readonly double least, most;
+    static readonly Brush Well = Look.Of("#FF1F1E23"); const double In = 3, Side = 6; readonly TextBlock wrong; readonly bool row, card; readonly double least, most;
     public readonly TextBox Box = new();
     public NameField(Thing t, Tile? v, string text)
     {
-        row = t.Row; double size = row ? 13 : t.Free ? 12 : 12.5; Browser.Plain(Box, size); Box.Text = text; Box.TextAlignment = row ? TextAlignment.Left : TextAlignment.Center; Box.TextWrapping = row ? TextWrapping.NoWrap : TextWrapping.Wrap; Box.MaxHeight = size * 7.2; Box.VerticalAlignment = VerticalAlignment.Top; 
+        row = t.Row; card = t.Card; double size = row ? 13 : t.Free ? 12 : 12.5; Browser.Plain(Box, size); Box.Text = text; Box.TextAlignment = row || t.Card ? TextAlignment.Left : TextAlignment.Center; Box.TextWrapping = row ? TextWrapping.NoWrap : TextWrapping.Wrap; Box.MaxHeight = size * 7.2; Box.VerticalAlignment = VerticalAlignment.Top; 
         wrong = new TextBlock { FontFamily = Look.Text, FontSize = 11.5, Foreground = Look.Danger, TextWrapping = TextWrapping.Wrap, TextAlignment = Box.TextAlignment, Margin = new Thickness(2, 2, 2, 1), Visibility = Visibility.Collapsed };
-        var all = new StackPanel(); all.Children.Add(Box); all.Children.Add(wrong); Child = all; Background = Well; CornerRadius = new CornerRadius(row ? 7 : 11); BorderThickness = new Thickness(1); BorderBrush = Look.Of(Look.Accent); Padding = row ? new Thickness(5, In, 5, In) : new Thickness(1, In, 1, In); SnapsToDevicePixels = true;
-        MouseLeftButtonDown += (_, e) => e.Handled = true; most = row ? Math.Max(120, (v?.Called.room ?? t.Box.Width - 70) + 12) : Math.Max(88, t.Box.Width + Side); least = Math.Min(most, 120); Fit();
+        var all = new StackPanel(); all.Children.Add(Box); all.Children.Add(wrong); Child = all; Background = Well; CornerRadius = new CornerRadius(row || card ? 7 : 11); BorderThickness = new Thickness(1); BorderBrush = Look.Of(Look.Accent); Padding = row || card ? new Thickness(5, In, 5, In) : new Thickness(1, In, 1, In); SnapsToDevicePixels = true;
+        MouseLeftButtonDown += (_, e) => e.Handled = true; most = row ? Math.Max(120, (v?.Called.room ?? t.Box.Width - 70) + 12) : card ? Math.Max(96, (v?.Called.room ?? t.Box.Width - 24) + 16) : Math.Max(88, t.Box.Width + Side); least = Math.Min(most, 120); Fit();
     }
     /** as wide as what is written in it, up to the place there is */ void Fit() { var w = new FormattedText(Box.Text, Say.Culture, FlowDirection.LeftToRight, new Typeface(Look.Text, FontStyles.Normal, FontWeights.Normal, FontStretches.Normal), Box.FontSize, Brushes.White, 1).WidthIncludingTrailingWhitespace; Width = wrong.Visibility == Visibility.Visible ? most : Math.Clamp(w + 28, least, most); }
     public void Typed() { if (wrong.Visibility == Visibility.Visible || BorderBrush == Look.Danger) { wrong.Visibility = Visibility.Collapsed; BorderBrush = Look.Of(Look.Accent); } Fit(); }
     public void Wrong(string why) { BorderBrush = Look.Danger; wrong.Text = why; wrong.Visibility = why == "" ? Visibility.Collapsed : Visibility.Visible; if (!row) Fit(); }
     /// <summary>Where it lies over the tile, so that no letter moves when the writing begins.</summary>
-    public Point At(Thing t, Tile v) { var a = v.Called.at; return row ? new Point(t.Box.X + a.X - 8, t.Box.Y + a.Y - In - 1) : new Point(t.Box.X + (t.Box.Width - Width) / 2, t.Box.Y + a.Y - In - 1); }
+    public Point At(Thing t, Tile v) { var a = v.Called.at; return row || card ? new Point(t.Box.X + a.X - 8, t.Box.Y + a.Y - In - 1) : new Point(t.Box.X + (t.Box.Width - Width) / 2, t.Box.Y + a.Y - In - 1); }
 }
 
 /// <summary>A second, unhurried press on the name of what is already chosen means that the name is to be written. A quicker one opens it, as everywhere.</summary>

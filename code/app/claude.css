@@ -1,0 +1,46 @@
+/* Claude's own pages, in the clothes of Onyx Code. Laid on top by our page host (see patch.js); the add-on itself is not touched.
+   Names are matched by their first part, because the letters after it change with every version. What no longer matches simply looks as Claude ships it. */
+html { --corner-radius-small: 6px; --corner-radius-medium: 10px; --corner-radius-large: 14px; --app-list-border-radius: 8px; --app-spacing-medium: 9px;
+  --app-primary-border-color: rgba(255, 255, 255, .06); --app-input-border: rgba(255, 255, 255, .1); --app-input-background: #1a1b1e; --app-input-active-border: rgba(255, 255, 255, .22); --app-widget-border: rgba(255, 255, 255, .08); --app-tool-background: rgba(255, 255, 255, .025); --app-code-background: rgba(255, 255, 255, .045); --app-menu-background: #1e1f22;
+  --app-header-background: transparent; --app-progressbar-background: #6fcf97; --app-banner-tint: #5ea8ff; --app-accent-color: #5ea8ff; --app-recording-foreground: #5ea8ff; --app-serif-font-family: "Segoe UI Variable Display", "Segoe UI", sans-serif; --ox-light: rgba(255, 255, 255, .16); --ox-quiet: #8d9199; }
+body { font-family: "Segoe UI Variable Text", "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+::-webkit-scrollbar { width: 10px; height: 10px; } ::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, .13); background-clip: padding-box; border: 3px solid transparent; border-radius: 10px; } ::-webkit-scrollbar-thumb:hover { background-color: rgba(255, 255, 255, .24); }
+
+/* ---- the chat ---- */
+[class*="header_aq"], [class*="editorMode_"] [class*="header_"]:first-child { border-bottom-color: transparent; background: transparent; }
+[class*="chatContainer_"] { line-height: 1.6; }
+[class*="messagesContainer_"] { padding-left: max(22px, calc(50% - 390px)); padding-right: max(22px, calc(50% - 390px)); }
+[class*="inputContainer_07"], [class*="chatContainer_"] > [class*="inputContainer_"] { max-width: 780px; }
+[class*="userMessage_"] { background: linear-gradient(180deg, rgba(255, 255, 255, .03), transparent), #1c1d20; border-color: rgba(255, 255, 255, .07); border-top-color: var(--ox-light); border-radius: 14px; padding: 9px 14px; }
+[class*="timelineMessage_"]::before { width: 6px; height: 6px; left: 9.5px; box-shadow: 0 0 0 3px var(--vscode-editor-background); background-color: #5c6068; }
+[class*="timelineMessage_"][class*="dotSuccess_"]::before { background-color: #6fcf97; } [class*="timelineMessage_"][class*="dotFailure_"]::before { background-color: #ff7a70; } [class*="timelineMessage_"][class*="dotWarning_"]::before { background-color: #e8b65a; } [class*="timelineMessage_"][class*="dotProgress_"]::before { background-color: #5ea8ff; }
+[class*="timelineMessage_"]::after { background-color: rgba(255, 255, 255, .07); }
+[class*="codeBlockWrapper_"] pre { border-radius: 12px; border: 1px solid rgba(255, 255, 255, .06); border-top-color: rgba(255, 255, 255, .12); padding: 12px 14px; line-height: 1.55; }
+[class*="toolBody_"] { border: 1px solid rgba(255, 255, 255, .07); border-top-color: rgba(255, 255, 255, .13); border-radius: 12px; overflow: hidden; }
+[class*="toolBodyRow_"] { border-top-color: rgba(255, 255, 255, .06); padding: 5px 7px; } [class*="toolBodyRowLabel_"] { opacity: .75; }
+
+/* ---- where one writes ---- */
+fieldset[class*="inputContainer_"], form [class*="inputContainer_cK"], [class*="inputContainer_"][class*="cKsPxg"] { background: linear-gradient(180deg, rgba(255, 255, 255, .035), transparent 60px), #191a1d; border: 1px solid rgba(255, 255, 255, .09); border-top-color: var(--ox-light); border-radius: 18px; box-shadow: 0 14px 40px rgba(0, 0, 0, .38); }
+[class*="inputContainer_"]:focus-within { border-color: rgba(255, 255, 255, .17); border-top-color: rgba(255, 255, 255, .3); }
+[class*="inputFooter_"] { border-top-color: transparent; padding: 6px 8px 8px; }
+[class*="footerButton_"], [class*="menuButton_gG"] { border-radius: 9px; padding: 4px 7px; } [class*="footerButton_"]:hover { background: rgba(255, 255, 255, .08); color: var(--app-primary-foreground); }
+[class*="sendButton_"] { border-radius: 11px; } [class*="pill_lc"] { border-radius: 9px; }
+[class*="banner_"] { border-radius: 14px 14px 0 0; }
+
+/* ---- menus and questions ---- */
+[class*="menuPopup"] { border-radius: 14px; border: 1px solid rgba(255, 255, 255, .08); border-top-color: var(--ox-light); box-shadow: 0 18px 50px rgba(0, 0, 0, .55); padding: 5px; } [class*="menuItem"] { border-radius: 9px; }
+[class*="permissionRequestContainer_"] { border-radius: 18px; border-top-color: var(--ox-light); box-shadow: 0 14px 40px rgba(0, 0, 0, .4); } [class*="permissionRequestContainer_"] button { border-radius: 10px; }
+
+/* ---- the page with your chats and limits: lies on the glass ---- */
+[class*="sectionTitle_Ju"], [class*="accountInfo_"] + *, [class*="sectionTitle_"] { text-transform: none; letter-spacing: 0; }
+[class*="sectionTitle_"] { font-size: 12px; color: var(--ox-quiet); opacity: 1; }
+[class*="usageBars_"] { gap: 14px; } [class*="usageBarContainer_"] { gap: 6px; } [class*="usageLabel_"] { font-weight: 500; } [class*="usagePercent_"] { font-weight: 600; } [class*="resetText_"] { opacity: 1; color: var(--ox-quiet); }
+[class*="usageTrack_"] { height: 5px; border-radius: 5px; background: rgba(255, 255, 255, .09); } [class*="usageFill_"] { border-radius: 5px; background: linear-gradient(90deg, #4fb67d, #7bdba4); } [class*="usageFillHigh_"] { background: linear-gradient(90deg, #d98a3d, #f0b35f); }
+[class*="segmented_"] { background: rgba(255, 255, 255, .055); border-radius: 10px; padding: 3px; } [class*="tab_OO"] { border-radius: 8px; padding: 5px 12px; } [class*="tab_"][class*="tabActive_"] { background: rgba(255, 255, 255, .12); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .1), 0 1px 3px rgba(0, 0, 0, .3); }
+[class*="sessionItem_"] { height: 32px; border-radius: 9px; padding: 0 10px; } [class*="sessionTime_"] { color: var(--ox-quiet); }
+[class*="searchInput_"] { border-radius: 9px; } [class*="newGroupButton_"] { border-radius: 8px; }
+body:has([class*="accountUsageBody_"], [class*="sessionsBody_"]), body:has([class*="accountUsageBody_"], [class*="sessionsBody_"]) [class*="root_"] { background: transparent; }
+[class*="sectionLabel_"] { text-transform: none; letter-spacing: 0; font-size: 13px; font-weight: 600; color: var(--app-primary-foreground); } [class*="sectionHeader_dj"], [class*="headerRow_"] { border-color: transparent; }
+[class*="newSessionButton_"] { border-radius: 10px; }
+/* a second layer lies inside the writing box, rounded less than the box: it covered the line at the corners */
+[class*="inputContainerBackground_"] { background: transparent; border-radius: inherit; }

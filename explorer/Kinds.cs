@@ -83,6 +83,7 @@ public static class Discs
         try { yes = new DriveInfo(r).DriveType is DriveType.Removable or DriveType.CDRom; if (!yes && !r.Equals(System.IO.Path.GetPathRoot(Environment.SystemDirectory), StringComparison.OrdinalIgnoreCase)) yes = Bus(r) is 4 or 7 or 12 or 13; } catch { } loose[r] = (yes, Environment.TickCount64); return yes;
     }
     /** by which way the disc is joined: 4 FireWire, 7 USB, 12 and 13 cards, 11 and 17 inside */ internal static int Bus(string root) { using var h = CreateFileW(@"\\.\" + root.TrimEnd('\\'), 0, 3, IntPtr.Zero, 3, 0, IntPtr.Zero); if (h.IsInvalid) return -1; var o = new byte[1024]; return DeviceIoControl(h, 0x2D1400, new byte[12], 12, o, o.Length, out var n, IntPtr.Zero) && n > 32 ? BitConverter.ToInt32(o, 28) : -1; }
+    /** has it an arm that must travel? What does not say counts as one that has */ internal static bool Turns(string path) { try { using var h = CreateFileW(@"\\.\" + path[..2], 0, 3, IntPtr.Zero, 3, 0, IntPtr.Zero); if (h.IsInvalid) return true; var o = new byte[16]; return !DeviceIoControl(h, 0x2D1400, [7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 12, o, o.Length, out var n, IntPtr.Zero) || n < 9 || o[8] != 0; } catch { return true; } }
     /// <summary>Is it locked by BitLocker? Asks the disc.</summary>
     internal static bool Sealed(string root) { if (tried == root) return true; try { _ = new DriveInfo(root).TotalSize; return false; } catch (IOException x) { return x.HResult == unchecked((int)0x80310000); } catch { return false; } } /** for a test */ internal static string? tried;
     static Disc? One(string r) => One_(r) is { } d ? d with { Loose = Loose(r) } : null;
@@ -141,7 +142,7 @@ public static class Bin
     public static void Empty(IntPtr h)
     {
         if (!Carry.Own) { SHEmptyRecycleBinW(h, null, 0); return; } var (n, bytes) = Full; if (n == 0 || !Questions.Bin(n, bytes)) return; if (Environment.GetEnvironmentVariable("ONYX_HOME") != null) return; /* a test never empties the person's bin */
-        var j = Jobs.Begin(Job.Sort.Delete, "", (int)Math.Min(n, int.MaxValue)); /* half an emptied bin harms nobody */ Leave.Out(j); try { using var eye = new System.Threading.Timer(_ => j.Of(n - Count, n), null, 300, 400); SHEmptyRecycleBinW(IntPtr.Zero, null, 7); } finally { Jobs.End(j); }
+        var j = Jobs.Begin(Job.Sort.Delete, "", (int)Math.Min(n, int.MaxValue)); j.From = Path; /* half an emptied bin harms nobody */ Leave.Out(j); try { using var eye = new System.Threading.Timer(_ => j.Of(n - Count, n), null, 300, 400); SHEmptyRecycleBinW(IntPtr.Zero, null, 7); } finally { Jobs.End(j); }
     }
     static dynamic Place() { dynamic s = Activator.CreateInstance(Type.GetTypeFromProgID("Shell.Application")!)!; return s.NameSpace(10); }
     public static List<Thing> Things() { var l = new List<Thing>(); dynamic p = Place(); foreach (dynamic i in p.Items()) { try { string path = i.Path, name = i.Name; bool dir = Directory.Exists(path); var from = (string)p.GetDetailsOf(i, 1); var ext = System.IO.Path.GetExtension(path); if (!dir && !name.EndsWith(ext, StringComparison.OrdinalIgnoreCase)) name += ext; l.Add(new Thing { Path = path, Name = name, Folder = dir, Photo = !dir && Images.IsPhoto(path), Aspect = 1.5, Size = dir ? 0 : new FileInfo(path).Length, When = File.GetLastWriteTime(path), Note = from }); } catch { } } return l; }

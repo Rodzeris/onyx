@@ -11,16 +11,18 @@ namespace Onyx;
 
 public static class Images
 {
+    /// <summary>Room for the points of one picture, clean, and given back at once. As an array of our own, a megabyte or two for every one, it made the whole program stand still again and again while they were swept away.</summary>
+    internal unsafe readonly struct Points(int n) : IDisposable { public readonly byte* At = (byte*)NativeMemory.AllocZeroed((nuint)n); public void Dispose() => NativeMemory.Free(At); }
     /// <summary>A Windows bitmap as a picture for WPF. `owned`: it is ours to delete.</summary>
     public static unsafe BitmapSource? FromHandle(IntPtr h, bool owned)
     {
         if (h.ToInt64() is >= -1 and < 32) return null;
         try
         {
-            if (Native.GetObject(h, Marshal.SizeOf<Native.Bitmap>(), out var b) == 0 || b.Width <= 0 || b.Height == 0) return null; int w = b.Width, t = Math.Abs(b.Height); var px = new byte[w * t * 4];
-            var info = new Native.BitmapInfo { Size = 40, Width = w, Height = -t, Planes = 1, Bits = 32 }; var dc = Native.GetDC(IntPtr.Zero); fixed (byte* p = px) Native.GetDIBits(dc, h, 0, (uint)t, (IntPtr)p, ref info, 0); Native.ReleaseDC(IntPtr.Zero, dc);
-            bool any = false; for (int i = 3; i < px.Length; i += 4) if (px[i] != 0) { any = true; break; } bool bare = false; if (!any) for (int i = 3; i < px.Length; i += 4) px[i] = 255; /* thumbnails come with their colours as they are, icons with the clearness already in them: a colour stronger than its cover tells which */ else for (int i = 0; i < px.Length; i += 4) if (px[i] > px[i + 3] || px[i + 1] > px[i + 3] || px[i + 2] > px[i + 3]) { bare = true; break; }
-            var s = BitmapSource.Create(w, t, 96, 96, bare ? PixelFormats.Bgra32 : PixelFormats.Pbgra32, null, px, w * 4); s.Freeze(); return s;
+            if (Native.GetObject(h, Marshal.SizeOf<Native.Bitmap>(), out var b) == 0 || b.Width <= 0 || b.Height == 0) return null; int w = b.Width, t = Math.Abs(b.Height), all = checked(w * t * 4); using var room = new Points(all); byte* px = room.At;
+            var info = new Native.BitmapInfo { Size = 40, Width = w, Height = -t, Planes = 1, Bits = 32 }; var dc = Native.GetDC(IntPtr.Zero); Native.GetDIBits(dc, h, 0, (uint)t, (IntPtr)px, ref info, 0); Native.ReleaseDC(IntPtr.Zero, dc);
+            bool any = false; for (int i = 3; i < all; i += 4) if (px[i] != 0) { any = true; break; } bool bare = false; if (!any) for (int i = 3; i < all; i += 4) px[i] = 255; /* thumbnails come with their colours as they are, icons with the clearness already in them: a colour stronger than its cover tells which */ else for (int i = 0; i < all; i += 4) if (px[i] > px[i + 3] || px[i + 1] > px[i + 3] || px[i + 2] > px[i + 3]) { bare = true; break; }
+            var s = BitmapSource.Create(w, t, 96, 96, bare ? PixelFormats.Bgra32 : PixelFormats.Pbgra32, null, (IntPtr)px, all, w * 4); s.Freeze(); return s;
         }
         catch { return null; }
         finally { if (owned) Native.DeleteObject(h); }
@@ -42,16 +44,21 @@ public static class Images
     {
         try
         {
-            using var s = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete, 1 << 16); if (s.Length is 0 or > 300 << 20) return null; var f = BitmapDecoder.Create(s, BitmapCreateOptions.DelayCreation | BitmapCreateOptions.IgnoreColorProfile, BitmapCacheOption.None).Frames[0]; int w = f.PixelWidth, h = f.PixelHeight, turn = 1; try { if (f.Metadata is BitmapMetadata m && m.GetQuery("System.Photo.Orientation") is ushort o) turn = o; } catch { }
+            using var s = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete, 1 << 16); if (s.Length is 0 or > 300 << 20) return null; if (Reader.Read(s.SafeFileHandle, size) is { pic: { } quick } r) return r.turn is > 1 and < 9 ? Solid(Held(quick, r.turn)) : quick; s.Position = 0; var f = BitmapDecoder.Create(s, BitmapCreateOptions.DelayCreation | BitmapCreateOptions.IgnoreColorProfile, BitmapCacheOption.None).Frames[0]; int w = f.PixelWidth, h = f.PixelHeight, turn = 1; try { if (f.Metadata is BitmapMetadata m && m.GetQuery("System.Photo.Orientation") is ushort o) turn = o; } catch { }
             s.Position = 0; var i = new BitmapImage(); i.BeginInit(); i.CacheOption = BitmapCacheOption.OnLoad; if (Math.Max(w, h) > size) { if (w >= h) i.DecodePixelWidth = size; else i.DecodePixelHeight = size; } i.StreamSource = s; i.EndInit(); BitmapSource b = i;
-            if (turn is > 1 and < 9) { var x = Matrix.Identity; x.Rotate(turn is 3 ? 180 : turn is 5 or 6 ? 90 : turn is 7 or 8 ? 270 : 0); if (turn is 2 or 5 or 7) x.Scale(-1, 1); if (turn == 4) x.Scale(1, -1); b = new TransformedBitmap(b, new MatrixTransform(new Matrix(Math.Round(x.M11), Math.Round(x.M12), Math.Round(x.M21), Math.Round(x.M22), 0, 0))); }
-            if (b.Format != PixelFormats.Pbgra32) b = new FormatConvertedBitmap(b, PixelFormats.Pbgra32, null, 0); int bw = b.PixelWidth, bh = b.PixelHeight; var px = new byte[bw * bh * 4]; b.CopyPixels(px, bw * 4, 0); var made = BitmapSource.Create(bw, bh, 96, 96, PixelFormats.Pbgra32, null, px, bw * 4); made.Freeze(); return made;
+            return Solid(turn is > 1 and < 9 ? Held(b, turn) : b);
         }
         catch { return null; }
     }
+    /** the way it was held */ static BitmapSource Held(BitmapSource b, int turn) { var x = Matrix.Identity; x.Rotate(turn is 3 ? 180 : turn is 5 or 6 ? 90 : turn is 7 or 8 ? 270 : 0); if (turn is 2 or 5 or 7) x.Scale(-1, 1); if (turn == 4) x.Scale(1, -1); b = new TransformedBitmap(b, new MatrixTransform(new Matrix(Math.Round(x.M11), Math.Round(x.M12), Math.Round(x.M21), Math.Round(x.M22), 0, 0))); return b; }
+    /** its points alone, bound to no file */ static unsafe BitmapSource Solid(BitmapSource b)
+    {
+        if (b.Format != PixelFormats.Pbgra32) b = new FormatConvertedBitmap(b, PixelFormats.Pbgra32, null, 0); int bw = b.PixelWidth, bh = b.PixelHeight, all = checked(bw * bh * 4); using var px = new Points(all); b.CopyPixels(new System.Windows.Int32Rect(0, 0, bw, bh), (IntPtr)px.At, all, bw * 4); var made = BitmapSource.Create(bw, bh, 96, 96, PixelFormats.Pbgra32, null, (IntPtr)px.At, all, bw * 4); made.Freeze(); return made;
+    }
+    [ThreadStatic] static Shell.Kin? kin;
     public static BitmapSource? Thumb(string path, int size, int only = 0)
     {
-        try { var f = (IShellItemImageFactory)Shell.Item(path); uint flags = only == 1 ? 0x4u : only == 2 ? 0x8u : only == 3 ? 0x18u : 0u; var b = f.GetImage(new SIZE { W = size, H = size }, flags | 0x1, out var h) == 0 ? FromHandle(h, true) : null; return b != null && size >= 96 && only < 2 && Kind.Of(path) == Kind.App ? Bare(b) : b; } catch { return null; }
+        try { var f = (IShellItemImageFactory)(kin ??= new()).Item(path); uint flags = only == 1 ? 0x4u : only == 2 ? 0x8u : only == 3 ? 0x18u : 0u; var b = f.GetImage(new SIZE { W = size, H = size }, flags | 0x1, out var h) == 0 ? FromHandle(h, true) : null; return b != null && size >= 96 && only < 2 && Kind.Of(path) == Kind.App ? Bare(b) : b; } catch { return null; }
     }
     /// <summary>The icon alone: without the empty room round it, and without the frame Windows draws when a program has only a small one.</summary>
     static BitmapSource Bare(BitmapSource s)
@@ -65,14 +72,14 @@ public static class Images
         catch { return s; }
     }
     /// <summary>It lies only in the cloud (OneDrive and others): reading it would bring all of it here, so it is not touched before somebody opens it.</summary>
-    public static bool Away(FileSystemInfo i) => ((int)i.Attributes & (0x400000 | 0x40000 | 0x1000)) != 0;
+    public static bool Away(FileSystemInfo i) => Away(i.Attributes); public static bool Away(FileAttributes a) => ((int)a & (0x400000 | 0x40000 | 0x1000)) != 0;
     public static bool Away(string path) { try { return ((int)File.GetAttributes(path) & (0x400000 | 0x40000 | 0x1000)) != 0; } catch { return false; } }
     /// <summary>Width and height as the picture is seen, read from the file's first bytes.</summary>
     public static (int w, int h)? Dimensions(string path)
     {
         try
         {
-            using var s = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete, 1 << 16); return Dimensions(s, path);
+            using var s = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete, 1 << 16); if (Path.GetExtension(path).ToLowerInvariant() is not (".psd" or ".psb")) { if (Reader.Read(s.SafeFileHandle, 0) is { } r) return r.turn >= 5 ? (r.h, r.w) : (r.w, r.h); s.Position = 0; } return Dimensions(s, path);
         }
         catch { return null; }
     }
@@ -91,6 +98,19 @@ public static class Images
     public static bool DarkOnNothing(BitmapSource s)
     {
         try { BitmapSource t = new TransformedBitmap(s, new ScaleTransform(32.0 / s.PixelWidth, 32.0 / s.PixelHeight)); t = new FormatConvertedBitmap(t, PixelFormats.Bgra32, null, 0); var p = new byte[t.PixelWidth * t.PixelHeight * 4]; t.CopyPixels(p, t.PixelWidth * 4, 0); double lum = 0, n = 0; int empty = 0; for (int i = 0; i < p.Length; i += 4) { if (p[i + 3] < 30) { empty++; continue; } double k = p[i + 3]; lum += (p[i] * .11 + p[i + 1] * .59 + p[i + 2] * .3) * k; n += k; } return n > 0 && empty > p.Length / 4 * .2 && lum / n < 70; } catch { return false; }
+    }
+    /// <summary>Only the light of a picture: twelve colours of it, flowing into each other. Nothing in it can be known again.</summary>
+    public static BitmapSource? Veil(BitmapSource s)
+    {
+        try
+        {
+            const int cw = 4, ch = 3, w = 256, h = 192; BitmapSource t = new TransformedBitmap(s, new ScaleTransform(24.0 / s.PixelWidth, 24.0 / s.PixelHeight)); t = new FormatConvertedBitmap(t, PixelFormats.Bgra32, null, 0); int tw = t.PixelWidth, th = t.PixelHeight; var p = new byte[tw * th * 4]; t.CopyPixels(p, tw * 4, 0); var sum = new double[cw * ch, 4]; for (int y = 0; y < th; y++) for (int x = 0; x < tw; x++) { int i = (y * tw + x) * 4, c = Math.Min(ch - 1, y * ch / th) * cw + Math.Min(cw - 1, x * cw / tw); for (int k = 0; k < 3; k++) sum[c, k] += p[i + k] * (p[i + 3] / 255.0); sum[c, 3]++; }
+            /* a dark picture is brought up and a glaring one down, and its colours a little out */ double most = 1; for (int c = 0; c < cw * ch; c++) { double n = Math.Max(1, sum[c, 3]); for (int k = 0; k < 3; k++) sum[c, k] /= n; most = Math.Max(most, sum[c, 0] * .11 + sum[c, 1] * .59 + sum[c, 2] * .3); } double gain = Math.Clamp(135 / most, .7, 2.6); for (int c = 0; c < cw * ch; c++) { double l = sum[c, 0] * .11 + sum[c, 1] * .59 + sum[c, 2] * .3; for (int k = 0; k < 3; k++) sum[c, k] = Math.Max(0, (l + (sum[c, k] - l) * 1.35) * gain + 10); }
+            /* no edge anywhere: every point takes from three of them each way; and a grain finer than one step of colour */ static double[,] Shares(int n, int of) { var o = new double[n, of]; for (int i = 0; i < n; i++) { double at = (i + .5) / n * of - .5; int m = (int)Math.Round(at); double f = at - m; double[] q = [.5 * (.5 - f) * (.5 - f), .75 - f * f, .5 * (.5 + f) * (.5 + f)]; for (int k = 0; k < 3; k++) o[i, Math.Clamp(m + k - 1, 0, of - 1)] += q[k]; } return o; }
+            var sx = Shares(w, cw); var sy = Shares(h, ch); var grain = new Random(5); var o = new byte[w * h * 4]; for (int y = 0; y < h; y++) for (int x = 0; x < w; x++) { double dust = grain.NextDouble(); for (int k = 0; k < 3; k++) { double v = 0; for (int j = 0; j < ch; j++) if (sy[y, j] > 0) for (int i = 0; i < cw; i++) v += sum[j * cw + i, k] * sx[x, i] * sy[y, j]; o[(y * w + x) * 4 + k] = (byte)Math.Clamp(v + dust, 0, 255); } o[(y * w + x) * 4 + 3] = 255; }
+            var r = BitmapSource.Create(w, h, 96, 96, PixelFormats.Bgr32, null, o, w * 4); r.Freeze(); return r;
+        }
+        catch { return null; }
     }
     /// <summary>The colour a picture is remembered by: its strongest hue, not the grey average.</summary>
     public static Color? Tone(BitmapSource s)
@@ -131,7 +151,7 @@ public static class Signs
     public static BitmapSource? Get(string name, bool big = false) { lock (one) return Taken(name, big); }
     static BitmapSource? Taken(string name, bool big)
     {
-        if (kept.TryGetValue((name, big), out var b)) return b; try { var f = Path.Combine(Home, name + "@2.png"); if (!File.Exists(f)) f = Path.Combine(Home, name + ".png"); if (File.Exists(f)) { var i = new BitmapImage(); i.BeginInit(); i.CacheOption = BitmapCacheOption.OnLoad; if (!big) i.DecodePixelWidth = 256; i.UriSource = new Uri(f); i.EndInit(); i.Freeze(); b = i; } } catch (Exception x) { App.Note(x); }
+        if (kept.TryGetValue((name, big), out var b)) return b; if (name is "bin" or "binfull" or "pc") return kept[(name, big)] = Emblem.Solid(name, big ? 512 : 256); try { var f = Path.Combine(Home, name + "@2.png"); if (!File.Exists(f)) f = Path.Combine(Home, name + ".png"); if (File.Exists(f)) { var i = new BitmapImage(); i.BeginInit(); i.CacheOption = BitmapCacheOption.OnLoad; if (!big) i.DecodePixelWidth = 256; i.UriSource = new Uri(f); i.EndInit(); i.Freeze(); b = i; } } catch (Exception x) { App.Note(x); }
         return kept[(name, big)] = b;
     }
 }
@@ -149,7 +169,7 @@ public static class Aside
     static readonly Queue<Action> spare = new(); static bool idle; public static void Forget() { lock (spare) spare.Clear(); }
     public static void Spare(Action a)
     {
-        if (System.Windows.SystemParameters.PowerLineStatus == System.Windows.PowerLineStatus.Offline) return; lock (spare) { if (spare.Count > 300) return; spare.Enqueue(a); if (idle) return; idle = true; } var t = new Thread(() => { Thread.Sleep(3000); while (true) { Action w; lock (spare) { if (spare.Count == 0) { idle = false; return; } w = spare.Dequeue(); } try { w(); } catch { } } }) { IsBackground = true, Name = "spare", Priority = ThreadPriority.Lowest }; t.SetApartmentState(ApartmentState.STA); t.Start();
+        if (Weak.Light == 2 || System.Windows.SystemParameters.PowerLineStatus == System.Windows.PowerLineStatus.Offline) return; lock (spare) { if (spare.Count > 300) return; spare.Enqueue(a); if (idle) return; idle = true; } var t = new Thread(() => { Thread.Sleep(3000); while (true) { Action w; lock (spare) { if (spare.Count == 0) { idle = false; return; } w = spare.Dequeue(); } try { w(); } catch { } } }) { IsBackground = true, Name = "spare", Priority = ThreadPriority.Lowest }; t.SetApartmentState(ApartmentState.STA); t.Start();
     }
     static void Loop() { while (true) { bell.Wait(); Action? a = null; lock (wishes) if (wishes.Count > 0) { a = wishes[^1].what; wishes.RemoveAt(wishes.Count - 1); } try { a?.Invoke(); } catch { } } }
 }

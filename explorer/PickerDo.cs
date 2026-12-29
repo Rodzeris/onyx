@@ -55,13 +55,13 @@ public sealed partial class Picker
     }
     void Here()
     {
-        if (asked is not { } a || given || a.Ended || !a.Sure) return; bool first = stood != a; Veil.Stand(a.Dialog, me); Cloak(false); stood = a; if (first) FirstFrame = clock.Elapsed.TotalMilliseconds; sized = true; Front(first); Aim_();
+        if (asked is not { } a || given || a.Ended || !a.Sure) return; bool first = stood != a; Veil.Stand(a.Dialog, me); Above(); above.Start(); Cloak(false); stood = a; if (first) FirstFrame = clock.Elapsed.TotalMilliseconds; sized = true; Front(first); Aim_();
     }
     void Aim_() { if (wish == Wish.Save) { name.Focus(); Stem(); } else Focus(); }
     /// <summary>The name without its ending is chosen, ready to be written over.</summary>
     void Stem() { int e = Path.GetExtension(name.Text) is { Length: > 1 and < 7 } x ? name.Text.Length - x.Length : name.Text.Length; name.Select(0, e); }
     /** the front goes back where it was taken from */ void Back_(Asked a) { holding++; Bar(false); Native.SetForegroundWindow(a.Dialog); }
-    void Vanish() { coming++; holding++; Bar(false); patience.Stop(); MenuWindow.CloseAll(); Cloak(true); if (IsVisible) { if (sized && WindowState == WindowState.Normal && ActualWidth > 100) { var s = $"{ActualWidth:0},{ActualHeight:0}"; if (Kept.Get("pick.window") != s) Kept.Later("pick.window", s); } /* the place for typing is not kept for the next one */ Focus(); Hide(); } }
+    void Vanish() { above.Stop(); coming++; holding++; Bar(false); patience.Stop(); MenuWindow.CloseAll(); Cloak(true); if (IsVisible) { if (sized && WindowState == WindowState.Normal && ActualWidth > 100) { var s = $"{ActualWidth:0},{ActualHeight:0}"; if (Kept.Get("pick.window") != s) Kept.Later("pick.window", s); } /* the place for typing is not kept for the next one */ Focus(); Hide(); } if ((Native.GetWindowLong(me, -20).ToInt64() & 8) != 0) Native.SetWindowPos(me, -2, 0, 0, 0, 0, 0x213); }
     void Ended(Asked a)
     {
         if (asked != a) return; Vanish(); if (!a.Trial) Remember(false); asked = null; stood = null; version++; seekNow++; fill++; placed++; Eyes([]); tell.Stop(); changed.Stop(); seekLater.Stop(); Stop(); files.Put(new()); whole = new(); found = new(); basket.Clear(); order.Clear(); chips.Children.Clear(); lit = cursor = anchor = null; ready = true; Idle.Soon();
@@ -181,9 +181,8 @@ public sealed partial class Picker
     double goal; bool rolling; TimeSpan? lastAt; double Offset => rolling ? goal : roll.VerticalOffset; void Stop() { if (rolling) { rolling = false; CompositionTarget.Rendering -= Roll; } }
     void Wheel(object o, MouseWheelEventArgs e) { Tips.Stop(); e.Handled = true; if (Keyboard.Modifiers == ModifierKeys.Control) { Zoom(files.High * (e.Delta > 0 ? 1.15 : 1 / 1.15)); return; } Glide(Offset - e.Delta * 1.1, true); }
     void Glide(double to, bool near) { goal = Math.Clamp(to, 0, roll.ScrollableHeight); if (Look.Still || !near) { Stop(); roll.ScrollToVerticalOffset(goal); return; } if (!rolling) { rolling = true; lastAt = null; CompositionTarget.Rendering += Roll; } }
-    void Roll(object? o, EventArgs e) { var t = ((RenderingEventArgs)e).RenderingTime; if (t == lastAt) return; double dt = lastAt is { } l ? Math.Min(.05, (t - l).TotalSeconds) : .016; lastAt = t; double at = roll.VerticalOffset, to = at + (goal - at) * (1 - Math.Exp(-dt * 16)); if (Math.Abs(goal - to) < .6) { to = goal; Stop(); } roll.ScrollToVerticalOffset(to); }
-    void Thumb() { double v = roll.ViewportHeight, e = roll.ExtentHeight; if (e <= v + 1) { thumb.Opacity = 0; return; } double h = Math.Max(36, v * v / e); thumb.Height = h; thumb.Margin = new Thickness(0, 4 + (v - h - 8) * roll.VerticalOffset / Math.Max(1, e - v), 5, 0); thumb.Go(OpacityProperty, 1, 80); quiet.Stop(); quiet.Start(); }
-    void Zoom(double h) { h = Math.Clamp(h, 90, 460); Kept.Later("pick.high", h.ToString("0", System.Globalization.CultureInfo.InvariantCulture)); files.High = h; if (files.List) return; foreach (var t in files.All) if (!t.Folder && t.Pic != null && t.PicSize < 1024 && t.Box.Height > t.PicSize / VisualTreeHelper.GetDpi(this).DpiScaleX) t.Asked = false; files.Lay(); marks.InvalidateVisual(); }
+    void Roll(object? o, EventArgs e) { var t = ((RenderingEventArgs)e).RenderingTime; if (t == lastAt) return; double dt = lastAt is { } l ? Math.Min(.05, (t - l).TotalSeconds) : .016; lastAt = t; double at = roll.VerticalOffset, to = at + (goal - at) * (1 - Math.Exp(-dt * 16)); if (Math.Abs(goal - to) < .6) { to = goal; Stop(); } files.Rolls(); roll.ScrollToVerticalOffset(to); }
+    void Zoom(double h) { h = Math.Clamp(h, 90, 460); Kept.Later("pick.high", h.ToString("0", System.Globalization.CultureInfo.InvariantCulture)); files.High = h; if (files.List) return; files.Lay(); marks.InvalidateVisual(); }
     void Into(Thing t) { double top = Offset, v = roll.ViewportHeight; if (t.Box.Y < top + 10) Glide(t.Box.Y - 40, Math.Abs(t.Box.Y - top) < v * 2); else if (t.Box.Bottom > top + v - 14) Glide(t.Box.Bottom - v + 20, Math.Abs(t.Box.Bottom - top) < v * 3); }
 
     /* ---- the hand ---- */
@@ -221,7 +220,7 @@ public sealed partial class Picker
     /* ---- what is chosen ---- */
     void Chose()
     {
-        order.Clear(); for (int i = 0; i < basket.Count; i++) order[basket[i].Path] = i; files.Chosen = files.All.Where(t => order.ContainsKey(t.Path) || lit != null && t == lit).ToHashSet(); files.Mark(); marks.On = many; marks.InvalidateVisual(); if (told.Visibility == Visibility.Visible) { unsay.Stop(); told.Visibility = Visibility.Collapsed; } Tray(); Doing(); Target_(); tell.Stop(); if (pane.IsVisible) tell.Start();
+        order.Clear(); for (int i = 0; i < basket.Count; i++) order[basket[i].Path] = i; files.Chosen = files.All.Where(t => order.ContainsKey(t.Path) || lit != null && t == lit).ToHashSet(); files.Mark(); marks.On = many; { /* in a list the numbers stand before the names, on the same ground */ double hem = many ? 27 : 8; if (files.Hem != hem) { files.Hem = hem; if (files.List) files.Lay(); } } marks.InvalidateVisual(); if (told.Visibility == Visibility.Visible) { unsay.Stop(); told.Visibility = Visibility.Collapsed; } Tray(); Doing(); Target_(); tell.Stop(); if (pane.IsVisible) tell.Start();
     }
     void Tray()
     {

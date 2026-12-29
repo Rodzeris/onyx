@@ -212,6 +212,7 @@ Groti	Afspelen
 Groti kitą	Hierna afspelen
 Grotuvas	Speler
 Grotuvas juostoje	Speler in de taakbalk
+Tik muzikos programos ir svetainės	Alleen muziekapps en -sites
 Grotuvo plotis	Breedte van speler
 Grotuvo šviesa	Licht van speler
 Grąžinta	Teruggezet
@@ -1302,6 +1303,7 @@ Grūdėtumas	Korrel
 Be spalvos	Geen tint
 Kadrai per sekundę	Beelden per seconde
 Ilsėtis, kai žaidžiama	Pauzeren tijdens gamen
+Sustoti, kai langai dengia didžiąją dalį	Stoppen als vensters het grootste deel bedekken
 Vienas vaizdas per visus ekranus	Eén beeld over alle schermen
 Šis fonas jau pridėtas	Deze achtergrond is al toegevoegd
 Pridėti šį foną	Deze achtergrond toevoegen
@@ -1487,3 +1489,110 @@ Tik pagrindiniame	Alleen op het hoofdscherm
 Failo duomenys prie pelės	Bestandsdetails bij de muisaanwijzer
 Dydis virš langų	Grootte boven vensters
 Sumažėjimo delsa	Vertraging voor verkleinen
+Bendrinti	Delen
+Šoninė juosta	Navigatiedeelvenster
+Ctrl+X	Ctrl+X
+Ctrl+B	Ctrl+B
+Ctrl+N	Ctrl+N
+Rodyti vaizdus	Afbeeldingen weergeven
+Slėpti vaizdus	Afbeeldingen verbergen
+Juostos forma	Vorm van de taakbalk
+Plaukianti	Zwevend
+Per visą plotį	Volledige breedte
+Juostos lygiavimas	Uitlijning van de taakbalk
+Aplink grotuvą	Rond de speler
+Centre	Midden
+Kairėje	Links
+Juostos pagrindas	Achtergrond van de taakbalk
+Vientisas	Effen
+Valdikliai	Widgets
+Orai	Weer
+Laikmatis	Timer
+Darbai	Taken
+Laikas baigėsi	De tijd is om
+Giedra	Helder
+Mažai debesuota	Licht bewolkt
+Debesuota	Bewolkt
+Toks miestas nerastas	Plaats niet gevonden
+Nėra interneto ryšio	Geen internetverbinding
+Kita nuotrauka	Andere foto
+Kitas miestas	Andere plaats
+Pašalinti atliktus	Voltooide verwijderen
+Miestas siunčiamas tik į open-meteo.com	De plaats gaat alleen naar open-meteo.com
+Įveskite miestą	Voer een plaats in
+Jaučiasi kaip {0}	Voelt als {0}
+Naujas darbas	Nieuwe taak
+Rodyti juostoje	Op de balk weergeven
+Rodyti darbalaukyje	Op het bureaublad weergeven
+Susiliejimas su fonu	Overvloeien in de achtergrond
+Orų nuotaika	Weersfeer
+Pagal orą	Volgens het weer
+Įveskite miestą orų valdiklyje (Win+W)	Voer een stad in de weerwidget in (Win+W)
+Židinys	Bij de haard
+Rami naktis	Stille nacht
+Po lietaus	Na de regen
+Vasaros stotelė	Zomerstation
+Viršukalnė	De top
+Ataskaitos „Microsoft“	Rapporten aan Microsoft
+Dalies pakeisti Windows neleido.	Windows stond niet toe om alles te wijzigen.
+Dalis Windows dalių liko išjungta: Windows neleido jų pakeisti.	Sommige onderdelen van Windows zijn nog uit: Windows stond niet toe ze weer in te schakelen.
+Dalis įsigalios kitą kartą prisijungus.	Een deel gaat in wanneer u zich de volgende keer aanmeldt.
+Dar įjungta	Nog aan
+Gilesni meniu atsiveria beveik iškart, o ne po 0,4 s.	Submenu's openen bijna meteen in plaats van na 0,4 s.
+Greitis akiai	Zichtbare snelheid
+Internetas Windows paieškoje	Webresultaten in Windows Search
+Išjungus procesorius įsibėgėja greičiau, bet labiau šyla ir ūžia.	Als dit uit staat, versnelt de processor eerder, maar wordt hij warmer en luidruchtiger.
+Išjungė Onyx	Uitgezet door Onyx
+Judesiai programose ir Onyx	Beweging in apps en in Onyx
+Jūsų kompiuteris nebedalys naujinimų kitiems. Pats juos gaus kaip visada.	Als dit uit staat, geeft uw pc geen updates meer door aan andere pc's. Zijn eigen updates krijgt hij gewoon.
+Jų atmintis	Hun geheugen
+Kam reikia administratoriaus, liko kaip buvo.	Wat een beheerder vereist, is gebleven zoals het was.
+Kas dirba fone	Actief op de achtergrond
+Keičiama	Bezig met wijzigen
+Kiek lengvinti	Hoe licht
+Langai atsiveria ir užsiveria iškart. Onyx juda kaip anksčiau.	Als dit uit staat, openen en sluiten vensters meteen. Onyx beweegt zoals voorheen.
+Langų ir meniu animacija	Animatie van vensters en menu's
+Lieka paleista ir uždaryta. Išjungus pirmą kartą atsivers lėčiau ir rašys, kad yra valdoma.	Edge blijft actief nadat u het sluit. Als dit uit staat, opent het de eerste keer trager en meldt het dat het wordt beheerd.
+Mažiau darbo vaizdo plokštei. Onyx stiklas lieka.	Als dit uit staat, heeft de grafische kaart minder werk. Het glas van Onyx blijft.
+Mažiau kadrų fonui, valdikliams ir muzikos šviesai, mažesnė paveikslėlių atsarga aplankuose.	Minder beelden per seconde voor achtergrond, widgets en muzieklicht, en minder afbeeldingen van mappen in het geheugen.
+Meniu delsa	Menuvertraging
+Naudojimo duomenų tarnyba ir jos užduotys. Reikalinga tik „Windows Insider“.	De service voor gebruiksgegevens en de bijbehorende taken. Alleen nodig voor het Windows Insider-programma.
+Naujinimų siuntimas kitiems	Updates naar andere pc's verzenden
+Nepavyko užsirašyti, kaip buvo, todėl niekas nepakeista.	Er kon niet worden vastgelegd hoe alles was, dus er is niets gewijzigd.
+Nereikalingos Windows dalys jau išjungtos.	De onderdelen van Windows die u niet nodig hebt, zijn al uit.
+Onyx turi savo. Windows valdikliai veikia fone, net kai jų nematyti.	Onyx heeft eigen widgets. Die van Windows draaien op de achtergrond, ook als u ze niet ziet.
+Paleidimo delsa	Opstartvertraging
+Paleidžiama su Windows	Start met Windows
+Palengvinti	Lichter maken
+Palengvinti Windows	Windows lichter maken
+Pasiūlymai ir reklama	Suggesties en advertenties
+Peržiūri visas programas ir ilgai naudoja diską. Didįjį atnaujinimą Windows gali pasiūlyti vėliau.	Doorzoekt al uw apps en houdt de schijf bezig. Als dit uit staat, kan Windows de volgende grote update later aanbieden.
+Procesai fone	Achtergrondprocessen
+Sparta	Snelheid
+Stiprus	Sterk
+Suderinamumo tikrinimas	Compatibiliteitscontrole
+Sustoja ir Onyx valdikliai bei gyvas fonas. Tik silpniems kompiuteriams.	Als dit uit staat, stoppen ook de widgets en de bewegende achtergrond van Onyx. Alleen voor zwakke pc's.
+Taupymas prijungus prie tinklo	Energiebesparing op netstroom
+Tą patį daro ir Onyx	Onyx doet dit ook
+Visada	Altijd
+Win + G nebeįrašys. Ekraną filmuoja Onyx.	Als dit uit staat, neemt Win + G niet meer op. Onyx neemt het scherm op.
+Windows gali būti lengvesnis	Windows kan lichter
+Windows lengvas	Windows is licht
+Windows paieška fone laiko naršyklę. Failų ir programų paieška lieka.	Windows Search houdt een browser actief op de achtergrond. Zoeken naar bestanden en apps blijft.
+Windows pati atsiunčia siūlomas programas, patarimus ir skelbimus.	Windows haalt uit zichzelf voorgestelde apps, tips en advertenties op.
+Windows su programomis palaukia po prisijungimo. Lėtam diskui tai padeda.	Windows wacht even voordat uw apps worden gestart. Dat helpt een trage schijf.
+Windows valdikliai	Windows-widgets
+be vaizdo plokštės	zonder grafische kaart
+lėtas diskas	trage schijf
+vaizdo plokštė procesoriuje	grafische chip in de processor
+{0} branduolys|{0} branduoliai|{0} branduolių	{0} kern|{0} kernen
+{0}: pakanka švelnaus rinkinio	{0}: de milde set is genoeg
+{0}: silpnas, taupoma viskas, kas galima	{0}: zwak, er wordt zoveel mogelijk bespaard
+{0}: stiprus, nieko netaupoma	{0}: krachtig, er wordt niets bespaard
+{0}: verta stipraus rinkinio	{0}: de sterke set is de moeite waard
+{0}: vidutinis, taupoma šiek tiek	{0}: gemiddeld, er wordt een beetje bespaard
+Švelnus	Mild
+Žaidimų įrašymas fone	Game-opname op de achtergrond
+„Edge“ fone	Edge op de achtergrond
+Pamiršti miestą	Stad vergeten
+Veikia Onyx sistema	Onyx is actief

@@ -212,6 +212,7 @@ Groti	Přehrát
 Groti kitą	Přehrát jako další
 Grotuvas	Přehrávač
 Grotuvas juostoje	Přehrávač na panelu
+Tik muzikos programos ir svetainės	Jen hudební aplikace a weby
 Grotuvo plotis	Šířka přehrávače
 Grotuvo šviesa	Světlo přehrávače
 Grąžinta	Obnoveno
@@ -1303,6 +1304,7 @@ Grūdėtumas	Zrno
 Be spalvos	Bez odstínu
 Kadrai per sekundę	Snímky za sekundu
 Ilsėtis, kai žaidžiama	Pozastavit při hraní
+Sustoti, kai langai dengia didžiąją dalį	Zastavit, když okna zakrývají většinu
 Vienas vaizdas per visus ekranus	Jeden obraz přes všechny obrazovky
 Šis fonas jau pridėtas	Toto pozadí je již přidáno
 Pridėti šį foną	Přidat toto pozadí
@@ -1488,3 +1490,110 @@ Tik pagrindiniame	Jen na hlavní
 Failo duomenys prie pelės	Podrobnosti o souboru u ukazatele
 Dydis virš langų	Velikost nad okny
 Sumažėjimo delsa	Prodleva před zmenšením
+Bendrinti	Sdílet
+Šoninė juosta	Navigační podokno
+Ctrl+X	Ctrl+X
+Ctrl+B	Ctrl+B
+Ctrl+N	Ctrl+N
+Rodyti vaizdus	Zobrazit obrázky
+Slėpti vaizdus	Skrýt obrázky
+Juostos forma	Tvar hlavního panelu
+Plaukianti	Plovoucí
+Per visą plotį	Celá šířka
+Juostos lygiavimas	Zarovnání hlavního panelu
+Aplink grotuvą	Kolem přehrávače
+Centre	Na střed
+Kairėje	Vlevo
+Juostos pagrindas	Pozadí hlavního panelu
+Vientisas	Jednobarevné
+Valdikliai	Widgety
+Orai	Počasí
+Laikmatis	Časovač
+Darbai	Úkoly
+Laikas baigėsi	Čas vypršel
+Giedra	Jasno
+Mažai debesuota	Polojasno
+Debesuota	Zataženo
+Toks miestas nerastas	Město nenalezeno
+Nėra interneto ryšio	Bez připojení k internetu
+Kita nuotrauka	Jiná fotka
+Kitas miestas	Jiné město
+Pašalinti atliktus	Odebrat dokončené
+Miestas siunčiamas tik į open-meteo.com	Město se odesílá jen na open-meteo.com
+Įveskite miestą	Zadejte město
+Jaučiasi kaip {0}	Pocitově {0}
+Naujas darbas	Nový úkol
+Rodyti juostoje	Zobrazit na panelu
+Rodyti darbalaukyje	Zobrazit na ploše
+Susiliejimas su fonu	Splynutí s pozadím
+Orų nuotaika	Nálada podle počasí
+Pagal orą	Podle počasí
+Įveskite miestą orų valdiklyje (Win+W)	Zadejte město ve widgetu počasí (Win+W)
+Židinys	U krbu
+Rami naktis	Tichá noc
+Po lietaus	Po dešti
+Vasaros stotelė	Letní zastávka
+Viršukalnė	Vrchol
+Ataskaitos „Microsoft“	Hlášení pro Microsoft
+Dalies pakeisti Windows neleido.	Něco z toho systém Windows nedovolil změnit.
+Dalis Windows dalių liko išjungta: Windows neleido jų pakeisti.	Některé části Windows zůstaly vypnuté: systém Windows nedovolil je vrátit.
+Dalis įsigalios kitą kartą prisijungus.	Něco z toho se projeví až po příštím přihlášení.
+Dar įjungta	Stále zapnuto
+Gilesni meniu atsiveria beveik iškart, o ne po 0,4 s.	Podnabídky se otevírají téměř okamžitě, ne až po 0,4 s.
+Greitis akiai	Rychlost, kterou je vidět
+Internetas Windows paieškoje	Výsledky z webu ve vyhledávání Windows
+Išjungus procesorius įsibėgėja greičiau, bet labiau šyla ir ūžia.	Když je to vypnuté, procesor zrychluje dříve, ale víc se zahřívá a je hlučnější.
+Išjungė Onyx	Vypnuto Onyxem
+Judesiai programose ir Onyx	Pohyb v aplikacích a v Onyxu
+Jūsų kompiuteris nebedalys naujinimų kitiems. Pats juos gaus kaip visada.	Když je to vypnuté, počítač už nepředává aktualizace ostatním. Sám je dostává jako vždy.
+Jų atmintis	Jejich paměť
+Kam reikia administratoriaus, liko kaip buvo.	Co vyžaduje správce, zůstalo beze změny.
+Kas dirba fone	Běží na pozadí
+Keičiama	Probíhá změna
+Kiek lengvinti	Jak moc odlehčit
+Langai atsiveria ir užsiveria iškart. Onyx juda kaip anksčiau.	Když je to vypnuté, okna se otevírají a zavírají okamžitě. Onyx se pohybuje jako dřív.
+Langų ir meniu animacija	Animace oken a nabídek
+Lieka paleista ir uždaryta. Išjungus pirmą kartą atsivers lėčiau ir rašys, kad yra valdoma.	Edge po zavření běží dál. Když je to vypnuté, poprvé se otevře pomaleji a hlásí, že je spravovaný.
+Mažiau darbo vaizdo plokštei. Onyx stiklas lieka.	Když je to vypnuté, grafická karta má méně práce. Sklo Onyxu zůstane.
+Mažiau kadrų fonui, valdikliams ir muzikos šviesai, mažesnė paveikslėlių atsarga aplankuose.	Méně snímků pro tapetu, widgety a světlo hudby a méně obrázků složek držených v paměti.
+Meniu delsa	Prodleva nabídek
+Naudojimo duomenų tarnyba ir jos užduotys. Reikalinga tik „Windows Insider“.	Služba pro data o používání a její úlohy. Potřebuje je jen program Windows Insider.
+Naujinimų siuntimas kitiems	Odesílání aktualizací do jiných počítačů
+Nepavyko užsirašyti, kaip buvo, todėl niekas nepakeista.	Nepodařilo se zapsat původní stav, proto se nic nezměnilo.
+Nereikalingos Windows dalys jau išjungtos.	Části Windows, které nepotřebujete, už jsou vypnuté.
+Onyx turi savo. Windows valdikliai veikia fone, net kai jų nematyti.	Onyx má vlastní. Ty z Windows běží na pozadí, i když je nevidíte.
+Paleidimo delsa	Prodleva po spuštění
+Paleidžiama su Windows	Spouští se s Windows
+Palengvinti	Odlehčit
+Palengvinti Windows	Odlehčit Windows
+Pasiūlymai ir reklama	Návrhy a reklamy
+Peržiūri visas programas ir ilgai naudoja diską. Didįjį atnaujinimą Windows gali pasiūlyti vėliau.	Prochází všechny aplikace a dlouho zaměstnává disk. Když je to vypnuté, Windows může nabídnout příští velkou aktualizaci později.
+Procesai fone	Procesy na pozadí
+Sparta	Rychlost
+Stiprus	Silné
+Suderinamumo tikrinimas	Kontrola kompatibility
+Sustoja ir Onyx valdikliai bei gyvas fonas. Tik silpniems kompiuteriams.	Když je to vypnuté, zastaví se i widgety a živá tapeta Onyxu. Jen pro slabé počítače.
+Taupymas prijungus prie tinklo	Úspora energie při napájení ze sítě
+Tą patį daro ir Onyx	Totéž dělá i Onyx
+Visada	Vždy
+Win + G nebeįrašys. Ekraną filmuoja Onyx.	Když je to vypnuté, Win + G už nenahrává. Obrazovku nahrává Onyx.
+Windows gali būti lengvesnis	Windows může být lehčí
+Windows lengvas	Windows je odlehčený
+Windows paieška fone laiko naršyklę. Failų ir programų paieška lieka.	Vyhledávání Windows drží na pozadí prohlížeč. Hledání souborů a aplikací zůstane.
+Windows pati atsiunčia siūlomas programas, patarimus ir skelbimus.	Windows sám přidává navrhované aplikace, tipy a reklamy.
+Windows su programomis palaukia po prisijungimo. Lėtam diskui tai padeda.	Windows po přihlášení se spuštěním aplikací chvíli počká. Pomalému disku to pomáhá.
+Windows valdikliai	Widgety Windows
+be vaizdo plokštės	bez grafické karty
+lėtas diskas	pomalý disk
+vaizdo plokštė procesoriuje	grafika v procesoru
+{0} branduolys|{0} branduoliai|{0} branduolių	{0} jádro|{0} jádra|{0} jader
+{0}: pakanka švelnaus rinkinio	{0}: stačí mírná sada
+{0}: silpnas, taupoma viskas, kas galima	{0}: slabý, šetří se na všem, na čem to jde
+{0}: stiprus, nieko netaupoma	{0}: výkonný, nešetří se na ničem
+{0}: verta stipraus rinkinio	{0}: vyplatí se silná sada
+{0}: vidutinis, taupoma šiek tiek	{0}: průměrný, trochu se šetří
+Švelnus	Mírné
+Žaidimų įrašymas fone	Nahrávání her na pozadí
+„Edge“ fone	Edge na pozadí
+Pamiršti miestą	Zapomenout město
+Veikia Onyx sistema	Běží Onyx

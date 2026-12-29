@@ -1,0 +1,98 @@
+{
+  "name": "home",
+  "displayName": "Onyx Home",
+  "description": "The start page, the look, the languages, editing with Claude and the safety copies of Onyx Code.",
+  "publisher": "onyx",
+  "version": "2.6.1",
+  "license": "GPL-3.0-only",
+  "engines": { "vscode": "^1.100.0" },
+  "categories": ["Themes", "Other"],
+  "main": "./main.js",
+  "extensionKind": ["ui"],
+  "enabledApiProposals": ["inlineCompletionsAdditions", "contribSourceControlInputBoxMenu", "browser"],
+  "capabilities": { "untrustedWorkspaces": { "supported": true } },
+  "activationEvents": ["*", "onWebviewPanel:onyx.home", "onWebviewPanel:onyx.languages", "onWebviewPanel:onyx.phone", "onWebviewPanel:onyx.window"],
+  "contributes": {
+    "themes": [{ "id": "Onyx", "label": "Onyx", "uiTheme": "vs-dark", "path": "./onyx-color-theme.json" }],
+    "iconThemes": [{ "id": "onyx-icons", "label": "Onyx", "path": "./icons/onyx-icon-theme.json" }],
+    "customEditors": [
+      { "viewType": "onyx.preview", "displayName": "Preview", "priority": "option", "selector": [{ "filenamePattern": "*.{html,htm,svg,csv,tsv,jsx,tsx,js,mjs,ts,mts,vue,svelte,astro,css,scss,less}" }] },
+      { "viewType": "onyx.font", "displayName": "Letters", "priority": "default", "selector": [{ "filenamePattern": "*.{ttf,otf,woff,woff2}" }] }
+    ],
+    "commands": [
+      { "command": "onyx.home", "title": "Home", "category": "Onyx" },
+      { "command": "onyx.view.code", "title": "Code", "enablement": "activeCustomEditorId == 'onyx.preview' || activeCustomEditorId == 'vscode.markdown.preview.editor'" },
+      { "command": "onyx.view.preview", "title": "Preview", "enablement": "activeCustomEditorId != 'onyx.preview' && activeCustomEditorId != 'vscode.markdown.preview.editor'" },
+      { "command": "onyx.view.toggle", "title": "Switch between code and preview", "category": "Onyx" },
+      { "command": "onyx.view.beside", "title": "Preview beside the code", "category": "Onyx" },
+      { "command": "onyx.browser", "title": "Open the browser", "category": "Onyx", "icon": "$(globe)" },
+      { "command": "onyx.phone", "title": "Open a phone", "category": "Onyx", "icon": "$(device-mobile)" },
+      { "command": "onyx.phone.run", "title": "Run your app on the phone", "category": "Onyx" },
+      { "command": "onyx.window", "title": "Show a Windows app in a tab", "category": "Onyx", "icon": "$(window)" },
+      { "command": "onyx.window.run", "title": "Run your Windows app in a tab", "category": "Onyx" },
+      { "command": "onyx.show", "title": "Show Claude this page", "category": "Onyx", "icon": "$(sparkle)" },
+      { "command": "onyx.languages", "title": "Languages", "category": "Onyx" },
+      { "command": "onyx.tab", "title": "Suggestions while you type", "category": "Onyx" },
+      { "command": "onyx.commit", "title": "Write the commit message with Claude", "category": "Onyx", "icon": "$(sparkle)" },
+      { "command": "onyx.command", "title": "A terminal command in plain words", "category": "Onyx", "icon": "$(sparkle)" },
+      { "command": "onyx.update", "title": "Updates of Onyx Code", "category": "Onyx" },
+      { "command": "onyx.update.back", "title": "Go back to the version before the last update", "category": "Onyx" },
+      { "command": "onyx.keep", "title": "Keep a safety copy now", "category": "Onyx" },
+      { "command": "onyx.edit", "title": "Edit with Claude", "category": "Onyx", "icon": "$(sparkle)" },
+      { "command": "onyx.edit.keep", "title": "Keep Claude's change", "category": "Onyx" },
+      { "command": "onyx.edit.undo", "title": "Undo Claude's change", "category": "Onyx" },
+      { "command": "onyx.edit.compare", "title": "Compare Claude's change with before", "category": "Onyx" },
+      { "command": "onyx.edit.again", "title": "Ask Claude again, in other words", "category": "Onyx" },
+      { "command": "onyx.edit.next", "title": "Next file Claude changed", "category": "Onyx" },
+      { "command": "onyx.trail.open", "title": "Compare with before Claude's last work", "category": "Onyx", "icon": "$(diff)" },
+      { "command": "onyx.trail.file", "title": "Open the file", "category": "Onyx", "icon": "$(go-to-file)" },
+      { "command": "onyx.trail.back", "title": "Bring back as it was", "category": "Onyx", "icon": "$(discard)" },
+      { "command": "onyx.trail.all", "title": "See all changes together", "category": "Onyx", "icon": "$(diff-multiple)" }
+    ],
+    "keybindings": [
+      { "command": "onyx.home", "key": "ctrl+alt+h" },
+      { "command": "onyx.view.toggle", "key": "ctrl+shift+v", "when": "!terminalFocus && !isInDiffEditor && (resourceExtname in onyx.exts || resourcePath in onyx.apps)" },
+      { "command": "onyx.view.beside", "key": "ctrl+k v", "when": "!terminalFocus && !isInDiffEditor && (resourceExtname in onyx.exts || resourcePath in onyx.apps)" },
+      { "command": "onyx.browser", "key": "ctrl+alt+b" },
+      { "command": "onyx.phone", "key": "ctrl+alt+p" },
+      { "command": "onyx.window", "key": "ctrl+alt+w" },
+      { "command": "onyx.edit", "key": "ctrl+i", "when": "editorTextFocus && !editorReadonly && !suggestWidgetVisible" },
+      { "command": "onyx.command", "key": "ctrl+i", "when": "terminalFocus" },
+      { "command": "onyx.edit.keep", "key": "ctrl+enter", "when": "editorTextFocus && onyx.review" },
+      { "command": "editor.action.toggleWordWrap", "key": "alt+z", "when": "editorTextFocus" }
+    ],
+    "menus": {
+      "editor/title": [
+        { "command": "onyx.view.code", "group": "navigation@-31", "when": "resourceScheme == file && !isInDiffEditor && (resourceExtname in onyx.exts || resourcePath in onyx.apps)" },
+        { "command": "onyx.view.preview", "alt": "onyx.view.beside", "group": "navigation@-30", "when": "resourceScheme == file && !isInDiffEditor && (resourceExtname in onyx.exts || resourcePath in onyx.apps)" },
+        { "command": "onyx.edit", "group": "navigation@-20", "when": "resourceScheme == file && !isInDiffEditor && activeEditor == workbench.editors.files.textFileEditor" },
+        { "command": "onyx.show", "group": "navigation@-20", "when": "activeEditor == workbench.editor.browser" },
+        { "command": "onyx.trail.open", "group": "navigation@-19", "when": "resourceScheme == file && !isInDiffEditor && resourcePath in onyx.changed" }
+      ],
+      "editor/context": [{ "command": "onyx.edit", "group": "1_modification@-1", "when": "!editorReadonly" }, { "command": "onyx.trail.open", "group": "3_compare@1", "when": "resourcePath in onyx.changed" }],
+      "scm/inputBox": [{ "command": "onyx.commit", "when": "scmProvider == git" }],
+      "scm/title": [{ "command": "onyx.commit", "group": "navigation@-5", "when": "scmProvider == git" }, { "command": "onyx.trail.all", "group": "navigation", "when": "scmProvider == onyx" }],
+      "scm/resourceState/context": [
+        { "command": "onyx.trail.file", "group": "inline@1", "when": "scmProvider == onyx && scmResourceState != gone" },
+        { "command": "onyx.trail.back", "group": "inline@2", "when": "scmProvider == onyx && scmResourceState != new" }
+      ],
+      "commandPalette": [{ "command": "onyx.show", "when": "activeEditor == workbench.editor.browser" }, { "command": "onyx.view.code", "when": "false" }, { "command": "onyx.view.preview", "when": "false" }, { "command": "onyx.edit.keep", "when": "onyx.review" }, { "command": "onyx.edit.undo", "when": "onyx.review" }, { "command": "onyx.edit.compare", "when": "onyx.review" }, { "command": "onyx.edit.again", "when": "onyx.review" }, { "command": "onyx.edit.next", "when": "onyx.review" }, { "command": "onyx.trail.file", "when": "false" }, { "command": "onyx.trail.back", "when": "false" }]
+    },
+    "configuration": {
+      "title": "Onyx",
+      "properties": {
+        "onyx.homeOnStart": { "type": "boolean", "default": true, "description": "Show Home when a window opens with nothing in it." },
+        "onyx.updates": { "type": "boolean", "scope": "application", "default": true, "description": "Look once a day whether there is a new version of Onyx Code. It only asks GitHub for the newest VSCodium; nothing is fetched before you say so." },
+        "onyx.safetyCopies": { "type": "boolean", "default": true, "description": "Keep a copy of changed text files before and after each piece of work Claude does, so you can compare them or bring them back. The copies stay on this computer." },
+        "onyx.editModel": { "type": "string", "scope": "application", "default": "sonnet", "examples": ["sonnet", "opus", "haiku"], "description": "Which Claude answers when you press Ctrl+I. A quick one feels better here. Leave empty for the one you use in Claude Code." },
+        "onyx.bar": { "type": "string", "scope": "application", "default": "always", "enum": ["always", "selection", "off"], "enumDescriptions": ["In every code file, and at the lines you mark.", "Only at lines you mark.", "Never. Ctrl+I still works."], "description": "The floating bar in the editor that asks what should change." },
+        "onyx.tab": { "type": "boolean", "scope": "application", "default": true, "description": "Claude suggests what comes next while you type. Tab takes it. The code around the cursor goes to Claude for that, and it uses a little of your Claude plan." },
+        "onyx.tabModel": { "type": "string", "scope": "application", "default": "haiku", "examples": ["haiku", "sonnet"], "description": "Which Claude makes the suggestions while you type. Haiku answers in about a second." },
+        "onyx.tabOff": { "type": "array", "items": { "type": "string" }, "default": ["plaintext", "markdown", "log", "csv", "tsv", "dotenv", "search-result", "code-text-binary"], "description": "Languages without suggestions while you type." },
+        "onyx.offerLanguages": { "type": "boolean", "default": true, "description": "Say once for each language when there is help to get for a file you open." },
+        "onyx.androidSdk": { "type": "string", "scope": "machine", "default": "", "description": "The folder with Android’s tools, if it isn’t in the usual place." },
+        "onyx.glass": { "type": "string", "scope": "application", "default": "clear", "enum": ["clear", "soft", "off"], "enumDescriptions": ["What is behind the window, blurred. Works the graphics card a little while something moves behind it.", "Only the colours of the Windows wallpaper, softly. Costs nothing.", "No glass, solid graphite."], "description": "The glass round the panels. Changes when Onyx Code starts again." }
+      }
+    }
+  }
+}

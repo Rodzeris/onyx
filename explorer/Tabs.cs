@@ -54,9 +54,9 @@ public sealed partial class Browser
     void Reopen() { if (shut.Count == 0) return; var (path, back_, at) = shut[^1]; shut.RemoveAt(shut.Count - 1); var t = new Tab { Path = path, New = true }; t.Back.AddRange(back_); tabs.Insert(Math.Min(at, tabs.Count), t); Pick(t); }
     void Tabs()
     {
-        KeepNow(); if (host == null && !lifted)
+        /* the window is called what it shows: so it stands in the bar, in its previews and under Alt+Tab */ if (host == null && NameOf(now.Path) is { Length: > 0 } called && Title != called) Title = called; KeepNow(); if (host == null && !lifted)
         {
-            /* many of them grow narrower together; when even that is not enough they scroll, and the plus stays in reach */ double all = Math.Max(200, (ActualWidth > 0 ? ActualWidth : Width) - 232 - 20 - 130 - 60), each = Math.Clamp(all / tabs.Count - 52, 44, 150); tabRoll.MaxWidth = all; Border? shown = null; var twice = tabs.GroupBy(t => NameOf(t.Path)).Where(g => g.Select(t => t.Path).Distinct().Count() > 1).Select(g => g.Key).ToHashSet();
+            /* many of them grow narrower together; when even that is not enough they scroll, and the plus stays in reach */ double all = Math.Max(200, (ActualWidth > 0 ? ActualWidth : Width) - Flank - 20 - 130 - 60), each = Math.Clamp(all / tabs.Count - 52, 44, 150); tabRoll.MaxWidth = all; Border? shown = null; var twice = tabs.GroupBy(t => NameOf(t.Path)).Where(g => g.Select(t => t.Path).Distinct().Count() > 1).Select(g => g.Key).ToHashSet();
             tabRow.Children.Clear(); foreach (var t in tabs)
             {
                 var g = new Grid { Margin = new Thickness(14, 0, 5, 0) }; g.ColumnDefinitions.Add(new()); g.ColumnDefinitions.Add(new() { Width = GridLength.Auto }); var name = NameOf(t.Path); var s = Look.Say(name, 12.5, t == now ? Look.Ink : Look.Quiet); /* two of one name are told apart by where they lie */ if (twice.Contains(name) && Path.GetDirectoryName(t.Path.TrimEnd('\\')) is { Length: > 0 } up) s.Inlines.Add(new System.Windows.Documents.Run("  " + NameOf(up)) { Foreground = Look.Faint }); s.MaxWidth = each; g.Children.Add(s); var x = Key("\uE8BB", () => CloseTab(t), 22, 22, 8, null, 11, Look.Quiet); x.Margin = new Thickness(7, 0, 0, 0); Grid.SetColumn(x, 1); g.Children.Add(x);
