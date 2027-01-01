@@ -2,6 +2,20 @@
 
 What is new in each version, newest first. The numbers follow [semantic versioning](https://semver.org).
 
+## 1.2.0, 1 January 2027
+
+- **Browsers in the same look**: Firefox with its tabs and menus on dark glass; Chrome and Edge with a dark theme and a start page of
+  our own, with your bookmarks and favourite sites. How to put it in is in the [README](README.md#browsers).
+- **Mail on the bar from Firefox too**, with a helper that Mozilla has signed. Until now it was Chrome, Edge and Brave.
+- Changed: of Gmail only the main part of the inbox is shown. Promotions, social networks, updates and forums are left out. Whoever has
+  the helper in Chrome, Edge or Brave presses the round arrow on its card on the page of extensions once.
+- Fixed: the bar stayed in front of a video that fills the screen in a browser.
+- Fixed: over a maximised window the bar lost its soft upper edge.
+- Fixed: the window for choosing a file showed all files for a moment and then only pictures or films. It begins with all files now.
+- Fixed: in some programs the old window of Windows still came for opening or saving.
+- Fixed: a program that was updated kept its old icon on the bar until the next start.
+- Fixed: for Outlook the bar showed the number of all letters instead of the unread ones.
+
 ## 1.1.0, 29 December 2026
 
 - **The bar in full width**, if you like: along the whole lower edge, programs in the middle or at the left, and maximised

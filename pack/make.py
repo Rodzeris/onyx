@@ -1,7 +1,7 @@
 # python pack/make.py [folder with the published explorer]     makes pack/out/Onyx-<version>.zip
 # Everything is taken from the last installed builds; the explorer from `dotnet publish` with its private .NET in runtime/.
 import os,re,sys,shutil,zipfile,time,hashlib
-R=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); V='1.1.0'; P=os.path.join(R,'pack'); B=os.path.join(P,'build'); O=os.path.join(P,'out'); app=sys.argv[1] if len(sys.argv)>1 else os.path.join(R,'explorer','bin','Pack')
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); V='1.2.0'; P=os.path.join(R,'pack'); B=os.path.join(P,'build'); O=os.path.join(P,'out'); app=sys.argv[1] if len(sys.argv)>1 else os.path.join(R,'explorer','bin','Pack')
 if os.path.isdir(B): shutil.rmtree(B)
 os.makedirs(B); os.makedirs(O,exist_ok=True)
 def put(a,b): b=os.path.join(B,b); os.makedirs(os.path.dirname(b),exist_ok=True); shutil.copy2(a,b)
@@ -12,6 +12,8 @@ for d,_,fs in os.walk(app):
 for a,b in [('bar/out/onyx-bar.exe','bar/onyx-bar.exe'),('bar/out/onyx-guard.exe','bar/onyx-guard.exe'),('bar/out/onyx-mail.exe','bar/onyx-mail.exe'),('wall/out/onyx-wall.exe','wall/onyx-wall.exe'),('wall/depth.onnx','wall/depth.onnx'),('wall/depth-licence.txt','wall/depth-licence.txt'),('view/out/onyx-view.exe','view/onyx-view.exe'),('play/out/onyx-play.exe','play/onyx-play.exe')]: put(os.path.join(R,a),b)
 for d,_,fs in os.walk(os.path.join(R,'bar','out','mail')):
     for f in fs: put(os.path.join(d,f),os.path.join('bar',os.path.relpath(os.path.join(d,f),os.path.join(R,'bar','out'))))
+WEB=['firefox/Install in Firefox.cmd','firefox/install.ps1','firefox/user.js','firefox/userChrome.css','firefox/userContent.css','chrome/onyx-look/manifest.json']+['chrome/onyx-look/images/'+f for f in ('frame.png','frame-quiet.png','strip.png')]+['chrome/onyx-tab/'+f for f in ('manifest.json','tab.html','tab.css','tab.js')]+[f'chrome/onyx-tab/icons/{n}.png' for n in (16,32,48,128)]+[f'chrome/onyx-tab/_locales/{l}/messages.json' for l in ('en','lt','de')]
+for f in WEB: put(os.path.join(R,'web',f),'web/'+f)   # the look for browsers, by name: Chrome writes a file of its own into the folder it has loaded
 for k in sorted(os.listdir(os.path.join(R,'wall','art'))) if os.path.isdir(os.path.join(R,'wall','art')) else []:   # scenes made of prepared layers; the list comes from the sources, so that nothing old travels along
     if not os.path.isfile(os.path.join(R,'wall','art',k,'scene.hlsl')): continue
     fs=[f for f in os.listdir(os.path.join(R,'wall','art',k)) if re.fullmatch(r'0\.jpg|[1-8](-raw)?\.(jpg|png)|about\.txt',f)]; assert '0.jpg' in fs and 'about.txt' in fs,'wall/art/'+k+' lacks its small picture or about.txt'

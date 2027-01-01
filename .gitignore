@@ -9,6 +9,7 @@ pack/files.zip
 *.pdb
 *.map
 __pycache__/
+Cached Theme.pak
 
 # of the editor and the system
 .vs/

@@ -1,0 +1,101 @@
+{
+ "name": {
+  "message": "Onyx new tab"
+ },
+ "about": {
+  "message": "A calm new tab in the look of Onyx: your sites, your bookmarks, the time."
+ },
+ "tab": {
+  "message": "New tab"
+ },
+ "seek": {
+  "message": "Search or type an address"
+ },
+ "customise": {
+  "message": "Customise"
+ },
+ "showClock": {
+  "message": "Clock and date"
+ },
+ "sites": {
+  "message": "Favourites"
+ },
+ "marks": {
+  "message": "Bookmarks"
+ },
+ "picture": {
+  "message": "Background picture"
+ },
+ "choose": {
+  "message": "Choose"
+ },
+ "other": {
+  "message": "Change"
+ },
+ "dim": {
+  "message": "Darken"
+ },
+ "bare": {
+  "message": "Remove picture"
+ },
+ "badPicture": {
+  "message": "This file could not be read as a picture"
+ },
+ "pin": {
+  "message": "Pin"
+ },
+ "unpin": {
+  "message": "Unpin"
+ },
+ "pinned": {
+  "message": "Pinned"
+ },
+ "edit": {
+  "message": "Edit"
+ },
+ "remove": {
+  "message": "Remove"
+ },
+ "add": {
+  "message": "Add site"
+ },
+ "editSite": {
+  "message": "Edit site"
+ },
+ "nameOf": {
+  "message": "Name"
+ },
+ "address": {
+  "message": "Address"
+ },
+ "save": {
+  "message": "Save"
+ },
+ "cancel": {
+  "message": "Cancel"
+ },
+ "undo": {
+  "message": "Undo"
+ },
+ "badAddress": {
+  "message": "Type a web address, for example example.com"
+ },
+ "noMarks": {
+  "message": "Bookmarks you save with Ctrl+D appear here"
+ },
+ "noneHere": {
+  "message": "This folder is empty"
+ },
+ "veil": {
+  "message": "Hide favourites"
+ },
+ "unveil": {
+  "message": "Show favourites"
+ },
+ "removed": {
+  "message": "$1 removed"
+ },
+ "moreOf": {
+  "message": "More for $1"
+ }
+}

@@ -1,4 +1,4 @@
-ONYX 1.0
+ONYX 1.2
 
 English
 1. Right-click the zip, "Extract All".
@@ -9,6 +9,7 @@ English
 If Windows says "Smart App Control blocked", Onyx cannot run on that PC for now.
 Remove: Settings > Apps > Installed apps > Onyx > Uninstall. Windows returns to how it was. You are asked whether to keep your settings and pictures.
 Only a daily changing Windows Spotlight background has to be chosen again in Settings.
+The look for Firefox, Chrome and Edge lies in %LOCALAPPDATA%\Programs\Onyx\web once Onyx is installed.
 Needs Windows 11, 64-bit. No administrator rights, no internet.
 Free software under the GNU GPL, version 3. Source: https://github.com/Rodzeris/onyx
 
@@ -23,3 +24,4 @@ Pašalinti: Nustatymai > Programos > Įdiegtos programos > Onyx > Pašalinti. �
 Tik kasdien besikeičiantį „Windows“ foną („Spotlight“) reikia nustatymuose pasirinkti iš naujo.
 Reikia 64 bitų „Windows 11“. Administratoriaus teisių ir interneto nereikia.
 Laisva programa pagal GNU GPL 3 licenciją. Kodas: https://github.com/Rodzeris/onyx
+Naršyklių („Firefox“, „Chrome“, „Edge“) išvaizda po diegimo bus aplanke %LOCALAPPDATA%\Programs\Onyx\web.

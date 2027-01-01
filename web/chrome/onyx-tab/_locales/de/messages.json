@@ -1,0 +1,101 @@
+{
+ "name": {
+  "message": "Onyx Neuer Tab"
+ },
+ "about": {
+  "message": "Ein ruhiger neuer Tab im Onyx-Stil: Websites, Lesezeichen und die Uhrzeit."
+ },
+ "tab": {
+  "message": "Neuer Tab"
+ },
+ "seek": {
+  "message": "Suchen oder Adresse eingeben"
+ },
+ "customise": {
+  "message": "Anpassen"
+ },
+ "showClock": {
+  "message": "Uhr und Datum"
+ },
+ "sites": {
+  "message": "Favoriten"
+ },
+ "marks": {
+  "message": "Lesezeichen"
+ },
+ "picture": {
+  "message": "Hintergrundbild"
+ },
+ "choose": {
+  "message": "Auswählen"
+ },
+ "other": {
+  "message": "Ändern"
+ },
+ "dim": {
+  "message": "Abdunkeln"
+ },
+ "bare": {
+  "message": "Bild entfernen"
+ },
+ "badPicture": {
+  "message": "Diese Datei konnte nicht als Bild gelesen werden"
+ },
+ "pin": {
+  "message": "Anheften"
+ },
+ "unpin": {
+  "message": "Lösen"
+ },
+ "pinned": {
+  "message": "Angeheftet"
+ },
+ "edit": {
+  "message": "Bearbeiten"
+ },
+ "remove": {
+  "message": "Entfernen"
+ },
+ "add": {
+  "message": "Website hinzufügen"
+ },
+ "editSite": {
+  "message": "Website bearbeiten"
+ },
+ "nameOf": {
+  "message": "Name"
+ },
+ "address": {
+  "message": "Adresse"
+ },
+ "save": {
+  "message": "Speichern"
+ },
+ "cancel": {
+  "message": "Abbrechen"
+ },
+ "undo": {
+  "message": "Rückgängig"
+ },
+ "badAddress": {
+  "message": "Gib eine Webadresse ein, zum Beispiel example.com"
+ },
+ "noMarks": {
+  "message": "Hier erscheinen Lesezeichen, die du mit Strg+D speicherst"
+ },
+ "noneHere": {
+  "message": "Dieser Ordner ist leer"
+ },
+ "veil": {
+  "message": "Favoriten ausblenden"
+ },
+ "unveil": {
+  "message": "Favoriten einblenden"
+ },
+ "removed": {
+  "message": "$1 entfernt"
+ },
+ "moreOf": {
+  "message": "Mehr zu $1"
+ }
+}

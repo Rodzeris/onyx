@@ -15,7 +15,7 @@ namespace Onyx;
 sealed class Sieve
 {
     readonly string key; readonly HashSet<string> yes = new(StringComparer.OrdinalIgnoreCase), no = new(StringComparer.OrdinalIgnoreCase); readonly HashSet<string>? exact; readonly HashSet<Kind> kinds = new(); public readonly bool All;
-    static readonly HashSet<string> all = new(StringComparer.OrdinalIgnoreCase) { "visi failai", "all files", "any file", "alle dateien", "tous les fichiers", "todos los archivos", "tutti i file", "todos os arquivos", "todos os ficheiros", "alle bestanden", "toate fișierele", "wszystkie pliki", "все файлы", "усі файли", "všechny soubory", "visi faili", "kõik failid", "minden fájl", "alla filer", "alle filer", "kaikki tiedostot", "tüm dosyalar", "すべてのファイル", "모든 파일", "所有文件" };
+    static readonly HashSet<string> all = new(StringComparer.OrdinalIgnoreCase) { "visi failai", "all files", "any file", "everything", "alle dateien", "tous les fichiers", "todos los archivos", "tutti i file", "todos os arquivos", "todos os ficheiros", "alle bestanden", "toate fișierele", "wszystkie pliki", "все файлы", "усі файли", "všechny soubory", "visi faili", "kõik failid", "minden fájl", "alla filer", "alle filer", "kaikki tiedostot", "tüm dosyalar", "すべてのファイル", "모든 파일", "所有文件" };
     static readonly (Kind kind, string words)[] words = [(Kind.Photo, "image picture photo nuotrauk paveiksl vaizdų bild imagen immagin imágen foto изображ картин зображ фото 画像 图片 图像 사진 이미지 obraz obráz kép pilt attēl resim kuva afbeelding imagini"), (Kind.Film, "video vídeo vaizdo įraš film movie видео відео 動画 ビデオ 视频 동영상 비디오"), (Kind.Music, "audio sound music garso muzik аудио музык аудіо オーディオ 音 오디오"), (Kind.Paper, "document dokument documento pdf word документ 文档 ドキュメント 문서"), (Kind.Table, "excel spreadsheet table lentel csv"), (Kind.Pack, "archive archyv zip архив")];
     public Sieve(string exe, string label)
     {
@@ -35,6 +35,8 @@ sealed class Sieve
         if (All) return true; var e = Path.GetExtension(path); if (exact != null) return exact.Contains(e); if (e == "") return kinds.Count == 0 && yes.Count == 0 && no.Count == 0 && (!Guess || oldYes.Count + oldNo.Count == 0); if (yes.Contains(e)) return true; if (no.Contains(e)) return false; if (Guess) { if (oldYes.Contains(e)) return true; if (oldNo.Contains(e)) return false; }
         var k = Kind.Of(path); if (k != Kind.Other && Like(yes, k)) return !Like(no, k) || k == Kind.Photo && yes.Count > 2; if (k != Kind.Other && Like(no, k)) return false; /* nobody has said anything about this one: rather one too many than one that cannot be found */ return kinds.Count == 0 || kinds.Contains(k);
     }
+    /// <summary>Is it one of those that are asked for by their name. What was only learnt does not count: it may be of another page.</summary>
+    public bool Named(string path) => exact != null ? exact.Contains(Path.GetExtension(path)) : kinds.Contains(Kind.Of(path)); /** can that be said at all */ public bool Names => exact != null || kinds.Count > 0;
     /// <summary>Is anything known about what is wanted.</summary>
     public bool Known => exact != null || kinds.Count > 0 || yes.Count > 0;
     /// <summary>Mostly pictures and films are wanted here.</summary>
@@ -53,10 +55,11 @@ static class Finds
     static readonly string[] skip = ["node_modules", ".git", "obj", "bin", "AppData", "__pycache__"];
     /** when it came here: a file that was fetched or copied keeps its old date of change */ static DateTime Came(FileSystemInfo i) => i.CreationTime > i.LastWriteTime ? i.CreationTime : i.LastWriteTime;
     /// <summary>The newest files from every place where new ones land, all in one row. Told as they are found.</summary>
-    public static List<Thing> Newest(Func<string, bool> lets, Func<bool> stop, Action<List<Thing>> tell, int most = 300)
+    public static List<Thing> Newest(Func<string, bool> lets, Func<string, bool>? first, Func<bool> stop, Action<List<Thing>> tell, int most = 300)
     {
         var until = Environment.TickCount64 + 3500; var line = new Queue<(string dir, int deep)>(); foreach (var p in Browser.Known.Select(k => k.path)) line.Enqueue((p, 0)); foreach (var s in new[] { "OneDrive" }) if (Environment.GetEnvironmentVariable("ONYX_PLACES") == null && Environment.GetEnvironmentVariable(s) is { Length: > 0 } o && Directory.Exists(o)) line.Enqueue((o, 1)); var found = new List<(FileInfo f, DateTime at)>(); var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase); int looked = 0, told = 0; long last = Environment.TickCount64;
-        List<Thing> Made() => found.OrderByDescending(x => x.at).Take(most).Select(x => { var t = Browser.Make(x.f); t.When = x.at; t.Note = Browser.NameOf(Path.GetDirectoryName(x.f.FullName)!); return t; }).ToList();
+        /* what is asked for has its place among them, however much else is newer */ IEnumerable<(FileInfo f, DateTime at)> Best() { var l = found.OrderByDescending(x => x.at); if (first == null) return l.Take(most); var a = l.Where(x => first(x.f.FullName)).Take(most * 2 / 3).ToList(); return a.Concat(l.Where(x => !first(x.f.FullName)).Take(most - a.Count)); }
+        List<Thing> Made() => Best().Select(x => { var t = Browser.Make(x.f); t.When = x.at; t.Note = Browser.NameOf(Path.GetDirectoryName(x.f.FullName)!); return t; }).ToList();
         while (line.Count > 0 && !stop() && Environment.TickCount64 < until && looked < 60000)
         {
             var (dir, deep) = line.Dequeue(); if (!seen.Add(dir.TrimEnd('\\'))) continue; try { foreach (var i in new DirectoryInfo(dir).EnumerateFileSystemInfos("*", quiet)) { looked++; if (i is DirectoryInfo) { if (deep < 4 && !skip.Contains(i.Name, StringComparer.OrdinalIgnoreCase) && (i.Attributes & FileAttributes.ReparsePoint) == 0) line.Enqueue((i.FullName, deep + 1)); } else if (lets(i.FullName)) found.Add(((FileInfo)i, Came(i))); } } catch { }

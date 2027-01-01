@@ -16,8 +16,8 @@
 112 RCDATA "res/12.jpg"
 113 RCDATA "res/13.jpg"
 1 VERSIONINFO
-FILEVERSION 1,1,0,0
-PRODUCTVERSION 1,1,0,0
+FILEVERSION 1,2,0,0
+PRODUCTVERSION 1,2,0,0
 FILEOS 0x40004
 FILETYPE 1
 BEGIN
@@ -28,8 +28,8 @@ BEGIN
       VALUE "FileDescription", "Onyx Wallpaper"
       VALUE "CompanyName", "Onyx"
       VALUE "ProductName", "Onyx"
-      VALUE "FileVersion", "1.1.0.0"
-      VALUE "ProductVersion", "1.1.0.0"
+      VALUE "FileVersion", "1.2.0.0"
+      VALUE "ProductVersion", "1.2.0.0"
       VALUE "InternalName", "onyx-wall"
       VALUE "OriginalFilename", "onyx-wall.exe"
     END

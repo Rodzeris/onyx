@@ -2,8 +2,8 @@
 1 ICON "play.ico"
 1 24 "play.manifest"
 1 VERSIONINFO
-FILEVERSION 1,1,0,0
-PRODUCTVERSION 1,1,0,0
+FILEVERSION 1,2,0,0
+PRODUCTVERSION 1,2,0,0
 FILEOS 0x40004
 FILETYPE 1
 BEGIN
@@ -14,8 +14,8 @@ BEGIN
       VALUE "FileDescription", "Onyx Player"
       VALUE "CompanyName", "Onyx"
       VALUE "ProductName", "Onyx"
-      VALUE "FileVersion", "1.1.0.0"
-      VALUE "ProductVersion", "1.1.0.0"
+      VALUE "FileVersion", "1.2.0.0"
+      VALUE "ProductVersion", "1.2.0.0"
       VALUE "InternalName", "onyx-play"
       VALUE "OriginalFilename", "onyx-play.exe"
     END
@@ -24,8 +24,8 @@ BEGIN
       VALUE "FileDescription", "Onyx Grotuvas"
       VALUE "CompanyName", "Onyx"
       VALUE "ProductName", "Onyx"
-      VALUE "FileVersion", "1.1.0.0"
-      VALUE "ProductVersion", "1.1.0.0"
+      VALUE "FileVersion", "1.2.0.0"
+      VALUE "ProductVersion", "1.2.0.0"
       VALUE "InternalName", "onyx-play"
       VALUE "OriginalFilename", "onyx-play.exe"
     END

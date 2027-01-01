@@ -38,7 +38,7 @@ they belong to.
 |---|---|---|
 | The five still wallpapers: stone, glass, dunes, agate, monolith | `wallpapers/` | generated with AI models for Onyx, from descriptions only; no photo was used |
 | Small pictures of the moving scenes | `wall/res/` | rendered by the scenes of Onyx themselves |
-| Icons of the programs | `*.ico`, `bar/mail/icon.png` | drawn for Onyx |
+| Icons of the programs | `*.ico`, `bar/mail/icon.png`, `web/chrome/onyx-tab/icons/` | drawn for Onyx |
 | Pictures of Onyx at work | `docs/images/` | taken of Onyx with made-up files, names and messages |
 
 ## Written from a published standard
@@ -56,6 +56,7 @@ program runs on.
 
 ## Names
 
-Windows, Microsoft, Outlook and Segoe are trademarks of Microsoft. YouTube, Gmail and Google are trademarks of Google.
+Windows, Microsoft, Outlook and Segoe are trademarks of Microsoft. YouTube, Gmail, Chrome and Google are trademarks of Google. Firefox and Mozilla are trademarks of the
+Mozilla Foundation.
 Claude is a trademark of Anthropic, Codex of OpenAI, Visual Studio Code of Microsoft. Photoshop is a trademark of Adobe. They are named only to say what Onyx works with. Onyx is an independent project, not
 affiliated with or endorsed by any of them.

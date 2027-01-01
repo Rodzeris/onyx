@@ -1,0 +1,101 @@
+{
+ "name": {
+  "message": "Onyx naujas skirtukas"
+ },
+ "about": {
+  "message": "Ramus naujas skirtukas Onyx stiliumi: svetainės, adresyno įrašai ir laikas."
+ },
+ "tab": {
+  "message": "Naujas skirtukas"
+ },
+ "seek": {
+  "message": "Ieškoti arba įvesti adresą"
+ },
+ "customise": {
+  "message": "Tinkinti"
+ },
+ "showClock": {
+  "message": "Laikrodis ir data"
+ },
+ "sites": {
+  "message": "Mėgstamos svetainės"
+ },
+ "marks": {
+  "message": "Adresynas"
+ },
+ "picture": {
+  "message": "Fono paveikslėlis"
+ },
+ "choose": {
+  "message": "Pasirinkti"
+ },
+ "other": {
+  "message": "Keisti"
+ },
+ "dim": {
+  "message": "Pritemdyti"
+ },
+ "bare": {
+  "message": "Pašalinti paveikslėlį"
+ },
+ "badPicture": {
+  "message": "Šio failo nepavyko atverti kaip paveikslėlio"
+ },
+ "pin": {
+  "message": "Prisegti"
+ },
+ "unpin": {
+  "message": "Atsegti"
+ },
+ "pinned": {
+  "message": "Prisegta"
+ },
+ "edit": {
+  "message": "Redaguoti"
+ },
+ "remove": {
+  "message": "Pašalinti"
+ },
+ "add": {
+  "message": "Pridėti svetainę"
+ },
+ "editSite": {
+  "message": "Redaguoti svetainę"
+ },
+ "nameOf": {
+  "message": "Pavadinimas"
+ },
+ "address": {
+  "message": "Adresas"
+ },
+ "save": {
+  "message": "Įrašyti"
+ },
+ "cancel": {
+  "message": "Atšaukti"
+ },
+ "undo": {
+  "message": "Atkurti"
+ },
+ "badAddress": {
+  "message": "Įveskite svetainės adresą, pvz., example.com"
+ },
+ "noMarks": {
+  "message": "Čia matysite adresus, įrašytus su Ctrl+D"
+ },
+ "noneHere": {
+  "message": "Šis aplankas tuščias"
+ },
+ "veil": {
+  "message": "Slėpti mėgstamas svetaines"
+ },
+ "unveil": {
+  "message": "Rodyti mėgstamas svetaines"
+ },
+ "removed": {
+  "message": "Pašalinta: $1"
+ },
+ "moreOf": {
+  "message": "Daugiau: $1"
+ }
+}

@@ -49,9 +49,9 @@ public sealed partial class Asked
 
     /// <summary>Nobody asks: only for trying the window once, unseen.</summary>
     internal Asked(Dispatcher ui) { this.ui = ui; Exe = Environment.ProcessPath ?? ""; }
-    internal Asked(IntPtr h, Dispatcher ui, bool tree = false)
+    internal Asked(IntPtr h, Dispatcher ui, bool tree = false, bool stands = false)
     {
-        this.tree = tree; Dialog = h; this.ui = ui; Owner = Far.GetWindow(h, 4); Native.GetWindowThreadProcessId(h, out var p); pid = (int)p; Exe = ExeOf(Owner != IntPtr.Zero ? Owner : h) ?? ExeOf(h) ?? ""; new Thread(Hide) { IsBackground = true, Name = "veil" }.Start(); var t = new Thread(Live) { IsBackground = true, Name = "asked" }; t.SetApartmentState(ApartmentState.MTA); t.Start();
+        this.tree = tree; /* it could be seen before we heard of it */ if (stands) { shown = true; seen.Set(); } Dialog = h; this.ui = ui; Owner = Far.GetWindow(h, 4); Native.GetWindowThreadProcessId(h, out var p); pid = (int)p; Exe = ExeOf(Owner != IntPtr.Zero ? Owner : h) ?? ExeOf(h) ?? ""; new Thread(Hide) { IsBackground = true, Name = "veil" }.Start(); var t = new Thread(Live) { IsBackground = true, Name = "asked" }; t.SetApartmentState(ApartmentState.MTA); t.Start();
     }
     [DllImport("kernel32")] static extern IntPtr OpenProcess(uint a, bool b, uint pid); [DllImport("kernel32")] static extern bool CloseHandle(IntPtr h); [DllImport("kernel32", CharSet = CharSet.Unicode)] static extern bool QueryFullProcessImageNameW(IntPtr p, uint f, StringBuilder s, ref uint n);
     internal static string? ExeOf(IntPtr h) { Native.GetWindowThreadProcessId(h, out var pid); var p = OpenProcess(0x1000, false, pid); if (p == IntPtr.Zero) return null; try { var s = new StringBuilder(1024); uint n = 1024; return QueryFullProcessImageNameW(p, 0, s, ref n) ? s.ToString() : null; } finally { CloseHandle(p); } }
@@ -75,7 +75,7 @@ public sealed partial class Asked
         try { if (!(tree ? ReadTree() : Read())) return; } catch (Exception x) { App.Note(x); End("reading failed"); return; }
         while (!over) { try { if (work.Take(out var a, 400)) a!(); else if (!Far.IsWindow(Dialog)) Died(); else if (told && !Veil.Marked(Dialog)) End("the guard has brought it back"); } catch (Exception x) { if (!over) { App.Note(x); End("handing over failed"); } } }
     }
-    void Late() { /* when it is already being drawn it gets a little longer: a machine under full load is slow with Windows' own as well */ _ = Task.Delay(350).ContinueWith(_ => { if (!over && !Picker.Stands(this) && shown && Picker.Coming(this)) Thread.Sleep(300); if (!over && !Picker.Stands(this) && shown) End("our window came too late"); else if (!over && !Picker.Stands(this)) Task.Delay(700).ContinueWith(_ => { if (!over && !Picker.Stands(this)) End("our window came too late"); }); }); }
+    /** a machine under full load is slow with Windows' own window as well, so ours gets its time; before the guard would bring the other one back it is done */ async void Late() { for (long t0 = Environment.TickCount64; !over && !Picker.Stands(this); await Task.Delay(40)) if (Environment.TickCount64 - t0 > 1900) { End("our window came too late"); return; } }
     bool Read()
     {
         /* which of its three shapes it takes is known as soon as the parts it does not need are gone, long before it would be seen */
@@ -94,9 +94,9 @@ public sealed partial class Asked
         Combo(); var t = Far.Name(Dialog); var d = Far.Plain(Far.Name(ok)); if (t != Title || d != Do) { Title = t; Do = d; Tell("title"); }
         /* once it stands: whether the program has put things of its own into it */
         while (!over && !seen.Wait(100)) if (!Far.IsWindow(Dialog) || Environment.TickCount64 - born > 15000) { Died(); return false; }
-        if (over) return false; if (NameField() == IntPtr.Zero) { End("no field for the name"); return false; } edit = NameField(); D("own"); if (!Own()) { Asks.Leave(this); End("it has parts of its own"); return false; } if (Extras.Count > 0) Tell("extras"); if (Types == null) Combo();
+        if (over) return false; if (NameField() == IntPtr.Zero) { End("no field for the name"); return false; } edit = NameField(); D("own"); if (!Own()) { Asks.Leave(this); End("it has parts of its own"); return false; } if (Extras.Count > 0) Tell("extras"); /* read while it was still being made they may have been others */ var early = Types; int at = Type; if (early == null) Combo(); else if (combo != IntPtr.Zero && Far.Lines(combo) is { } now && (now.at != at || !now.lines.SequenceEqual(early))) { Types = now.lines; Type = now.at; Tell("types"); }
         if (Far.Text(edit) is { } n && n != Name && Wish == Wish.Save && Name == "") { Name = n; Tell("name"); } t = Far.Name(Dialog); d = Far.Plain(Far.Name(ok)); if (t != Title || d != Do) { Title = t; Do = d; Tell("title"); }
-        if (Wish == Wish.Open) Reach(); return true;
+        return true;
     }
     static IntPtr Child(IntPtr h, string cls, int id) { for (IntPtr k = Native.FindWindowEx(h, IntPtr.Zero, cls, null); k != IntPtr.Zero; k = Native.FindWindowEx(h, k, cls, null)) if (Far.GetDlgCtrlID(k) == id) return k; return IntPtr.Zero; }
     IntPtr View() => Native.FindWindowEx(Native.FindWindowEx(Dialog, IntPtr.Zero, "DUIViewWndClassName", null), IntPtr.Zero, "DirectUIHWND", null);
@@ -153,7 +153,7 @@ public sealed partial class Asked
         {
             if (Late()) return; Sieve = null; var list = List(); if (list == IntPtr.Zero || Rows(list) is not { } e || over || Folder is not { Length: > 0 } dir) return;
             /* the endings of what lies there, against what it shows of it */
-            var here = new DirectoryInfo(dir).EnumerateFiles("*", new EnumerationOptions { IgnoreInaccessible = true, AttributesToSkip = Ends.Unseen }).Select(f => f.Name).Take(401).ToList(); if (here.Count is 0 or > 400) return; var ask = new CacheRequest(); ask.Add(AutomationElement.NameProperty); HashSet<string> shows = new(StringComparer.CurrentCultureIgnoreCase); using (ask.Activate()) foreach (AutomationElement i in e.FindAll(TreeScope.Descendants, new PropertyCondition(AutomationElement.ControlTypeProperty, ControlType.ListItem))) shows.Add(i.Cached.Name); if (Late()) return;
+            var here = new DirectoryInfo(dir).EnumerateFiles("*", new EnumerationOptions { IgnoreInaccessible = true, AttributesToSkip = Ends.Unseen }).Select(f => f.Name).Take(401).ToList(); if (here.Count is 0 or > 400) return; var ask = new CacheRequest(); ask.Add(AutomationElement.NameProperty); HashSet<string> shows = new(StringComparer.CurrentCultureIgnoreCase); using (ask.Activate()) /* it fills little by little: what is not there yet would count as not let through. So it has to say the same three times, and longer when it says nothing */ for (int i = 0, same = 0; same < 2 && i < 14; i++) { if (i > 0) Thread.Sleep(140); if (Late()) return; HashSet<string> now = new(StringComparer.CurrentCultureIgnoreCase); foreach (AutomationElement x in e.FindAll(TreeScope.Descendants, new PropertyCondition(AutomationElement.ControlTypeProperty, ControlType.ListItem))) now.Add(x.Cached.Name); same = i > 0 && now.SetEquals(shows) && (now.Count > 0 || i > 6) ? same + 1 : 0; shows = now; } if (Late()) return;
             D($"shows {shows.Count} of {here.Count}");
             /* it may show the names without their endings: a name that something else there has as well proves nothing */ var names = here.Select(Ends.Name).Concat(new DirectoryInfo(dir).EnumerateDirectories("*", new EnumerationOptions { IgnoreInaccessible = true, AttributesToSkip = 0 }).Select(d => d.Name)).GroupBy(n => n, StringComparer.CurrentCultureIgnoreCase).Where(g => g.Count() > 1).Select(g => g.Key).ToHashSet(StringComparer.CurrentCultureIgnoreCase);
             /* of a long list only what is on the screen is told: what is further down has to be asked for by its name */ bool full = !(e.TryGetCurrentPattern(ScrollPattern.Pattern, out var r) && (((ScrollPattern)r).Current.VerticallyScrollable || ((ScrollPattern)r).Current.HorizontallyScrollable)); var hold = !full && e.TryGetCurrentPattern(ItemContainerPattern.Pattern, out var c) ? (ItemContainerPattern)c : null; D($"full {full}, by name {hold != null}");
@@ -186,7 +186,7 @@ public sealed partial class Asked
         if (Wish == Wish.Folder)
         {
             /* first it goes there, and only standing there it gives the folder back */
-            var to = paths[0]; bool There() => Place() is { } p && PathOf(p) is { } q && Same(q, to); if (!There()) { var was = Place(); if (!Write(to)) { End("the name was not taken"); return; } Press(1); while (!There() && clock.ElapsedMilliseconds < 5000 && !gone.IsSet && ask == IntPtr.Zero) Thread.Sleep(15); if (gone.IsSet) { Died(); return; } if (ask != IntPtr.Zero || !There() && Place() == was) { End("it did not go to the folder"); return; } Thread.Sleep(60); if (Wish == Wish.Folder && edit != IntPtr.Zero && Far.Text(edit) is { Length: > 0 } left && !Same(Path.Combine(Path.GetDirectoryName(to) ?? "", left), to)) { End("another folder stands in the field"); return; } }
+            var to = paths[0]; bool There() => Place() is { } p && PathOf(p) is { } q && Same(q, to); if (!There()) { var was = Place(); if (!Write(to)) { End("the name was not taken"); return; } Press(1); while (!There() && clock.ElapsedMilliseconds < 5000 && !gone.IsSet && ask == IntPtr.Zero) Thread.Sleep(15); if (gone.IsSet) { Died(); return; } if (ask != IntPtr.Zero || !There() && Place() == was) { End("it did not go to the folder"); return; } Thread.Sleep(60); /* a place of the person stands there by its name in the language of Windows. Whatever else is left there is taken out: with nothing in the field it gives back where it stands */ bool Other() => edit != IntPtr.Zero && Far.Text(edit) is { Length: > 0 } left && !Same(Path.Combine(Path.GetDirectoryName(to) ?? "", left), to) && !(PathOf(left) is { } q && Same(q, to)); if (Other() && (!Write("") || !There() || Other())) { End("another folder stands in the field"); return; } }
             Press(1); Close(sure, paths); return;
         }
         var line = paths.Length == 1 ? paths[0] : string.Join(' ', paths.Select(p => "\"" + p + "\"")); if (paths.Length > 1 && Place() is { } at && PathOf(at) is { } here && paths.All(p => Same(Path.GetDirectoryName(p) ?? "", here))) line = string.Join(' ', paths.Select(p => "\"" + Path.GetFileName(p) + "\""));
@@ -274,22 +274,22 @@ public static class Asks
     static Asked[] Now() { lock (live) return live.Values.ToArray(); } internal static void Forget(Asked a) { lock (live) live.Remove(a.Dialog); } public static void Quit() { foreach (var a in Now()) a.End(null); }
     static Asked? Of(IntPtr h) { lock (live) return live.GetValueOrDefault(h); } static bool Any { get { lock (live) return live.Count > 0; } }
     internal static bool Ours(IntPtr h) { Native.GetWindowThreadProcessId(h, out var p); return p == Environment.ProcessId; }
-    static unsafe bool Class(IntPtr h, ReadOnlySpan<char> name) { char* s = stackalloc char[64]; int n = GetClassNameW(h, s, 64); return new ReadOnlySpan<char>(s, n).SequenceEqual(name); }
+    /** only for tests: as if this machine were busy just when a dialog is made */ static readonly int late = int.TryParse(Environment.GetEnvironmentVariable("ONYX_LATE"), out int l) ? l : 0; static unsafe bool Class(IntPtr h, ReadOnlySpan<char> name) { char* s = stackalloc char[64]; int n = GetClassNameW(h, s, 64); return new ReadOnlySpan<char>(s, n).SequenceEqual(name); }
     static void Heard(IntPtr hook, uint what, IntPtr h, int ob, int ch, uint thread, uint time)
     {
         if (ob != 0 || ch != 0 || h == IntPtr.Zero) return; try
         {
             if (what == 0x8000)
             {
-                if (Class(h, "#32770")) { if (Native.GetAncestor(h, 2) != h) return; var owner = Far.GetWindow(h, 4); if (owner != IntPtr.Zero && Of(owner) is { } a) { a.Asks_(h); return; } if (begun.Count > 40) begun.Clear(); begun[h] = Environment.TickCount64; return; }
-                if (begun.Count == 0) return; bool tree = Class(h, Asked.Branches); if (!tree && (!Class(h, "Edit") || Far.GetDlgCtrlID(h) != 1152)) return; var p = Native.GetAncestor(h, 1); if (!begun.Remove(p)) return; Take(p, tree); return;
+                if (Class(h, "#32770")) { if (Native.GetAncestor(h, 2) != h) return; var owner = Far.GetWindow(h, 4); if (owner != IntPtr.Zero && Of(owner) is { } a) { a.Asks_(h); return; } if (begun.Count > 40) begun.Clear(); begun[h] = Environment.TickCount64; if (late > 0) Thread.Sleep(late); return; }
+                if (begun.Count == 0) return; /* the field for a folder is made first, but for opening and saving it is thrown away again at once: who listens a moment late never meets it. The ground its list lies on stays, and only this dialog has it */ bool tree = Class(h, Asked.Branches); if (!tree && !(Class(h, "Edit") && Far.GetDlgCtrlID(h) == 1152) && !Class(h, "DUIViewWndClassName")) return; var p = Native.GetAncestor(h, 1); if (!begun.Remove(p)) return; Take(p, tree, Environment.TickCount - (int)time); return;
             }
             if (what == 3) { if (Any) { if (Of(h) is { } a) ui.BeginInvoke(() => Picker.Forward(a)); else Picker.Beside(h); } return; }
             if (what == 0x8001) begun.Remove(h); if (!Any) return; if (Of(h) is { } b) { if (what == 0x8001) b.Died(); else if (what == 0x8002) b.Shown(); else b.Hidden(); return; } foreach (var a in Now()) if (a.Ask == h) { if (what == 0x8002) a.AskShown(h); else if (what == 0x8001) a.AskGone(h); }
         }
         catch (Exception x) { App.Note(x); }
     }
-    static void Take(IntPtr h, bool tree) { /* without somebody who would bring it back it stays where it is */ if (!on) return; var why = !Mind.Here ? "the guard is not there" : Far.IsWindowVisible(h) ? "it was seen before it was heard of" : !Picker.Ready && !Picker.Leaving ? "our window is not ready or serves another one" : null; if (why != null) { Task.Run(() => App.Note(new InvalidOperationException($"dialog of {Path.GetFileName(Asked.ExeOf(h) ?? "")} left to Windows: {why}"))); return; } var a = new Asked(h, ui, tree); lock (live) live[h] = a; }
+    static void Take(IntPtr h, bool tree, int late) { /* without somebody who would bring it back it stays where it is */ if (!on) return; bool stands = Far.IsWindowVisible(h); var why = !Mind.Here ? "the guard is not there" : /* the hand may already be at work in it */ stands && late > 1500 ? $"it was heard of {late} ms late" : !Picker.Ready && !Picker.Leaving ? "our window is not ready or serves another one" : null; if (why != null) { Task.Run(() => App.Note(new InvalidOperationException($"dialog of {Path.GetFileName(Asked.ExeOf(h) ?? "")} left to Windows: {why}"))); return; } if (late > 250) App.Line($"dialog of {Path.GetFileName(Asked.ExeOf(h) ?? "")} heard of {late} ms late, taken all the same"); var a = new Asked(h, ui, tree, stands); lock (live) live[h] = a; }
 
     /* ---- programs whose dialog has parts we cannot show: known the next time before anything is put on the screen ---- */
     static string Key(Asked a) => $"{Path.GetFileName(a.Exe).ToLowerInvariant()}|{a.Wish}|{a.Title}"; internal static void Leave(Asked a) { var d = Kept.Book("picker-leave.txt"); lock (d) { if (d.Count > 200) d.Clear(); d[Key(a)] = DateTime.Today.ToString("yyyy-MM-dd"); } Kept.Write("picker-leave.txt"); }

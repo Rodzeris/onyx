@@ -1,0 +1,36 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title></title><link rel="icon" href="icons/32.png"><link rel="stylesheet" href="tab.css"></head>
+<body>
+<svg hidden>
+  <symbol id="i-search" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.6"/><path d="m10.500 10.500 3.600 3.600"/></symbol>
+  <symbol id="i-set" viewBox="0 0 16 16"><path d="M1.800 4.800h6.400M12.200 4.800h2M1.800 11.200h2M7.800 11.200h6.400"/><circle cx="10.200" cy="4.800" r="1.900"/><circle cx="5.800" cy="11.200" r="1.900"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 16 16"><path d="M1.400 8S3.800 3.600 8 3.600 14.600 8 14.600 8 12.200 12.400 8 12.400 1.400 8 1.400 8Z"/><circle cx="8" cy="8" r="2"/></symbol>
+  <symbol id="i-shut" viewBox="0 0 16 16"><path d="M1.400 6.400S3.800 10.800 8 10.800s6.600-4.400 6.600-4.400M3.700 9.300 2.300 11M8 10.800V13M12.300 9.300l1.400 1.700"/></symbol>
+  <symbol id="i-dots" viewBox="0 0 16 16"><path d="M3.500 8h.01M8 8h.01M12.500 8h.01" stroke-width="2.200"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 16 16"><path d="M8 3v10M3 8h10"/></symbol>
+  <symbol id="i-back" viewBox="0 0 16 16"><path d="M13.500 8h-11M6.800 3.700 2.500 8l4.300 4.300"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 16 16"><path d="M9.700 1.900 14.100 6.300 11 7.400 8.600 9.800 8.200 12.300 3.700 7.800 6.200 7.400 8.600 5ZM5.900 10.100 2.200 13.800"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 16 16"><path d="m6.200 4.400 3.600 3.600-3.600 3.600"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 16 16"><path d="M1.700 4.300c0-.8.6-1.400 1.400-1.400h3l1.500 1.700h5.300c.8 0 1.400.6 1.400 1.400v5.700c0 .8-.6 1.400-1.400 1.400H3.100c-.8 0-1.400-.6-1.400-1.400Z"/></symbol>
+</svg>
+<div id="ground"></div>
+<aside id="marks" class="sheet"><div class="head"><h2></h2></div><ul id="list"></ul><p id="none" hidden></p></aside>
+<main class="sheet">
+  <header><div id="now"><time id="clock"></time><p id="date"></p></div><button id="set" class="round" aria-haspopup="dialog" aria-expanded="false"><svg class="i"><use href="#i-set"/></svg></button></header>
+  <form id="seek" role="search"><svg class="i"><use href="#i-search"/></svg><input id="ask" type="text" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><button id="go"><svg class="i"><use href="#i-back"/></svg></button><ul id="found" role="listbox" hidden></ul></form>
+  <section id="sites"><div class="head"><h2></h2><button id="plus" class="round"><svg class="i"><use href="#i-plus"/></svg></button><button id="eye" class="round"><svg class="i"><use href="#i-eye"/></svg></button></div><ul id="tiles"></ul></section>
+</main>
+<div id="menu" role="menu" hidden></div>
+<div id="panel" role="dialog" hidden>
+  <label class="row"><span data-say="showClock"></span><input type="checkbox" data-show="clock"></label>
+  <label class="row"><span data-say="sites"></span><input type="checkbox" data-show="sites"></label>
+  <label class="row"><span data-say="marks"></span><input type="checkbox" data-show="marks"></label>
+  <hr>
+  <div class="row"><span data-say="picture"></span><button id="pick" class="plain"></button><input id="file" type="file" accept="image/*" hidden></div>
+  <label class="row" id="dimRow" hidden><span data-say="dim"></span><input id="dim" type="range" min="0" max="85" step="1"></label>
+  <button id="bare" class="plain" hidden></button>
+</div>
+<dialog id="edit"><form method="dialog"><h2></h2><label><span data-say="nameOf"></span><input id="eName" type="text" maxlength="60" autocomplete="off"></label><label><span data-say="address"></span><input id="eUrl" type="text" autocomplete="off" spellcheck="false"></label><p id="wrong" role="alert" hidden></p><div class="keys"><button id="eNo" type="button" class="plain"></button><button id="eYes" class="main"></button></div></form></dialog>
+<div id="toast" role="status" hidden><span></span><button class="plain"></button></div>
+<script src="tab.js"></script>
+</body></html>

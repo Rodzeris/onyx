@@ -140,7 +140,11 @@ the list whenever the computer is locked.
 The bar never signs in anywhere. A small extension, which you load into your browser yourself, asks Gmail for the list of unread mail
 with the sign-in the browser already has, or reads the open page of Outlook on the web. It gives sender, subject and the first
 words to `onyx-mail.exe` through the interface browsers have for this (native messaging), and that program gives them to the
-bar. The source of the extension is in [`bar/mail`](../bar/mail).
+bar. The source of the extension is in [`bar/mail`](../bar/mail). Of Gmail it asks only for the main part of the inbox.
+
+Chrome, Edge and Brave load it from the folder of Onyx. Firefox takes only what Mozilla has signed: that is `bar/mail/firefox.xpi`, made
+from the same source with the manifest in [`bar/mail/firefox`](../bar/mail/firefox). Whoever changes the source needs a signature of their own
+from addons.mozilla.org; until then Firefox keeps running the signed one.
 
 ## Drawing
 

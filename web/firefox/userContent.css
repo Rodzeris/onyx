@@ -1,0 +1,24 @@
+/* Onyx for Firefox: its own pages (new tab, settings, add-ons, library of passwords), in the colours of Onyx Code. Websites are never touched. */
+/* never about:blank and about:srcdoc: websites put such empty frames into themselves; the reader has grounds of its own */
+@-moz-document regexp("about:(?!blank|srcdoc|reader).*"), url-prefix("chrome://browser/content/") {
+  :root { color-scheme: dark !important;
+    --background-color-canvas: #121316 !important; --background-color-box: #191a1d !important; --background-color-list-item-hover: rgba(255, 255, 255, .06) !important; --background-color-information: #26272a !important; --icon-color-information: #5ea8ff !important; --text-color: #e9eaec !important; --text-color-deemphasized: #989ca4 !important; --border-color: rgba(255, 255, 255, .08) !important; --border-color-deemphasized: rgba(255, 255, 255, .08) !important; --border-color-selected: #ecedef !important; --card-border-color: rgba(255, 255, 255, .08) !important; --panel-background-color: #1b1c1f !important; --panel-border-color: rgba(255, 255, 255, .08) !important; --panel-border-radius: 12px !important;
+    --color-accent-primary: #ecedef !important; --color-accent-primary-hover: #fff !important; --color-accent-primary-active: #fff !important; --color-accent-primary-selected: #ecedef !important; --color-accent-attention: #5ea8ff !important; --button-text-color-primary: #17181a !important; --button-text-color-primary-hover: #17181a !important; --button-text-color-primary-active: #17181a !important; --focus-outline-color: #5ea8ff !important; --link-color: #5ea8ff !important; --link-color-hover: #8fc3ff !important; --link-color-active: #fff !important;
+    --button-background-color: rgba(255, 255, 255, .06) !important; --button-background-color-hover: rgba(255, 255, 255, .11) !important; --button-background-color-active: rgba(255, 255, 255, .15) !important; --input-background-color: rgba(255, 255, 255, .06) !important;
+    }
+  /* these give themselves their colours, so they are spoken to by name */
+  moz-page-nav, moz-page-nav-button { --page-nav-button-background-color: transparent !important; --page-nav-button-background-color-hover: rgba(255, 255, 255, .06) !important; --page-nav-button-background-color-selected: rgba(255, 255, 255, .11) !important; --page-nav-button-text-color-selected: #fff !important; --page-nav-button-border-radius: 9px !important; }
+  moz-promo { --promo-background-color: rgba(255, 255, 255, .06) !important; --promo-background-color-vibrant: rgba(255, 255, 255, .06) !important; --promo-border-color: rgba(255, 255, 255, .08) !important; --promo-border-color-vibrant: rgba(255, 255, 255, .08) !important; --promo-message-text-color-vibrant: #e9eaec !important; --promo-heading-text-color-vibrant: #e9eaec !important; }
+}
+@-moz-document url("about:newtab"), url("about:home"), url("about:privatebrowsing") {
+  :root { background: #121316 !important; --newtab-background-color: #121316 !important; --newtab-background-color-secondary: #191a1d !important; --newtab-text-topic-label-color: #989ca4 !important; --newtab-primary-action-background: #ecedef !important; --newtab-wordmark-color: #e9eaec !important; --nova-highlight-border-gradient-start: rgba(255, 255, 255, .19) !important; --nova-highlight-border-gradient-end: rgba(255, 255, 255, .08) !important; }
+  /* the field one asks in: a floating sheet, as in Onyx Code */
+  .search-handoff-button, content-search-handoff-ui { --content-search-handoff-ui-background-color: #1b1c1f !important; --content-search-handoff-ui-color: #c3c6cc !important; --content-search-handoff-ui-fill: #c3c6cc !important; --content-search-handoff-ui-unfocused-border-color: rgba(255, 255, 255, .13) !important; --content-search-handoff-ui-border-width: 1px !important; --content-search-handoff-ui-border-radius: 18px !important; }
+}
+@-moz-document url("about:newtab"), url("about:home") {
+  /* the sheet Firefox's page lies on; an own background picture still shows */
+  body:not(.hasWallpaperDark, .hasWallpaperLight) { background: linear-gradient(180deg, rgba(255, 255, 255, .035), transparent 180px) fixed, #121316 !important; }
+  /* a big sign on an empty page says nothing one does not know */
+  .logo-and-wordmark-wrapper, .logo-and-wordmark { display: none !important; }
+}
+@-moz-document url("about:privatebrowsing") { html.private { background: linear-gradient(180deg, rgba(255, 255, 255, .035), transparent 180px) fixed, #0e0f11 !important; } }

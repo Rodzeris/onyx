@@ -10,7 +10,7 @@ struct Boot { wstring name, path, value, task; bool on = true, machine = false, 
 typedef std::function<void()> Do;
 inline void run(const wstring &u) { if (dry(L"open", u)) return; aside([u] { ShellExecuteW(nullptr, nullptr, u.c_str(), nullptr, nullptr, SW_SHOWNORMAL); }); }
 void miniGone(); /* the small bar in the settings gives its pictures back */
-#define ONYX_VERSION L"1.1.0"
+#define ONYX_VERSION L"1.2.0"
 void gemstone(Pane &p, float cx, float cy, float r);
 struct Settings : Panel {
   struct Page { const wchar_t *key, *name; wchar_t icon; bool gap; void (Settings::*draw)(); }; static const Page pages[]; static const int count;

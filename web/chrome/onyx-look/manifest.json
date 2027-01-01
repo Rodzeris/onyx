@@ -1,0 +1,110 @@
+{
+  "manifest_version": 3,
+  "name": "Onyx",
+  "version": "1.2",
+  "description": "The dark glass of Onyx for the browser window.",
+  "theme": {
+    "images": {
+      "theme_frame": "images/frame.png",
+      "theme_frame_inactive": "images/frame-quiet.png",
+      "theme_toolbar": "images/strip.png"
+    },
+    "colors": {
+      "frame": [
+        14,
+        15,
+        17
+      ],
+      "frame_inactive": [
+        14,
+        15,
+        17
+      ],
+      "frame_incognito": [
+        9,
+        10,
+        11
+      ],
+      "frame_incognito_inactive": [
+        9,
+        10,
+        11
+      ],
+      "background_tab": [
+        14,
+        15,
+        17
+      ],
+      "background_tab_inactive": [
+        14,
+        15,
+        17
+      ],
+      "toolbar": [
+        13,
+        14,
+        16
+      ],
+      "tab_text": [
+        255,
+        255,
+        255
+      ],
+      "tab_background_text": [
+        152,
+        156,
+        164
+      ],
+      "tab_background_text_inactive": [
+        127,
+        132,
+        141
+      ],
+      "bookmark_text": [
+        195,
+        198,
+        204
+      ],
+      "toolbar_text": [
+        233,
+        234,
+        236
+      ],
+      "toolbar_button_icon": [
+        195,
+        198,
+        204
+      ],
+      "omnibox_background": [
+        35,
+        37,
+        41
+      ],
+      "omnibox_text": [
+        233,
+        234,
+        236
+      ],
+      "button_background": [
+        14,
+        15,
+        17
+      ],
+      "ntp_background": [
+        13,
+        14,
+        16
+      ],
+      "ntp_text": [
+        233,
+        234,
+        236
+      ],
+      "ntp_link": [
+        94,
+        168,
+        255
+      ]
+    }
+  }
+}

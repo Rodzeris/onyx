@@ -14,7 +14,7 @@ Each part can be handed back to Windows with one switch, and all of it with one 
 
 ![The explorer and the player on a moving wallpaper of a ringed planet](docs/images/desktop.jpg)
 
-> **Version 1.1.0 is young.** It has run on one computer and one build of Windows so far (26300). If something is
+> **Version 1.2.0 is young.** It has run on one computer and one build of Windows so far (26300). If something is
 > wrong on yours, please [report it](https://github.com/Rodzeris/onyx/issues).
 
 ## What it does
@@ -229,6 +229,23 @@ from its own releases, checks it against the checksum published there, and insta
 the extensions, those of Anthropic and OpenAI too, come from [Open VSX](https://open-vsx.org). Removing it is deleting that folder and the entry
 *Onyx Code* in Start; settings and safety copies go with it. The two folders with the sign-ins stay until you sign out or delete them.
 
+### Browsers
+
+![A new tab in Chrome: bookmarks as a tree on the left, on the right the clock, a line for searching and favourite sites as cards in the colours of their signs](docs/images/browser.webp)
+
+Firefox, Chrome and Edge can wear the look of Onyx. It is a matter of choice and not switched on by the installer. After installing, the files lie in
+`%LOCALAPPDATA%\Programs\Onyx\web`; paste that line into the address bar of the explorer to get there.
+
+- **Firefox**: open the folder `firefox`, start *Install in Firefox* and open Firefox anew. Tabs, menus and the side stand on dark glass, the page is a sheet
+  with round corners. It puts three small files into your Firefox profile; a look of your own that was there is kept beside them. To take it out, run
+  `powershell -ExecutionPolicy Bypass -File install.ps1 -Remove` in that folder, before you remove Onyx.
+- **Chrome and Edge**: open `chrome://extensions` or `edge://extensions`, switch on *Developer mode*, choose *Load unpacked* and take the folder `onyx-look`
+  inside `chrome`, then the same with `onyx-tab`. The first is the colours, the second the page of a new tab. These browsers let nobody change their
+  shapes, so there is no glass in them. *Remove* on the same page takes them out.
+
+The start page asks nobody for anything: bookmarks, most visited sites and their signs come from the browser itself, and what you type goes to
+the search engine you have chosen there. It speaks English, German and Lithuanian so far.
+
 ### Languages
 
 Onyx speaks the language of your Windows, or the one you choose in the settings: Čeština, Dansk, Deutsch, Eesti, English,
@@ -317,7 +334,7 @@ set LLVM_MINGW=C:\tools\llvm-mingw
 In PowerShell the third line is `$env:LLVM_MINGW = "C:\tools\llvm-mingw"`. If one of the tools is missing, the script names it and
 stops.
 
-The result is `pack\out\Onyx-1.1.0.zip`, the same zip as in a release. The first build fetches one package from NuGet, the
+The result is `pack\out\Onyx-1.2.0.zip`, the same zip as in a release. The first build fetches one package from NuGet, the
 description of the Windows Runtime for .NET; nothing else is downloaded.
 
 ## What it costs
@@ -372,7 +389,7 @@ and both are off until you switch them on. This is the whole list:
 |---|---|---|
 | Sharp song covers from YouTube | **off from the start**; *Settings → Onyx* | the title and artist of a song that plays in a YouTube tab, to youtube.com; the cover comes from i.ytimg.com. No cookies |
 | Weather | **off from the start**; no city is set; begins when you enter one in the weather widget | what you typed, to geocoding-api.open-meteo.com; then every half hour, or when the widgets are opened, the place of that city, rounded to about a kilometre, to api.open-meteo.com. No account, no cookies. *Forget the city* in the menu of the widget switches it off. *Weather mood* uses the same answer and asks for nothing more |
-| Mail in the bar | only after you have added the helper to your browser yourself | the helper runs in your browser and asks Gmail for the list of unread mail every 30 seconds, with the browser's own sign-in. For Outlook it reads the page you have open. The result goes to the bar on your computer. Onyx never sees a password |
+| Mail in the bar | only after you have added the helper to your browser yourself | the helper runs in your browser and asks Gmail for the list of unread mail every 30 seconds, with the browser's own sign-in; only for the main part of the inbox. For Outlook it reads the page you have open. The result goes to the bar on your computer. Onyx never sees a password |
 | Web search | when you choose the line *Search the web* | your default browser opens google.com with the words you typed |
 | *Get codec* | when you press it | the Microsoft Store opens |
 
@@ -401,6 +418,7 @@ like before.
 - While a program that runs as administrator is in front, Windows keeps its keys from ordinary programs. The Windows key,
   <kbd>Alt</kbd>+<kbd>Tab</kbd> and the others then do what they do without Onyx.
 - A window for opening files that belongs to a program run as administrator stays that of Windows, for the same reason.
+- The look for Firefox reaches into parts of Firefox that change from version to version. It was made with version 162; a later one may need a repair.
 - Joining a Wi-Fi network was written without being tried on a real one. The same goes for Outlook mail and for phones
   and cameras on a cable.
 - *Onyx Code* was put together from nothing on the computer it was made on, not yet on another. Its own part does not renew itself: start its
@@ -416,6 +434,7 @@ like before.
 |---|---|
 | [`bar`](bar) | the bar, Start, search, settings, Task Manager, window layouts, screenshots, clipboard; C++20 |
 | [`wall`](wall) | the wallpapers, their library and studio; the scenes are in `*.hlsl` |
+| [`web`](web) | the look for Firefox, Chrome and Edge; CSS, JavaScript |
 | [`view`](view) | Onyx Photos |
 | [`play`](play) | Onyx Player |
 | [`explorer`](explorer) | the explorer, the window for choosing files, the right-click menu and the desktop; C#, WPF, .NET 9 |

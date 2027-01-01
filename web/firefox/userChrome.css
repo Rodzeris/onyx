@@ -1,0 +1,58 @@
+/* Onyx for Firefox: the window, as Onyx Code has it. Dark glass behind everything, the page a sheet of its own on it with light on its upper edge, tabs and buttons lie free on the glass.
+   Firefox gives names to its colours and sizes; where that is enough, only those names get new values, so it stands firm when Firefox changes. */
+:root {
+  color-scheme: dark !important;
+  --ox-tint: rgba(9, 10, 11, .7); --ox-solid: #0e0f11; --ox-sheet: #121316; --ox-side: #141517; --ox-float: #1b1c1f; --ox-line: rgba(255, 255, 255, .08); --ox-light: rgba(255, 255, 255, .19); --ox-on: rgba(255, 255, 255, .11); --ox-over: rgba(255, 255, 255, .06); --ox-press: rgba(255, 255, 255, .15); --ox-ink: #e9eaec; --ox-sign: #c3c6cc; --ox-quiet: #989ca4; --ox-main: #ecedef; --ox-dark: #17181a; --ox-blue: #5ea8ff; --ox-round: 12px; --ox-gap: 8px;
+
+  --toolbox-background-color: transparent !important; --toolbox-background-color-inactive: transparent !important; --toolbox-background-gradient: none !important; --toolbox-background-image: none !important; --toolbox-text-color: var(--ox-sign) !important; --toolbox-text-color-inactive: var(--ox-quiet) !important;
+  --toolbar-background-color: transparent !important; --toolbar-text-color: var(--ox-ink) !important; --tabs-navbar-separator-style: none !important; --chrome-content-separator-color: var(--ox-line) !important; --tabpanel-background-color: var(--ox-sheet) !important;
+  --toolbarbutton-icon-fill: var(--ox-sign) !important; --toolbarbutton-background-color-hover: var(--ox-over) !important; --toolbarbutton-background-color-active: var(--ox-press) !important; --toolbarbutton-icon-fill-attention: var(--ox-blue) !important;
+
+  --tab-background-color: transparent !important; --tab-background-color-selected: var(--ox-on) !important; --tab-background-color-hover: var(--ox-over) !important; --tab-text-color-selected: #fff !important; --tab-border-color-selected: transparent !important; --tab-border-color-selected-leading: transparent !important; --tab-border-color-selected-trailing: transparent !important; --tab-box-shadow-selected: inset 0 1px 0 rgba(255, 255, 255, .11) !important; --tab-icon-fill-loading: var(--ox-blue) !important;
+
+  --toolbar-field-background-color: rgba(255, 255, 255, .07) !important; --toolbar-field-background-color-focus: var(--ox-float) !important; --toolbar-field-text-color: var(--ox-ink) !important; --toolbar-field-text-color-focus: var(--ox-ink) !important; --toolbar-field-border-color: transparent !important; --toolbar-field-border-color-focus: rgba(255, 255, 255, .2) !important; --chrome-box-shadow: rgba(0, 0, 0, .5) !important;
+  --urlbar-box-background-color: var(--ox-over) !important; --urlbar-box-background-color-focus: var(--ox-over) !important; --urlbar-box-background-color-hover: var(--ox-on) !important; --urlbar-box-background-color-active: var(--ox-press) !important;
+  --urlbarview-background-color-hover: var(--ox-over) !important; --urlbarview-background-color-selected: var(--ox-on) !important; --urlbarview-text-color-selected: var(--ox-ink) !important; --urlbarview-text-color-secondary: var(--ox-quiet) !important; --urlbarview-text-color-action: var(--ox-quiet) !important; --urlbarview-separator-color: var(--ox-line) !important;
+
+  --popup-background-color: var(--ox-float) !important; --background-color-information: #26272a !important; --icon-color-information: var(--ox-blue) !important; --panel-background-color: var(--ox-float) !important; --panel-text-color: var(--ox-ink) !important; --panel-border-color: var(--ox-line) !important; --panel-border-radius: 12px !important; --panel-menuitem-border-radius: 8px !important; --panel-separator-color: var(--ox-line) !important; --panel-icon-fill: var(--ox-sign) !important; --popup-border-radius: 20px !important;
+  --background-color-canvas: var(--ox-sheet) !important; --background-color-box: #191a1d !important; --background-color-list-item-hover: var(--ox-over) !important; --text-color-list-item-hover: var(--ox-ink) !important; --sidebar-background-color: var(--ox-side) !important; --sidebar-text-color: var(--ox-ink) !important; --sidebar-border-color: var(--ox-line) !important; --card-border-color: var(--ox-line) !important;
+
+  --color-accent-primary: var(--ox-main) !important; --color-accent-primary-hover: #fff !important; --color-accent-primary-active: #fff !important; --color-accent-primary-selected: var(--ox-main) !important; --color-accent-attention: var(--ox-blue) !important; --button-text-color-primary: var(--ox-dark) !important; --button-text-color-primary-hover: var(--ox-dark) !important; --button-text-color-primary-active: var(--ox-dark) !important; --focus-outline-color: var(--ox-blue) !important; --link-color: var(--ox-blue) !important; --link-color-hover: #8fc3ff !important; --link-color-active: #fff !important;
+  --button-background-color: var(--ox-over) !important; --button-background-color-hover: var(--ox-on) !important; --button-background-color-active: var(--ox-press) !important; --button-background-color-ghost: transparent !important;
+}
+
+/* ---- the glass: Windows' own behind, our tint and a light from above on it; without glass (switched off in Windows, or an older one) a dark ground ---- */
+:root { background: linear-gradient(180deg, rgba(255, 255, 255, .055), rgba(255, 255, 255, .012) 92px, transparent 220px), var(--ox-solid) !important; }
+@media (-moz-windows-mica) { :root[customtitlebar] { background: linear-gradient(180deg, rgba(255, 255, 255, .055), rgba(255, 255, 255, .012) 92px, transparent 220px), var(--ox-tint) !important; } }
+body, #browser, #navigator-toolbox { background: none !important; } #navigator-toolbox, #nav-bar { border: 0 !important; box-shadow: none !important; }
+
+/* ---- the sheets: the page, and whatever opens beside it ---- */
+:root:not([inFullscreen], [inDOMFullscreen], [mini-window]) {
+  & #tabbrowser-tabbox { margin: 0 var(--ox-gap) var(--ox-gap) !important; }
+  & #sidebar-container:not([hidden], [sidebar-positionend]) ~ #tabbrowser-tabbox, & #tabbrowser-tabbox[sidebar-panel-open]:not([sidebar-positionend]) { margin-inline-start: 0 !important; }
+  & #sidebar-container[sidebar-positionend]:not([hidden]) ~ #tabbrowser-tabbox, & #tabbrowser-tabbox[sidebar-panel-open][sidebar-positionend] { margin-inline-end: 0 !important; }
+  & #tabbrowser-tabpanels > :not(.split-view-panel) .browserContainer { border: 1px solid var(--ox-line) !important; border-top-color: var(--ox-light) !important; border-radius: var(--ox-round) !important; overflow: clip !important; }
+  & #sidebar-box { margin-block-end: var(--ox-gap) !important; border: 1px solid var(--ox-line) !important; border-top-color: var(--ox-light) !important; border-radius: var(--ox-round) !important; overflow: clip !important; background: linear-gradient(180deg, rgba(255, 255, 255, .035), transparent 180px), var(--ox-side) !important; }
+  & #sidebar-container[hidden] ~ #sidebar-box:not([sidebar-positionend]) { margin-inline-start: var(--ox-gap) !important; } & #sidebar-container[hidden] ~ #sidebar-box[sidebar-positionend] { margin-inline-end: var(--ox-gap) !important; }
+}
+#tabbrowser-tabpanels { background: none !important; }
+/* the strip of signs at the side, when it opens over the page */
+#sidebar-container[sidebar-launcher-expanded] { background-color: var(--ox-solid) !important; }
+
+/* ---- what lies on the glass ---- */
+.tab-background { border-radius: 9px !important; }
+.tabbrowser-tab:not([selected], [multiselected], :hover) .tab-label { color: var(--ox-quiet) !important; } .tabbrowser-tab:not([selected]) .tab-close-button:not(:hover) { opacity: .6; }
+/* the tabs begin where the buttons under them begin */
+.titlebar-spacer[type="pre-tabs"] { width: 8px !important; }
+/* the red cross of Windows, in our red */
+.titlebar-close:hover { background-color: #e5484d !important; color: #fff !important; }
+/* the address: a pill with a light edge; its list is a floating sheet with a black shadow, what is chosen in it is grey */
+:is(#urlbar, .urlbar):not([breakout-extend], [focused]) > .urlbar-background { border-radius: 16px !important; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08) !important; } :is(#urlbar, .urlbar):not([breakout-extend], [focused]):hover > .urlbar-background { background-color: rgba(255, 255, 255, .11) !important; }
+:is(#urlbar, .urlbar)[breakout-extend] > .urlbar-background { border: 1px solid var(--ox-line) !important; border-top-color: var(--ox-light) !important; background: linear-gradient(180deg, rgba(255, 255, 255, .035), transparent 60px), var(--ox-float) !important; box-shadow: 0 18px 50px rgba(0, 0, 0, .5), 0 2px 8px rgba(0, 0, 0, .34) !important; }
+#urlbar, moz-urlbar, .urlbar { --chrome-box-shadow: rgba(0, 0, 0, .5) !important; } .urlbar-input::selection { background-color: rgba(94, 168, 255, .34) !important; color: #fff !important; }
+
+/* ---- what floats: menus and little windows ---- */
+menupopup, panel { --panel-background-color: var(--ox-float) !important; --panel-text-color: var(--ox-ink) !important; --panel-border-color: var(--ox-line) !important; }
+menupopup > :is(menuitem, menu)[_moz-menuactive]:not([disabled]) { background-color: rgba(255, 255, 255, .09) !important; color: #fff !important; }
+/* cards that ask for something: quiet too */
+moz-promo, #PanelUI-fxa-menu-sign-in-promo, #appMenu-fxa-sign-in-promo { --promo-background-color: var(--ox-over) !important; --promo-background-color-vibrant: var(--ox-over) !important; --promo-border-color: var(--ox-line) !important; --promo-border-color-vibrant: var(--ox-line) !important; --promo-message-text-color-vibrant: var(--ox-ink) !important; --promo-heading-text-color-vibrant: var(--ox-ink) !important; }
